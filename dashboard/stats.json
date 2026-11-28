@@ -1,12 +1,8 @@
 {
-  "generatedAt": "2026-11-28T21:53:36+09:00",
+  "generatedAt": "2026-11-29T06:57:42+09:00",
   "weekly": {
-    "commitCount": 44,
+    "commitCount": 36,
     "byDay": [
-      {
-        "date": "2026-11-22",
-        "count": 8
-      },
       {
         "date": "2026-11-23",
         "count": 4
@@ -30,6 +26,10 @@
       {
         "date": "2026-11-28",
         "count": 9
+      },
+      {
+        "date": "2026-11-29",
+        "count": 0
       }
     ]
   },
@@ -39,7 +39,7 @@
     "health": 12,
     "books": 5,
     "portfolio": 0,
-    "other": 34
+    "other": 33
   },
   "recentCommits": [
     {
