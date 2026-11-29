@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T11:45:38+09:00",
+  "generatedAt": "2026-11-29T19:40:25+09:00",
   "weekly": {
-    "commitCount": 41,
+    "commitCount": 43,
     "byDay": [
       {
         "date": "2026-11-23",
@@ -29,12 +29,12 @@
       },
       {
         "date": "2026-11-29",
-        "count": 5
+        "count": 7
       }
     ]
   },
   "byDirectory": {
-    "scrap": 12,
+    "scrap": 13,
     "ideas": 2,
     "health": 12,
     "books": 5,
@@ -42,6 +42,14 @@
     "other": 36
   },
   "recentCommits": [
+    {
+      "date": "2026-11-29",
+      "message": "scrap: 2026-11-29 「AIから指示されるのが人間の仕事」川邊健太郎×け・【2027年は建設業界の転換点】AIエージェントが・【AIと国際政治】ネット空間の言論、99％がAI製ほか4件"
+    },
+    {
+      "date": "2026-11-29",
+      "message": "朝刊: 2026-11-29 Morning Edition生成"
+    },
     {
       "date": "2026-11-29",
       "message": "ideas: 2026-W48 週次まとめ自動生成"
@@ -53,14 +61,6 @@
     {
       "date": "2026-11-29",
       "message": "Clips: 年表の最近のクリップから章立てを外す（v1.75）"
-    },
-    {
-      "date": "2026-11-29",
-      "message": "Clips: 上部のタグ一覧を折りたたみ、カードの結論を概要の直後へ（v1.74）"
-    },
-    {
-      "date": "2026-11-29",
-      "message": "Clips: Daily と URLs を統合し、全URLを章立ての長い要約に（v1.73）"
     }
   ]
 }
