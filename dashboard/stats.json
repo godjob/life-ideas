@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T11:31:58+09:00",
+  "generatedAt": "2026-11-29T11:45:38+09:00",
   "weekly": {
-    "commitCount": 39,
+    "commitCount": 41,
     "byDay": [
       {
         "date": "2026-11-23",
@@ -29,19 +29,27 @@
       },
       {
         "date": "2026-11-29",
-        "count": 3
+        "count": 5
       }
     ]
   },
   "byDirectory": {
-    "scrap": 11,
-    "ideas": 1,
+    "scrap": 12,
+    "ideas": 2,
     "health": 12,
     "books": 5,
     "portfolio": 0,
     "other": 36
   },
   "recentCommits": [
+    {
+      "date": "2026-11-29",
+      "message": "ideas: 2026-W48 週次まとめ自動生成"
+    },
+    {
+      "date": "2026-11-29",
+      "message": "scrap: 2026-11-29 「これをやらない大企業は潰れる」95%がゼロリター・【AIの進化で“資本主義は崩壊”】Win95開発の・【成果が欲しいなら数値化せよ】投資家 田中渓が10"
+    },
     {
       "date": "2026-11-29",
       "message": "Clips: 年表の最近のクリップから章立てを外す（v1.75）"
@@ -53,14 +61,6 @@
     {
       "date": "2026-11-29",
       "message": "Clips: Daily と URLs を統合し、全URLを章立ての長い要約に（v1.73）"
-    },
-    {
-      "date": "2026-11-28",
-      "message": "news: 2026-11-28 記事まとめを自動生成"
-    },
-    {
-      "date": "2026-11-28",
-      "message": "補給記録: アミノバイタル2点の栄養値とANDO_無塩を追記"
     }
   ]
 }
