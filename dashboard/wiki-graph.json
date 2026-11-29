@@ -94,7 +94,7 @@
       "id": "ai-accelerated-business-transformation-agency",
       "label": "AIによるビジネス変革加速：広告代理店における少人数・高成長モデル",
       "group": "ビジネス・組織",
-      "value": 7,
+      "value": 8,
       "tags": [
         "AI導入",
         "組織変革",
@@ -470,7 +470,7 @@
       "id": "ai-coaching-personalization-wearable-integration",
       "label": "AIコーチングの個別化とウェアラブル連携",
       "group": "健康・習慣",
-      "value": 13,
+      "value": 14,
       "tags": [
         "AIコーチング",
         "ウェアラブル",
@@ -1081,7 +1081,7 @@
       "id": "ai-solo-entrepreneurship-impact",
       "label": "AIソロプレナーシップ：個人の能力拡張と起業への影響",
       "group": "キャリア・働き方",
-      "value": 7,
+      "value": 9,
       "tags": [
         "AIソロプレナー",
         "起業",
@@ -1853,7 +1853,7 @@
       "id": "crystallized-intelligence-ai-era-strategy",
       "label": "結晶性知能とAI時代：経験価値の再構築と40代からのキャリア戦略",
       "group": "キャリア・働き方",
-      "value": 29,
+      "value": 30,
       "tags": [
         "結晶性知能",
         "AI時代のキャリア",
@@ -1892,7 +1892,7 @@
       "id": "daily-habit-routine-design-productivity-multiplication",
       "label": "日次習慣ルーチン設計：『心の渋滞』排除による生産性倍増と10年継続の仕組み",
       "group": "キャリア・働き方",
-      "value": 30,
+      "value": 33,
       "tags": [
         "習慣化",
         "生産性向上",
@@ -1996,7 +1996,7 @@
       "id": "digital-socialism-ai-economy-transformation",
       "label": "デジタル社会主義とAI経済の崩壊：知能コスト暴落がもたらす構造変化",
       "group": "AI戦略・社会",
-      "value": 2,
+      "value": 4,
       "tags": [
         "労働市場",
         "ASIエコノミー",
@@ -3228,7 +3228,7 @@
       "id": "organizational-ai-adoption-acceleration-topdown-directive",
       "label": "組織全体のAI導入加速：トップダウン指示と自動追跡仕組みによる習慣変化",
       "group": "ビジネス・組織",
-      "value": 34,
+      "value": 35,
       "tags": [
         "組織変革",
         "AI導入",
@@ -3383,7 +3383,7 @@
       "id": "process-ax-ai-reconstruction-strategy",
       "label": "プロセスAX：AIによる経営再構築戦略",
       "group": "ビジネス・組織",
-      "value": 8,
+      "value": 9,
       "tags": [
         "組織変革",
         "AI導入",
@@ -3486,7 +3486,7 @@
       "id": "qms-style-ai-prompt-governance",
       "label": "QMS様式のAIプロンプト統治：製造業の手順書運用をClaude Codeに適用",
       "group": "Claude/AI開発ツール",
-      "value": 41,
+      "value": 40,
       "tags": [
         "QMS",
         "CLAUDE.md",
@@ -3512,7 +3512,7 @@
       "id": "quantified-self-ai-feedback-loop",
       "label": "量的自己記録とAI分析の相乗効果：データ資産化と継続的改善",
       "group": "個人OS・知識管理",
-      "value": 25,
+      "value": 26,
       "tags": [
         "量的自己記録",
         "AI分析",
@@ -3745,7 +3745,7 @@
       "id": "sleep-priority-performance-management",
       "label": "睡眠優先のパフォーマンス管理：脳認知能力と40代以降のキャリア持続可能性",
       "group": "キャリア・働き方",
-      "value": 29,
+      "value": 30,
       "tags": [
         "睡眠",
         "脳認知能力",
@@ -3875,7 +3875,7 @@
       "id": "strengths-leverage-task-design-productivity-multiplication",
       "label": "強みの活用タスク設計：得意領域への特化による生産性倍増と組織効率化",
       "group": "ビジネス・組織",
-      "value": 10,
+      "value": 11,
       "tags": [
         "強み活用",
         "タスク設計",
@@ -3940,7 +3940,7 @@
       "id": "time-capital-health-investment-narrative",
       "label": "時間資本から人的資本への変換：健康管理を自己投資として正当化するナラティブ",
       "group": "キャリア・働き方",
-      "value": 17,
+      "value": 19,
       "tags": [
         "自己投資",
         "ウェルネス",
@@ -3979,7 +3979,7 @@
       "id": "ultra-marathon-strategy-ai-pacing-nutrition-mental",
       "label": "ウルトラマラソン攻略戦略：フルマラソン逆算ペース・補給計画・アクシデント対処とAI最適化",
       "group": "健康・習慣",
-      "value": 12,
+      "value": 14,
       "tags": [
         "ウェルネス",
         "意思決定",
@@ -4043,7 +4043,7 @@
       "id": "wellness-eq-capital-ai-era-competitive-advantage",
       "label": "ウェルネス＆EQ資本：AI失業時代の生きがい資産と信頼構築による競争優位",
       "group": "キャリア・働き方",
-      "value": 20,
+      "value": 21,
       "tags": [
         "ウェルネス",
         "信頼構築",
@@ -6122,11 +6122,27 @@
     },
     {
       "from": "ai-coaching-personalization-wearable-integration",
+      "to": "daily-habit-routine-design-productivity-multiplication"
+    },
+    {
+      "from": "ai-coaching-personalization-wearable-integration",
       "to": "embodied-ai-body-extension-design-philosophy"
     },
     {
       "from": "ai-coaching-personalization-wearable-integration",
       "to": "multimodal-embodied-ai-integration-roadmap-manufacturing"
+    },
+    {
+      "from": "ai-coaching-personalization-wearable-integration",
+      "to": "quantified-self-ai-feedback-loop"
+    },
+    {
+      "from": "ai-coaching-personalization-wearable-integration",
+      "to": "sleep-priority-performance-management"
+    },
+    {
+      "from": "ai-coaching-personalization-wearable-integration",
+      "to": "time-capital-health-investment-narrative"
     },
     {
       "from": "ai-coaching-personalization-wearable-integration",
@@ -8922,6 +8938,10 @@
     },
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
+      "to": "ai-solo-entrepreneurship-impact"
+    },
+    {
+      "from": "ai-unemployment-crisis-ubi-transition-strategy",
       "to": "asi-economy-societal-transformation"
     },
     {
@@ -8931,6 +8951,10 @@
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
       "to": "crystallized-intelligence-ai-era-strategy"
+    },
+    {
+      "from": "ai-unemployment-crisis-ubi-transition-strategy",
+      "to": "digital-socialism-ai-economy-transformation"
     },
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
@@ -11082,6 +11106,10 @@
     },
     {
       "from": "crystallized-intelligence-ai-era-strategy",
+      "to": "organizational-ai-adoption-acceleration-topdown-directive"
+    },
+    {
+      "from": "crystallized-intelligence-ai-era-strategy",
       "to": "pm-exponential-adaptation"
     },
     {
@@ -11539,6 +11567,10 @@
     {
       "from": "digital-socialism-ai-economy-transformation",
       "to": "non-engineer-ai-tool-development"
+    },
+    {
+      "from": "digital-socialism-ai-economy-transformation",
+      "to": "wellness-eq-capital-ai-era-competitive-advantage"
     },
     {
       "from": "document-format-conversion-markdown-standardization",
@@ -15090,6 +15122,10 @@
     },
     {
       "from": "meaning-creation-post-work-society-ai-era",
+      "to": "ai-accelerated-business-transformation-agency"
+    },
+    {
+      "from": "meaning-creation-post-work-society-ai-era",
       "to": "ai-adoption-resistance-mitigation"
     },
     {
@@ -15110,6 +15146,10 @@
     },
     {
       "from": "meaning-creation-post-work-society-ai-era",
+      "to": "ai-solo-entrepreneurship-impact"
+    },
+    {
+      "from": "meaning-creation-post-work-society-ai-era",
       "to": "ai-unemployment-crisis-ubi-transition-strategy"
     },
     {
@@ -15127,6 +15167,10 @@
     {
       "from": "meaning-creation-post-work-society-ai-era",
       "to": "daily-habit-routine-design-productivity-multiplication"
+    },
+    {
+      "from": "meaning-creation-post-work-society-ai-era",
+      "to": "digital-socialism-ai-economy-transformation"
     },
     {
       "from": "meaning-creation-post-work-society-ai-era",
@@ -15179,6 +15223,10 @@
     {
       "from": "meaning-creation-post-work-society-ai-era",
       "to": "transparency-communication-trust-foundation"
+    },
+    {
+      "from": "meaning-creation-post-work-society-ai-era",
+      "to": "ultra-marathon-strategy-ai-pacing-nutrition-mental"
     },
     {
       "from": "meaning-creation-post-work-society-ai-era",
@@ -16254,6 +16302,10 @@
     },
     {
       "from": "organizational-ai-adoption-acceleration-topdown-directive",
+      "to": "process-ax-ai-reconstruction-strategy"
+    },
+    {
+      "from": "organizational-ai-adoption-acceleration-topdown-directive",
       "to": "rapid-iteration-learning-loop-operational-design"
     },
     {
@@ -16805,10 +16857,6 @@
       "to": "organizational-dysfunction-sabotage-pattern-recognition"
     },
     {
-      "from": "preemptive-workflow-optimization-ai-migration",
-      "to": "qms-style-ai-prompt-governance"
-    },
-    {
       "from": "process-ax-ai-reconstruction-strategy",
       "to": "ai-budget-management-roi-optimization"
     },
@@ -17210,6 +17258,10 @@
     },
     {
       "from": "quantified-self-ai-feedback-loop",
+      "to": "daily-habit-routine-design-productivity-multiplication"
+    },
+    {
+      "from": "quantified-self-ai-feedback-loop",
       "to": "domain-expertise-ai-boundary-design"
     },
     {
@@ -17219,6 +17271,10 @@
     {
       "from": "quantified-self-ai-feedback-loop",
       "to": "sleep-priority-performance-management"
+    },
+    {
+      "from": "quantified-self-ai-feedback-loop",
+      "to": "time-capital-health-investment-narrative"
     },
     {
       "from": "quantified-self-ai-feedback-loop",
@@ -17994,7 +18050,19 @@
     },
     {
       "from": "sleep-priority-performance-management",
+      "to": "ai-coaching-personalization-wearable-integration"
+    },
+    {
+      "from": "sleep-priority-performance-management",
       "to": "ai-era-work-inversion"
+    },
+    {
+      "from": "sleep-priority-performance-management",
+      "to": "crystallized-intelligence-ai-era-strategy"
+    },
+    {
+      "from": "sleep-priority-performance-management",
+      "to": "daily-habit-routine-design-productivity-multiplication"
     },
     {
       "from": "sleep-priority-performance-management",
@@ -18006,7 +18074,15 @@
     },
     {
       "from": "sleep-priority-performance-management",
+      "to": "strengths-leverage-task-design-productivity-multiplication"
+    },
+    {
+      "from": "sleep-priority-performance-management",
       "to": "time-capital-health-investment-narrative"
+    },
+    {
+      "from": "sleep-priority-performance-management",
+      "to": "ultra-marathon-strategy-ai-pacing-nutrition-mental"
     },
     {
       "from": "smile-curve-strategy",

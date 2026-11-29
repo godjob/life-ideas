@@ -1,5 +1,17 @@
 # Wiki 更新ログ
 
+## [2026-11-29] ingest | 【成果が欲しいなら数値化せよ】投資家 田中渓が10年以上続ける自己管理スキル／睡眠･疲労をデータで可
+- 更新ページ: [量的自己記録とAI分析の相乗効果：データ資産化と継続的改善](quantified-self-ai-feedback-loop.md), [AIコーチングの個別化とウェアラブル連携](ai-coaching-personalization-wearable-integration.md), [睡眠優先のパフォーマンス管理：脳認知能力と40代以降のキャリア持続可能性](sleep-priority-performance-management.md)
+- 出典: [【成果が欲しいなら数値化せよ】投資家 田中渓が10年以上続ける自己管理スキル／睡](https://www.youtube.com/watch?v=rXyWq32G3yU)
+
+## [2026-11-29] ingest | 【AIの進化で“資本主義は崩壊”】Win95開発の伝説的エンジニア・中島聡の未来予測／米中AI競争は
+- 更新ページ: [デジタル社会主義とAI経済の崩壊：知能コスト暴落がもたらす構造変化](digital-socialism-ai-economy-transformation.md), [AI失業危機とUBI移行戦略：20～50%失業率時代の経済構造転換と個人生存戦略](ai-unemployment-crisis-ubi-transition-strategy.md), [仕事消滅社会での生きがい創出：AIが自動化した先の人間的価値と幸福設計](meaning-creation-post-work-society-ai-era.md)
+- 出典: [【AIの進化で“資本主義は崩壊”】Win95開発の伝説的エンジニア・中島聡の未来](https://www.youtube.com/watch?v=nRBmsKjMldQ)
+
+## [2026-11-29] ingest | 「これをやらない大企業は潰れる」95%がゼロリターンの時代に、AIで強くなる組織の条件とは【News
+- 更新ページ: [組織全体のAI導入加速：トップダウン指示と自動追跡仕組みによる習慣変化](organizational-ai-adoption-acceleration-topdown-directive.md), [結晶性知能とAI時代：経験価値の再構築と40代からのキャリア戦略](crystallized-intelligence-ai-era-strategy.md), [AI導入前の先制的業務フロー最適化：スムーズな移行設計と運用ナレッジ標準化](preemptive-workflow-optimization-ai-migration.md)
+- 出典: [「これをやらない大企業は潰れる」95%がゼロリターンの時代に、AIで強くなる組織](https://www.youtube.com/watch?v=xr2jwRrx83w)
+
 ## [2026-11-28] ingest | 【確定】スマホとAIで、あなたは確実に「バカ」になっている（PISA/学力/教育/学校/デジタル/タ
 - 更新ページ: [AIと人間の共存：過度な依存・セキュリティ・制御リスクと適切な距離感](ai-human-coexistence-risk-management.md), [AI時代の理解力・解像度と人間が磨くべき価値](ai-understanding-resolution-human-value.md), [ジュニアエンジニア育成と世代継承：AI効率化時代における長期競争力の維持](junior-engineer-retention-ai-era-succession-planning.md), [デジタル端末・AI規制と認知能力低下：教育現場におけるアナログ回帰の動向](digital-device-regulation-educational-cognitive-impact.md)
 - 出典: [【確定】スマホとAIで、あなたは確実に「バカ」になっている（PISA/学力/教育](https://www.youtube.com/watch?v=lpGH6yGWe4w)
