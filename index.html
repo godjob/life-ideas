@@ -842,7 +842,7 @@
 <script>
   const REPO = 'godjob/life-ideas';
   const BRANCH = 'main';
-  const VERSION = 'v1.74';
+  const VERSION = 'v1.75';
   let currentTab = 'clips';
   let allFiles = [];
   let currentFileIndex = -1;
@@ -2646,7 +2646,7 @@
       }
       rows += `<tr><th>${y}</th>${cells}<td class="clips-heat-total">${total}</td></tr>`;
     });
-    const recent = clipsIndex.slice(0, 8).map(it => clipsResultHtml(it, null)).join('');
+    const recent = clipsIndex.slice(0, 8).map(it => clipsResultHtml(it, null, { chapters: false })).join('');
     return `
       <div class="clips-summary">全 <b>${clipsIndex.length}</b> 件（クリップ ${clipsN}・メモ ${memoN}）／ ${clipsYm(first)} 〜 ${clipsYm(last)}</div>
       <div class="clips-heat-wrap"><table class="clips-heat">
@@ -2712,9 +2712,9 @@
   }
 
   // 検索・タグ絞り込みの結果1件（index.json の項目から）。snippet は本文検索の一致箇所
-  function clipsResultHtml(it, snippet) {
+  function clipsResultHtml(it, snippet, opts = {}) {
     const tags = it.tags.map(t => `<button type="button" class="tag-chip-sm" data-tag="${escapeHtml(t)}">${escapeHtml(t)}</button>`).join('');
-    const chapters = it.chapters && it.chapters.length
+    const chapters = opts.chapters !== false && it.chapters && it.chapters.length
       ? `<div class="clip-result-ch">${it.chapters.map(c => escapeHtml(c.replace(/^\d+[.．、]\s*/, ''))).join(' ／ ')}</div>` : '';
     return `<div class="clip-result">
       <div class="clip-meta"><span>${clipsDay(it.date)}</span>${it.kind === 'memo' ? '<span class="clip-memo-badge">📝 メモ</span>' : ''}${tags}</div>
