@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T06:57:42+09:00",
+  "generatedAt": "2026-11-29T10:13:26+09:00",
   "weekly": {
-    "commitCount": 36,
+    "commitCount": 37,
     "byDay": [
       {
         "date": "2026-11-23",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-11-29",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -39,9 +39,13 @@
     "health": 12,
     "books": 5,
     "portfolio": 0,
-    "other": 33
+    "other": 34
   },
   "recentCommits": [
+    {
+      "date": "2026-11-29",
+      "message": "Clips: Daily と URLs を統合し、全URLを章立ての長い要約に（v1.73）"
+    },
     {
       "date": "2026-11-28",
       "message": "news: 2026-11-28 記事まとめを自動生成"
@@ -57,10 +61,6 @@
     {
       "date": "2026-11-28",
       "message": "補給記録: 2026-11-28 30km走で試した補給4点を追記"
-    },
-    {
-      "date": "2026-11-28",
-      "message": "奈良ウルトラ: 準備チェックリストに雨具を追加"
     }
   ]
 }
