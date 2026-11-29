@@ -6,16 +6,14 @@
 
 **→ https://godjob.github.io/life-ideas/**
 
-Daily / Weekly / URLs の3タブでコンテンツを閲覧できます。
+Clips（読んだ記事・動画の長い要約と気づき）/ Weekly などのタブでコンテンツを閲覧できます。
 
 ## 構成
 
 ```
 ideas/
-├── daily/      # 日次アイデア（YYYY-MM-DD.md）
-├── weekly/     # 週次まとめ（YYYY-WXX.md）
-└── urls/       # 収集URLリスト
-    └── index.md
+├── clips/      # 読んだ記事・動画の長い要約と気づき（YYYY-MM.md + index.json）
+└── weekly/     # 週次まとめ（YYYY-WXX.md）
 index.html      # ビューア本体
 ```
 

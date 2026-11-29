@@ -523,13 +523,8 @@
     .placeholder { text-align: center; color: #aaa; margin-top: 80px; }
     .placeholder p { font-size: 1rem; margin-top: 8px; }
 
-    /* ===== URLsタブ専用スタイル ===== */
-    .urls-container { width: 100%; }
-
-    /* タグフィルタチップ */
-    .tag-filter {
-      display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px;
-    }
+    /* ===== Clipsタブ（旧 Daily + URLs。v1.73）===== */
+    .tag-filter { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
     .tag-chip {
       background: #f0f0f0; border: 1px solid #ddd; border-radius: 14px;
       padding: 4px 12px; font-size: 0.78rem; cursor: pointer; color: #555;
@@ -537,31 +532,90 @@
     }
     .tag-chip.active { background: #e94560; color: #fff; border-color: #e94560; }
     .tag-chip:hover:not(.active) { border-color: #e94560; color: #e94560; }
-
-    /* URLテーブル */
-    .table-wrap { overflow-x: auto; }
-    .urls-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
-    .urls-table th {
-      background: #1a1a2e; color: #fff; padding: 10px 12px;
-      text-align: left; white-space: nowrap;
-    }
-    .urls-table th.sortable { cursor: pointer; user-select: none; }
-    .urls-table th.sortable:hover { background: #2a2a4e; }
-    .urls-table td { padding: 10px 12px; border-bottom: 1px solid #eee; vertical-align: top; }
-    .urls-table tr:hover td { background: #f9f9f9; }
-    .urls-table a { color: #e94560; text-decoration: none; }
-    .urls-table a:hover { text-decoration: underline; }
-    .date-cell { white-space: nowrap; color: #888; font-size: 0.8rem; width: 72px; }
-    .tags-cell { width: 160px; }
     .tag-chip-sm {
-      display: inline-block; background: #eef2ff; color: #4a6cf7;
-      border-radius: 10px; padding: 1px 7px; font-size: 0.72rem;
+      display: inline-block; background: #eef2ff; color: #4a6cf7; border: none;
+      border-radius: 10px; padding: 1px 7px; font-size: 0.72rem; cursor: pointer;
       white-space: nowrap; margin: 1px 2px 1px 0;
     }
-    .title-cell { width: 200px; }
-    .urls-count {
-      margin-top: 10px; font-size: 0.8rem; color: #aaa; text-align: right;
+    .tag-chip-sm:hover { background: #dfe6ff; }
+    .clips-root { max-width: 860px; margin: 0 auto; }
+    .clips-toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+    .clips-btn {
+      border: 1px solid #ddd; background: #fff; border-radius: 6px; padding: 5px 10px;
+      font-size: 0.82rem; cursor: pointer; color: #333; white-space: nowrap;
     }
+    .clips-btn:hover:not(:disabled), .clips-btn.active { border-color: #e94560; color: #e94560; }
+    .clips-btn:disabled { color: #ccc; cursor: default; }
+    .clips-month-select, .clips-q { padding: 5px 8px; border: 1px solid #ddd; border-radius: 6px; font-size: 0.85rem; background: #fff; }
+    .clips-q { flex: 1; min-width: 150px; }
+    .clips-full { font-size: 0.78rem; color: #666; display: flex; gap: 4px; align-items: center; white-space: nowrap; }
+    .clips-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+    .clips-tag-n { font-size: 0.68rem; opacity: 0.7; }
+    .clips-badge { font-size: 0.68rem; background: #eef0f6; color: #666; border-radius: 9px; padding: 0 6px; margin-left: 6px; }
+    #file-list details.clips-year > summary {
+      cursor: pointer; padding: 7px 12px; font-weight: 600; font-size: 0.85rem; list-style: none; color: #1a1a2e;
+    }
+    #file-list details.clips-year > summary::-webkit-details-marker { display: none; }
+    #file-list details.clips-year > summary::before { content: '▸ '; color: #999; }
+    #file-list details.clips-year[open] > summary::before { content: '▾ '; }
+    #file-list details.clips-year .file-item { padding-left: 28px; }
+    .clips-summary { font-size: 0.85rem; color: #555; margin: 4px 0 12px; }
+    .clips-summary .clips-btn { margin-left: 6px; padding: 2px 8px; }
+    .clips-hint { font-size: 0.75rem; color: #999; margin: 6px 0 0; }
+    .clips-heat-wrap { overflow-x: auto; }
+    .clips-heat { border-collapse: separate; border-spacing: 3px; width: 100%; min-width: 560px; table-layout: fixed; font-size: 0.8rem; }
+    .clips-heat th { font-weight: 600; color: #666; padding: 2px; text-align: center; font-size: 0.75rem; }
+    .clips-heat tbody th { text-align: right; padding-right: 6px; width: 44px; }
+    .clips-heat td { text-align: center; padding: 5px 2px; border-radius: 5px; cursor: pointer; height: 44px; color: #1a1a2e; }
+    .clips-heat td:hover:not(.empty):not(.clips-heat-total) { outline: 2px solid #1a1a2e; }
+    .clips-heat td.empty { cursor: default; background: #f6f6f9; color: #ccc; }
+    .clips-heat td.clips-heat-total { cursor: default; font-weight: 700; color: #555; }
+    .clips-heat td b { display: block; font-size: 0.95rem; line-height: 1.2; }
+    .clips-heat td small { display: block; font-size: 0.6rem; color: #333; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .clips-heat thead th:last-child, .clips-heat td.clips-heat-total { width: 40px; }
+    .clips-month-head { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+    .clips-month-head h2 { font-size: 1.2rem; margin: 0; flex: 1; text-align: center; color: #1a1a2e; }
+    .clips-count-inline { font-size: 0.8rem; color: #888; font-weight: 400; }
+    .clips-days { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px; }
+    .clips-day-chip { font-size: 0.75rem; padding: 2px 8px; border: 1px solid #ddd; border-radius: 10px; background: #fff; cursor: pointer; color: #444; }
+    .clips-day-chip:hover { border-color: #e94560; color: #e94560; }
+    .clips-day-h {
+      font-size: 0.95rem; color: #1a1a2e; border-bottom: 2px solid #e94560;
+      padding-bottom: 3px; margin: 22px 0 10px; scroll-margin-top: 8px;
+    }
+    .clip-card {
+      border: 1px solid #e6e6ee; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px;
+      background: #fff; scroll-margin-top: 8px; line-height: 1.5; transition: box-shadow 0.3s;
+    }
+    .clip-card.flash { box-shadow: 0 0 0 3px #f9c2cd; }
+    .clip-meta { font-size: 0.75rem; color: #888; display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+    .clip-meta > span:first-child { margin-right: 4px; }
+    .clip-title { font-size: 1rem; margin: 4px 0 8px; line-height: 1.4; }
+    .clip-title a { color: #1a1a2e; text-decoration: none; }
+    .clip-title a:hover { color: #e94560; text-decoration: underline; }
+    .clip-hitokoto { background: #fff5f7; border-left: 3px solid #e94560; padding: 7px 10px; border-radius: 4px; font-size: 0.9rem; margin: 0 0 8px; }
+    .clip-hitokoto b { color: #e94560; margin-right: 8px; font-size: 0.75rem; }
+    .clip-sec { margin: 8px 0; font-size: 0.88rem; }
+    .clip-sec p { margin: 0 0 6px; }
+    .clip-sec ul { margin: 2px 0 6px 20px; }
+    .clip-label { font-size: 0.7rem; font-weight: 700; color: #999; letter-spacing: 0.06em; margin-bottom: 2px; }
+    .clip-chapters { margin: 0 0 0 22px; }
+    .clip-chapters li { margin: 1px 0; }
+    .clip-chapters a { color: #333; text-decoration: none; }
+    .clip-chapters a:hover { color: #e94560; text-decoration: underline; }
+    .clip-conclusion { background: #f5f7fb; border-radius: 6px; padding: 7px 10px; }
+    .clip-card details > summary { cursor: pointer; font-size: 0.82rem; color: #e94560; margin: 6px 0 2px; }
+    .clip-card details .markdown-body { font-size: 0.88rem; max-width: none; line-height: 1.55; margin-top: 4px; }
+    .clip-card .markdown-body h5 { font-size: 0.92rem; margin: 12px 0 4px; color: #1a1a2e; scroll-margin-top: 8px; }
+    .clip-card .markdown-body h4 { font-size: 0.95rem; margin: 12px 0 4px; }
+    .clip-memo { background: #fcfcf6; }
+    .clip-memo-badge { background: #fff3c4; color: #7a5b00; border-radius: 9px; padding: 0 7px; font-size: 0.7rem; }
+    .clip-result { border-bottom: 1px solid #eee; padding: 8px 2px 10px; line-height: 1.45; }
+    .clip-result-title { display: block; font-weight: 600; color: #1a1a2e; text-decoration: none; margin: 2px 0; font-size: 0.92rem; }
+    .clip-result-title:hover { color: #e94560; text-decoration: underline; }
+    .clip-result-hito { font-size: 0.84rem; color: #444; }
+    .clip-result-ch { font-size: 0.75rem; color: #888; margin-top: 2px; }
+    .clip-result-snip { font-size: 0.78rem; color: #666; background: #fffbe6; border-radius: 4px; padding: 2px 6px; margin-top: 4px; }
     /* ============================= */
 
     /* ===== 記事タブ専用スタイル ===== */
@@ -646,11 +700,18 @@
       .wiki-body-wrap { padding: 16px; }
       .tab-btn { padding: 10px 12px; font-size: 0.82rem; }
       .scroll-top { bottom: 16px; right: 16px; width: 40px; height: 40px; font-size: 1rem; }
-      .urls-table { font-size: 0.78rem; table-layout: auto; }
-      .urls-table td, .urls-table th { padding: 8px; }
-      .title-cell { min-width: 140px; width: auto; }
-      .date-cell { width: 56px; }
-      .tags-cell { width: auto; white-space: nowrap; }
+      .clip-card { padding: 10px 12px; }
+      /* タグ・日付チップは横スクロールの1段にして、本文が早く見えるようにする */
+      .clips-tags, .clips-days { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
+      .clips-tags > *, .clips-days > * { flex-shrink: 0; }
+      /* 年表は横スクロールさせず画面幅に収める（マス内のタグは省く） */
+      .clips-heat { min-width: 0; border-spacing: 2px; }
+      .clips-heat th { font-size: 0.62rem; }
+      .clips-heat tbody th { width: 30px; padding-right: 2px; }
+      .clips-heat td { height: 34px; padding: 3px 0; }
+      .clips-heat td b { font-size: 0.8rem; }
+      .clips-heat td small, .clips-heat-m { display: none; }
+      .clips-heat thead th:last-child, .clips-heat td.clips-heat-total { width: 26px; }
       /* 記事テーブルがビューポート幅を超えないよう制御 */
       .markdown-body table {
         display: block; overflow-x: auto;
@@ -720,9 +781,8 @@
 </header>
 
 <div class="tabs">
-  <button class="tab-btn" onclick="switchTab('daily', this)">Daily</button>
+  <button class="tab-btn" onclick="switchTab('clips', this)">Clips</button>
   <button class="tab-btn" onclick="switchTab('weekly', this)">Weekly</button>
-  <button class="tab-btn" onclick="switchTab('urls', this)">URLs</button>
   <button class="tab-btn" onclick="switchTab('news', this)">記事</button>
   <button class="tab-btn" onclick="switchTab('health', this)">Health</button>
   <button class="tab-btn" onclick="switchTab('vitals', this)">📊 Vitals</button>
@@ -776,8 +836,8 @@
 <script>
   const REPO = 'godjob/life-ideas';
   const BRANCH = 'main';
-  const VERSION = 'v1.72';
-  let currentTab = 'daily';
+  const VERSION = 'v1.73';
+  let currentTab = 'clips';
   let allFiles = [];
   let currentFileIndex = -1;
   let navFiles = [];  // モバイルの ←→・セレクトが指す並び（検索・絞り込み中はその結果。currentFileIndex はこの中の位置）
@@ -788,12 +848,12 @@
   let currentSearchQuery = '';
   const contentCache = new Map();
   const isMobile = () => window.innerWidth <= 768;
-  const SINGLE_FILE_TABS = ['urls', 'health', 'vitals', 'running'];
+  const SINGLE_FILE_TABS = ['clips', 'health', 'vitals', 'running'];
   // 見出し階層・エントリカード・上部固定チップナビを付けるタブ（applyReportPageLayout）
   const REPORT_PAGE_TABS = ['running', 'vitals', 'health'];
   let reportTocObserver = null;  // report-toc の現在位置ハイライト用（ページ切替で disconnect）
-  const SEARCH_TABS = ['daily', 'weekly', 'news', 'books', 'action', 'wiki'];
-  const DATE_FILTER_TABS = ['daily', 'news'];
+  const SEARCH_TABS = ['weekly', 'news', 'books', 'action', 'wiki'];
+  const DATE_FILTER_TABS = ['news'];
 
   // Wiki タイトルマップ（slug.md → 日本語タイトル）
   let wikiTitleMap = {};
@@ -836,10 +896,6 @@
   };
 
   // URLsタブ専用ステート
-  let urlsData = [];
-  let urlsSortCol = 'regDate';
-  let urlsSortDir = 'desc';
-  let urlsActiveTag = null;
 
   document.getElementById('version-label').textContent = VERSION;
 
@@ -1603,10 +1659,6 @@
 
   function formatLabel(dir, name) {
     const base = name.replace('.md', '');
-    if (dir === 'daily') {
-      const parts = base.split('-');
-      return `'${parts[0].slice(2)}/${parts[1]}-${parts[2]}`;
-    }
     if (dir === 'news') {
       const parts = base.split('-');
       return `${parts[1]}/${parts[2]}`;
@@ -1772,10 +1824,9 @@
     listEl.innerHTML = '<div class="file-item empty">読み込み中...</div>';
     contentEl.innerHTML = '<div style="padding:32px;color:#aaa;text-align:center;">読み込み中...</div>';
 
-    // URLsタブ: 専用レンダラー
-    if (dir === 'urls') {
-      listEl.innerHTML = '<div class="file-item active">URLリスト</div>';
-      await renderUrlsTab();
+    // Clipsタブ: 専用レンダラー（サイドバーは年・月のツリー）
+    if (dir === 'clips') {
+      await renderClipsTab();
       return;
     }
 
@@ -2247,144 +2298,459 @@
   function clearBookKeyword() { return setBookKeyword(null); }
   // ===================================================================
 
-  // ===== URLsタブ専用処理 =====
+  // ===== Clipsタブ（読んだ記事・動画の長い要約と気づき。旧 Daily + URLs を統合 v1.73）=====
+  // 元データ: ideas/clips/YYYY-MM.md（git_scrap.py が書く）。目次: ideas/clips/index.json（年表・検索・絞り込み用）
+  // 数年分でも辿れるよう「年表（年×月の件数）→ 年・月 → 日 → カード」の階層で見せる
+  let clipsIndex = null;   // [{id, date, kind, title, url, tags, pub, hitokoto, chapters, insight}]
+  let clipsState = { view: 'month', ym: null, tag: null, q: '', full: false };
+  const clipsMonthCache = new Map();  // 'YYYY-MM' → parseClipsMonth の結果
+  const CLIPS_WD = ['日', '月', '火', '水', '木', '金', '土'];
 
-  // Markdownテーブルをパース
-  // 期待フォーマット: | 登録日 | 投稿日 | タグ | タイトル | 要約 |
-  function parseUrlsMarkdown(md) {
-    const lines = md.split('\n').filter(l => l.trim().startsWith('|'));
-    // lines[0] = ヘッダー行, lines[1] = セパレータ行, lines[2+] = データ行
-    if (lines.length < 3) return [];
-
-    return lines.slice(2).map(line => {
-      const cells = line.split('|').slice(1, -1).map(c => c.trim());
-      if (cells.length < 5) return null;
-      const [regDate, pubDate, tagsRaw, titleRaw, summary] = cells;
-
-      // セパレータ行（---）が混入していたらスキップ
-      if (regDate.includes('---')) return null;
-
-      // タグをカンマ分割
-      const tags = tagsRaw
-        ? tagsRaw.split(',').map(t => t.trim()).filter(Boolean)
-        : [];
-
-      // タイトルからリンクを抽出: [text](url)
-      const linkMatch = titleRaw.match(/^\[(.+?)\]\((.+?)\)$/);
-      const title = linkMatch ? linkMatch[1] : titleRaw;
-      const url = linkMatch ? linkMatch[2] : '';
-
-      return { regDate, pubDate: pubDate || '-', tags, title, url, summary };
-    }).filter(Boolean);
+  // <clips-parse>
+  // コードブロック内の見出し記号では分割しない（メモの原文に ``` 内の ## があるため）
+  function clipsSplitHeading(text, level) {
+    const prefix = '#'.repeat(level) + ' ';
+    const parts = [];
+    let head = null, cur = [], inFence = false;
+    for (const line of text.split('\n')) {
+      if (/^\s*(```|~~~)/.test(line)) inFence = !inFence;
+      if (!inFence && line.startsWith(prefix)) {
+        parts.push([head, cur.join('\n')]);
+        head = line.slice(prefix.length).trim();
+        cur = [];
+      } else {
+        cur.push(line);
+      }
+    }
+    parts.push([head, cur.join('\n')]);
+    return parts;
   }
 
-  async function renderUrlsTab() {
-    const contentEl = document.getElementById('content-area');
-    urlsActiveTag = null;
-    urlsSortCol = 'regDate';
-    urlsSortDir = 'desc';
+  // 月ファイル → [{ date, entries: [{ kind, date, title, url, tags, pub, hitokoto, body }] }]（ファイルの並び＝新しい順）
+  function parseClipsMonth(md) {
+    const days = [];
+    for (const [h, body] of clipsSplitHeading(md, 2).slice(1)) {
+      const dm = (h || '').match(/^(\d{4}-\d{2}-\d{2})/);
+      if (!dm) continue;
+      const entries = [];
+      for (const [eh, eb] of clipsSplitHeading(body, 3).slice(1)) {
+        if (/^📝 メモ: /.test(eh)) {
+          entries.push({ kind: 'memo', date: dm[1], title: eh.replace(/^📝 メモ: /, '').trim(), url: '', tags: [], pub: '-', hitokoto: '', body: eb.trim() });
+          continue;
+        }
+        const e = { kind: 'clip', date: dm[1], title: eh, url: '', tags: [], pub: '-', hitokoto: '', body: '' };
+        const lines = eb.split('\n');
+        let i = 0;
+        for (; i < lines.length; i++) {
+          const l = lines[i];
+          if (!l.trim()) continue;
+          const mm = l.match(/^- (URL|タグ|投稿日): (.*)$/);
+          if (!mm) break;
+          if (mm[1] === 'URL') e.url = mm[2].trim();
+          else if (mm[1] === 'タグ') e.tags = mm[2].split(',').map(s => s.trim()).filter(s => s && s !== '-');
+          else e.pub = mm[2].trim() || '-';
+        }
+        let rest = lines.slice(i).join('\n').trim();
+        const hm = rest.match(/^> \*\*ひとこと\*\*: (.*)/);
+        if (hm) { e.hitokoto = hm[1].trim(); rest = rest.slice(hm[0].length).trim(); }
+        e.body = rest;
+        entries.push(e);
+      }
+      days.push({ date: dm[1], entries });
+    }
+    return days;
+  }
 
-    let md;
+  // クリップ本文（#### 概要 / #### 詳細要約（##### 章）/ #### 結論 / #### 💡 気づき）を部品に分ける
+  function splitClipBody(body) {
+    const out = { lead: '', overview: '', detail: '', chapters: [], conclusion: '', insights: '', others: [] };
+    const secs = clipsSplitHeading(body || '', 4);
+    out.lead = secs[0][1].trim();
+    for (const [h, b] of secs.slice(1)) {
+      if (h === '概要') out.overview = b;
+      else if (h === '詳細要約') {
+        out.detail = b;
+        out.chapters = clipsSplitHeading(b, 5).slice(1).map(([t, x]) => ({ title: t, body: x }));
+      } else if (h.startsWith('結論')) out.conclusion = b;
+      else if (h === '💡 気づき') out.insights = b;
+      else out.others.push({ title: h, body: b });
+    }
+    return out;
+  }
+  // </clips-parse>
+
+  async function loadClipsIndex() {
+    if (clipsIndex) return clipsIndex;
+    clipsIndex = JSON.parse(await fetchContent('ideas/clips/index.json')).items || [];
+    return clipsIndex;
+  }
+
+  async function loadClipsMonth(ym) {
+    if (clipsMonthCache.has(ym)) return clipsMonthCache.get(ym);
+    const days = parseClipsMonth(await fetchContent(`ideas/clips/${ym}.md`));
+    clipsMonthCache.set(ym, days);
+    return days;
+  }
+
+  function clipsMonths() {  // [{ ym, count }]（新しい順）
+    const m = new Map();
+    clipsIndex.forEach(it => { const ym = it.date.slice(0, 7); m.set(ym, (m.get(ym) || 0) + 1); });
+    return [...m.entries()].sort((a, b) => b[0].localeCompare(a[0])).map(([ym, count]) => ({ ym, count }));
+  }
+
+  const clipsYm = ym => `${ym.slice(0, 4)}年${parseInt(ym.slice(5), 10)}月`;
+  function clipsDay(date) {
+    const d = new Date(date + 'T00:00:00');
+    return `${parseInt(date.slice(5, 7), 10)}/${parseInt(date.slice(8), 10)}（${CLIPS_WD[d.getDay()]}）`;
+  }
+  const clipsMd = text => marked.parse(text || '');
+  // 月ファイルのエントリーと index.json の項目を結ぶキー（id は index.json にしか無い）
+  const clipsKey = e => `${e.date}\u0000${e.title}`;
+  function clipsIdOf(e) {
+    const it = clipsIndex.find(x => x.date === e.date && x.title === e.title);
+    return it ? it.id : '';
+  }
+
+  async function renderClipsTab() {
+    const contentEl = document.getElementById('content-area');
     try {
-      md = await fetchContent('ideas/urls/index.md');
+      await loadClipsIndex();
     } catch (e) {
-      contentEl.innerHTML = `<div class="placeholder"><p style="color:#e94560;">読み込みエラー<br><small>${e.message}</small></p></div>`;
+      contentEl.innerHTML = `<div class="placeholder"><p style="color:#e94560;">読み込みエラー<br><small>${escapeHtml(e.message)}</small></p></div>`;
       return;
     }
-
-    urlsData = parseUrlsMarkdown(md);
-    if (urlsData.length === 0) {
+    if (!clipsIndex.length) {
       contentEl.innerHTML = '<div class="placeholder"><p>データがありません</p></div>';
       return;
     }
-
-    renderUrlsTable(contentEl);
+    const months = clipsMonths();
+    clipsState = { view: 'month', ym: months[0].ym, tag: null, q: '', full: false };
+    renderClipsSidebar();
+    contentEl.innerHTML = '';
+    const root = document.createElement('div');
+    root.className = 'clips-root';
+    root.innerHTML = `
+      <div class="clips-toolbar">
+        <button type="button" class="clips-btn" data-act="overview">📊 年表</button>
+        <select class="clips-month-select" aria-label="月を選ぶ">
+          ${months.map(m => `<option value="${m.ym}">${clipsYm(m.ym)}（${m.count}）</option>`).join('')}
+        </select>
+        <input type="search" class="clips-q" placeholder="タイトル・ひとこと・章で検索" aria-label="Clips を検索">
+        <label class="clips-full"><input type="checkbox" class="clips-full-cb"> 本文も</label>
+      </div>
+      <div class="clips-tags"></div>
+      <div class="clips-view"></div>`;
+    contentEl.appendChild(root);
+    clipsBindRoot(root);
+    clipsRenderTags(root);
+    await clipsShow({ view: 'month', ym: months[0].ym });
   }
 
-  function renderUrlsTable(contentEl) {
-    // 全タグを収集（アルファベット順）
-    const allTags = [...new Set(urlsData.flatMap(r => r.tags))].sort();
-
-    // タグフィルタ適用
-    const filtered = urlsActiveTag
-      ? urlsData.filter(r => r.tags.includes(urlsActiveTag))
-      : urlsData;
-
-    // ソート（'-' は最後に来るよう処理）
-    const sorted = [...filtered].sort((a, b) => {
-      const av = a[urlsSortCol] === '-' ? '' : (a[urlsSortCol] || '');
-      const bv = b[urlsSortCol] === '-' ? '' : (b[urlsSortCol] || '');
-      if (!av && !bv) return 0;
-      if (!av) return 1;   // '-' は末尾
-      if (!bv) return -1;
-      const cmp = av.localeCompare(bv);
-      return urlsSortDir === 'desc' ? -cmp : cmp;
+  function renderClipsSidebar() {
+    const listEl = document.getElementById('file-list');
+    const months = clipsMonths();
+    const years = [...new Set(months.map(m => m.ym.slice(0, 4)))];
+    let h = '<div class="file-item clips-nav" data-clips="overview">📊 年表</div>';
+    years.forEach((y, yi) => {
+      const ms = months.filter(m => m.ym.startsWith(y));
+      const total = ms.reduce((a, m) => a + m.count, 0);
+      h += `<details class="clips-year"${yi === 0 ? ' open' : ''}><summary>${y}年<span class="clips-badge">${total}</span></summary>`;
+      ms.forEach(m => {
+        h += `<div class="file-item clips-nav" data-clips="${m.ym}">${parseInt(m.ym.slice(5), 10)}月<span class="clips-badge">${m.count}</span></div>`;
+      });
+      h += '</details>';
     });
+    listEl.innerHTML = h;
+    listEl.querySelectorAll('.clips-nav').forEach(el => {
+      el.onclick = () => {
+        const v = el.dataset.clips;
+        clipsShow(v === 'overview' ? { view: 'overview' } : { view: 'month', ym: v });
+      };
+    });
+  }
 
-    // ソートヘッダーの矢印
-    const arrow = col => {
-      if (urlsSortCol !== col) return ' <span style="color:#888;font-size:0.8em">⇅</span>';
-      return urlsSortDir === 'desc'
-        ? ' <span style="color:#e94560">↓</span>'
-        : ' <span style="color:#e94560">↑</span>';
-    };
+  function clipsMarkActive() {
+    const key = clipsState.view === 'overview' ? 'overview' : clipsState.view === 'month' ? clipsState.ym : '';
+    document.querySelectorAll('#file-list .clips-nav').forEach(el => {
+      const on = el.dataset.clips === key;
+      el.classList.toggle('active', on);
+      if (on && el.parentElement.tagName === 'DETAILS') el.parentElement.open = true;
+    });
+    const root = document.querySelector('.clips-root');
+    if (!root) return;
+    root.querySelector('[data-act="overview"]').classList.toggle('active', clipsState.view === 'overview');
+    const sel = root.querySelector('.clips-month-select');
+    if (clipsState.view === 'month') sel.value = clipsState.ym;
+  }
 
-    // タグフィルタチップ HTML
-    const tagFilterHtml = allTags.map(t =>
-      `<button class="tag-chip${t === urlsActiveTag ? ' active' : ''}" onclick="urlsFilterTag('${t}')">${t}</button>`
+  function clipsRenderTags(root) {
+    const counts = new Map();
+    clipsIndex.forEach(it => it.tags.forEach(t => counts.set(t, (counts.get(t) || 0) + 1)));
+    const tags = [...counts.entries()].sort((a, b) => b[1] - a[1]);
+    root.querySelector('.clips-tags').innerHTML = tags.map(([t, n]) =>
+      `<button type="button" class="tag-chip${t === clipsState.tag ? ' active' : ''}" data-tag="${escapeHtml(t)}">${escapeHtml(t)} <span class="clips-tag-n">${n}</span></button>`
     ).join('');
-
-    // テーブル行 HTML
-    const rowsHtml = sorted.map(r => {
-      const tagChips = r.tags.map(t =>
-        `<span class="tag-chip-sm">${t}</span>`
-      ).join('');
-      const titleHtml = r.url
-        ? `<a href="${r.url}" target="_blank" rel="noopener noreferrer">${r.title}</a>`
-        : r.title;
-      return `<tr>
-        <td class="date-cell">${r.regDate}</td>
-        <td class="date-cell">${r.pubDate}</td>
-        <td class="title-cell">${titleHtml}</td>
-        <td>${r.summary}</td>
-        <td class="tags-cell">${tagChips}</td>
-      </tr>`;
-    }).join('');
-
-    contentEl.innerHTML = `
-      <div class="urls-container">
-        <div class="tag-filter">${tagFilterHtml}</div>
-        <div class="table-wrap">
-          <table class="urls-table">
-            <thead>
-              <tr>
-                <th class="sortable" onclick="urlsSort('regDate')">登録日${arrow('regDate')}</th>
-                <th class="sortable" onclick="urlsSort('pubDate')">投稿日${arrow('pubDate')}</th>
-                <th>タイトル</th>
-                <th>要約</th>
-                <th>タグ</th>
-              </tr>
-            </thead>
-            <tbody>${rowsHtml}</tbody>
-          </table>
-        </div>
-        <p class="urls-count">${sorted.length} 件${urlsActiveTag ? ` — タグ: ${urlsActiveTag}` : ''}</p>
-      </div>`;
   }
 
-  function urlsSort(col) {
-    if (urlsSortCol === col) {
-      urlsSortDir = urlsSortDir === 'desc' ? 'asc' : 'desc';
-    } else {
-      urlsSortCol = col;
-      urlsSortDir = 'desc';
+  function clipsBindRoot(root) {
+    let timer = null;
+    const q = root.querySelector('.clips-q');
+    q.addEventListener('input', () => {
+      clearTimeout(timer);
+      timer = setTimeout(() => { clipsState.q = q.value.trim(); clipsApplyFilter(); }, 200);
+    });
+    root.querySelector('.clips-full-cb').addEventListener('change', ev => {
+      clipsState.full = ev.target.checked;
+      if (clipsState.q) clipsApplyFilter();
+    });
+    root.querySelector('.clips-month-select').addEventListener('change', ev => clipsShow({ view: 'month', ym: ev.target.value }));
+    // 気づきの開閉は覚えておき、次に描くカードにも当てる
+    root.addEventListener('toggle', ev => {
+      if (ev.target.classList && ev.target.classList.contains('clip-insights')) {
+        localStorage.setItem('clips-insights-open', ev.target.open ? '1' : '0');
+      }
+    }, true);
+    root.addEventListener('click', ev => {
+      const el = ev.target.closest('[data-act], [data-tag], [data-ym], [data-day], [data-ch], [data-jump]');
+      if (!el || !root.contains(el)) return;
+      if (el.dataset.act === 'overview') { clipsShow({ view: 'overview' }); return; }
+      if (el.dataset.act === 'clear') { clipsClearFilter(); return; }
+      if (el.dataset.tag !== undefined) {
+        ev.preventDefault();
+        clipsState.tag = clipsState.tag === el.dataset.tag ? null : el.dataset.tag;
+        clipsRenderTags(root);
+        clipsApplyFilter();
+        return;
+      }
+      if (el.dataset.ym) { clipsShow({ view: 'month', ym: el.dataset.ym }); return; }
+      if (el.dataset.day) {
+        const h = document.getElementById('clips-day-' + el.dataset.day);
+        if (h) h.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        return;
+      }
+      if (el.dataset.ch !== undefined) {
+        ev.preventDefault();
+        const card = el.closest('.clip-card');
+        const det = card.querySelector('details.clip-detail');
+        if (!det) return;
+        det.open = true;
+        const hs = det.querySelectorAll('h5');
+        const target = hs[parseInt(el.dataset.ch, 10)];
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        return;
+      }
+      if (el.dataset.jump) {
+        ev.preventDefault();
+        clipsShow({ view: 'month', ym: el.dataset.jump.slice(0, 7), focus: el.dataset.id });
+      }
+    });
+  }
+
+  function clipsClearFilter() {
+    const root = document.querySelector('.clips-root');
+    clipsState.q = '';
+    clipsState.tag = null;
+    root.querySelector('.clips-q').value = '';
+    clipsRenderTags(root);
+    clipsShow({ view: 'month', ym: clipsState.ym || clipsMonths()[0].ym });
+  }
+
+  function clipsApplyFilter() {
+    if (!clipsState.q && !clipsState.tag) {
+      clipsShow({ view: 'month', ym: clipsState.ym || clipsMonths()[0].ym });
+      return;
     }
-    renderUrlsTable(document.getElementById('content-area'));
+    clipsShow({ view: 'search' });
   }
 
-  function urlsFilterTag(tag) {
-    urlsActiveTag = urlsActiveTag === tag ? null : tag;
-    renderUrlsTable(document.getElementById('content-area'));
+  async function clipsShow(opts) {
+    const root = document.querySelector('.clips-root');
+    if (!root) return;
+    const view = root.querySelector('.clips-view');
+    clipsState.view = opts.view;
+    if (opts.view === 'month') {
+      clipsState.ym = opts.ym;
+      if (clipsState.q || clipsState.tag) {  // 月を選んだら絞り込みは外す
+        clipsState.q = ''; clipsState.tag = null;
+        root.querySelector('.clips-q').value = '';
+        clipsRenderTags(root);
+      }
+    }
+    clipsMarkActive();
+    try {
+      if (opts.view === 'overview') view.innerHTML = clipsOverviewHtml();
+      else if (opts.view === 'month') view.innerHTML = await clipsMonthHtml(opts.ym);
+      else view.innerHTML = await clipsSearchHtml();
+    } catch (e) {
+      view.innerHTML = `<div class="placeholder"><p style="color:#e94560;">読み込みエラー<br><small>${escapeHtml(e.message)}</small></p></div>`;
+      return;
+    }
+    if (opts.focus) {
+      const card = document.getElementById(opts.focus);
+      if (card) {
+        card.scrollIntoView({ block: 'start' });
+        card.classList.add('flash');
+        setTimeout(() => card.classList.remove('flash'), 1600);
+        return;
+      }
+    }
+    if (opts.view !== 'search') {
+      document.getElementById('content-area').scrollTop = 0;
+      window.scrollTo(0, 0);
+    }
+  }
+
+  // 年表: 縦に年・横に1〜12月。色の濃さで件数、各マスに最多タグ
+  function clipsOverviewHtml() {
+    const months = clipsMonths();
+    const byYm = new Map(months.map(m => [m.ym, m.count]));
+    const topTag = new Map();
+    const tagCount = {};
+    // 全体の半分以上に付くタグ（AI など）はどの月も同じになるので、月の特徴としては出さない
+    const overall = {};
+    clipsIndex.forEach(it => it.tags.forEach(t => { overall[t] = (overall[t] || 0) + 1; }));
+    const common = new Set(Object.keys(overall).filter(t => overall[t] >= clipsIndex.length / 2));
+    clipsIndex.forEach(it => {
+      const ym = it.date.slice(0, 7);
+      tagCount[ym] = tagCount[ym] || {};
+      it.tags.filter(t => t !== 'YouTube' && !common.has(t)).forEach(t => { tagCount[ym][t] = (tagCount[ym][t] || 0) + 1; });
+    });
+    Object.entries(tagCount).forEach(([ym, c]) => {
+      const best = Object.entries(c).sort((a, b) => b[1] - a[1])[0];
+      if (best) topTag.set(ym, best[0]);
+    });
+    const max = Math.max(...months.map(m => m.count));
+    const years = [...new Set(months.map(m => m.ym.slice(0, 4)))];
+    const clipsN = clipsIndex.filter(it => it.kind === 'clip').length;
+    const memoN = clipsIndex.length - clipsN;
+    const first = months[months.length - 1].ym, last = months[0].ym;
+    let rows = '';
+    years.forEach(y => {
+      let total = 0, cells = '';
+      for (let mo = 1; mo <= 12; mo++) {
+        const ym = `${y}-${String(mo).padStart(2, '0')}`;
+        const n = byYm.get(ym) || 0;
+        total += n;
+        if (!n) { cells += '<td class="empty">·</td>'; continue; }
+        const a = 0.12 + 0.68 * (n / max);
+        cells += `<td data-ym="${ym}" style="background:rgba(233,69,96,${a.toFixed(2)})" title="${clipsYm(ym)} ${n}件"><b>${n}</b><small>${escapeHtml(topTag.get(ym) || '')}</small></td>`;
+      }
+      rows += `<tr><th>${y}</th>${cells}<td class="clips-heat-total">${total}</td></tr>`;
+    });
+    const recent = clipsIndex.slice(0, 8).map(it => clipsResultHtml(it, null)).join('');
+    return `
+      <div class="clips-summary">全 <b>${clipsIndex.length}</b> 件（クリップ ${clipsN}・メモ ${memoN}）／ ${clipsYm(first)} 〜 ${clipsYm(last)}</div>
+      <div class="clips-heat-wrap"><table class="clips-heat">
+        <thead><tr><th></th>${Array.from({ length: 12 }, (_, i) => `<th>${i + 1}<span class="clips-heat-m">月</span></th>`).join('')}<th>計</th></tr></thead>
+        <tbody>${rows}</tbody>
+      </table></div>
+      <p class="clips-hint">マスを押すとその月を開きます。小さい文字はその月に多かったタグです。</p>
+      <h3 class="clips-day-h">最近のクリップ</h3>
+      ${recent}`;
+  }
+
+  async function clipsMonthHtml(ym) {
+    const days = await loadClipsMonth(ym);
+    const months = clipsMonths();
+    const idx = months.findIndex(m => m.ym === ym);
+    const older = months[idx + 1], newer = months[idx - 1];
+    const n = days.reduce((a, d) => a + d.entries.length, 0);
+    const insightOpen = localStorage.getItem('clips-insights-open') === '1';
+    const chips = days.map(d => `<button type="button" class="clips-day-chip" data-day="${d.date}">${clipsDay(d.date)}<span class="clips-badge">${d.entries.length}</span></button>`).join('');
+    const body = days.map(d => `
+      <h3 class="clips-day-h" id="clips-day-${d.date}">${clipsDay(d.date)}</h3>
+      ${d.entries.map(e => clipCardHtml(e, insightOpen)).join('')}`).join('');
+    return `
+      <div class="clips-month-head">
+        <button type="button" class="clips-btn" ${older ? `data-ym="${older.ym}"` : 'disabled'} title="前の月">←</button>
+        <h2>${clipsYm(ym)} <span class="clips-count-inline">${n}件</span></h2>
+        <button type="button" class="clips-btn" ${newer ? `data-ym="${newer.ym}"` : 'disabled'} title="次の月">→</button>
+      </div>
+      <div class="clips-days">${chips}</div>
+      ${body}`;
+  }
+
+  function clipCardHtml(e, insightOpen) {
+    const id = clipsIdOf(e);
+    const meta = `${clipsDay(e.date)}${e.pub && e.pub !== '-' ? ` ・投稿 ${escapeHtml(e.pub)}` : ''}`;
+    if (e.kind === 'memo') {
+      const preview = e.body.replace(/[#>*`\-]/g, '').replace(/\s+/g, ' ').trim().slice(0, 90);
+      return `<article class="clip-card clip-memo" id="${id}">
+        <div class="clip-meta"><span>${meta}</span><span class="clip-memo-badge">📝 メモ</span></div>
+        <h4 class="clip-title">${escapeHtml(e.title)}</h4>
+        <details class="clip-detail"><summary>${escapeHtml(preview)}…</summary><div class="markdown-body">${clipsMd(e.body)}</div></details>
+      </article>`;
+    }
+    const s = splitClipBody(e.body);
+    const tags = e.tags.map(t => `<button type="button" class="tag-chip-sm" data-tag="${escapeHtml(t)}">${escapeHtml(t)}</button>`).join('');
+    const chapters = s.chapters.length
+      ? `<div class="clip-sec"><div class="clip-label">章立て</div><ol class="clip-chapters">${s.chapters.map((c, i) =>
+          `<li><a href="#" data-ch="${i}">${escapeHtml(c.title.replace(/^\d+[.．、]\s*/, ''))}</a></li>`).join('')}</ol></div>`
+      : '';
+    const others = s.others.map(o => `<div class="clip-sec"><div class="clip-label">${escapeHtml(o.title)}</div>${clipsMd(o.body)}</div>`).join('');
+    return `<article class="clip-card" id="${id}">
+      <div class="clip-meta"><span>${meta}</span>${tags}</div>
+      <h4 class="clip-title">${e.url ? `<a href="${escapeHtml(e.url)}" target="_blank" rel="noopener">${escapeHtml(e.title)}</a>` : escapeHtml(e.title)}</h4>
+      ${e.hitokoto ? `<p class="clip-hitokoto"><b>ひとこと</b>${escapeHtml(e.hitokoto)}</p>` : ''}
+      ${s.lead ? `<div class="clip-sec">${clipsMd(s.lead)}</div>` : ''}
+      ${s.overview ? `<div class="clip-sec"><div class="clip-label">概要</div>${clipsMd(s.overview)}</div>` : ''}
+      ${chapters}
+      ${s.detail ? `<details class="clip-detail"><summary>詳細要約を読む（${s.chapters.length}章）</summary><div class="markdown-body">${clipsMd(s.detail)}</div></details>` : ''}
+      ${others}
+      ${s.conclusion ? `<div class="clip-sec clip-conclusion"><div class="clip-label">結論</div>${clipsMd(s.conclusion)}</div>` : ''}
+      ${s.insights ? `<details class="clip-insights"${insightOpen ? ' open' : ''}><summary>💡 気づき</summary><div class="markdown-body">${clipsMd(s.insights)}</div></details>` : ''}
+    </article>`;
+  }
+
+  // 検索・タグ絞り込みの結果1件（index.json の項目から）。snippet は本文検索の一致箇所
+  function clipsResultHtml(it, snippet) {
+    const tags = it.tags.map(t => `<button type="button" class="tag-chip-sm" data-tag="${escapeHtml(t)}">${escapeHtml(t)}</button>`).join('');
+    const chapters = it.chapters && it.chapters.length
+      ? `<div class="clip-result-ch">${it.chapters.map(c => escapeHtml(c.replace(/^\d+[.．、]\s*/, ''))).join(' ／ ')}</div>` : '';
+    return `<div class="clip-result">
+      <div class="clip-meta"><span>${clipsDay(it.date)}</span>${it.kind === 'memo' ? '<span class="clip-memo-badge">📝 メモ</span>' : ''}${tags}</div>
+      <a href="#" class="clip-result-title" data-jump="${it.date}" data-id="${it.id}">${escapeHtml(it.title)}</a>
+      ${it.hitokoto ? `<div class="clip-result-hito">${escapeHtml(it.hitokoto)}</div>` : ''}
+      ${chapters}
+      ${snippet ? `<div class="clip-result-snip">…${snippet}…</div>` : ''}
+    </div>`;
+  }
+
+  async function clipsSearchHtml() {
+    const q = clipsState.q.toLowerCase();
+    const tag = clipsState.tag;
+    let fullText = null;  // key → 本文（本文も検索するときだけ全月を読む）
+    if (q && clipsState.full) {
+      fullText = new Map();
+      const all = await Promise.all(clipsMonths().map(m => loadClipsMonth(m.ym)));
+      all.flat().forEach(d => d.entries.forEach(e => fullText.set(clipsKey(e), e.body)));
+    }
+    const hits = [];
+    clipsIndex.forEach(it => {
+      if (tag && !it.tags.includes(tag)) return;
+      let snippet = null;
+      if (q) {
+        const meta = [it.title, it.hitokoto, ...(it.chapters || []), ...it.tags].join('\n').toLowerCase();
+        if (!meta.includes(q)) {
+          const body = fullText && fullText.get(`${it.date}\u0000${it.title}`);
+          const pos = body ? body.toLowerCase().indexOf(q) : -1;
+          if (pos < 0) return;
+          const raw = body.slice(Math.max(0, pos - 40), pos + q.length + 60).replace(/[#*>`]/g, '').replace(/\s+/g, ' ');
+          snippet = escapeHtml(raw);
+        }
+      }
+      hits.push([it, snippet]);
+    });
+    const cond = [tag ? `タグ: ${escapeHtml(tag)}` : '', q ? `「${escapeHtml(clipsState.q)}」${clipsState.full ? '（本文も）' : ''}` : ''].filter(Boolean).join(' ／ ');
+    let html = `<div class="clips-summary">${cond} — <b>${hits.length}</b> 件 <button type="button" class="clips-btn" data-act="clear">✕ 解除</button></div>`;
+    if (!hits.length && q && !clipsState.full) html += '<p class="clips-hint">見つからないときは「本文も」にチェックを入れると長い要約の中も探します。</p>';
+    let curYm = null;
+    hits.forEach(([it, snip]) => {
+      const ym = it.date.slice(0, 7);
+      if (ym !== curYm) { html += `<h3 class="clips-day-h">${clipsYm(ym)}</h3>`; curYm = ym; }
+      html += clipsResultHtml(it, snip);
+    });
+    return html;
   }
 
   // ===========================
@@ -3695,9 +4061,11 @@
 
   // 初期表示（最後のタブを復元。URL が #wiki/<slug> なら保存タブに関係なく Wiki を開く）
   // #run=<id> なら Running タブの走行詳細を開く
-  const savedTab = wikiSlugFromHash() ? 'wiki'
+  let savedTab = wikiSlugFromHash() ? 'wiki'
     : runIdFromHash() ? 'running'
-    : (localStorage.getItem('lastTab') || 'daily');
+    : (localStorage.getItem('lastTab') || 'clips');
+  // v1.73 で Daily・URLs を Clips に統合した。前回それらを開いていたら Clips を開く
+  if (['daily', 'urls'].includes(savedTab)) savedTab = 'clips';
   const tabBtn = document.querySelector(`.tab-btn[onclick*="'${savedTab}'"]`);
   switchTab(savedTab, tabBtn);
 </script>
