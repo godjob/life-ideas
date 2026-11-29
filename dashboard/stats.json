@@ -1,12 +1,8 @@
 {
-  "generatedAt": "2026-11-29T22:14:40+09:00",
+  "generatedAt": "2026-11-30T06:58:27+09:00",
   "weekly": {
-    "commitCount": 44,
+    "commitCount": 40,
     "byDay": [
-      {
-        "date": "2026-11-23",
-        "count": 4
-      },
       {
         "date": "2026-11-24",
         "count": 9
@@ -30,6 +26,10 @@
       {
         "date": "2026-11-29",
         "count": 8
+      },
+      {
+        "date": "2026-11-30",
+        "count": 0
       }
     ]
   },
