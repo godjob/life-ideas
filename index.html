@@ -549,7 +549,13 @@
     .clips-month-select, .clips-q { padding: 5px 8px; border: 1px solid #ddd; border-radius: 6px; font-size: 0.85rem; background: #fff; }
     .clips-q { flex: 1; min-width: 150px; }
     .clips-full { font-size: 0.78rem; color: #666; display: flex; gap: 4px; align-items: center; white-space: nowrap; }
-    .clips-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+    .clips-tagbox { margin-bottom: 14px; }
+    .clips-tagbox > summary { cursor: pointer; font-size: 0.8rem; color: #666; list-style: none; display: inline-block; padding: 2px 0; }
+    .clips-tagbox > summary::-webkit-details-marker { display: none; }
+    .clips-tagbox > summary::before { content: '▸ '; color: #999; }
+    .clips-tagbox[open] > summary::before { content: '▾ '; }
+    .clips-tag-cur { color: #e94560; font-weight: 600; }
+    .clips-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
     .clips-tag-n { font-size: 0.68rem; opacity: 0.7; }
     .clips-badge { font-size: 0.68rem; background: #eef0f6; color: #666; border-radius: 9px; padding: 0 6px; margin-left: 6px; }
     #file-list details.clips-year > summary {
@@ -836,7 +842,7 @@
 <script>
   const REPO = 'godjob/life-ideas';
   const BRANCH = 'main';
-  const VERSION = 'v1.73';
+  const VERSION = 'v1.74';
   let currentTab = 'clips';
   let allFiles = [];
   let currentFileIndex = -1;
@@ -2438,7 +2444,9 @@
         <input type="search" class="clips-q" placeholder="タイトル・ひとこと・章で検索" aria-label="Clips を検索">
         <label class="clips-full"><input type="checkbox" class="clips-full-cb"> 本文も</label>
       </div>
-      <div class="clips-tags"></div>
+      <details class="clips-tagbox"><summary>🏷 タグで絞り込む<span class="clips-tag-cur"></span></summary>
+        <div class="clips-tags"></div>
+      </details>
       <div class="clips-view"></div>`;
     contentEl.appendChild(root);
     clipsBindRoot(root);
@@ -2490,6 +2498,7 @@
     root.querySelector('.clips-tags').innerHTML = tags.map(([t, n]) =>
       `<button type="button" class="tag-chip${t === clipsState.tag ? ' active' : ''}" data-tag="${escapeHtml(t)}">${escapeHtml(t)} <span class="clips-tag-n">${n}</span></button>`
     ).join('');
+    root.querySelector('.clips-tag-cur').textContent = clipsState.tag ? `：${clipsState.tag}` : '';
   }
 
   function clipsBindRoot(root) {
@@ -2694,10 +2703,10 @@
       ${e.hitokoto ? `<p class="clip-hitokoto"><b>ひとこと</b>${escapeHtml(e.hitokoto)}</p>` : ''}
       ${s.lead ? `<div class="clip-sec">${clipsMd(s.lead)}</div>` : ''}
       ${s.overview ? `<div class="clip-sec"><div class="clip-label">概要</div>${clipsMd(s.overview)}</div>` : ''}
+      ${s.conclusion ? `<div class="clip-sec clip-conclusion"><div class="clip-label">結論</div>${clipsMd(s.conclusion)}</div>` : ''}
       ${chapters}
       ${s.detail ? `<details class="clip-detail"><summary>詳細要約を読む（${s.chapters.length}章）</summary><div class="markdown-body">${clipsMd(s.detail)}</div></details>` : ''}
       ${others}
-      ${s.conclusion ? `<div class="clip-sec clip-conclusion"><div class="clip-label">結論</div>${clipsMd(s.conclusion)}</div>` : ''}
       ${s.insights ? `<details class="clip-insights"${insightOpen ? ' open' : ''}><summary>💡 気づき</summary><div class="markdown-body">${clipsMd(s.insights)}</div></details>` : ''}
     </article>`;
   }
