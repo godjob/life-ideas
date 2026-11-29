@@ -1,5 +1,33 @@
 # Wiki 更新ログ
 
+## [2026-11-29] ingest | 採用ゼロで売上2倍｜ PC苦手な中小企業社長がAIで予約・集客を自動化した全手順
+- 更新ページ: [プログラミング経験なしのAIによるシステム構築](ai-assisted-system-building-non-programmers.md), [経営者のAIハンズオン学習と組織全体の変革加速：社長自作→全社強制導入の実装パターン](executive-ai-hands-on-learning-organizational-transformation.md), [製造業のメール自動化導入：現場スタッフの抵抗感排除と既存知識資産の活用](manufacturing-email-automation-adoption-resistance.md)
+- 出典: [採用ゼロで売上2倍｜ PC苦手な中小企業社長がAIで予約・集客を自動化した全手順](https://www.youtube.com/watch?v=Fr8tt8u1sz8)
+
+## [2026-11-29] ingest | 出世の道は40代で絶たれる？残酷な現実を生き抜く「副業」と生存戦略 ／山口周さんに学ぶリーダーシップ
+- 更新ページ: [結晶性知能とAI時代：経験価値の再構築と40代からのキャリア戦略](crystallized-intelligence-ai-era-strategy.md), [コンテキスト設計によるリーダーシップ：行動の文脈が評価を決める](context-design-leadership-impression-management.md), [関係性の質とリーダーシップ理論](relationship-quality-leadership-theory.md)
+- 出典: [出世の道は40代で絶たれる？残酷な現実を生き抜く「副業」と生存戦略 ／山口周さん](https://www.youtube.com/watch?v=rkywOnEdhVU)
+
+## [2026-11-29] ingest | 【山口周】米IBM ガースナーに学ぶ リーダーシップ／知的生産のピークは48歳？人生後半の経営戦略【
+- 更新ページ: [結晶性知能とAI時代：経験価値の再構築と40代からのキャリア戦略](crystallized-intelligence-ai-era-strategy.md), [物語思考とキャラ設定（ポジショニング）によるキャリア戦略](narrative-positioning-career-strategy.md), [コンテキスト設計によるリーダーシップ：行動の文脈が評価を決める](context-design-leadership-impression-management.md)
+- 出典: [【山口周】米IBM ガースナーに学ぶ リーダーシップ／知的生産のピークは48歳？](https://www.youtube.com/watch?v=8e7dILXsc3U)
+
+## [2026-11-29] ingest | 【中島聡が語る「AI大失業時代」の生存戦略】NVIDIA問題どうなる？｜10年で仕事の8割は消滅｜ベ
+- 更新ページ: [AI失業危機とUBI移行戦略：20～50%失業率時代の経済構造転換と個人生存戦略](ai-unemployment-crisis-ubi-transition-strategy.md), [仕事消滅社会での生きがい創出：AIが自動化した先の人間的価値と幸福設計](meaning-creation-post-work-society-ai-era.md), [ウェルネス＆EQ資本：AI失業時代の生きがい資産と信頼構築による競争優位](wellness-eq-capital-ai-era-competitive-advantage.md)
+- 出典: [【中島聡が語る「AI大失業時代」の生存戦略】NVIDIA問題どうなる？｜10年で](https://www.youtube.com/watch?v=fAqBsOBzBs8)
+
+## [2026-11-29] ingest | 【AIと国際政治】ネット空間の言論、99％がAI製に／権威主義国家、情報戦の実態／「言論空間X」と司
+- 更新ページ: [AI認知戦と情報セキュリティ](ai-cognitive-warfare-information-security.md), [生成AI時代の言論空間構造と情報のブラックボックス化リスク](ai-speech-space-blackbox-risk.md), [クオリティエコノミー：信頼に基づく情報価値とプラットフォーム戦略](quality-economy-trust-based-information.md)
+- 出典: [【AIと国際政治】ネット空間の言論、99％がAI製に／権威主義国家、情報戦の実態](https://www.youtube.com/watch?v=WTmw43B2Nvw)
+
+## [2026-11-29] ingest | 【2027年は建設業界の転換点】AIエージェントが変える施工管理／就業者はピーク比3割減／ベテランの
+- 更新ページ: [Agentic Engineeringの監督者モデル：直接実行から検証・調整へのシフト](agentic-engineering-supervisor-model.md), [AI時代の働き方の逆転：長時間労働からの解放と自動化による価値創造](ai-era-work-inversion.md), [製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革](manufacturing-ai-opportunities.md), [建設業界におけるAIエージェントと現場DX：ベテランノウハウのデータ化と施工管理効率化](construction-industry-ai-agent-dx.md)
+- 出典: [【2027年は建設業界の転換点】AIエージェントが変える施工管理／就業者はピーク](https://www.youtube.com/watch?v=76ONORFfJD8)
+
+## [2026-11-29] ingest | 「AIから指示されるのが人間の仕事」川邊健太郎×けんすうがAI時代の働き方に迫る！？ ／AIを
+- 更新ページ: [AIマインドセット：人間は思考、AIは実行の役割分担モデル](ai-mindset-human-thought-ai-execution.md), [AI時代の働き方の逆転：長時間労働からの解放と自動化による価値創造](ai-era-work-inversion.md), [AI評価の月次・週次リフレッシュサイクル：指数関数的進化と主客逆転への継続的対応](ai-tool-evaluation-monthly-refresh-cycle.md)
+- 出典: [「AIから指示されるのが人間の仕事」川邊健太郎×けんすうがAI時代の働き方に迫る](https://www.youtube.com/watch?v=Jy0yaE-A5nI)
+
 ## [2026-11-29] ingest | 【成果が欲しいなら数値化せよ】投資家 田中渓が10年以上続ける自己管理スキル／睡眠･疲労をデータで可
 - 更新ページ: [量的自己記録とAI分析の相乗効果：データ資産化と継続的改善](quantified-self-ai-feedback-loop.md), [AIコーチングの個別化とウェアラブル連携](ai-coaching-personalization-wearable-integration.md), [睡眠優先のパフォーマンス管理：脳認知能力と40代以降のキャリア持続可能性](sleep-priority-performance-management.md)
 - 出典: [【成果が欲しいなら数値化せよ】投資家 田中渓が10年以上続ける自己管理スキル／睡](https://www.youtube.com/watch?v=rXyWq32G3yU)

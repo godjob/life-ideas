@@ -4,7 +4,7 @@
       "id": "2040-problem-japan-ai-robot-solution",
       "label": "2040年問題：AIとロボットによる日本の社会課題解決",
       "group": "AI戦略・社会",
-      "value": 10,
+      "value": 12,
       "tags": [
         "2040年問題",
         "超高齢化社会",
@@ -55,7 +55,7 @@
       "id": "agentic-engineering-supervisor-model",
       "label": "Agentic Engineeringの監督者モデル：直接実行から検証・調整へのシフト",
       "group": "AIエージェント設計",
-      "value": 44,
+      "value": 48,
       "tags": [
         "監督者モデル",
         "ハーネスエンジニアリング",
@@ -120,7 +120,7 @@
       "id": "ai-adoption-productivity-gap-competitive-disadvantage",
       "label": "AI導入遅延による生産性格差：早期採用と非採用の取り返しがつかない競争劣位化メカニズム",
       "group": "AI戦略・社会",
-      "value": 26,
+      "value": 25,
       "tags": [
         "AI導入遅延",
         "生産性格差",
@@ -159,7 +159,7 @@
       "id": "ai-agent-boom-end-human-core-strength",
       "label": "AIエージェントブームの終焉と人間の本体力：運用負荷とセキュリティ",
       "group": "キャリア・働き方",
-      "value": 5,
+      "value": 6,
       "tags": [
         "運用負荷",
         "セキュリティ",
@@ -263,7 +263,7 @@
       "id": "ai-as-infinite-subordinate-management",
       "label": "無限に働く部下としてのAI：活用と管理の原則",
       "group": "キャリア・働き方",
-      "value": 9,
+      "value": 8,
       "tags": [
         "AI活用",
         "メタスキル",
@@ -561,7 +561,7 @@
       "id": "ai-disruption-hardware-advantage",
       "label": "AIによる破壊的変化とハードウェア優位性",
       "group": "AI戦略・社会",
-      "value": 3,
+      "value": 5,
       "tags": [
         "ハードウェア優位性",
         "産業構造変化",
@@ -639,7 +639,7 @@
       "id": "ai-era-work-inversion",
       "label": "AI時代の働き方の逆転：長時間労働からの解放と自動化による価値創造",
       "group": "キャリア・働き方",
-      "value": 40,
+      "value": 43,
       "tags": [
         "AI時代の働き方",
         "自動化",
@@ -756,7 +756,7 @@
       "id": "ai-human-coexistence-risk-management",
       "label": "AIと人間の共存：過度な依存・セキュリティ・制御リスクと適切な距離感",
       "group": "AI戦略・社会",
-      "value": 8,
+      "value": 9,
       "tags": [
         "AI依存",
         "セキュリティリスク",
@@ -938,7 +938,7 @@
       "id": "ai-orchestrator-role",
       "label": "AIオーケストレーター：100倍エンジニアの役割",
       "group": "キャリア・働き方",
-      "value": 29,
+      "value": 30,
       "tags": [
         "AIオーケストレーター",
         "100倍エンジニア",
@@ -1144,7 +1144,7 @@
     },
     {
       "id": "ai-tool-evaluation-monthly-refresh-cycle",
-      "label": "AI評価の月次リフレッシュサイクル：指数関数的進化への継続的対応",
+      "label": "AI評価の月次・週次リフレッシュサイクル：指数関数的進化と主客逆転への継続的対応",
       "group": "キャリア・働き方",
       "value": 11,
       "tags": [
@@ -1185,7 +1185,7 @@
       "id": "ai-unemployment-crisis-ubi-transition-strategy",
       "label": "AI失業危機とUBI移行戦略：20～50%失業率時代の経済構造転換と個人生存戦略",
       "group": "AI戦略・社会",
-      "value": 17,
+      "value": 18,
       "tags": [
         "AI失業危機",
         "ベーシックインカム",
@@ -1301,7 +1301,7 @@
       "id": "assumption-reevaluation-cycle-continuous-improvement",
       "label": "仮定の再評価サイクル：ルール削減と継続的改善の運用設計",
       "group": "ビジネス・組織",
-      "value": 21,
+      "value": 20,
       "tags": [
         "継続的改善",
         "組織変革",
@@ -1353,7 +1353,7 @@
       "id": "backoffice-automation-ai-cowork",
       "label": "バックオフィス自動化とAI Cowork：経理・労務・法務業務の自律実行と標準化",
       "group": "ビジネス・組織",
-      "value": 15,
+      "value": 17,
       "tags": [
         "バックオフィス自動化",
         "AI導入",
@@ -1547,7 +1547,7 @@
       "id": "claude-code-rapid-app-development-side-business",
       "label": "Claude Codeによる爆速アプリ開発と副業化：プログラミング知識ゼロからのWebアプリ販売モデル",
       "group": "ビジネス・組織",
-      "value": 14,
+      "value": 13,
       "tags": [
         "AI導入",
         "非エンジニア",
@@ -1773,10 +1773,23 @@
       ]
     },
     {
+      "id": "construction-industry-ai-agent-dx",
+      "label": "建設業界におけるAIエージェントと現場DX：ベテランノウハウのデータ化と施工管理効率化",
+      "group": "製造業・業務DX",
+      "value": 3,
+      "tags": [
+        "業務効率化",
+        "暗黙知",
+        "ドメイン知識",
+        "労働力不足",
+        "価値創造"
+      ]
+    },
+    {
       "id": "context-design-leadership-impression-management",
       "label": "コンテキスト設計によるリーダーシップ：行動の文脈が評価を決める",
       "group": "ビジネス・組織",
-      "value": 7,
+      "value": 9,
       "tags": [
         "リーダーシップ",
         "印象管理",
@@ -1853,7 +1866,7 @@
       "id": "crystallized-intelligence-ai-era-strategy",
       "label": "結晶性知能とAI時代：経験価値の再構築と40代からのキャリア戦略",
       "group": "キャリア・働き方",
-      "value": 30,
+      "value": 33,
       "tags": [
         "結晶性知能",
         "AI時代のキャリア",
@@ -1892,7 +1905,7 @@
       "id": "daily-habit-routine-design-productivity-multiplication",
       "label": "日次習慣ルーチン設計：『心の渋滞』排除による生産性倍増と10年継続の仕組み",
       "group": "キャリア・働き方",
-      "value": 33,
+      "value": 34,
       "tags": [
         "習慣化",
         "生産性向上",
@@ -2022,7 +2035,7 @@
       "id": "domain-expertise-ai-boundary-design",
       "label": "ドメイン専門知識とAIの境界設計：人間が設計、AIが実行する分業モデル",
       "group": "AIエージェント設計",
-      "value": 36,
+      "value": 37,
       "tags": [
         "ドメイン知識",
         "境界設計",
@@ -2398,7 +2411,7 @@
       "id": "information-processing-efficiency-ai-integration",
       "label": "情報処理効率化とAI統合：一次情報重視と大量情報要約術",
       "group": "キャリア・働き方",
-      "value": 11,
+      "value": 13,
       "tags": [
         "一次情報",
         "情報処理",
@@ -2489,7 +2502,7 @@
       "id": "japan-demographic-crisis-infrastructure-maintenance-strategy",
       "label": "日本の人口減少危機と重要インフラ維持管理：システム管理スキルの戦略的価値向上",
       "group": "AI戦略・社会",
-      "value": 17,
+      "value": 18,
       "tags": [
         "人口減少",
         "重要インフラ",
@@ -2606,7 +2619,7 @@
       "id": "labor-money-decoupling",
       "label": "労働とお金の切り離し：AI自動化による収益化プロセスの構造化",
       "group": "AI戦略・社会",
-      "value": 17,
+      "value": 18,
       "tags": [
         "労働市場",
         "自動化",
@@ -2826,7 +2839,7 @@
       "id": "manufacturing-ai-opportunities",
       "label": "製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革",
       "group": "製造業・業務DX",
-      "value": 96,
+      "value": 99,
       "tags": [
         "デジタル変革",
         "自動化",
@@ -2839,7 +2852,7 @@
       "id": "manufacturing-ai-quick-wins",
       "label": "製造業のAI即日適用パターン：資料処理と修正要望の自動化",
       "group": "製造業・業務DX",
-      "value": 50,
+      "value": 51,
       "tags": [
         "AI導入",
         "自動化",
@@ -2956,7 +2969,7 @@
       "id": "meaning-creation-post-work-society-ai-era",
       "label": "仕事消滅社会での生きがい創出：AIが自動化した先の人間的価値と幸福設計",
       "group": "AI戦略・社会",
-      "value": 9,
+      "value": 11,
       "tags": [
         "生きがい",
         "人間的価値",
@@ -3008,7 +3021,7 @@
       "id": "midlife-crisis-reframing-opportunity",
       "label": "中年の危機を好機へ：人生のナラティブ再構築と40代からの競争力設計",
       "group": "キャリア・働き方",
-      "value": 16,
+      "value": 18,
       "tags": [
         "中年期の危機",
         "ナラティブ再構築",
@@ -3137,7 +3150,7 @@
       "id": "narrative-positioning-career-strategy",
       "label": "物語思考とキャラ設定（ポジショニング）によるキャリア戦略",
       "group": "キャリア・働き方",
-      "value": 6,
+      "value": 8,
       "tags": [
         "キャリア戦略",
         "自己投資",
@@ -3163,7 +3176,7 @@
       "id": "non-engineer-skill-development-claude-code-democratization",
       "label": "非エンジニアのスキル開発とClaude Code民主化：営業・事務職による開発参画と創造性解放",
       "group": "ビジネス・組織",
-      "value": 21,
+      "value": 20,
       "tags": [
         "組織変革",
         "AI導入",
@@ -3189,7 +3202,7 @@
       "id": "onboarding-friction-design-saas-growth",
       "label": "オンボーディング摩擦設計：SaaS成長戦略における『正しい摩擦』の活用",
       "group": "ビジネス・組織",
-      "value": 6,
+      "value": 5,
       "tags": [
         "オンボーディング",
         "ユーザー体験",
@@ -3254,7 +3267,7 @@
       "id": "organizational-dysfunction-sabotage-pattern-recognition",
       "label": "組織機能不全とサボタージュパターン認識：CIAマニュアルに学ぶ自己診断フレームワーク",
       "group": "ビジネス・組織",
-      "value": 9,
+      "value": 8,
       "tags": [
         "組織変革",
         "意思決定",
@@ -3396,7 +3409,7 @@
       "id": "professional-longevity-expert-development-strategy",
       "label": "専門家としての長期的なキャリア戦略：凡事徹底と継続学習",
       "group": "キャリア・働き方",
-      "value": 6,
+      "value": 7,
       "tags": [
         "継続学習",
         "凡事徹底",
@@ -3538,7 +3551,7 @@
       "id": "rapid-iteration-learning-loop-operational-design",
       "label": "高速反復学習ループの運用設計：カオス環験での適応能力とゼロ欠陥志向からの脱却",
       "group": "ビジネス・組織",
-      "value": 19,
+      "value": 20,
       "tags": [
         "組織変革",
         "高速学習",
@@ -3564,7 +3577,7 @@
       "id": "relationship-quality-leadership-theory",
       "label": "関係性の質とリーダーシップ理論",
       "group": "ビジネス・組織",
-      "value": 8,
+      "value": 9,
       "tags": [
         "リーダーシップ",
         "関係性の質",
@@ -3745,7 +3758,7 @@
       "id": "sleep-priority-performance-management",
       "label": "睡眠優先のパフォーマンス管理：脳認知能力と40代以降のキャリア持続可能性",
       "group": "キャリア・働き方",
-      "value": 30,
+      "value": 31,
       "tags": [
         "睡眠",
         "脳認知能力",
@@ -3784,7 +3797,7 @@
       "id": "sovereign-ai-national-security-strategy",
       "label": "ソブリンAI（AI主権）と安全保障：米中依存回避と自国データ・インフラ保護戦略",
       "group": "AI戦略・社会",
-      "value": 7,
+      "value": 8,
       "tags": [
         "地政学リスク",
         "デジタル赤字",
@@ -3836,7 +3849,7 @@
       "id": "speed-first-prototyping",
       "label": "速さが命題：検討より先にプロトタイプを出す姿勢",
       "group": "ビジネス・組織",
-      "value": 21,
+      "value": 22,
       "tags": [
         "組織変革",
         "プロトタイピング",
@@ -3849,7 +3862,7 @@
       "id": "sre-agent-incident-automation-manufacturing",
       "label": "SREエージェントによるインシデント自動化：製造業への応用",
       "group": "製造業・業務DX",
-      "value": 7,
+      "value": 8,
       "tags": [
         "SRE",
         "インシデント自動化",
@@ -3875,7 +3888,7 @@
       "id": "strengths-leverage-task-design-productivity-multiplication",
       "label": "強みの活用タスク設計：得意領域への特化による生産性倍増と組織効率化",
       "group": "ビジネス・組織",
-      "value": 11,
+      "value": 12,
       "tags": [
         "強み活用",
         "タスク設計",
@@ -3888,7 +3901,7 @@
       "id": "system-development-velocity-acceleration-ai-tools",
       "label": "システム開発速度の劇的加速：数週間から1日への実装期間短縮と現場課題解決の民主化",
       "group": "ビジネス・組織",
-      "value": 17,
+      "value": 18,
       "tags": [
         "組織変革",
         "AI導入",
@@ -3979,7 +3992,7 @@
       "id": "ultra-marathon-strategy-ai-pacing-nutrition-mental",
       "label": "ウルトラマラソン攻略戦略：フルマラソン逆算ペース・補給計画・アクシデント対処とAI最適化",
       "group": "健康・習慣",
-      "value": 14,
+      "value": 15,
       "tags": [
         "ウェルネス",
         "意思決定",
@@ -4004,7 +4017,7 @@
       "id": "video-content-metadata-collection-strategy",
       "label": "動画コンテンツのメタデータ収集戦略：YouTubeスクラップの効率化とナレッジ管理",
       "group": "個人OS・知識管理",
-      "value": 2,
+      "value": 3,
       "tags": [
         "YouTube",
         "メタデータ",
@@ -4382,15 +4395,19 @@
     },
     {
       "from": "agentic-engineering-supervisor-model",
-      "to": "assumption-reevaluation-cycle-continuous-improvement"
-    },
-    {
-      "from": "agentic-engineering-supervisor-model",
       "to": "backoffice-automation-ai-cowork"
     },
     {
       "from": "agentic-engineering-supervisor-model",
+      "to": "construction-industry-ai-agent-dx"
+    },
+    {
+      "from": "agentic-engineering-supervisor-model",
       "to": "controlled-language-llm-output-optimization"
+    },
+    {
+      "from": "agentic-engineering-supervisor-model",
+      "to": "daily-habit-routine-design-productivity-multiplication"
     },
     {
       "from": "agentic-engineering-supervisor-model",
@@ -5374,6 +5391,10 @@
     },
     {
       "from": "ai-assisted-system-building-non-programmers",
+      "to": "backoffice-automation-ai-cowork"
+    },
+    {
+      "from": "ai-assisted-system-building-non-programmers",
       "to": "claude-code-rapid-app-development-side-business"
     },
     {
@@ -5391,6 +5412,10 @@
     {
       "from": "ai-assisted-system-building-non-programmers",
       "to": "judgment-ai-model-manufacturing-application"
+    },
+    {
+      "from": "ai-assisted-system-building-non-programmers",
+      "to": "manufacturing-ai-opportunities"
     },
     {
       "from": "ai-assisted-system-building-non-programmers",
@@ -6206,6 +6231,10 @@
     },
     {
       "from": "ai-cognitive-warfare-information-security",
+      "to": "information-processing-efficiency-ai-integration"
+    },
+    {
+      "from": "ai-cognitive-warfare-information-security",
       "to": "manufacturing-on-premise-ai-adoption"
     },
     {
@@ -6866,6 +6895,10 @@
     },
     {
       "from": "ai-era-work-inversion",
+      "to": "2040-problem-japan-ai-robot-solution"
+    },
+    {
+      "from": "ai-era-work-inversion",
       "to": "agent-harness-reliability-framework"
     },
     {
@@ -6926,6 +6959,10 @@
     },
     {
       "from": "ai-era-work-inversion",
+      "to": "construction-industry-ai-agent-dx"
+    },
+    {
+      "from": "ai-era-work-inversion",
       "to": "daily-habit-routine-design-productivity-multiplication"
     },
     {
@@ -6938,7 +6975,7 @@
     },
     {
       "from": "ai-era-work-inversion",
-      "to": "manufacturing-ai-opportunities"
+      "to": "labor-money-decoupling"
     },
     {
       "from": "ai-era-work-inversion",
@@ -6959,6 +6996,10 @@
     {
       "from": "ai-era-work-inversion",
       "to": "pm-exponential-adaptation"
+    },
+    {
+      "from": "ai-era-work-inversion",
+      "to": "rapid-iteration-learning-loop-operational-design"
     },
     {
       "from": "ai-era-work-inversion",
@@ -7758,11 +7799,19 @@
     },
     {
       "from": "ai-mindset-human-thought-ai-execution",
+      "to": "ai-era-work-inversion"
+    },
+    {
+      "from": "ai-mindset-human-thought-ai-execution",
       "to": "ai-everywhere-device-integration"
     },
     {
       "from": "ai-mindset-human-thought-ai-execution",
       "to": "ai-first-strategy-enterprise-adoption"
+    },
+    {
+      "from": "ai-mindset-human-thought-ai-execution",
+      "to": "ai-human-coexistence-risk-management"
     },
     {
       "from": "ai-mindset-human-thought-ai-execution",
@@ -8573,6 +8622,14 @@
       "to": "relationship-quality-leadership-theory"
     },
     {
+      "from": "ai-speech-space-blackbox-risk",
+      "to": "sovereign-ai-national-security-strategy"
+    },
+    {
+      "from": "ai-speech-space-blackbox-risk",
+      "to": "video-content-metadata-collection-strategy"
+    },
+    {
       "from": "ai-staff-roi-maximization",
       "to": "ai-adoption-resistance-mitigation"
     },
@@ -8714,7 +8771,15 @@
     },
     {
       "from": "ai-tool-evaluation-monthly-refresh-cycle",
+      "to": "ai-agent-boom-end-human-core-strength"
+    },
+    {
+      "from": "ai-tool-evaluation-monthly-refresh-cycle",
       "to": "ai-agent-operations"
+    },
+    {
+      "from": "ai-tool-evaluation-monthly-refresh-cycle",
+      "to": "ai-era-work-inversion"
     },
     {
       "from": "ai-tool-evaluation-monthly-refresh-cycle",
@@ -8762,6 +8827,10 @@
     },
     {
       "from": "ai-tool-evaluation-monthly-refresh-cycle",
+      "to": "meaning-creation-post-work-society-ai-era"
+    },
+    {
+      "from": "ai-tool-evaluation-monthly-refresh-cycle",
       "to": "pm-exponential-adaptation"
     },
     {
@@ -8775,6 +8844,10 @@
     {
       "from": "ai-tool-evaluation-monthly-refresh-cycle",
       "to": "software-paradigm-evolution-1-0-2-0-3-0"
+    },
+    {
+      "from": "ai-tool-evaluation-monthly-refresh-cycle",
+      "to": "speed-first-prototyping"
     },
     {
       "from": "ai-transparent-reasoning-governance",
@@ -8902,7 +8975,7 @@
     },
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
-      "to": "ai-as-infinite-subordinate-management"
+      "to": "agentic-engineering-supervisor-model"
     },
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
@@ -8919,6 +8992,10 @@
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
       "to": "ai-data-center-energy-demand-strategy"
+    },
+    {
+      "from": "ai-unemployment-crisis-ubi-transition-strategy",
+      "to": "ai-disruption-hardware-advantage"
     },
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
@@ -10841,6 +10918,34 @@
       "to": "prompt-optimization-cost-efficiency"
     },
     {
+      "from": "construction-industry-ai-agent-dx",
+      "to": "2040-problem-japan-ai-robot-solution"
+    },
+    {
+      "from": "construction-industry-ai-agent-dx",
+      "to": "agentic-engineering-supervisor-model"
+    },
+    {
+      "from": "construction-industry-ai-agent-dx",
+      "to": "ai-era-work-inversion"
+    },
+    {
+      "from": "construction-industry-ai-agent-dx",
+      "to": "domain-expertise-ai-boundary-design"
+    },
+    {
+      "from": "construction-industry-ai-agent-dx",
+      "to": "japan-demographic-crisis-infrastructure-maintenance-strategy"
+    },
+    {
+      "from": "construction-industry-ai-agent-dx",
+      "to": "manufacturing-ai-opportunities"
+    },
+    {
+      "from": "construction-industry-ai-agent-dx",
+      "to": "sre-agent-incident-automation-manufacturing"
+    },
+    {
       "from": "context-design-leadership-impression-management",
       "to": "ai-leader-values-philosophy-reliability-foundation"
     },
@@ -10854,6 +10959,10 @@
     },
     {
       "from": "context-design-leadership-impression-management",
+      "to": "crystallized-intelligence-ai-era-strategy"
+    },
+    {
+      "from": "context-design-leadership-impression-management",
       "to": "decision-fatigue-sop-standardization-cognitive-load-reduction"
     },
     {
@@ -10863,6 +10972,10 @@
     {
       "from": "context-design-leadership-impression-management",
       "to": "midlife-crisis-reframing-opportunity"
+    },
+    {
+      "from": "context-design-leadership-impression-management",
+      "to": "narrative-positioning-career-strategy"
     },
     {
       "from": "context-design-leadership-impression-management",
@@ -11066,6 +11179,10 @@
     },
     {
       "from": "crystallized-intelligence-ai-era-strategy",
+      "to": "context-design-leadership-impression-management"
+    },
+    {
+      "from": "crystallized-intelligence-ai-era-strategy",
       "to": "die-with-zero-philosophy-life-optimization"
     },
     {
@@ -11103,6 +11220,10 @@
     {
       "from": "crystallized-intelligence-ai-era-strategy",
       "to": "midlife-crisis-reframing-opportunity"
+    },
+    {
+      "from": "crystallized-intelligence-ai-era-strategy",
+      "to": "narrative-positioning-career-strategy"
     },
     {
       "from": "crystallized-intelligence-ai-era-strategy",
@@ -11910,15 +12031,11 @@
     },
     {
       "from": "executive-ai-hands-on-learning-organizational-transformation",
-      "to": "ai-adoption-productivity-gap-competitive-disadvantage"
-    },
-    {
-      "from": "executive-ai-hands-on-learning-organizational-transformation",
       "to": "ai-adoption-resistance-mitigation"
     },
     {
       "from": "executive-ai-hands-on-learning-organizational-transformation",
-      "to": "claude-code-rapid-app-development-side-business"
+      "to": "backoffice-automation-ai-cowork"
     },
     {
       "from": "executive-ai-hands-on-learning-organizational-transformation",
@@ -11930,7 +12047,7 @@
     },
     {
       "from": "executive-ai-hands-on-learning-organizational-transformation",
-      "to": "non-engineer-skill-development-claude-code-democratization"
+      "to": "manufacturing-ai-opportunities"
     },
     {
       "from": "executive-ai-hands-on-learning-organizational-transformation",
@@ -14494,6 +14611,10 @@
     },
     {
       "from": "manufacturing-ai-opportunities",
+      "to": "construction-industry-ai-agent-dx"
+    },
+    {
+      "from": "manufacturing-ai-opportunities",
       "to": "data-driven-ai-development-competition-logistics"
     },
     {
@@ -14834,15 +14955,19 @@
     },
     {
       "from": "manufacturing-email-automation-adoption-resistance",
+      "to": "manufacturing-ai-quick-wins"
+    },
+    {
+      "from": "manufacturing-email-automation-adoption-resistance",
       "to": "manufacturing-system-vulnerability-preemptive-audit"
     },
     {
       "from": "manufacturing-email-automation-adoption-resistance",
-      "to": "onboarding-friction-design-saas-growth"
+      "to": "prompt-clarity-management-feedback-loop"
     },
     {
       "from": "manufacturing-email-automation-adoption-resistance",
-      "to": "prompt-clarity-management-feedback-loop"
+      "to": "system-development-velocity-acceleration-ai-tools"
     },
     {
       "from": "manufacturing-in-ai-solo-era",
@@ -15122,6 +15247,10 @@
     },
     {
       "from": "meaning-creation-post-work-society-ai-era",
+      "to": "agentic-engineering-supervisor-model"
+    },
+    {
+      "from": "meaning-creation-post-work-society-ai-era",
       "to": "ai-accelerated-business-transformation-agency"
     },
     {
@@ -15139,6 +15268,10 @@
     {
       "from": "meaning-creation-post-work-society-ai-era",
       "to": "ai-democratization-low-cost-creation"
+    },
+    {
+      "from": "meaning-creation-post-work-society-ai-era",
+      "to": "ai-disruption-hardware-advantage"
     },
     {
       "from": "meaning-creation-post-work-society-ai-era",
@@ -15191,10 +15324,6 @@
     {
       "from": "meaning-creation-post-work-society-ai-era",
       "to": "organizational-ai-adoption-acceleration-topdown-directive"
-    },
-    {
-      "from": "meaning-creation-post-work-society-ai-era",
-      "to": "organizational-dysfunction-sabotage-pattern-recognition"
     },
     {
       "from": "meaning-creation-post-work-society-ai-era",
@@ -15818,7 +15947,19 @@
     },
     {
       "from": "narrative-positioning-career-strategy",
+      "to": "context-design-leadership-impression-management"
+    },
+    {
+      "from": "narrative-positioning-career-strategy",
+      "to": "crystallized-intelligence-ai-era-strategy"
+    },
+    {
+      "from": "narrative-positioning-career-strategy",
       "to": "human-capital-philosophy-ai-era"
+    },
+    {
+      "from": "narrative-positioning-career-strategy",
+      "to": "midlife-crisis-reframing-opportunity"
     },
     {
       "from": "narrative-positioning-career-strategy",
@@ -15826,7 +15967,15 @@
     },
     {
       "from": "narrative-positioning-career-strategy",
+      "to": "professional-longevity-expert-development-strategy"
+    },
+    {
+      "from": "narrative-positioning-career-strategy",
       "to": "pushed-person-strategy-ai-era"
+    },
+    {
+      "from": "narrative-positioning-career-strategy",
+      "to": "strengths-leverage-task-design-productivity-multiplication"
     },
     {
       "from": "narrative-positioning-career-strategy",
@@ -17234,11 +17383,19 @@
     },
     {
       "from": "quality-economy-trust-based-information",
+      "to": "information-processing-efficiency-ai-integration"
+    },
+    {
+      "from": "quality-economy-trust-based-information",
       "to": "meta-skills-ai-era"
     },
     {
       "from": "quality-economy-trust-based-information",
       "to": "organizational-ai-knowledge-asset-management"
+    },
+    {
+      "from": "quality-economy-trust-based-information",
+      "to": "relationship-quality-leadership-theory"
     },
     {
       "from": "quantified-self-ai-feedback-loop",
@@ -17458,7 +17615,15 @@
     },
     {
       "from": "relationship-quality-leadership-theory",
+      "to": "crystallized-intelligence-ai-era-strategy"
+    },
+    {
+      "from": "relationship-quality-leadership-theory",
       "to": "instruction-design-three-elements"
+    },
+    {
+      "from": "relationship-quality-leadership-theory",
+      "to": "midlife-crisis-reframing-opportunity"
     },
     {
       "from": "relationship-quality-leadership-theory",
@@ -17466,7 +17631,15 @@
     },
     {
       "from": "relationship-quality-leadership-theory",
+      "to": "sleep-priority-performance-management"
+    },
+    {
+      "from": "relationship-quality-leadership-theory",
       "to": "transparency-communication-trust-foundation"
+    },
+    {
+      "from": "relationship-quality-leadership-theory",
+      "to": "ultra-marathon-strategy-ai-pacing-nutrition-mental"
     },
     {
       "from": "remote-agent-session-sharing-multi-user-operations",
@@ -19098,11 +19271,23 @@
     },
     {
       "from": "wellness-eq-capital-ai-era-competitive-advantage",
+      "to": "agentic-engineering-supervisor-model"
+    },
+    {
+      "from": "wellness-eq-capital-ai-era-competitive-advantage",
       "to": "ai-era-work-inversion"
     },
     {
       "from": "wellness-eq-capital-ai-era-competitive-advantage",
+      "to": "ai-orchestrator-role"
+    },
+    {
+      "from": "wellness-eq-capital-ai-era-competitive-advantage",
       "to": "ai-prompt-engineering-leadership-career"
+    },
+    {
+      "from": "wellness-eq-capital-ai-era-competitive-advantage",
+      "to": "ai-unemployment-crisis-ubi-transition-strategy"
     },
     {
       "from": "wellness-eq-capital-ai-era-competitive-advantage",
@@ -19111,6 +19296,14 @@
     {
       "from": "wellness-eq-capital-ai-era-competitive-advantage",
       "to": "labor-money-decoupling"
+    },
+    {
+      "from": "wellness-eq-capital-ai-era-competitive-advantage",
+      "to": "manufacturing-ai-opportunities"
+    },
+    {
+      "from": "wellness-eq-capital-ai-era-competitive-advantage",
+      "to": "meaning-creation-post-work-society-ai-era"
     },
     {
       "from": "wellness-eq-capital-ai-era-competitive-advantage",
