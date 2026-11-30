@@ -1,5 +1,9 @@
 # Wiki 更新ログ
 
+## [2026-12-01] ingest | AIで仕事はどう変わった？激化するAI開発競争、覇権を握るのは？【中島聡×堀江貴文】
+- 更新ページ: [プログラミング経験なしのAIによるシステム構築](ai-assisted-system-building-non-programmers.md), [システム開発速度の劇的加速：数週間から1日への実装期間短縮と現場課題解決の民主化](system-development-velocity-acceleration-ai-tools.md), [AIエージェント時代における品質と深い洞察：人間の役割と専門知識の価値](ai-agent-quality-deep-insight-human-role.md)
+- 出典: [AIで仕事はどう変わった？激化するAI開発競争、覇権を握るのは？【中島聡×堀江貴](https://www.youtube.com/watch?v=yxVk2syQ3KI)
+
 ## [2026-11-30] ingest | 【柳沢正史「“睡眠量”は質でカバーできない」】「無自覚な寝不足」の3つのサイン／睡眠≠休み時間「脳の
 - 更新ページ: [睡眠優先のパフォーマンス管理：脳認知能力と40代以降のキャリア持続可能性](sleep-priority-performance-management.md)
 - 出典: [【柳沢正史「“睡眠量”は質でカバーできない」】「無自覚な寝不足」の3つのサイン／](https://www.youtube.com/watch?v=0RhOLwlM-ko)

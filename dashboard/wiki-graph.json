@@ -55,7 +55,7 @@
       "id": "agentic-engineering-supervisor-model",
       "label": "Agentic Engineeringの監督者モデル：直接実行から検証・調整へのシフト",
       "group": "AIエージェント設計",
-      "value": 48,
+      "value": 50,
       "tags": [
         "監督者モデル",
         "ハーネスエンジニアリング",
@@ -289,7 +289,7 @@
       "id": "ai-assisted-system-building-non-programmers",
       "label": "プログラミング経験なしのAIによるシステム構築",
       "group": "プロンプト・AI活用",
-      "value": 10,
+      "value": 11,
       "tags": [
         "非エンジニア",
         "システム開発",
@@ -860,7 +860,7 @@
       "id": "ai-manager-role-transition-code-craftsman",
       "label": "コード職人からAIマネジャーへ：エンジニアキャリア転換期の市場価値設計",
       "group": "キャリア・働き方",
-      "value": 10,
+      "value": 11,
       "tags": [
         "AIマネジャー",
         "キャリア転換",
@@ -873,7 +873,7 @@
       "id": "ai-mindset-human-thought-ai-execution",
       "label": "AIマインドセット：人間は思考、AIは実行の役割分担モデル",
       "group": "キャリア・働き方",
-      "value": 22,
+      "value": 21,
       "tags": [
         "AIマインドセット",
         "思考と実行",
@@ -1003,7 +1003,7 @@
       "id": "ai-prompt-engineering-leadership-career",
       "label": "AIプロンプト指示設計リーダーシップ：コード書きからAI使いこなし人材への転換戦略",
       "group": "キャリア・働き方",
-      "value": 7,
+      "value": 8,
       "tags": [
         "指示設計",
         "AIリーダーシップ",
@@ -1495,7 +1495,7 @@
       "id": "claude-chat-claude-code-workflow",
       "label": "Claude ChatとClaude Codeの役割分担：効率的なワークフロー設計",
       "group": "Claude/AI開発ツール",
-      "value": 8,
+      "value": 7,
       "tags": [
         "Claude Chat",
         "Claude Code",
@@ -1931,7 +1931,7 @@
       "id": "data-integration-visualization-manufacturing-application",
       "label": "データ統合可視化技術の製造業応用：バラバラなデータを統一的マップへ変換",
       "group": "製造業・業務DX",
-      "value": 22,
+      "value": 24,
       "tags": [
         "データ統合",
         "サプライチェーン",
@@ -2126,7 +2126,7 @@
       "id": "executive-ai-hands-on-learning-organizational-transformation",
       "label": "経営者のAIハンズオン学習と組織全体の変革加速：社長自作→全社強制導入の実装パターン",
       "group": "ビジネス・組織",
-      "value": 4,
+      "value": 5,
       "tags": [
         "組織変革",
         "リーダーシップ",
@@ -2878,7 +2878,7 @@
       "id": "manufacturing-continuous-learning-memory-mechanism-operational-data",
       "label": "製造業の継続学習と記憶メカニズム：運用ログからの効率的な学習抽出と競争力構築",
       "group": "製造業・業務DX",
-      "value": 15,
+      "value": 16,
       "tags": [
         "継続学習",
         "長期推論",
@@ -3564,7 +3564,7 @@
       "id": "regional-sme-engineering-constraint-mitigation-ai-coding",
       "label": "地方中小企業のエンジニアリソース制約軽減：AI コーディングによる数十倍スピード化と小規模体制での大規模対応",
       "group": "ビジネス・組織",
-      "value": 10,
+      "value": 9,
       "tags": [
         "地方企業",
         "AI導入",
@@ -3966,7 +3966,7 @@
       "id": "transparency-communication-trust-foundation",
       "label": "透明性とコミュニケーション：判断背景の共有による信頼醸成",
       "group": "ビジネス・組織",
-      "value": 16,
+      "value": 15,
       "tags": [
         "リーダーシップ",
         "信頼醸成",
@@ -5147,6 +5147,14 @@
     },
     {
       "from": "ai-agent-quality-deep-insight-human-role",
+      "to": "agentic-engineering-supervisor-model"
+    },
+    {
+      "from": "ai-agent-quality-deep-insight-human-role",
+      "to": "ai-assisted-system-building-non-programmers"
+    },
+    {
+      "from": "ai-agent-quality-deep-insight-human-role",
       "to": "ai-coaching-personalization-wearable-integration"
     },
     {
@@ -5163,7 +5171,15 @@
     },
     {
       "from": "ai-agent-quality-deep-insight-human-role",
+      "to": "ai-manager-role-transition-code-craftsman"
+    },
+    {
+      "from": "ai-agent-quality-deep-insight-human-role",
       "to": "ai-understanding-resolution-human-value"
+    },
+    {
+      "from": "ai-agent-quality-deep-insight-human-role",
+      "to": "data-integration-visualization-manufacturing-application"
     },
     {
       "from": "ai-agent-quality-deep-insight-human-role",
@@ -18667,6 +18683,10 @@
     },
     {
       "from": "system-development-velocity-acceleration-ai-tools",
+      "to": "agentic-engineering-supervisor-model"
+    },
+    {
+      "from": "system-development-velocity-acceleration-ai-tools",
       "to": "ai-adoption-productivity-gap-competitive-disadvantage"
     },
     {
@@ -18691,7 +18711,7 @@
     },
     {
       "from": "system-development-velocity-acceleration-ai-tools",
-      "to": "ai-mindset-human-thought-ai-execution"
+      "to": "ai-prompt-engineering-leadership-career"
     },
     {
       "from": "system-development-velocity-acceleration-ai-tools",
@@ -18699,15 +18719,23 @@
     },
     {
       "from": "system-development-velocity-acceleration-ai-tools",
-      "to": "claude-chat-claude-code-workflow"
-    },
-    {
-      "from": "system-development-velocity-acceleration-ai-tools",
       "to": "claude-code-rapid-app-development-side-business"
     },
     {
       "from": "system-development-velocity-acceleration-ai-tools",
+      "to": "data-integration-visualization-manufacturing-application"
+    },
+    {
+      "from": "system-development-velocity-acceleration-ai-tools",
+      "to": "executive-ai-hands-on-learning-organizational-transformation"
+    },
+    {
+      "from": "system-development-velocity-acceleration-ai-tools",
       "to": "manufacturing-ai-quick-wins"
+    },
+    {
+      "from": "system-development-velocity-acceleration-ai-tools",
+      "to": "manufacturing-continuous-learning-memory-mechanism-operational-data"
     },
     {
       "from": "system-development-velocity-acceleration-ai-tools",
@@ -18723,19 +18751,11 @@
     },
     {
       "from": "system-development-velocity-acceleration-ai-tools",
-      "to": "regional-sme-engineering-constraint-mitigation-ai-coding"
-    },
-    {
-      "from": "system-development-velocity-acceleration-ai-tools",
       "to": "self-directed-learning-ai-era-survival-strategy"
     },
     {
       "from": "system-development-velocity-acceleration-ai-tools",
       "to": "speed-first-prototyping"
-    },
-    {
-      "from": "system-development-velocity-acceleration-ai-tools",
-      "to": "transparency-communication-trust-foundation"
     },
     {
       "from": "task-delegation-automation-decision-framework",
