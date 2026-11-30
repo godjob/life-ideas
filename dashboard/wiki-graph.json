@@ -2995,7 +2995,7 @@
       "id": "meta-skills-ai-era",
       "label": "AI時代のメタスキル：学び方・情報収集・AI活用能力",
       "group": "キャリア・働き方",
-      "value": 25,
+      "value": 26,
       "tags": [
         "メタスキル",
         "学び方",
@@ -3629,7 +3629,7 @@
       "id": "self-directed-learning-ai-era-survival-strategy",
       "label": "AI時代の個人生存戦略：自己学習とIT新スキル習得による競争力確保",
       "group": "キャリア・働き方",
-      "value": 41,
+      "value": 42,
       "tags": [
         "自己学習",
         "継続学習",
@@ -18243,7 +18243,15 @@
     },
     {
       "from": "sleep-priority-performance-management",
+      "to": "meta-skills-ai-era"
+    },
+    {
+      "from": "sleep-priority-performance-management",
       "to": "quantified-self-ai-feedback-loop"
+    },
+    {
+      "from": "sleep-priority-performance-management",
+      "to": "self-directed-learning-ai-era-survival-strategy"
     },
     {
       "from": "sleep-priority-performance-management",

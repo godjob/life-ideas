@@ -1,5 +1,9 @@
 # Wiki 更新ログ
 
+## [2026-11-30] ingest | 【柳沢正史「“睡眠量”は質でカバーできない」】「無自覚な寝不足」の3つのサイン／睡眠≠休み時間「脳の
+- 更新ページ: [睡眠優先のパフォーマンス管理：脳認知能力と40代以降のキャリア持続可能性](sleep-priority-performance-management.md)
+- 出典: [【柳沢正史「“睡眠量”は質でカバーできない」】「無自覚な寝不足」の3つのサイン／](https://www.youtube.com/watch?v=0RhOLwlM-ko)
+
 ## [2026-11-29] ingest | 採用ゼロで売上2倍｜ PC苦手な中小企業社長がAIで予約・集客を自動化した全手順
 - 更新ページ: [プログラミング経験なしのAIによるシステム構築](ai-assisted-system-building-non-programmers.md), [経営者のAIハンズオン学習と組織全体の変革加速：社長自作→全社強制導入の実装パターン](executive-ai-hands-on-learning-organizational-transformation.md), [製造業のメール自動化導入：現場スタッフの抵抗感排除と既存知識資産の活用](manufacturing-email-automation-adoption-resistance.md)
 - 出典: [採用ゼロで売上2倍｜ PC苦手な中小企業社長がAIで予約・集客を自動化した全手順](https://www.youtube.com/watch?v=Fr8tt8u1sz8)
