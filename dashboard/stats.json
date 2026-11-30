@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T00:14:16+09:00",
+  "generatedAt": "2026-12-01T06:39:17+09:00",
   "weekly": {
-    "commitCount": 35,
+    "commitCount": 37,
     "byDay": [
       {
         "date": "2026-11-25",
@@ -29,19 +29,27 @@
       },
       {
         "date": "2026-12-01",
-        "count": 1
+        "count": 3
       }
     ]
   },
   "byDirectory": {
-    "scrap": 11,
+    "scrap": 12,
     "ideas": 2,
-    "health": 8,
+    "health": 9,
     "books": 5,
     "portfolio": 0,
     "other": 30
   },
   "recentCommits": [
+    {
+      "date": "2026-12-01",
+      "message": "scrap: 2026-12-01 AIで仕事はどう変わった？激化するAI開発競争、覇"
+    },
+    {
+      "date": "2026-12-01",
+      "message": "ランニング記録更新: import_running.py実行"
+    },
     {
       "date": "2026-12-01",
       "message": "news: 2026-12-01 記事まとめを自動生成"
@@ -53,14 +61,6 @@
     {
       "date": "2026-11-30",
       "message": "scrap: 2026-11-30 【柳沢正史「“睡眠量”は質でカバーできない」】「無"
-    },
-    {
-      "date": "2026-11-30",
-      "message": "朝刊: 2026-11-30 Morning Edition生成"
-    },
-    {
-      "date": "2026-11-29",
-      "message": "news: 2026-11-29 記事まとめを自動生成"
     }
   ]
 }
