@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T06:58:27+09:00",
+  "generatedAt": "2026-11-30T21:15:37+09:00",
   "weekly": {
-    "commitCount": 40,
+    "commitCount": 42,
     "byDay": [
       {
         "date": "2026-11-24",
@@ -29,19 +29,27 @@
       },
       {
         "date": "2026-11-30",
-        "count": 0
+        "count": 2
       }
     ]
   },
   "byDirectory": {
-    "scrap": 12,
+    "scrap": 11,
     "ideas": 2,
-    "health": 12,
+    "health": 7,
     "books": 5,
     "portfolio": 0,
-    "other": 33
+    "other": 31
   },
   "recentCommits": [
+    {
+      "date": "2026-11-30",
+      "message": "scrap: 2026-11-30 【柳沢正史「“睡眠量”は質でカバーできない」】「無"
+    },
+    {
+      "date": "2026-11-30",
+      "message": "朝刊: 2026-11-30 Morning Edition生成"
+    },
     {
       "date": "2026-11-29",
       "message": "news: 2026-11-29 記事まとめを自動生成"
@@ -53,14 +61,6 @@
     {
       "date": "2026-11-29",
       "message": "朝刊: 2026-11-29 Morning Edition生成"
-    },
-    {
-      "date": "2026-11-29",
-      "message": "ideas: 2026-W48 週次まとめ自動生成"
-    },
-    {
-      "date": "2026-11-29",
-      "message": "scrap: 2026-11-29 「これをやらない大企業は潰れる」95%がゼロリター・【AIの進化で“資本主義は崩壊”】Win95開発の・【成果が欲しいなら数値化せよ】投資家 田中渓が10"
     }
   ]
 }
