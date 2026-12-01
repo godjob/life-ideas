@@ -1,12 +1,8 @@
 {
-  "generatedAt": "2026-12-01T19:12:40+09:00",
+  "generatedAt": "2026-12-02T07:30:00+09:00",
   "weekly": {
-    "commitCount": 39,
+    "commitCount": 37,
     "byDay": [
-      {
-        "date": "2026-11-25",
-        "count": 4
-      },
       {
         "date": "2026-11-26",
         "count": 6
@@ -29,7 +25,11 @@
       },
       {
         "date": "2026-12-01",
-        "count": 5
+        "count": 6
+      },
+      {
+        "date": "2026-12-02",
+        "count": 1
       }
     ]
   },
@@ -39,9 +39,17 @@
     "health": 10,
     "books": 1,
     "portfolio": 0,
-    "other": 29
+    "other": 30
   },
   "recentCommits": [
+    {
+      "date": "2026-12-02",
+      "message": "news: 2026-12-02 記事まとめを自動生成"
+    },
+    {
+      "date": "2026-12-01",
+      "message": "朝刊: 2026-12-01 Morning Edition生成"
+    },
     {
       "date": "2026-12-01",
       "message": "scrap: 2026-12-01 箕輪厚介氏と宇野常寛氏が、ReHacQやPIVOT・【ジェンスン・フアン】AIブームは「まだ成長過程」・【超AI社会が来た】米国の最前線で「雇用」が激変／ほか1件"
@@ -53,14 +61,6 @@
     {
       "date": "2026-12-01",
       "message": "scrap: 2026-12-01 AIで仕事はどう変わった？激化するAI開発競争、覇"
-    },
-    {
-      "date": "2026-12-01",
-      "message": "ランニング記録更新: import_running.py実行"
-    },
-    {
-      "date": "2026-12-01",
-      "message": "news: 2026-12-01 記事まとめを自動生成"
     }
   ]
 }
