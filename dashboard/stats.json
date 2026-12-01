@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T14:20:22+09:00",
+  "generatedAt": "2026-12-01T19:12:40+09:00",
   "weekly": {
-    "commitCount": 38,
+    "commitCount": 39,
     "byDay": [
       {
         "date": "2026-11-25",
@@ -29,19 +29,23 @@
       },
       {
         "date": "2026-12-01",
-        "count": 4
+        "count": 5
       }
     ]
   },
   "byDirectory": {
     "scrap": 12,
-    "ideas": 2,
+    "ideas": 1,
     "health": 10,
-    "books": 5,
+    "books": 1,
     "portfolio": 0,
     "other": 29
   },
   "recentCommits": [
+    {
+      "date": "2026-12-01",
+      "message": "scrap: 2026-12-01 箕輪厚介氏と宇野常寛氏が、ReHacQやPIVOT・【ジェンスン・フアン】AIブームは「まだ成長過程」・【超AI社会が来た】米国の最前線で「雇用」が激変／ほか1件"
+    },
     {
       "date": "2026-12-01",
       "message": "running: 2026-12-01 分析を追記（30km走から中2日の5km）・公開版を再生成"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-01",
       "message": "news: 2026-12-01 記事まとめを自動生成"
-    },
-    {
-      "date": "2026-11-30",
-      "message": "health: 睡眠の要点を健康管理プランに追加（⑭ 量は質で補えない・寝不足の3サイン）"
     }
   ]
 }
