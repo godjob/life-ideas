@@ -211,7 +211,7 @@
       "id": "ai-agent-permission-model-least-privilege",
       "label": "AIエージェント権限モデル：最小権限原則とエアギャップアーキテクチャによるシステム保護",
       "group": "AIエージェント設計",
-      "value": 28,
+      "value": 29,
       "tags": [
         "最小権限原則",
         "エアギャップ",
@@ -289,7 +289,7 @@
       "id": "ai-assisted-system-building-non-programmers",
       "label": "プログラミング経験なしのAIによるシステム構築",
       "group": "プロンプト・AI活用",
-      "value": 11,
+      "value": 12,
       "tags": [
         "非エンジニア",
         "システム開発",
@@ -535,7 +535,7 @@
       "id": "ai-data-center-energy-demand-strategy",
       "label": "AIデータセンターとエネルギー需要：電力消費量増大への対応戦略",
       "group": "AI戦略・社会",
-      "value": 14,
+      "value": 15,
       "tags": [
         "ASIエコノミー",
         "電力消費量",
@@ -587,7 +587,7 @@
       "id": "ai-driven-workflow-reengineering",
       "label": "AI前提の業務フロー再設計：効率化からビジネスモデル変革へのシフト",
       "group": "ビジネス・組織",
-      "value": 35,
+      "value": 37,
       "tags": [
         "業務フロー再設計",
         "組織変革",
@@ -977,7 +977,7 @@
       "id": "ai-physical-world-reasoning-intuition-acquisition",
       "label": "物理世界へのAI進出と直感獲得：複雑性理解による人間超越の可能性",
       "group": "AIエージェント設計",
-      "value": 12,
+      "value": 13,
       "tags": [
         "複雑性直感",
         "物理世界AI",
@@ -1081,7 +1081,7 @@
       "id": "ai-solo-entrepreneurship-impact",
       "label": "AIソロプレナーシップ：個人の能力拡張と起業への影響",
       "group": "キャリア・働き方",
-      "value": 9,
+      "value": 10,
       "tags": [
         "AIソロプレナー",
         "起業",
@@ -1172,7 +1172,7 @@
       "id": "ai-understanding-resolution-human-value",
       "label": "AI時代の理解力・解像度と人間が磨くべき価値",
       "group": "キャリア・働き方",
-      "value": 14,
+      "value": 16,
       "tags": [
         "理解力",
         "解像度",
@@ -1185,7 +1185,7 @@
       "id": "ai-unemployment-crisis-ubi-transition-strategy",
       "label": "AI失業危機とUBI移行戦略：20～50%失業率時代の経済構造転換と個人生存戦略",
       "group": "AI戦略・社会",
-      "value": 18,
+      "value": 20,
       "tags": [
         "AI失業危機",
         "ベーシックインカム",
@@ -1314,7 +1314,7 @@
       "id": "automated-content-distribution",
       "label": "自動コンテンツ配信：AIによるPR動画生成とSNS投稿の仕組み",
       "group": "技術実装・エンジニアリング",
-      "value": 9,
+      "value": 10,
       "tags": [
         "自動化",
         "運用自動化",
@@ -1495,7 +1495,7 @@
       "id": "claude-chat-claude-code-workflow",
       "label": "Claude ChatとClaude Codeの役割分担：効率的なワークフロー設計",
       "group": "Claude/AI開発ツール",
-      "value": 7,
+      "value": 8,
       "tags": [
         "Claude Chat",
         "Claude Code",
@@ -1827,7 +1827,7 @@
       "id": "creator-economy-monetization-strategy",
       "label": "クリエイターエコノミーの収益化戦略：サブスクリプションとコミュニティ",
       "group": "ビジネス・組織",
-      "value": 4,
+      "value": 5,
       "tags": [
         "クリエイターエコノミー",
         "収益化戦略",
@@ -1866,7 +1866,7 @@
       "id": "crystallized-intelligence-ai-era-strategy",
       "label": "結晶性知能とAI時代：経験価値の再構築と40代からのキャリア戦略",
       "group": "キャリア・働き方",
-      "value": 33,
+      "value": 34,
       "tags": [
         "結晶性知能",
         "AI時代のキャリア",
@@ -1944,7 +1944,7 @@
       "id": "decision-fatigue-sop-standardization-cognitive-load-reduction",
       "label": "意思決定疲労とSOP標準化：ルーチン化による心理的負荷削減と品質保証",
       "group": "ビジネス・組織",
-      "value": 27,
+      "value": 28,
       "tags": [
         "意思決定疲労",
         "SOP標準化",
@@ -2061,7 +2061,7 @@
       "id": "e2e-ai-model-manufacturing-application",
       "label": "E2E AIモデルの製造業応用：データ学習による物理現象理解と自動化",
       "group": "製造業・業務DX",
-      "value": 4,
+      "value": 5,
       "tags": [
         "E2E AI",
         "自動運転",
@@ -2190,7 +2190,7 @@
       "id": "gemma-llm-model-selection-manufacturing",
       "label": "Gemma LLMモデル選択：製造業における段階導入戦略と軽量・重量モデルの使い分け",
       "group": "製造業・業務DX",
-      "value": 9,
+      "value": 10,
       "tags": [
         "Gemma",
         "LLM導入",
@@ -2203,7 +2203,7 @@
       "id": "geopolitical-narrative-multidimensional-analysis",
       "label": "地政学とナラティブ分析：5次元思考による複雑システム理解とエリート学習法",
       "group": "AI戦略・社会",
-      "value": 8,
+      "value": 9,
       "tags": [
         "地政学",
         "ナラティブ",
@@ -2242,7 +2242,7 @@
       "id": "github-non-engineer-adoption",
       "label": "非エンジニア部門におけるGitHub導入：情報共有と生産性向上",
       "group": "ビジネス・組織",
-      "value": 4,
+      "value": 5,
       "tags": [
         "組織変革",
         "AI導入",
@@ -2333,7 +2333,7 @@
       "id": "humanoid-robot-labor-market-disruption",
       "label": "人型ロボット普及と労働市場の大変革：ブルーカラー自動化とキャリア転換戦略",
       "group": "AI戦略・社会",
-      "value": 11,
+      "value": 12,
       "tags": [
         "労働市場",
         "自動化",
@@ -2346,7 +2346,7 @@
       "id": "identity-based-security-shift-left-strategy",
       "label": "認証情報保護とシフトレフトセキュリティ戦略：AI時代のアイデンティティガバナンス",
       "group": "AI戦略・社会",
-      "value": 3,
+      "value": 4,
       "tags": [
         "セキュリティ",
         "権限管理",
@@ -2476,7 +2476,7 @@
       "id": "japan-ai-robot-social-implementation",
       "label": "日本におけるAI・ロボットの社会実装加速：高齢化社会と労働力不足を背景としたチャンス",
       "group": "AI戦略・社会",
-      "value": 7,
+      "value": 8,
       "tags": [
         "高齢化社会",
         "労働力不足",
@@ -2502,7 +2502,7 @@
       "id": "japan-demographic-crisis-infrastructure-maintenance-strategy",
       "label": "日本の人口減少危機と重要インフラ維持管理：システム管理スキルの戦略的価値向上",
       "group": "AI戦略・社会",
-      "value": 18,
+      "value": 17,
       "tags": [
         "人口減少",
         "重要インフラ",
@@ -2593,7 +2593,7 @@
       "id": "key-person-dependence-corporate-governance-risk",
       "label": "カリスマ経営者依存リスクと企業ガバナンス：NVIDIA事例にみる組織継続性",
       "group": "ビジネス・組織",
-      "value": 7,
+      "value": 8,
       "tags": [
         "リスク管理",
         "ガバナンス",
@@ -2671,7 +2671,7 @@
       "id": "llm-api-rag-deployment-fundamentals",
       "label": "現代AIエンジニアのコア6スキル：LLM API・プロンプト・ツールコール・RAG・デプロイメント",
       "group": "技術実装・エンジニアリング",
-      "value": 8,
+      "value": 9,
       "tags": [
         "LLM API",
         "RAG",
@@ -2710,7 +2710,7 @@
       "id": "llm-tiered-execution-pattern",
       "label": "段階的LLM実行パターン：大規模モデルで計画、軽量ローカルモデルで実装する効率化設計",
       "group": "技術実装・エンジニアリング",
-      "value": 13,
+      "value": 14,
       "tags": [
         "LLM運用",
         "コスト最適化",
@@ -2736,7 +2736,7 @@
       "id": "local-llm-api-cost-elimination-strategy",
       "label": "ローカルLLMとクラウドLLMのハイブリッド運用：API費用排除と推論コスト最適化戦略",
       "group": "技術実装・エンジニアリング",
-      "value": 11,
+      "value": 13,
       "tags": [
         "ハイブリッドLLM",
         "ローカルLLM",
@@ -2762,7 +2762,7 @@
       "id": "local-pglite-sensitive-data-management",
       "label": "PGLiteローカル環境による機密データ管理：製造業における外部依存排除と組織内セキュリティ",
       "group": "技術実装・エンジニアリング",
-      "value": 9,
+      "value": 10,
       "tags": [
         "PGLite",
         "ローカルDB",
@@ -2878,7 +2878,7 @@
       "id": "manufacturing-continuous-learning-memory-mechanism-operational-data",
       "label": "製造業の継続学習と記憶メカニズム：運用ログからの効率的な学習抽出と競争力構築",
       "group": "製造業・業務DX",
-      "value": 16,
+      "value": 17,
       "tags": [
         "継続学習",
         "長期推論",
@@ -2904,7 +2904,7 @@
       "id": "manufacturing-in-ai-solo-era",
       "label": "AIソロプレナー時代における製造業の変革と内製化",
       "group": "製造業・業務DX",
-      "value": 5,
+      "value": 7,
       "tags": [
         "AIソロプレナー",
         "内製化",
@@ -2917,7 +2917,7 @@
       "id": "manufacturing-on-premise-ai-adoption",
       "label": "製造業におけるオンプレミスAI導入：オープンウェイトモデルと情報漏洩リスク対策",
       "group": "製造業・業務DX",
-      "value": 11,
+      "value": 13,
       "tags": [
         "オンプレミスAI",
         "情報漏洩対策",
@@ -2995,7 +2995,7 @@
       "id": "meta-skills-ai-era",
       "label": "AI時代のメタスキル：学び方・情報収集・AI活用能力",
       "group": "キャリア・働き方",
-      "value": 26,
+      "value": 27,
       "tags": [
         "メタスキル",
         "学び方",
@@ -3189,7 +3189,7 @@
       "id": "nvidia-dominance-shift-cpu-revaluation",
       "label": "NVIDIA一強体制の変化とCPU再評価：電力効率とAIエージェント",
       "group": "AI戦略・社会",
-      "value": 13,
+      "value": 14,
       "tags": [
         "半導体市場",
         "GPUインフラ",
@@ -3330,9 +3330,9 @@
     },
     {
       "id": "physical-ai-hardware-standardization-strategy",
-      "label": "フィジカルAイと日本の標準化戦略：米中覇権争いにおける下層インターフェース統一による競争力構築",
+      "label": "フィジカルAIと日本の標準化戦略：米中覇権争いにおける下層インターフェース統一による競争力構築",
       "group": "AI戦略・社会",
-      "value": 11,
+      "value": 13,
       "tags": [
         "フィジカルAI",
         "標準化戦略",
@@ -3629,7 +3629,7 @@
       "id": "self-directed-learning-ai-era-survival-strategy",
       "label": "AI時代の個人生存戦略：自己学習とIT新スキル習得による競争力確保",
       "group": "キャリア・働き方",
-      "value": 42,
+      "value": 44,
       "tags": [
         "自己学習",
         "継続学習",
@@ -3668,7 +3668,7 @@
       "id": "singularity-loop-ai-self-acceleration",
       "label": "シンギュラリティループ：AIが自律的に進化を加速させるメカニズム",
       "group": "AI戦略・社会",
-      "value": 11,
+      "value": 10,
       "tags": [
         "シンギュラリティ",
         "ASIエコノミー",
@@ -3862,7 +3862,7 @@
       "id": "sre-agent-incident-automation-manufacturing",
       "label": "SREエージェントによるインシデント自動化：製造業への応用",
       "group": "製造業・業務DX",
-      "value": 8,
+      "value": 9,
       "tags": [
         "SRE",
         "インシデント自動化",
@@ -3979,7 +3979,7 @@
       "id": "trial-and-error-adaptive-capacity-building-long-term-asset",
       "label": "試行錯誤による適応能力構築：短期KPI外の長期資産化と組織学習能力向上メカニズム",
       "group": "ビジネス・組織",
-      "value": 19,
+      "value": 20,
       "tags": [
         "組織変革",
         "AI導入",
@@ -3992,7 +3992,7 @@
       "id": "ultra-marathon-strategy-ai-pacing-nutrition-mental",
       "label": "ウルトラマラソン攻略戦略：フルマラソン逆算ペース・補給計画・アクシデント対処とAI最適化",
       "group": "健康・習慣",
-      "value": 15,
+      "value": 17,
       "tags": [
         "ウェルネス",
         "意思決定",
@@ -4014,10 +4014,23 @@
       ]
     },
     {
+      "id": "vdi-to-fat-pc-fat-client-migration-strategy",
+      "label": "VDIからファットPCへの回帰戦略：SaaS・Web会議時代におけるゼロトラスト統合と現場生産性向上",
+      "group": "ビジネス・組織",
+      "value": 2,
+      "tags": [
+        "セキュリティ",
+        "生産性向上",
+        "システム設計",
+        "コスト最適化",
+        "エッジAI"
+      ]
+    },
+    {
       "id": "video-content-metadata-collection-strategy",
       "label": "動画コンテンツのメタデータ収集戦略：YouTubeスクラップの効率化とナレッジ管理",
       "group": "個人OS・知識管理",
-      "value": 3,
+      "value": 4,
       "tags": [
         "YouTube",
         "メタデータ",
@@ -4050,6 +4063,19 @@
         "データガバナンス",
         "労働者信頼",
         "倫理的課題"
+      ]
+    },
+    {
+      "id": "web-media-structure-rehacq-pivot-analysis",
+      "label": "Webビジネス・教養メディアの構造分析：ReHacQ・PIVOTとメディアシフト",
+      "group": "AI戦略・社会",
+      "value": 3,
+      "tags": [
+        "メタスキル",
+        "アンラーン",
+        "継続学習",
+        "キャリア戦略",
+        "ビジネス戦略"
       ]
     },
     {
@@ -6354,6 +6380,10 @@
       "to": "quality-economy-trust-based-information"
     },
     {
+      "from": "ai-content-quality-vs-quantity-value",
+      "to": "web-media-structure-rehacq-pivot-analysis"
+    },
+    {
       "from": "ai-creativity-self-reflection-limitation-human-judgment-necessity",
       "to": "agent-harness-reliability-framework"
     },
@@ -8583,6 +8613,14 @@
     },
     {
       "from": "ai-solo-entrepreneurship-impact",
+      "to": "ai-physical-world-reasoning-intuition-acquisition"
+    },
+    {
+      "from": "ai-solo-entrepreneurship-impact",
+      "to": "ai-unemployment-crisis-ubi-transition-strategy"
+    },
+    {
+      "from": "ai-solo-entrepreneurship-impact",
       "to": "claude-code-rapid-app-development-side-business"
     },
     {
@@ -8595,6 +8633,10 @@
     },
     {
       "from": "ai-solo-entrepreneurship-impact",
+      "to": "manufacturing-in-ai-solo-era"
+    },
+    {
+      "from": "ai-solo-entrepreneurship-impact",
       "to": "meta-skills-ai-era"
     },
     {
@@ -8603,15 +8645,19 @@
     },
     {
       "from": "ai-solo-entrepreneurship-impact",
+      "to": "physical-ai-hardware-standardization-strategy"
+    },
+    {
+      "from": "ai-solo-entrepreneurship-impact",
       "to": "pushed-person-strategy-ai-era"
     },
     {
       "from": "ai-solo-entrepreneurship-impact",
-      "to": "singularity-loop-ai-self-acceleration"
+      "to": "trial-and-error-adaptive-capacity-building-long-term-asset"
     },
     {
       "from": "ai-solo-entrepreneurship-impact",
-      "to": "trial-and-error-adaptive-capacity-building-long-term-asset"
+      "to": "ultra-marathon-strategy-ai-pacing-nutrition-mental"
     },
     {
       "from": "ai-speech-space-blackbox-risk",
@@ -9087,11 +9133,19 @@
     },
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
+      "to": "physical-ai-hardware-standardization-strategy"
+    },
+    {
+      "from": "ai-unemployment-crisis-ubi-transition-strategy",
       "to": "pm-exponential-adaptation"
     },
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
       "to": "sleep-priority-performance-management"
+    },
+    {
+      "from": "ai-unemployment-crisis-ubi-transition-strategy",
+      "to": "ultra-marathon-strategy-ai-pacing-nutrition-mental"
     },
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
@@ -9348,6 +9402,10 @@
     {
       "from": "as-little-ai-as-possible-principle",
       "to": "qms-style-ai-prompt-governance"
+    },
+    {
+      "from": "as-little-ai-as-possible-principle",
+      "to": "vdi-to-fat-pc-fat-client-migration-strategy"
     },
     {
       "from": "asi-economy-societal-transformation",
@@ -9796,6 +9854,10 @@
     {
       "from": "china-ai-semiconductor-geopolitics",
       "to": "japan-ai-strategy-global-competition"
+    },
+    {
+      "from": "china-ai-semiconductor-geopolitics",
+      "to": "key-person-dependence-corporate-governance-risk"
     },
     {
       "from": "china-ai-semiconductor-geopolitics",
@@ -10771,6 +10833,10 @@
     },
     {
       "from": "cloud-independence-ai-cost-security-strategy",
+      "to": "ai-agent-permission-model-least-privilege"
+    },
+    {
+      "from": "cloud-independence-ai-cost-security-strategy",
       "to": "ai-model-license-compliance-manufacturing"
     },
     {
@@ -10787,11 +10853,27 @@
     },
     {
       "from": "cloud-independence-ai-cost-security-strategy",
+      "to": "gemma-llm-model-selection-manufacturing"
+    },
+    {
+      "from": "cloud-independence-ai-cost-security-strategy",
       "to": "inference-era-gpu-infrastructure-strategy"
     },
     {
       "from": "cloud-independence-ai-cost-security-strategy",
+      "to": "llm-tiered-execution-pattern"
+    },
+    {
+      "from": "cloud-independence-ai-cost-security-strategy",
+      "to": "local-llm-api-cost-elimination-strategy"
+    },
+    {
+      "from": "cloud-independence-ai-cost-security-strategy",
       "to": "local-llm-deployment-architecture"
+    },
+    {
+      "from": "cloud-independence-ai-cost-security-strategy",
+      "to": "local-pglite-sensitive-data-management"
     },
     {
       "from": "cloud-independence-ai-cost-security-strategy",
@@ -10804,6 +10886,10 @@
     {
       "from": "cloud-independence-ai-cost-security-strategy",
       "to": "manufacturing-ai-quick-wins"
+    },
+    {
+      "from": "cloud-independence-ai-cost-security-strategy",
+      "to": "manufacturing-on-premise-ai-adoption"
     },
     {
       "from": "cloud-independence-ai-cost-security-strategy",
@@ -10824,6 +10910,10 @@
     {
       "from": "cloud-independence-ai-cost-security-strategy",
       "to": "skill-system"
+    },
+    {
+      "from": "cloud-independence-ai-cost-security-strategy",
+      "to": "vdi-to-fat-pc-fat-client-migration-strategy"
     },
     {
       "from": "cloud-independence-ai-cost-security-strategy",
@@ -16771,7 +16861,23 @@
     },
     {
       "from": "physical-ai-hardware-standardization-strategy",
+      "to": "ai-solo-entrepreneurship-impact"
+    },
+    {
+      "from": "physical-ai-hardware-standardization-strategy",
+      "to": "ai-unemployment-crisis-ubi-transition-strategy"
+    },
+    {
+      "from": "physical-ai-hardware-standardization-strategy",
       "to": "data-integration-visualization-manufacturing-application"
+    },
+    {
+      "from": "physical-ai-hardware-standardization-strategy",
+      "to": "e2e-ai-model-manufacturing-application"
+    },
+    {
+      "from": "physical-ai-hardware-standardization-strategy",
+      "to": "humanoid-robot-labor-market-disruption"
     },
     {
       "from": "physical-ai-hardware-standardization-strategy",
@@ -16779,7 +16885,7 @@
     },
     {
       "from": "physical-ai-hardware-standardization-strategy",
-      "to": "japan-demographic-crisis-infrastructure-maintenance-strategy"
+      "to": "japan-ai-robot-social-implementation"
     },
     {
       "from": "physical-ai-hardware-standardization-strategy",
@@ -16795,6 +16901,10 @@
     },
     {
       "from": "physical-ai-hardware-standardization-strategy",
+      "to": "manufacturing-in-ai-solo-era"
+    },
+    {
+      "from": "physical-ai-hardware-standardization-strategy",
       "to": "mcp-skill-architecture"
     },
     {
@@ -16807,11 +16917,23 @@
     },
     {
       "from": "physical-ai-hardware-standardization-strategy",
+      "to": "self-directed-learning-ai-era-survival-strategy"
+    },
+    {
+      "from": "physical-ai-hardware-standardization-strategy",
       "to": "seniority-employment-ai-debt-transition-strategy"
     },
     {
       "from": "physical-ai-hardware-standardization-strategy",
       "to": "smile-curve-strategy"
+    },
+    {
+      "from": "physical-ai-hardware-standardization-strategy",
+      "to": "sre-agent-incident-automation-manufacturing"
+    },
+    {
+      "from": "physical-ai-hardware-standardization-strategy",
+      "to": "trial-and-error-adaptive-capacity-building-long-term-asset"
     },
     {
       "from": "physical-ai-logistics-implementation",
@@ -17871,6 +17993,10 @@
     },
     {
       "from": "self-directed-learning-ai-era-survival-strategy",
+      "to": "web-media-structure-rehacq-pivot-analysis"
+    },
+    {
+      "from": "self-directed-learning-ai-era-survival-strategy",
       "to": "wellness-eq-capital-ai-era-competitive-advantage"
     },
     {
@@ -18379,6 +18505,14 @@
     },
     {
       "from": "sovereign-ai-national-security-strategy",
+      "to": "ai-data-center-energy-demand-strategy"
+    },
+    {
+      "from": "sovereign-ai-national-security-strategy",
+      "to": "ai-driven-workflow-reengineering"
+    },
+    {
+      "from": "sovereign-ai-national-security-strategy",
       "to": "ai-model-regulation-geopolitics"
     },
     {
@@ -18419,11 +18553,19 @@
     },
     {
       "from": "sovereign-ai-national-security-strategy",
+      "to": "manufacturing-continuous-learning-memory-mechanism-operational-data"
+    },
+    {
+      "from": "sovereign-ai-national-security-strategy",
       "to": "manufacturing-on-premise-ai-adoption"
     },
     {
       "from": "sovereign-ai-national-security-strategy",
       "to": "manufacturing-system-vulnerability-preemptive-audit"
+    },
+    {
+      "from": "sovereign-ai-national-security-strategy",
+      "to": "nvidia-dominance-shift-cpu-revaluation"
     },
     {
       "from": "sovereign-ai-national-security-strategy",
@@ -19198,6 +19340,38 @@
       "to": "self-directed-learning-ai-era-survival-strategy"
     },
     {
+      "from": "vdi-to-fat-pc-fat-client-migration-strategy",
+      "to": "ai-driven-workflow-reengineering"
+    },
+    {
+      "from": "vdi-to-fat-pc-fat-client-migration-strategy",
+      "to": "claude-chat-claude-code-workflow"
+    },
+    {
+      "from": "vdi-to-fat-pc-fat-client-migration-strategy",
+      "to": "decision-fatigue-sop-standardization-cognitive-load-reduction"
+    },
+    {
+      "from": "vdi-to-fat-pc-fat-client-migration-strategy",
+      "to": "identity-based-security-shift-left-strategy"
+    },
+    {
+      "from": "vdi-to-fat-pc-fat-client-migration-strategy",
+      "to": "llm-api-rag-deployment-fundamentals"
+    },
+    {
+      "from": "vdi-to-fat-pc-fat-client-migration-strategy",
+      "to": "local-llm-api-cost-elimination-strategy"
+    },
+    {
+      "from": "vdi-to-fat-pc-fat-client-migration-strategy",
+      "to": "manufacturing-on-premise-ai-adoption"
+    },
+    {
+      "from": "video-content-metadata-collection-strategy",
+      "to": "ai-understanding-resolution-human-value"
+    },
+    {
       "from": "video-content-metadata-collection-strategy",
       "to": "book-metadata-completion-system"
     },
@@ -19244,6 +19418,10 @@
     {
       "from": "video-content-metadata-collection-strategy",
       "to": "ultra-marathon-strategy-ai-pacing-nutrition-mental"
+    },
+    {
+      "from": "video-content-metadata-collection-strategy",
+      "to": "web-media-structure-rehacq-pivot-analysis"
     },
     {
       "from": "voice-phone-ai-interface",
@@ -19296,6 +19474,46 @@
     {
       "from": "wearable-device-workplace-privacy-governance",
       "to": "wellness-eq-capital-ai-era-competitive-advantage"
+    },
+    {
+      "from": "web-media-structure-rehacq-pivot-analysis",
+      "to": "ai-assisted-system-building-non-programmers"
+    },
+    {
+      "from": "web-media-structure-rehacq-pivot-analysis",
+      "to": "ai-understanding-resolution-human-value"
+    },
+    {
+      "from": "web-media-structure-rehacq-pivot-analysis",
+      "to": "automated-content-distribution"
+    },
+    {
+      "from": "web-media-structure-rehacq-pivot-analysis",
+      "to": "creator-economy-monetization-strategy"
+    },
+    {
+      "from": "web-media-structure-rehacq-pivot-analysis",
+      "to": "crystallized-intelligence-ai-era-strategy"
+    },
+    {
+      "from": "web-media-structure-rehacq-pivot-analysis",
+      "to": "geopolitical-narrative-multidimensional-analysis"
+    },
+    {
+      "from": "web-media-structure-rehacq-pivot-analysis",
+      "to": "github-non-engineer-adoption"
+    },
+    {
+      "from": "web-media-structure-rehacq-pivot-analysis",
+      "to": "meta-skills-ai-era"
+    },
+    {
+      "from": "web-media-structure-rehacq-pivot-analysis",
+      "to": "self-directed-learning-ai-era-survival-strategy"
+    },
+    {
+      "from": "web-media-structure-rehacq-pivot-analysis",
+      "to": "video-content-metadata-collection-strategy"
     },
     {
       "from": "wellness-eq-capital-ai-era-competitive-advantage",

@@ -1,5 +1,21 @@
 # Wiki 更新ログ
 
+## [2026-12-01] ingest | 三菱UFJ銀行、2万5000台超のPC基盤を刷新--VDIから従来型PCへ - ZDNET Japa
+- 更新ページ: [As Little AI As Possible原則：AIと従来ロジックの適切な使い分け設計](as-little-ai-as-possible-principle.md), [クラウド非依存AI戦略：オンプレミス実行によるセキュリティ・コスト最適化と現場導入障壁の低減](cloud-independence-ai-cost-security-strategy.md), [VDIからファットPCへの回帰戦略：SaaS・Web会議時代におけるゼロトラスト統合と現場生産性向上](vdi-to-fat-pc-fat-client-migration-strategy.md)
+- 出典: [三菱UFJ銀行、2万5000台超のPC基盤を刷新--VDIから従来型PCへ - ](https://japan.zdnet.com/article/35255606/)
+
+## [2026-12-01] ingest | 【超AI社会が来た】米国の最前線で「雇用」が激変／AIで1人起業する「ソロプレナー」が増加／同時に「
+- 更新ページ: [AIソロプレナーシップ：個人の能力拡張と起業への影響](ai-solo-entrepreneurship-impact.md), [AI失業危機とUBI移行戦略：20～50%失業率時代の経済構造転換と個人生存戦略](ai-unemployment-crisis-ubi-transition-strategy.md), [フィジカルAIと日本の標準化戦略：米中覇権争いにおける下層インターフェース統一による競争力構築](physical-ai-hardware-standardization-strategy.md)
+- 出典: [【超AI社会が来た】米国の最前線で「雇用」が激変／AIで1人起業する「ソロプレナ](https://www.youtube.com/watch?v=lzZTUW50Po8)
+
+## [2026-12-01] ingest | 【ジェンスン・フアン】AIブームは「まだ成長過程」／中国は「敵ではない」／トランプ氏を「短縮ダイヤル
+- 更新ページ: [ソブリンAI（AI主権）と安全保障：米中依存回避と自国データ・インフラ保護戦略](sovereign-ai-national-security-strategy.md), [カリスマ経営者依存リスクと企業ガバナンス：NVIDIA事例にみる組織継続性](key-person-dependence-corporate-governance-risk.md), [中国AI・半導体産業の地政学的影響：Kimi K3とCXMTが変える世界情勢](china-ai-semiconductor-geopolitics.md)
+- 出典: [【ジェンスン・フアン】AIブームは「まだ成長過程」／中国は「敵ではない」／トラン](https://www.youtube.com/watch?v=R9Km9GKcd80)
+
+## [2026-12-01] ingest | ReHacQ、PIVOT、TBS CROSS DIG ビジネス動画VS教養ブームの時代はどこへ行くの
+- 更新ページ: [AI生成コンテンツにおける品質と量の価値：水増し長文の無意味化](ai-content-quality-vs-quantity-value.md), [AI時代の個人生存戦略：自己学習とIT新スキル習得による競争力確保](self-directed-learning-ai-era-survival-strategy.md), [動画コンテンツのメタデータ収集戦略：YouTubeスクラップの効率化とナレッジ管理](video-content-metadata-collection-strategy.md), [Webビジネス・教養メディアの構造分析：ReHacQ・PIVOTとメディアシフト](web-media-structure-rehacq-pivot-analysis.md)
+- 出典: [ReHacQ、PIVOT、TBS CROSS DIG ビジネス動画VS教養ブーム](https://www.youtube.com/watch?v=hDUXV0uJ3Hs)
+
 ## [2026-12-01] ingest | AIで仕事はどう変わった？激化するAI開発競争、覇権を握るのは？【中島聡×堀江貴文】
 - 更新ページ: [プログラミング経験なしのAIによるシステム構築](ai-assisted-system-building-non-programmers.md), [システム開発速度の劇的加速：数週間から1日への実装期間短縮と現場課題解決の民主化](system-development-velocity-acceleration-ai-tools.md), [AIエージェント時代における品質と深い洞察：人間の役割と専門知識の価値](ai-agent-quality-deep-insight-human-role.md)
 - 出典: [AIで仕事はどう変わった？激化するAI開発競争、覇権を握るのは？【中島聡×堀江貴](https://www.youtube.com/watch?v=yxVk2syQ3KI)
