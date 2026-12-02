@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T19:10:45+09:00",
+  "generatedAt": "2026-12-02T19:14:12+09:00",
   "weekly": {
-    "commitCount": 38,
+    "commitCount": 39,
     "byDay": [
       {
         "date": "2026-11-26",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-02",
-        "count": 2
+        "count": 3
       }
     ]
   },
@@ -39,9 +39,13 @@
     "health": 8,
     "books": 1,
     "portfolio": 0,
-    "other": 29
+    "other": 30
   },
   "recentCommits": [
+    {
+      "date": "2026-12-02",
+      "message": "fix: 日本語チェック・補完が非ASCIIファイル名を素通りしていた不具合を修正"
+    },
     {
       "date": "2026-12-02",
       "message": "scrap: 2026-12-02 イーロン・マスク氏の全インタビューやプレゼンの文字・XユーザーのAndrew Wilkinsonさん:・XユーザーのHussain Ibarraさん: 「"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-01",
       "message": "scrap: 2026-12-01 箕輪厚介氏と宇野常寛氏が、ReHacQやPIVOT・【ジェンスン・フアン】AIブームは「まだ成長過程」・【超AI社会が来た】米国の最前線で「雇用」が激変／ほか1件"
-    },
-    {
-      "date": "2026-12-01",
-      "message": "running: 2026-12-01 分析を追記（30km走から中2日の5km）・公開版を再生成"
     }
   ]
 }
