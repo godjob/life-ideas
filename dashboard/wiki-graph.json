@@ -55,7 +55,7 @@
       "id": "agentic-engineering-supervisor-model",
       "label": "Agentic Engineeringの監督者モデル：直接実行から検証・調整へのシフト",
       "group": "AIエージェント設計",
-      "value": 50,
+      "value": 51,
       "tags": [
         "監督者モデル",
         "ハーネスエンジニアリング",
@@ -172,7 +172,7 @@
       "id": "ai-agent-cli-automation-pattern",
       "label": "AIエージェントのCLI自律操作：ログ確認・定期メンテナンスの自動化パターン",
       "group": "AIエージェント設計",
-      "value": 24,
+      "value": 25,
       "tags": [
         "運用自動化",
         "システム管理",
@@ -198,7 +198,7 @@
       "id": "ai-agent-operations",
       "label": "AIエージェントの運用展開：検品・在庫管理・受発注の自動化",
       "group": "製造業・業務DX",
-      "value": 49,
+      "value": 50,
       "tags": [
         "運用自動化",
         "サプライチェーン",
@@ -289,7 +289,7 @@
       "id": "ai-assisted-system-building-non-programmers",
       "label": "プログラミング経験なしのAIによるシステム構築",
       "group": "プロンプト・AI活用",
-      "value": 12,
+      "value": 14,
       "tags": [
         "非エンジニア",
         "システム開発",
@@ -302,7 +302,7 @@
       "id": "ai-automation-system-admin-differentiation-strategy",
       "label": "システム管理業務のAI自動化と差別化戦略：物量作戦・クローズドネットワーク・宇宙サイバー脅威対応",
       "group": "AI戦略・社会",
-      "value": 11,
+      "value": 13,
       "tags": [
         "システム管理",
         "自動化",
@@ -380,7 +380,7 @@
       "id": "ai-budget-management-roi-optimization",
       "label": "AI予算管理とROI最適化：隠れたコスト削減ポイントと運用効率化",
       "group": "技術実装・エンジニアリング",
-      "value": 27,
+      "value": 28,
       "tags": [
         "コスト最適化",
         "プロンプト最適化",
@@ -613,7 +613,7 @@
       "id": "ai-email-native-interface-system-integration",
       "label": "AIメールネイティブインターフェース：既存システム連携による業務自動化の統一入口",
       "group": "製造業・業務DX",
-      "value": 4,
+      "value": 5,
       "tags": [
         "メールネイティブ",
         "レガシーシステム連携",
@@ -743,7 +743,7 @@
       "id": "ai-governance-human-oversight-framework",
       "label": "AIガバナンスと人間監視フレームワーク：上場会社におけるAI導入とリスク管理",
       "group": "ビジネス・組織",
-      "value": 26,
+      "value": 27,
       "tags": [
         "AIガバナンス",
         "リスク管理",
@@ -860,7 +860,7 @@
       "id": "ai-manager-role-transition-code-craftsman",
       "label": "コード職人からAIマネジャーへ：エンジニアキャリア転換期の市場価値設計",
       "group": "キャリア・働き方",
-      "value": 11,
+      "value": 13,
       "tags": [
         "AIマネジャー",
         "キャリア転換",
@@ -1003,7 +1003,7 @@
       "id": "ai-prompt-engineering-leadership-career",
       "label": "AIプロンプト指示設計リーダーシップ：コード書きからAI使いこなし人材への転換戦略",
       "group": "キャリア・働き方",
-      "value": 8,
+      "value": 9,
       "tags": [
         "指示設計",
         "AIリーダーシップ",
@@ -1055,7 +1055,7 @@
       "id": "ai-security-non-engineer-governance-framework",
       "label": "非エンジニア向けAIセキュリティガバナンス：分ける・残す・防ぐ3原則と権限管理の実装",
       "group": "ビジネス・組織",
-      "value": 28,
+      "value": 29,
       "tags": [
         "AIガバナンス",
         "セキュリティ",
@@ -1081,7 +1081,7 @@
       "id": "ai-solo-entrepreneurship-impact",
       "label": "AIソロプレナーシップ：個人の能力拡張と起業への影響",
       "group": "キャリア・働き方",
-      "value": 10,
+      "value": 11,
       "tags": [
         "AIソロプレナー",
         "起業",
@@ -1275,7 +1275,7 @@
       "id": "as-little-ai-as-possible-principle",
       "label": "As Little AI As Possible原則：AIと従来ロジックの適切な使い分け設計",
       "group": "技術実装・エンジニアリング",
-      "value": 21,
+      "value": 22,
       "tags": [
         "システム設計",
         "AI導入",
@@ -1301,7 +1301,7 @@
       "id": "assumption-reevaluation-cycle-continuous-improvement",
       "label": "仮定の再評価サイクル：ルール削減と継続的改善の運用設計",
       "group": "ビジネス・組織",
-      "value": 20,
+      "value": 19,
       "tags": [
         "継続的改善",
         "組織変革",
@@ -1340,7 +1340,7 @@
       "id": "background-automation-design-competitive-advantage",
       "label": "バックグラウンド自動化設計：運動時間・待機時間の活用による他者差別化戦略",
       "group": "キャリア・働き方",
-      "value": 13,
+      "value": 14,
       "tags": [
         "自動化設計",
         "生産性向上",
@@ -1443,7 +1443,7 @@
       "id": "ceo-technical-background-operational-excellence",
       "label": "CEO技術背景と組織実行力：エンジニア出身リーダーが実現する品質・改善文化",
       "group": "ビジネス・組織",
-      "value": 4,
+      "value": 5,
       "tags": [
         "経営判断",
         "リーダーシップ",
@@ -1534,7 +1534,7 @@
       "id": "claude-code-context-window-management",
       "label": "Claude Code 100万トークンコンテキスト管理：セッション分割とコンテキストポリューション対策",
       "group": "Claude/AI開発ツール",
-      "value": 7,
+      "value": 8,
       "tags": [
         "コンテキスト管理",
         "マルチエージェント",
@@ -1547,7 +1547,7 @@
       "id": "claude-code-rapid-app-development-side-business",
       "label": "Claude Codeによる爆速アプリ開発と副業化：プログラミング知識ゼロからのWebアプリ販売モデル",
       "group": "ビジネス・組織",
-      "value": 13,
+      "value": 14,
       "tags": [
         "AI導入",
         "非エンジニア",
@@ -1737,7 +1737,7 @@
       "id": "cloud-independence-ai-cost-security-strategy",
       "label": "クラウド非依存AI戦略：オンプレミス実行によるセキュリティ・コスト最適化と現場導入障壁の低減",
       "group": "技術実装・エンジニアリング",
-      "value": 22,
+      "value": 24,
       "tags": [
         "オンプレミスAI",
         "コスト最適化",
@@ -1879,7 +1879,7 @@
       "id": "custom-tool-development-ai-empowerment",
       "label": "カスタムツール自前開発とAI化：ニッチ市場向けサービス創出の新パターン",
       "group": "ビジネス・組織",
-      "value": 9,
+      "value": 10,
       "tags": [
         "ニッチ市場",
         "カスタムツール",
@@ -2081,6 +2081,19 @@
         "ハードウェア制約",
         "モデル量子化",
         "システム設計"
+      ]
+    },
+    {
+      "id": "elon-musk-interview-archive-ai-agent-dataset",
+      "label": "イーロン・マスク発言アーカイブ：AIエージェント活用とフルテキスト検索基盤",
+      "group": "個人OS・知識管理",
+      "value": 3,
+      "tags": [
+        "ナレッジベース",
+        "データ統合",
+        "メタデータ",
+        "AIエージェント",
+        "ドメイン知識"
       ]
     },
     {
@@ -2333,7 +2346,7 @@
       "id": "humanoid-robot-labor-market-disruption",
       "label": "人型ロボット普及と労働市場の大変革：ブルーカラー自動化とキャリア転換戦略",
       "group": "AI戦略・社会",
-      "value": 12,
+      "value": 13,
       "tags": [
         "労働市場",
         "自動化",
@@ -2411,7 +2424,7 @@
       "id": "information-processing-efficiency-ai-integration",
       "label": "情報処理効率化とAI統合：一次情報重視と大量情報要約術",
       "group": "キャリア・働き方",
-      "value": 13,
+      "value": 14,
       "tags": [
         "一次情報",
         "情報処理",
@@ -2619,7 +2632,7 @@
       "id": "labor-money-decoupling",
       "label": "労働とお金の切り離し：AI自動化による収益化プロセスの構造化",
       "group": "AI戦略・社会",
-      "value": 18,
+      "value": 19,
       "tags": [
         "労働市場",
         "自動化",
@@ -2736,7 +2749,7 @@
       "id": "local-llm-api-cost-elimination-strategy",
       "label": "ローカルLLMとクラウドLLMのハイブリッド運用：API費用排除と推論コスト最適化戦略",
       "group": "技術実装・エンジニアリング",
-      "value": 13,
+      "value": 14,
       "tags": [
         "ハイブリッドLLM",
         "ローカルLLM",
@@ -2800,7 +2813,7 @@
       "id": "managed-agents-interface-decoupling-design",
       "label": "Managed Agentsのインターフェース分離設計：モデル改善による前提無効化への耐性設計",
       "group": "AIエージェント設計",
-      "value": 8,
+      "value": 9,
       "tags": [
         "システム設計",
         "信頼性確保",
@@ -2839,7 +2852,7 @@
       "id": "manufacturing-ai-opportunities",
       "label": "製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革",
       "group": "製造業・業務DX",
-      "value": 99,
+      "value": 100,
       "tags": [
         "デジタル変革",
         "自動化",
@@ -2865,7 +2878,7 @@
       "id": "manufacturing-automation-cost-disruption",
       "label": "製造業自動化コストの劇的低下：経営判断能力へのシフト",
       "group": "製造業・業務DX",
-      "value": 19,
+      "value": 20,
       "tags": [
         "自動化コスト",
         "サプライチェーン最適化",
@@ -2904,7 +2917,7 @@
       "id": "manufacturing-in-ai-solo-era",
       "label": "AIソロプレナー時代における製造業の変革と内製化",
       "group": "製造業・業務DX",
-      "value": 7,
+      "value": 8,
       "tags": [
         "AIソロプレナー",
         "内製化",
@@ -3254,7 +3267,7 @@
       "id": "organizational-ai-knowledge-asset-management",
       "label": "組織的AI知識資産管理：議事録自動生成とドキュメント整理",
       "group": "ビジネス・組織",
-      "value": 6,
+      "value": 8,
       "tags": [
         "知識資産管理",
         "議事録自動生成",
@@ -3306,7 +3319,7 @@
       "id": "personal-knowledge-base-vector-search-integration",
       "label": "個人ナレッジベースのベクトル検索統合：会議・メール・ログの一元化とエージェント参照設計",
       "group": "個人OS・知識管理",
-      "value": 11,
+      "value": 12,
       "tags": [
         "ベクトル検索",
         "ナレッジベース",
@@ -3613,6 +3626,18 @@
       ]
     },
     {
+      "id": "saas-decline-ai-replacement-strategy",
+      "label": "AI台頭によるSaaS終焉予測とポストSaaS時代のシステム戦略",
+      "group": "AI戦略・社会",
+      "value": 3,
+      "tags": [
+        "ビジネス戦略",
+        "システム設計",
+        "コスト最適化",
+        "AI導入"
+      ]
+    },
+    {
       "id": "satellite-constellation-internet-infrastructure",
       "label": "衛星コンステレーションとインターネットインフラ：Starlinkによる通信革命",
       "group": "AI戦略・社会",
@@ -3629,7 +3654,7 @@
       "id": "self-directed-learning-ai-era-survival-strategy",
       "label": "AI時代の個人生存戦略：自己学習とIT新スキル習得による競争力確保",
       "group": "キャリア・働き方",
-      "value": 44,
+      "value": 45,
       "tags": [
         "自己学習",
         "継続学習",
@@ -3784,7 +3809,7 @@
       "id": "software-paradigm-evolution-1-0-2-0-3-0",
       "label": "ソフトウェアパラダイムの進化：Software 1.0→2.0→3.0の段階的移行と使い分け戦略",
       "group": "技術実装・エンジニアリング",
-      "value": 4,
+      "value": 5,
       "tags": [
         "ソフトウェアパラダイム",
         "LLM基盤",
@@ -3836,7 +3861,7 @@
       "id": "spacex-defense-infrastructure-strategy",
       "label": "スペースXの防衛インフラ転換：民間衛星インフラの地政学的価値と国家基盤代替",
       "group": "AI戦略・社会",
-      "value": 10,
+      "value": 11,
       "tags": [
         "宇宙ビジネス",
         "地政学リスク",
@@ -3927,7 +3952,7 @@
       "id": "tesla-cybercab-vertical-integration-strategy",
       "label": "テスラ サイバーキャブ：完全無人自動運転と垂直統合戦略",
       "group": "ビジネス・組織",
-      "value": 3,
+      "value": 4,
       "tags": [
         "自動運転",
         "垂直統合",
@@ -4004,7 +4029,7 @@
       "id": "unlearning-capability-ai-era-competition",
       "label": "アンラーン能力：既存知識の手放しとAI時代の個人競争力",
       "group": "キャリア・働き方",
-      "value": 30,
+      "value": 31,
       "tags": [
         "アンラーン",
         "継続学習",
@@ -4030,7 +4055,7 @@
       "id": "video-content-metadata-collection-strategy",
       "label": "動画コンテンツのメタデータ収集戦略：YouTubeスクラップの効率化とナレッジ管理",
       "group": "個人OS・知識管理",
-      "value": 4,
+      "value": 5,
       "tags": [
         "YouTube",
         "メタデータ",
@@ -5913,6 +5938,10 @@
     },
     {
       "from": "ai-capability-evolution-design-flexibility",
+      "to": "ai-assisted-system-building-non-programmers"
+    },
+    {
+      "from": "ai-capability-evolution-design-flexibility",
       "to": "ai-creativity-self-reflection-limitation-human-judgment-necessity"
     },
     {
@@ -5922,6 +5951,10 @@
     {
       "from": "ai-capability-evolution-design-flexibility",
       "to": "ai-first-strategy-enterprise-adoption"
+    },
+    {
+      "from": "ai-capability-evolution-design-flexibility",
+      "to": "ai-manager-role-transition-code-craftsman"
     },
     {
       "from": "ai-capability-evolution-design-flexibility",
@@ -5954,6 +5987,10 @@
     {
       "from": "ai-capability-evolution-design-flexibility",
       "to": "manufacturing-ai-opportunities"
+    },
+    {
+      "from": "ai-capability-evolution-design-flexibility",
+      "to": "saas-decline-ai-replacement-strategy"
     },
     {
       "from": "ai-capability-evolution-design-flexibility",
@@ -7421,6 +7458,10 @@
     },
     {
       "from": "ai-hyper-performer-mindset",
+      "to": "ai-solo-entrepreneurship-impact"
+    },
+    {
+      "from": "ai-hyper-performer-mindset",
       "to": "environment-engineering"
     },
     {
@@ -7433,6 +7474,10 @@
     },
     {
       "from": "ai-hyper-performer-mindset",
+      "to": "manufacturing-in-ai-solo-era"
+    },
+    {
+      "from": "ai-hyper-performer-mindset",
       "to": "meta-skills-ai-era"
     },
     {
@@ -7442,6 +7487,10 @@
     {
       "from": "ai-hyper-performer-mindset",
       "to": "professional-longevity-expert-development-strategy"
+    },
+    {
+      "from": "ai-hyper-performer-mindset",
+      "to": "self-directed-learning-ai-era-survival-strategy"
     },
     {
       "from": "ai-hyper-performer-mindset",
@@ -7825,7 +7874,15 @@
     },
     {
       "from": "ai-manager-role-transition-code-craftsman",
+      "to": "manufacturing-ai-opportunities"
+    },
+    {
+      "from": "ai-manager-role-transition-code-craftsman",
       "to": "personal-ai-assistant-automation-design"
+    },
+    {
+      "from": "ai-manager-role-transition-code-craftsman",
+      "to": "saas-decline-ai-replacement-strategy"
     },
     {
       "from": "ai-manager-role-transition-code-craftsman",
@@ -8585,6 +8642,10 @@
     },
     {
       "from": "ai-solo-entrepreneurship-impact",
+      "to": "ai-automation-system-admin-differentiation-strategy"
+    },
+    {
+      "from": "ai-solo-entrepreneurship-impact",
       "to": "ai-democratization-low-cost-creation"
     },
     {
@@ -8625,6 +8686,10 @@
     },
     {
       "from": "ai-solo-entrepreneurship-impact",
+      "to": "labor-money-decoupling"
+    },
+    {
+      "from": "ai-solo-entrepreneurship-impact",
       "to": "manufacturing-ai-opportunities"
     },
     {
@@ -8658,6 +8723,10 @@
     {
       "from": "ai-solo-entrepreneurship-impact",
       "to": "ultra-marathon-strategy-ai-pacing-nutrition-mental"
+    },
+    {
+      "from": "ai-solo-entrepreneurship-impact",
+      "to": "unlearning-capability-ai-era-competition"
     },
     {
       "from": "ai-speech-space-blackbox-risk",
@@ -12040,6 +12109,42 @@
       "to": "self-directed-learning-ai-era-survival-strategy"
     },
     {
+      "from": "elon-musk-interview-archive-ai-agent-dataset",
+      "to": "ceo-technical-background-operational-excellence"
+    },
+    {
+      "from": "elon-musk-interview-archive-ai-agent-dataset",
+      "to": "claude-code-context-window-management"
+    },
+    {
+      "from": "elon-musk-interview-archive-ai-agent-dataset",
+      "to": "humanoid-robot-labor-market-disruption"
+    },
+    {
+      "from": "elon-musk-interview-archive-ai-agent-dataset",
+      "to": "information-processing-efficiency-ai-integration"
+    },
+    {
+      "from": "elon-musk-interview-archive-ai-agent-dataset",
+      "to": "manufacturing-automation-cost-disruption"
+    },
+    {
+      "from": "elon-musk-interview-archive-ai-agent-dataset",
+      "to": "organizational-ai-knowledge-asset-management"
+    },
+    {
+      "from": "elon-musk-interview-archive-ai-agent-dataset",
+      "to": "personal-knowledge-base-vector-search-integration"
+    },
+    {
+      "from": "elon-musk-interview-archive-ai-agent-dataset",
+      "to": "spacex-defense-infrastructure-strategy"
+    },
+    {
+      "from": "elon-musk-interview-archive-ai-agent-dataset",
+      "to": "tesla-cybercab-vertical-integration-strategy"
+    },
+    {
       "from": "embodied-ai-body-extension-design-philosophy",
       "to": "2040-problem-japan-ai-robot-solution"
     },
@@ -12989,6 +13094,10 @@
     },
     {
       "from": "information-processing-efficiency-ai-integration",
+      "to": "elon-musk-interview-archive-ai-agent-dataset"
+    },
+    {
+      "from": "information-processing-efficiency-ai-integration",
       "to": "llm-integration-technical-documentation-automation"
     },
     {
@@ -12998,6 +13107,10 @@
     {
       "from": "information-processing-efficiency-ai-integration",
       "to": "meta-skills-ai-era"
+    },
+    {
+      "from": "information-processing-efficiency-ai-integration",
+      "to": "organizational-ai-knowledge-asset-management"
     },
     {
       "from": "information-processing-efficiency-ai-integration",
@@ -14213,7 +14326,15 @@
     },
     {
       "from": "llm-wiki-concept",
+      "to": "ai-agent-operations"
+    },
+    {
+      "from": "llm-wiki-concept",
       "to": "ai-orchestrator-role"
+    },
+    {
+      "from": "llm-wiki-concept",
+      "to": "elon-musk-interview-archive-ai-agent-dataset"
     },
     {
       "from": "llm-wiki-concept",
@@ -14222,6 +14343,10 @@
     {
       "from": "llm-wiki-concept",
       "to": "skill-system"
+    },
+    {
+      "from": "llm-wiki-concept",
+      "to": "video-content-metadata-collection-strategy"
     },
     {
       "from": "local-llm-api-cost-elimination-strategy",
@@ -17868,6 +17993,70 @@
       "to": "unlearning-capability-ai-era-competition"
     },
     {
+      "from": "saas-decline-ai-replacement-strategy",
+      "to": "agentic-engineering-supervisor-model"
+    },
+    {
+      "from": "saas-decline-ai-replacement-strategy",
+      "to": "ai-agent-cli-automation-pattern"
+    },
+    {
+      "from": "saas-decline-ai-replacement-strategy",
+      "to": "ai-assisted-system-building-non-programmers"
+    },
+    {
+      "from": "saas-decline-ai-replacement-strategy",
+      "to": "ai-automation-system-admin-differentiation-strategy"
+    },
+    {
+      "from": "saas-decline-ai-replacement-strategy",
+      "to": "ai-budget-management-roi-optimization"
+    },
+    {
+      "from": "saas-decline-ai-replacement-strategy",
+      "to": "ai-email-native-interface-system-integration"
+    },
+    {
+      "from": "saas-decline-ai-replacement-strategy",
+      "to": "ai-governance-human-oversight-framework"
+    },
+    {
+      "from": "saas-decline-ai-replacement-strategy",
+      "to": "ai-prompt-engineering-leadership-career"
+    },
+    {
+      "from": "saas-decline-ai-replacement-strategy",
+      "to": "ai-security-non-engineer-governance-framework"
+    },
+    {
+      "from": "saas-decline-ai-replacement-strategy",
+      "to": "as-little-ai-as-possible-principle"
+    },
+    {
+      "from": "saas-decline-ai-replacement-strategy",
+      "to": "claude-code-rapid-app-development-side-business"
+    },
+    {
+      "from": "saas-decline-ai-replacement-strategy",
+      "to": "cloud-independence-ai-cost-security-strategy"
+    },
+    {
+      "from": "saas-decline-ai-replacement-strategy",
+      "to": "custom-tool-development-ai-empowerment"
+    },
+    {
+      "from": "saas-decline-ai-replacement-strategy",
+      "to": "local-llm-api-cost-elimination-strategy"
+    },
+    {
+      "from": "saas-decline-ai-replacement-strategy",
+      "to": "managed-agents-interface-decoupling-design"
+    },
+    {
+      "from": "saas-decline-ai-replacement-strategy",
+      "to": "software-paradigm-evolution-1-0-2-0-3-0"
+    },
+    {
       "from": "satellite-constellation-internet-infrastructure",
       "to": "ai-unemployment-crisis-ubi-transition-strategy"
     },
@@ -18429,6 +18618,10 @@
     },
     {
       "from": "software-paradigm-evolution-1-0-2-0-3-0",
+      "to": "ai-manager-role-transition-code-craftsman"
+    },
+    {
+      "from": "software-paradigm-evolution-1-0-2-0-3-0",
       "to": "ai-security-non-engineer-governance-framework"
     },
     {
@@ -18445,15 +18638,15 @@
     },
     {
       "from": "software-paradigm-evolution-1-0-2-0-3-0",
-      "to": "assumption-reevaluation-cycle-continuous-improvement"
-    },
-    {
-      "from": "software-paradigm-evolution-1-0-2-0-3-0",
       "to": "claude-code-rapid-app-development-side-business"
     },
     {
       "from": "software-paradigm-evolution-1-0-2-0-3-0",
       "to": "claude-managed-agents-manufacturing-compliance"
+    },
+    {
+      "from": "software-paradigm-evolution-1-0-2-0-3-0",
+      "to": "cloud-independence-ai-cost-security-strategy"
     },
     {
       "from": "software-paradigm-evolution-1-0-2-0-3-0",
@@ -18494,6 +18687,10 @@
     {
       "from": "software-paradigm-evolution-1-0-2-0-3-0",
       "to": "organizational-ai-adoption-acceleration-topdown-directive"
+    },
+    {
+      "from": "software-paradigm-evolution-1-0-2-0-3-0",
+      "to": "saas-decline-ai-replacement-strategy"
     },
     {
       "from": "sovereign-ai-national-security-strategy",
@@ -19373,11 +19570,19 @@
     },
     {
       "from": "video-content-metadata-collection-strategy",
+      "to": "background-automation-design-competitive-advantage"
+    },
+    {
+      "from": "video-content-metadata-collection-strategy",
       "to": "book-metadata-completion-system"
     },
     {
       "from": "video-content-metadata-collection-strategy",
       "to": "china-ai-semiconductor-geopolitics"
+    },
+    {
+      "from": "video-content-metadata-collection-strategy",
+      "to": "elon-musk-interview-archive-ai-agent-dataset"
     },
     {
       "from": "video-content-metadata-collection-strategy",

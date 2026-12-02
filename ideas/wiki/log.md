@@ -1,5 +1,17 @@
 # Wiki 更新ログ
 
+## [2026-12-02] ingest | XユーザーのHussain Ibarraさん: 「How smart people will suc
+- 更新ページ: [AIソロプレナーシップ：個人の能力拡張と起業への影響](ai-solo-entrepreneurship-impact.md), [AIハイパフォーマーの思考法とマインドセット](ai-hyper-performer-mindset.md), [システム管理業務のAI自動化と差別化戦略：物量作戦・クローズドネットワーク・宇宙サイバー脅威対応](ai-automation-system-admin-differentiation-strategy.md)
+- 出典: [XユーザーのHussain Ibarraさん: 「How smart peopl](https://x.com/hussainibarra/status/2127428280307646572?s=12)
+
+## [2026-12-02] ingest | XユーザーのAndrew Wilkinsonさん: 「Software Ate the World.
+- 更新ページ: [ソフトウェアパラダイムの進化：Software 1.0→2.0→3.0の段階的移行と使い分け戦略](software-paradigm-evolution-1-0-2-0-3-0.md), [AI能力進化への対応設計：柔軟なアーキテクチャと過度なカスタマイズ回避](ai-capability-evolution-design-flexibility.md), [コード職人からAIマネジャーへ：エンジニアキャリア転換期の市場価値設計](ai-manager-role-transition-code-craftsman.md), [AI台頭によるSaaS終焉予測とポストSaaS時代のシステム戦略](saas-decline-ai-replacement-strategy.md)
+- 出典: [XユーザーのAndrew Wilkinsonさん: 「Software Ate ](https://x.com/awilkinson/status/2127434438682542350?s=12)
+
+## [2026-12-02] ingest | All Elon Musk interviews — Elon Musk Archive
+- 更新ページ: [LLM Wiki コンセプト](llm-wiki-concept.md), [情報処理効率化とAI統合：一次情報重視と大量情報要約術](information-processing-efficiency-ai-integration.md), [動画コンテンツのメタデータ収集戦略：YouTubeスクラップの効率化とナレッジ管理](video-content-metadata-collection-strategy.md), [イーロン・マスク発言アーカイブ：AIエージェント活用とフルテキスト検索基盤](elon-musk-interview-archive-ai-agent-dataset.md)
+- 出典: [All Elon Musk interviews — Elon Musk Arc](https://elonmuskarchive.org/all-interviews)
+
 ## [2026-12-01] ingest | 三菱UFJ銀行、2万5000台超のPC基盤を刷新--VDIから従来型PCへ - ZDNET Japa
 - 更新ページ: [As Little AI As Possible原則：AIと従来ロジックの適切な使い分け設計](as-little-ai-as-possible-principle.md), [クラウド非依存AI戦略：オンプレミス実行によるセキュリティ・コスト最適化と現場導入障壁の低減](cloud-independence-ai-cost-security-strategy.md), [VDIからファットPCへの回帰戦略：SaaS・Web会議時代におけるゼロトラスト統合と現場生産性向上](vdi-to-fat-pc-fat-client-migration-strategy.md)
 - 出典: [三菱UFJ銀行、2万5000台超のPC基盤を刷新--VDIから従来型PCへ - ](https://japan.zdnet.com/article/35255606/)

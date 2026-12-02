@@ -11,7 +11,7 @@ AIモデルの能力が急速に進化する時代において、システムア
 
 同時に、[AGI実現に向けた現在のアーキテクチャ制限：継続的学習・長期推論・記憶能力の課題](agi-architecture-limitation-continuous-learning-long-horizon-reasoning.md)で指摘されるように、現在のLLMモデルには継続的学習、長期推論、記憶能力に根本的な制限があり、これらを前提とした段階的な導入戦略が必要である。
 
-[Apple「世紀の逆張り」戦略：AI過剰投資回避とハードウェア重視の経営判断](apple-hardware-first-strategy-ai-inverse-bet.md)に示されるように、AI競争への巨額投資が必ずしも市場評価につながらない現状から、自社の強み・コア資産への経営資源集中という現実的な戦略が浮き彫りになっている。
+[Apple「世紀の逆張り」戦略：AI過剰投資回避とハードウェア重視の経営判断](apple-hardware-first-strategy-ai-inverse-bet.md)に示されるように、AI競争への巨額投資が必ずしも市場評価につながらない現状から、自社の強み・コア資産への経営資源集中という現実的な戦略が浮き彫りになっている。さらに、従来のSaaS導入を前提としたソフトウェア選びから、[AI台頭によるSaaS終焉予測とポストSaaS時代のシステム戦略](saas-decline-ai-replacement-strategy.md)を踏まえたベンダーロックイン回避策への転換が求められている。
 
 さらに、[ソフトウェアパラダイムの進化：Software 1.0→2.0→3.0の段階的移行と使い分け戦略](software-paradigm-evolution-1-0-2-0-3-0.md)で示されるように、Software 1.0（従来のコード）・2.0（ニューラルネットワーク）・3.0（LLMプロンプト）の3つのパラダイムを状況に応じて使い分けることが、AI時代の競争力の源泉となる。
 
@@ -23,7 +23,9 @@ Googleが「AI First」戦略10周年を迎え、Search、Gemini、Maps、YouTub
 
 - **コア資産選別と周辺機能外部調達**：[Apple「世紀の逆張り」戦略：AI過剰投資回避とハードウェア重視の経営判断](apple-hardware-first-strategy-ai-inverse-bet.md)のように、AI機能の一部を外部ベンダー（Google、OpenAI等）から効率的に調達し、組織の強みに投資を集中させる戦略が有効である。
 
-- **技術背景の経営への直結**：[CEO技術背景と組織実行力：エンジニア出身リーダーが実現する品質・改善文化](ceo-technical-background-operational-excellence.md)の通り、ハードウェアエンジニア出身のリーダーシップは品質・改善志向を強化し、過度なカスタマイズ依存を回避できる。
+- **SaaS依存からの脱却とAI活用型アーキテクチャ**：[AI台頭によるSaaS終焉予測とポストSaaS時代のシステム戦略](saas-decline-ai-replacement-strategy.md)が示唆するように、従来のSaaSモデルは高コスト化・固定化のリスクを抱える。自社システムやツール選定では特定ベンダーに依存せず、AIが低コストで柔軟に業務を代替・補完できる拡張性の高いアーキテクチャを設計する必要がある。
+
+- **技術背景の経営への直結とスキルの軸足シフト**：[CEO技術背景と組織実行力：エンジニア出身リーダーが実現する品質・改善文化](ceo-technical-background-operational-excellence.md)の通り、指導者の技術理解は重要だが、単なるコード記述スキルの価値は相対化する。[コード職人からAIマネジャーへ：エンジニアキャリア転換期の市場価値設計](ai-manager-role-transition-code-craftsman.md)が示すように、「AIを使いこなして業務革新に繋げる」能力への軸足シフトが不可欠となる。
 
 - **複数パラダイムの使い分けによる最適化**：[ソフトウェアパラダイムの進化：Software 1.0→2.0→3.0の段階的移行と使い分け戦略](software-paradigm-evolution-1-0-2-0-3-0.md)で示されるように、定型タスクはSoftware 1.0（従来ロジック）で、判断支援はSoftware 3.0（LLMプロンプト）で実装することで、それぞれの強みを最大化できる。
 
@@ -39,15 +41,17 @@ Googleが「AI First」戦略10周年を迎え、Search、Gemini、Maps、YouTub
 
 ## 本文
 
-### 経営判断としてのテクノロジー選別
+### 経営判断としてのテクノロジー選別とポストSaaS戦略
 
-[Apple「世紀の逆張り」戦略：AI過剰投資回避とハードウェア重視の経営判断](apple-hardware-first-strategy-ai-inverse-bet.md)が示すように、AI設備投資を抑制し自社の強み（ハードウェア設計・製品開発）に経営資源を集中させる戦略が市場評価を維持している。これは以下の原則を示唆している：
+~~自社システムに外部SaaSを積極的に組み込んでカスタマイズする戦略~~ → 自社運用・導入する社内システムやSaaSを過度に信奉せず、進化するAIモデルによって安価かつ柔軟に代替可能である前提に立った戦略へと見直す必要がある。
 
-- **全て自社開発の放棄**：AI機能の一部を外部調達（Google Gemini、OpenAI等）で補完し、高くつく競争領域を回避。
-- **コア資産への集中投資**：ハードウェア品質・耐久性・ユーザー体験に資源を集中させる。
-- **長期的柔軟性の確保**：AI技術の進化に合わせ、供給元の切り替えが容易な構造を維持。
+[Apple「世紀の逆張り」戦略：AI過剰投資回避とハードウェア重視の経営判断](apple-hardware-first-strategy-ai-inverse-bet.md)が示すように、AI設備投資を抑制し自社の強み（ハードウェア設計・製品開発）に経営資源を集中させる戦略が市場評価を維持している。また、[AI台頭によるSaaS終焉予測とポストSaaS時代のシステム戦略](saas-decline-ai-replacement-strategy.md)の観点から、従来最強とされたSaaSビジネスモデルの変容を踏まえた以下の原則が重要となる：
 
-Googleの「[AI First戦略：エンタープライズ領域への深い統合と10年の進化](ai-first-strategy-enterprise-adoption.md)」は、SearchやMaps、YouTubeなどの基幹サービスへのAIの深い統合を通じて、AIが不可欠なインフラとして成熟したことを示している。システムアーキテクチャにおいても、[現代AIエンジニアのコア6スキル：LLM API・プロンプト・ツールコール・RAG・デプロイメント](llm-api-rag-deployment-fundamentals.md)で示される標準的なツールを徹底活用し、業界特化の過度なカスタマイズを避けることが長期的な適応力を高める。
+- **全て自社開発・固定SaaS依存の回避**：AI機能の一部を外部調達（Google Gemini、OpenAI等）で補完しつつ、高価な専門SaaSへの過度なベンダーロックインを避ける。
+- **コア資産への集中投資**：単なるツールの導入を目的化せず、「自社のコア業務やハードウェアが、進化するAIモデルと組み合わさることでどう強化・効率化されるか」に資源を集中させる。
+- **長期的柔軟性の確保**：AI技術の急速な進化に合わせ、供給元の切り替えやAIベース自律ツールへの移行が容易な軽量構造を維持する。
+
+Googleの「[AI First戦略：エンタープライズ領域への深い統合と10年の進化](ai-first-strategy-enterprise-adoption.md)」は、SearchやMaps、YouTubeなどの基幹サービスへのAIの深い統合を通じて、AIが不可欠なインフラとして成熟したことを示している。システムアーキテクチャにおいても、[現代AIエンジニアのコア6スキル：LLM API・プロンプト・ツールコール・RAG・デプロイメント](llm-api-rag-deployment-fundamentals.md)で示される標準的なツールを徹底活用し、業界特化の過度なカスタマイズや硬直化したソフトウェア構成を避けることが長期的な適応力を高める。
 
 ### ソフトウェアパラダイムの3段階と使い分け
 
@@ -57,13 +61,13 @@ Andrej Karpathyが指摘するように、ソフトウェアの進化は3つの�
 2.  **Software 2.0（ニューラルネットワーク）**：学習によって自動的にパターンを発見。画像認識や音声処理など複雑なパターン認識に向く。
 3.  **Software 3.0（LLMプロンプト）**：言語モデルを通じた柔軟な指示ベース実行。非構造化テキスト処理、判断支援、多様なタスク対応に最適。
 
-製造業や組織システムでは、これら3つのパラダイムを**適切に組み合わせる**ことが競争力となる。例えば：
+製造業や組織システムでは、従来のソフトウェア開発技能自体の相対的価値が変化する中で、これら3つのパラダイムを**適切に組み合わせる**ことが競争力となる。例えば：
 
 -   **定型タスク→Software 1.0**：決済・帳簿記録など誤りが致命的なタスク。
 -   **パターン認識→Software 2.0**：異常検知、品質判定。
 -   **判断支援・コンテンツ生成→Software 3.0**：レポート作成、提案文案、顧客対応サジェスチョン。
 
-この使い分けにより、[As Little AI As Possible原則：AIと従来ロジックの適切な使い分け設計](as-little-ai-as-possible-principle.md)と一致した、必要最小限で最大の効果を生む設計が実現される。
+この使い分けにより、[As Little AI As Possible原則：AIと従来ロジックの適切な使い分け設計](as-little-ai-as-possible-principle.md)と一致した、必要最小限で最大の効果を生む設計が実現される。さらに、エンジニアやシステム管理者としても、従来の「コードを書く技能」から[プログラミング経験なしのAIによるシステム構築](ai-assisted-system-building-non-programmers.md)や「AIを活用して現場課題をいかに解決するか」へスキルの軸足をシフトさせる設計思想が不可欠である。
 
 ### LLMを基幹インフラとして設計する際の信頼性戦略
 
@@ -110,20 +114,15 @@ Andrej Karpathyが強調する通り、AI時代の個人競争力は『ランニ
 
 ## 関連ページ
 
-- [Apple「世紀の逆張り」戦略：AI過剰投資回避とハードウェア重視の経営判断](apple-hardware-first-strategy-ai-inverse-bet.md): AI投資より自社強みへの経営資源集中戦略
-- [CEO技術背景と組織実行力：エンジニア出身リーダーが実現する品質・改善文化](ceo-technical-background-operational-excellence.md): 技術背景のリーダーシップが実行力を高める仕組み
-- [仮定の再評価サイクル：ルール削減と継続的改善の運用設計](assumption-reevaluation-cycle-continuous-improvement.md): 定期的な仮定検証フレームワーク
-- [AGI実現に向けた現在のアーキテクチャ制限：継続的学習・長期推論・記憶能力の課題](agi-architecture-limitation-continuous-learning-long-horizon-reasoning.md): 現在のLLMの根本制限の認識
-- [AIの『創造性』『自己内省』限界と人間判断の必須性：問題解決優位性の認識](ai-creativity-self-reflection-limitation-human-judgment-necessity.md): AI能力範囲と人間判断が必須の領域
-- [製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革](manufacturing-ai-opportunities.md): 製造業での段階的導入戦略
-- [現代AIエンジニアのコア6スキル：LLM API・プロンプト・ツールコール・RAG・デプロイメント](llm-api-rag-deployment-fundamentals.md): AIエンジニアに必要な実践的スキル
-- [LLMを基幹インフラとして設計：複数プロバイダー冗長化とシステム信頼性確保の運用戦略](llm-infrastructure-foundation-provider-redundancy.md): LLMの基盤インフラとしての運用戦略
-- [AI Everywhere: デバイスレベルAI統合のロードマップ](ai-everywhere-device-integration.md): AIのデバイスレベル統合の具体的なロードマップ
-- [AI First戦略：エンタープライズ領域への深い統合と10年の進化](ai-first-strategy-enterprise-adoption.md): GoogleのAI First戦略の進化と企業への影響
-- [ソフトウェアパラダイムの進化：Software 1.0→2.0→3.0の段階的移行と使い分け戦略](software-paradigm-evolution-1-0-2-0-3-0.md): ソフトウェア開発パラダイムの変遷と活用戦略
-- [As Little AI As Possible原則：AIと従来ロジックの適切な使い分け設計](as-little-ai-as-possible-principle.md): AI導入における最小限の活用原則
+- [SaaS終焉予測とポストSaaS時代のシステム戦略](saas-decline-ai-replacement-strategy.md): AI台頭によるSaaSビジネスモデルの限界と、自社設計における柔軟なAI統合アーキテクチャの重要性
+- [As Little AI As Possible原則：AIと従来ロジックの適切な使い分け設計](as-little-ai-as-possible-principle.md): 過度なAI依存を避け、従来コードとAIモデルを最適に組み合わせる設計思考
+- [LLMを基幹インフラとして設計：複数プロバイダー冗長化とシステム信頼性確保の運用戦略](llm-infrastructure-foundation-provider-redundancy.md): LLMを社会インフラと見なし、ダウンタイム対策とプロバイダー冗長化を図る運用戦略
+- [Apple「世紀の逆張り」戦略：AI過剰投資回避とハードウェア重視の経営判断](apple-hardware-first-strategy-ai-inverse-bet.md): AIへの過剰投資を避け、コア資産へ集中投資する経営・アーキテクチャ戦略
+- [ソフトウェアパラダイムの進化：Software 1.0→2.0→3.0の段階的移行と使い分け戦略](software-paradigm-evolution-1-0-2-0-3-0.md): Software 1.0/2.0/3.0の使い分けによるシステム最適化
+- [コード職人からAIマネジャーへ：エンジニアキャリア転換期の市場価値設計](ai-manager-role-transition-code-craftsman.md): 開発技能の相対化と、AIを活用して業務課題を解決する人材へのシフト
 
 ## 更新履歴
 - 2026-05-03: [【AI完無視】アップル、「世紀の逆張り」がヤバすぎる](https://www.youtube.com/watch?v=mEePkMNDqGU)による新情報を統合。経営判断としてのテクノロジー選別と外部調達戦略に関するセクションを追加。Appleのハードウェア重視戦略とコア資産集中投資の原則を明記。
 - 2026-05-04: [Andrej Karpathy: Software Is Changing (Again)](https://www.youtube.com/watch?v=LCEmiRjPEtQ)による新情報を統合。Software 1.0→2.0→3.0の3段階パラダイムと使い分け戦略をコア知見に追加。LLMを基幹インフラとして設計する際の複数プロバイダー冗長化戦略とスキル習慣化による継続的学習の重要性を明記。
 - 2026-05-20: [Google I/O '26 Keynote](https://www.youtube.com/watch?v=wYSncx9zLIU)
+- 2026-12-02: [XユーザーのAndrew Wilkinsonさん: 「Software Ate ](https://x.com/awilkinson/status/2127434438682542350?s=12)
