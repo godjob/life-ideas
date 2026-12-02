@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T07:30:00+09:00",
+  "generatedAt": "2026-12-02T19:10:45+09:00",
   "weekly": {
-    "commitCount": 37,
+    "commitCount": 38,
     "byDay": [
       {
         "date": "2026-11-26",
@@ -29,19 +29,23 @@
       },
       {
         "date": "2026-12-02",
-        "count": 1
+        "count": 2
       }
     ]
   },
   "byDirectory": {
-    "scrap": 12,
+    "scrap": 13,
     "ideas": 1,
-    "health": 10,
+    "health": 8,
     "books": 1,
     "portfolio": 0,
-    "other": 30
+    "other": 29
   },
   "recentCommits": [
+    {
+      "date": "2026-12-02",
+      "message": "scrap: 2026-12-02 イーロン・マスク氏の全インタビューやプレゼンの文字・XユーザーのAndrew Wilkinsonさん:・XユーザーのHussain Ibarraさん: 「"
+    },
     {
       "date": "2026-12-02",
       "message": "news: 2026-12-02 記事まとめを自動生成"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-01",
       "message": "running: 2026-12-01 分析を追記（30km走から中2日の5km）・公開版を再生成"
-    },
-    {
-      "date": "2026-12-01",
-      "message": "scrap: 2026-12-01 AIで仕事はどう変わった？激化するAI開発競争、覇"
     }
   ]
 }
