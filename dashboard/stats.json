@@ -1,12 +1,8 @@
 {
-  "generatedAt": "2026-12-02T22:02:10+09:00",
+  "generatedAt": "2026-12-03T12:41:42+09:00",
   "weekly": {
-    "commitCount": 40,
+    "commitCount": 36,
     "byDay": [
-      {
-        "date": "2026-11-26",
-        "count": 6
-      },
       {
         "date": "2026-11-27",
         "count": 4
@@ -30,6 +26,10 @@
       {
         "date": "2026-12-02",
         "count": 4
+      },
+      {
+        "date": "2026-12-03",
+        "count": 2
       }
     ]
   },
@@ -39,9 +39,17 @@
     "health": 8,
     "books": 2,
     "portfolio": 0,
-    "other": 30
+    "other": 31
   },
   "recentCommits": [
+    {
+      "date": "2026-12-03",
+      "message": "news: 2026-12-03 記事まとめを自動生成"
+    },
+    {
+      "date": "2026-12-03",
+      "message": "朝刊: 2026-12-02 Morning Edition生成"
+    },
     {
       "date": "2026-12-02",
       "message": "読書記録: 1件追加・更新"
@@ -53,14 +61,6 @@
     {
       "date": "2026-12-02",
       "message": "scrap: 2026-12-02 イーロン・マスク氏の全インタビューやプレゼンの文字・XユーザーのAndrew Wilkinsonさん:・XユーザーのHussain Ibarraさん: 「"
-    },
-    {
-      "date": "2026-12-02",
-      "message": "news: 2026-12-02 記事まとめを自動生成"
-    },
-    {
-      "date": "2026-12-01",
-      "message": "朝刊: 2026-12-01 Morning Edition生成"
     }
   ]
 }
