@@ -250,7 +250,7 @@
       "id": "ai-agent-token-metrics-career-leverage",
       "label": "AIエージェント運用のトークン定量化：キャリア交渉と昇進における説得力構築",
       "group": "キャリア・働き方",
-      "value": 13,
+      "value": 14,
       "tags": [
         "AIエージェント運用",
         "定量評価",
@@ -1275,7 +1275,7 @@
       "id": "as-little-ai-as-possible-principle",
       "label": "As Little AI As Possible原則：AIと従来ロジックの適切な使い分け設計",
       "group": "技術実装・エンジニアリング",
-      "value": 23,
+      "value": 22,
       "tags": [
         "システム設計",
         "AI導入",
@@ -1301,7 +1301,7 @@
       "id": "assumption-reevaluation-cycle-continuous-improvement",
       "label": "仮定の再評価サイクル：ルール削減と継続的改善の運用設計",
       "group": "ビジネス・組織",
-      "value": 20,
+      "value": 19,
       "tags": [
         "継続的改善",
         "組織変革",
@@ -1905,7 +1905,7 @@
       "id": "daily-habit-routine-design-productivity-multiplication",
       "label": "日次習慣ルーチン設計：『心の渋滞』排除による生産性倍増と10年継続の仕組み",
       "group": "キャリア・働き方",
-      "value": 35,
+      "value": 34,
       "tags": [
         "習慣化",
         "生産性向上",
@@ -3616,7 +3616,7 @@
       "id": "rethinking-defaults-continuous-improvement",
       "label": "当たり前の問い直し：継続的改善と哲学的な視点",
       "group": "ビジネス・組織",
-      "value": 10,
+      "value": 9,
       "tags": [
         "継続的改善",
         "哲学",
@@ -4017,7 +4017,7 @@
       "id": "ultra-marathon-strategy-ai-pacing-nutrition-mental",
       "label": "ウルトラマラソン攻略戦略：フルマラソン逆算ペース・補給計画・アクシデント対処とAI最適化",
       "group": "健康・習慣",
-      "value": 18,
+      "value": 17,
       "tags": [
         "ウェルネス",
         "意思決定",
@@ -13922,19 +13922,15 @@
     },
     {
       "from": "legacy-code-debt-system-capability-mismatch",
+      "to": "ai-agent-token-metrics-career-leverage"
+    },
+    {
+      "from": "legacy-code-debt-system-capability-mismatch",
       "to": "ai-budget-management-roi-optimization"
     },
     {
       "from": "legacy-code-debt-system-capability-mismatch",
       "to": "approval-workflow-simplification-competitive-advantage"
-    },
-    {
-      "from": "legacy-code-debt-system-capability-mismatch",
-      "to": "as-little-ai-as-possible-principle"
-    },
-    {
-      "from": "legacy-code-debt-system-capability-mismatch",
-      "to": "assumption-reevaluation-cycle-continuous-improvement"
     },
     {
       "from": "legacy-code-debt-system-capability-mismatch",
@@ -13963,14 +13959,6 @@
     {
       "from": "legacy-code-debt-system-capability-mismatch",
       "to": "qms-style-ai-prompt-governance"
-    },
-    {
-      "from": "legacy-code-debt-system-capability-mismatch",
-      "to": "rethinking-defaults-continuous-improvement"
-    },
-    {
-      "from": "legacy-code-debt-system-capability-mismatch",
-      "to": "ultra-marathon-strategy-ai-pacing-nutrition-mental"
     },
     {
       "from": "legacy-harness-platform-api-migration-pattern",
@@ -17263,10 +17251,6 @@
     {
       "from": "preemptive-workflow-optimization-ai-migration",
       "to": "claude-md-governance"
-    },
-    {
-      "from": "preemptive-workflow-optimization-ai-migration",
-      "to": "daily-habit-routine-design-productivity-multiplication"
     },
     {
       "from": "preemptive-workflow-optimization-ai-migration",
