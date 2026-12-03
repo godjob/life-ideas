@@ -1,5 +1,13 @@
 # Wiki 更新ログ
 
+## [2026-12-03] ingest | ［トレラングッズ］店長がコレは売れていると太鼓判！オススメのアイテム紹介（Trippers店舗にて撮
+- 更新ページ: [ウルトラマラソン攻略戦略：フルマラソン逆算ペース・補給計画・アクシデント対処とAI最適化](ultra-marathon-strategy-ai-pacing-nutrition-mental.md), [AIコーチングの個別化とウェアラブル連携](ai-coaching-personalization-wearable-integration.md), [動画コンテンツのメタデータ収集戦略：YouTubeスクラップの効率化とナレッジ管理](video-content-metadata-collection-strategy.md)
+- 出典: [［トレラングッズ］店長がコレは売れていると太鼓判！オススメのアイテム紹介（Tri](https://www.youtube.com/watch?v=Mb6TXJdq6yI)
+
+## [2026-12-03] ingest | 長距離を走る時の筋肉サポートでテーピングを活用します（New-HALE）
+- 更新ページ: [ウルトラマラソン攻略戦略：フルマラソン逆算ペース・補給計画・アクシデント対処とAI最適化](ultra-marathon-strategy-ai-pacing-nutrition-mental.md), [システム能力向上による『死に掛けたコード』：古い前提に基づく設計債務と定期的な仮説検証](legacy-code-debt-system-capability-mismatch.md), [AI導入前の先制的業務フロー最適化：スムーズな移行設計と運用ナレッジ標準化](preemptive-workflow-optimization-ai-migration.md)
+- 出典: [長距離を走る時の筋肉サポートでテーピングを活用します（New-HALE）](https://www.youtube.com/watch?v=hRl3NX41Vc4)
+
 ## [2026-12-02] ingest | XユーザーのHussain Ibarraさん: 「How smart people will suc
 - 更新ページ: [AIソロプレナーシップ：個人の能力拡張と起業への影響](ai-solo-entrepreneurship-impact.md), [AIハイパフォーマーの思考法とマインドセット](ai-hyper-performer-mindset.md), [システム管理業務のAI自動化と差別化戦略：物量作戦・クローズドネットワーク・宇宙サイバー脅威対応](ai-automation-system-admin-differentiation-strategy.md)
 - 出典: [XユーザーのHussain Ibarraさん: 「How smart peopl](https://x.com/hussainibarra/status/2127428280307646572?s=12)

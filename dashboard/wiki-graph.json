@@ -250,7 +250,7 @@
       "id": "ai-agent-token-metrics-career-leverage",
       "label": "AIエージェント運用のトークン定量化：キャリア交渉と昇進における説得力構築",
       "group": "キャリア・働き方",
-      "value": 14,
+      "value": 13,
       "tags": [
         "AIエージェント運用",
         "定量評価",
@@ -1275,7 +1275,7 @@
       "id": "as-little-ai-as-possible-principle",
       "label": "As Little AI As Possible原則：AIと従来ロジックの適切な使い分け設計",
       "group": "技術実装・エンジニアリング",
-      "value": 22,
+      "value": 23,
       "tags": [
         "システム設計",
         "AI導入",
@@ -1301,7 +1301,7 @@
       "id": "assumption-reevaluation-cycle-continuous-improvement",
       "label": "仮定の再評価サイクル：ルール削減と継続的改善の運用設計",
       "group": "ビジネス・組織",
-      "value": 19,
+      "value": 20,
       "tags": [
         "継続的改善",
         "組織変革",
@@ -1840,7 +1840,7 @@
       "id": "creator-intuition-driven-design-philosophy",
       "label": "クリエイター直感駆動設計：内なるワクワク感と外部フィードバックの統合",
       "group": "ビジネス・組織",
-      "value": 7,
+      "value": 8,
       "tags": [
         "直感駆動",
         "フィードバックループ",
@@ -1905,7 +1905,7 @@
       "id": "daily-habit-routine-design-productivity-multiplication",
       "label": "日次習慣ルーチン設計：『心の渋滞』排除による生産性倍増と10年継続の仕組み",
       "group": "キャリア・働き方",
-      "value": 34,
+      "value": 35,
       "tags": [
         "習慣化",
         "生産性向上",
@@ -3616,7 +3616,7 @@
       "id": "rethinking-defaults-continuous-improvement",
       "label": "当たり前の問い直し：継続的改善と哲学的な視点",
       "group": "ビジネス・組織",
-      "value": 9,
+      "value": 10,
       "tags": [
         "継続的改善",
         "哲学",
@@ -4017,7 +4017,7 @@
       "id": "ultra-marathon-strategy-ai-pacing-nutrition-mental",
       "label": "ウルトラマラソン攻略戦略：フルマラソン逆算ペース・補給計画・アクシデント対処とAI最適化",
       "group": "健康・習慣",
-      "value": 17,
+      "value": 18,
       "tags": [
         "ウェルネス",
         "意思決定",
@@ -6251,6 +6251,10 @@
     {
       "from": "ai-coaching-personalization-wearable-integration",
       "to": "ultra-marathon-strategy-ai-pacing-nutrition-mental"
+    },
+    {
+      "from": "ai-coaching-personalization-wearable-integration",
+      "to": "video-content-metadata-collection-strategy"
     },
     {
       "from": "ai-coaching-personalization-wearable-integration",
@@ -13918,15 +13922,19 @@
     },
     {
       "from": "legacy-code-debt-system-capability-mismatch",
-      "to": "ai-agent-token-metrics-career-leverage"
-    },
-    {
-      "from": "legacy-code-debt-system-capability-mismatch",
       "to": "ai-budget-management-roi-optimization"
     },
     {
       "from": "legacy-code-debt-system-capability-mismatch",
       "to": "approval-workflow-simplification-competitive-advantage"
+    },
+    {
+      "from": "legacy-code-debt-system-capability-mismatch",
+      "to": "as-little-ai-as-possible-principle"
+    },
+    {
+      "from": "legacy-code-debt-system-capability-mismatch",
+      "to": "assumption-reevaluation-cycle-continuous-improvement"
     },
     {
       "from": "legacy-code-debt-system-capability-mismatch",
@@ -13955,6 +13963,14 @@
     {
       "from": "legacy-code-debt-system-capability-mismatch",
       "to": "qms-style-ai-prompt-governance"
+    },
+    {
+      "from": "legacy-code-debt-system-capability-mismatch",
+      "to": "rethinking-defaults-continuous-improvement"
+    },
+    {
+      "from": "legacy-code-debt-system-capability-mismatch",
+      "to": "ultra-marathon-strategy-ai-pacing-nutrition-mental"
     },
     {
       "from": "legacy-harness-platform-api-migration-pattern",
@@ -17250,6 +17266,10 @@
     },
     {
       "from": "preemptive-workflow-optimization-ai-migration",
+      "to": "daily-habit-routine-design-productivity-multiplication"
+    },
+    {
+      "from": "preemptive-workflow-optimization-ai-migration",
       "to": "data-integration-visualization-manufacturing-application"
     },
     {
@@ -19445,10 +19465,6 @@
       "to": "trial-and-error-adaptive-capacity-building-long-term-asset"
     },
     {
-      "from": "ultra-marathon-strategy-ai-pacing-nutrition-mental",
-      "to": "video-content-metadata-collection-strategy"
-    },
-    {
       "from": "unlearning-capability-ai-era-competition",
       "to": "ai-adoption-resistance-mitigation"
     },
@@ -19579,6 +19595,10 @@
     {
       "from": "video-content-metadata-collection-strategy",
       "to": "china-ai-semiconductor-geopolitics"
+    },
+    {
+      "from": "video-content-metadata-collection-strategy",
+      "to": "creator-intuition-driven-design-philosophy"
     },
     {
       "from": "video-content-metadata-collection-strategy",
