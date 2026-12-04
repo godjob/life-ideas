@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T04:31:13+09:00",
+  "generatedAt": "2026-12-04T14:07:41+09:00",
   "weekly": {
-    "commitCount": 34,
+    "commitCount": 36,
     "byDay": [
       {
         "date": "2026-11-28",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-04",
-        "count": 1
+        "count": 3
       }
     ]
   },
@@ -39,9 +39,17 @@
     "health": 7,
     "books": 2,
     "portfolio": 0,
-    "other": 27
+    "other": 28
   },
   "recentCommits": [
+    {
+      "date": "2026-12-04",
+      "message": "news: 2026-12-04 記事まとめを自動生成"
+    },
+    {
+      "date": "2026-12-04",
+      "message": "朝刊: 2026-12-03 Morning Edition生成"
+    },
     {
       "date": "2026-12-04",
       "message": "wiki: テーピング動画で無関係な2ページに混入した内容を取り消し"
@@ -53,14 +61,6 @@
     {
       "date": "2026-12-03",
       "message": "news: 2026-12-03 記事まとめを自動生成"
-    },
-    {
-      "date": "2026-12-03",
-      "message": "朝刊: 2026-12-02 Morning Edition生成"
-    },
-    {
-      "date": "2026-12-02",
-      "message": "読書記録: 1件追加・更新"
     }
   ]
 }
