@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T19:56:49+09:00",
+  "generatedAt": "2026-12-05T20:13:50+09:00",
   "weekly": {
-    "commitCount": 42,
+    "commitCount": 43,
     "byDay": [
       {
         "date": "2026-11-29",
@@ -29,19 +29,23 @@
       },
       {
         "date": "2026-12-05",
-        "count": 14
+        "count": 15
       }
     ]
   },
   "byDirectory": {
     "scrap": 10,
     "ideas": 1,
-    "health": 12,
+    "health": 13,
     "books": 3,
     "portfolio": 0,
     "other": 30
   },
   "recentCommits": [
+    {
+      "date": "2026-12-05",
+      "message": "CLAUDE.md: ランニング取り込みで build_event_pages.py も自動実行されることを追記"
+    },
     {
       "date": "2026-12-05",
       "message": "Running: 大会ごとの概要ページ「🏅 レース一覧」を追加（v1.77）"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-05",
       "message": "Running: レース別の走行計画ページ「🏁 レース計画」を追加（v1.76）"
-    },
-    {
-      "date": "2026-12-05",
-      "message": "clips: 字幕由来の誤変換を追加修正（A代.com→永代供養.com、シレト→司令塔）"
     }
   ]
 }
