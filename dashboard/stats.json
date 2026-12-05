@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T17:37:56+09:00",
+  "generatedAt": "2026-12-05T18:39:16+09:00",
   "weekly": {
-    "commitCount": 38,
+    "commitCount": 39,
     "byDay": [
       {
         "date": "2026-11-29",
@@ -29,19 +29,23 @@
       },
       {
         "date": "2026-12-05",
-        "count": 10
+        "count": 11
       }
     ]
   },
   "byDirectory": {
     "scrap": 10,
     "ideas": 1,
-    "health": 9,
+    "health": 10,
     "books": 3,
     "portfolio": 0,
     "other": 29
   },
   "recentCommits": [
+    {
+      "date": "2026-12-05",
+      "message": "Running: レース別の走行計画ページ「🏁 レース計画」を追加（v1.76）"
+    },
     {
       "date": "2026-12-05",
       "message": "clips: 字幕由来の誤変換を追加修正（A代.com→永代供養.com、シレト→司令塔）"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-05",
       "message": "ランニング分析: 有塩ようかんの栄養成分と12/05の補給量を追記"
-    },
-    {
-      "date": "2026-12-05",
-      "message": "読書記録: ハイライトが増えた本はファイル名の日付を最終更新日に付け替え、過去10冊も履歴から修正"
     }
   ]
 }
