@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T12:57:22+09:00",
+  "generatedAt": "2026-12-05T13:01:38+09:00",
   "weekly": {
-    "commitCount": 34,
+    "commitCount": 35,
     "byDay": [
       {
         "date": "2026-11-29",
@@ -29,19 +29,23 @@
       },
       {
         "date": "2026-12-05",
-        "count": 6
+        "count": 7
       }
     ]
   },
   "byDirectory": {
     "scrap": 11,
     "ideas": 1,
-    "health": 10,
+    "health": 11,
     "books": 3,
     "portfolio": 0,
-    "other": 27
+    "other": 26
   },
   "recentCommits": [
+    {
+      "date": "2026-12-05",
+      "message": "ランニング分析: 有塩ようかんの栄養成分と12/05の補給量を追記"
+    },
     {
       "date": "2026-12-05",
       "message": "読書記録: ハイライトが増えた本はファイル名の日付を最終更新日に付け替え、過去10冊も履歴から修正"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-05",
       "message": "scrap: 2026-12-05 【AI2027】人類絶滅は阻止できる？迫りくる「7・【公聴会を速報解説：NVIDIA vs 米議会。6・【絶望】アンソロピック、まもなくノーベル賞を超えま"
-    },
-    {
-      "date": "2026-12-05",
-      "message": "ランニング記録更新: import_running.py実行"
     }
   ]
 }
