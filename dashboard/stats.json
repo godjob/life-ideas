@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T20:13:50+09:00",
+  "generatedAt": "2026-12-05T21:44:49+09:00",
   "weekly": {
-    "commitCount": 43,
+    "commitCount": 44,
     "byDay": [
       {
         "date": "2026-11-29",
@@ -29,19 +29,23 @@
       },
       {
         "date": "2026-12-05",
-        "count": 15
+        "count": 16
       }
     ]
   },
   "byDirectory": {
     "scrap": 10,
     "ideas": 1,
-    "health": 13,
+    "health": 14,
     "books": 3,
     "portfolio": 0,
     "other": 30
   },
   "recentCommits": [
+    {
+      "date": "2026-12-05",
+      "message": "Running: 「📖 ランニング記録手法」を追加（v1.78）"
+    },
     {
       "date": "2026-12-05",
       "message": "CLAUDE.md: ランニング取り込みで build_event_pages.py も自動実行されることを追記"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-05",
       "message": "CLAUDE.md: ランニング取り込みで build_race_plans.py も自動実行されることを追記"
-    },
-    {
-      "date": "2026-12-05",
-      "message": "Running: レース別の走行計画ページ「🏁 レース計画」を追加（v1.76）"
     }
   ]
 }
