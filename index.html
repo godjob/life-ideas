@@ -842,7 +842,7 @@
 <script>
   const REPO = 'godjob/life-ideas';
   const BRANCH = 'main';
-  const VERSION = 'v1.75';
+  const VERSION = 'v1.76';
   let currentTab = 'clips';
   let allFiles = [];
   let currentFileIndex = -1;
@@ -1853,15 +1853,17 @@
     // Runningタブ: レポート（build_running_public.py が生成する単一md）と
     // 走行一覧／走行詳細（analyze_runs.py が生成する runs/*.json）を上部の切替で行き来する
     if (dir === 'running') {
-      // 2つ目はトレーニング計画、3つ目は奈良ウルトラ（スマホでは file-list が隠れるので上部の切替からも開ける）
-      listEl.innerHTML = '<div class="file-item active">ランニング記録</div><div class="file-item">📅 計画</div><div class="file-item">🏔 奈良ウルトラ2027</div>';
+      // 2つ目はトレーニング計画、3つ目はレース別の走行計画、4つ目は奈良ウルトラ（スマホでは file-list が隠れるので上部の切替からも開ける）
+      listEl.innerHTML = '<div class="file-item active">ランニング記録</div><div class="file-item">📅 計画</div><div class="file-item">🏁 レース計画</div><div class="file-item">🏔 奈良ウルトラ2027</div>';
       listEl.children[0].onclick = () => (runView === 'list' ? showRunList() : showRunReport());
       listEl.children[1].onclick = () => showRunPlan();
-      listEl.children[2].onclick = () => showRunUltra();
+      listEl.children[2].onclick = () => showRunRaces();
+      listEl.children[3].onclick = () => showRunUltra();
       const runId = runIdFromHash();
       if (runId) { await openRunDetail(runId); return; }
       if (runView === 'list') { await showRunList(); return; }
       if (runView === 'plan') { await showRunPlan(); return; }
+      if (runView === 'races') { await showRunRaces(); return; }
       if (runView === 'ultra') { await showRunUltra(); return; }
       await showRunReport();
       return;
@@ -3363,8 +3365,9 @@
   // グラフは CDN ライブラリを使わず手書き SVG（marked の 404 で全タブ停止した前例があるため）
   const RUNS_DIR = 'ideas/running/runs';
   const RUN_VIEW_KEY = 'running-view';
-  let runView = (() => { try { const v = localStorage.getItem(RUN_VIEW_KEY); return ['list', 'plan', 'ultra'].includes(v) ? v : 'report'; } catch (e) { return 'report'; } })();
+  let runView = (() => { try { const v = localStorage.getItem(RUN_VIEW_KEY); return ['list', 'plan', 'races', 'ultra'].includes(v) ? v : 'report'; } catch (e) { return 'report'; } })();
   const PLAN_MD = 'ideas/running/plan/index.md';     // build_training_plan.py の生成物
+  const RACES_MD = 'ideas/running/races/index.md';   // build_race_plans.py の生成物（レース別の区間ペース）
   const ULTRA_MD = 'ideas/running/ultra/index.md';   // build_ultra_plan.py の生成物
   let runsIndex = null;          // index.json の runs（1回だけ取得）
   let runRenderSeq = 0;          // 非同期描画の追い越し防止
@@ -3422,6 +3425,7 @@
     return `<div class="run-switch">
       <button type="button" class="${active === 'report' ? 'active' : ''}" onclick="showRunReport()">📝 レポート</button>
       <button type="button" class="${active === 'plan' ? 'active' : ''}" onclick="showRunPlan()">📅 計画</button>
+      <button type="button" class="${active === 'races' ? 'active' : ''}" onclick="showRunRaces()">🏁 レース計画</button>
       <button type="button" class="${active === 'list' ? 'active' : ''}" onclick="showRunList()">🗂 走行一覧</button>
       <button type="button" class="${active === 'ultra' ? 'active' : ''}" onclick="showRunUltra()">🏔 奈良ウルトラ</button>
     </div>`;
@@ -3447,7 +3451,7 @@
     if (!contentEl.querySelector('.run-switch')) contentEl.insertAdjacentHTML('afterbegin', runSwitchHtml('report'));
   }
 
-  // サイドバーの「ランニング記録」(0) /「計画」(1) /「奈良ウルトラ」(2) の選択表示
+  // サイドバーの「ランニング記録」(0) /「計画」(1) /「レース計画」(2) /「奈良ウルトラ」(3) の選択表示
   function runSetListActive(i) {
     const items = document.querySelectorAll('#file-list .file-item');
     items.forEach((el, j) => el.classList.toggle('active', j === i));
@@ -3490,10 +3494,16 @@
     await showRunDoc('plan', PLAN_MD, listEl.children[1] || null);
   }
 
+  // 🏁 レース計画: 大会ごとの区間ペース・通過タイム（h2 が大会ごとなので上部チップで大会へ飛べる）
+  async function showRunRaces() {
+    const listEl = document.getElementById('file-list');
+    await showRunDoc('races', RACES_MD, listEl.children[2] || null);
+  }
+
   // 🏔 奈良ウルトラ: 大会ページ（標高図などの SVG は相対パスで同じフォルダ）
   async function showRunUltra() {
     const listEl = document.getElementById('file-list');
-    const r = await showRunDoc('ultra', ULTRA_MD, listEl.children[2] || null);
+    const r = await showRunDoc('ultra', ULTRA_MD, listEl.children[3] || null);
     if (r) await ultraEnhanceProfile(r.contentEl, r.seq);
   }
 
