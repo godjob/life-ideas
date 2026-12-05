@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T18:39:16+09:00",
+  "generatedAt": "2026-12-05T19:33:14+09:00",
   "weekly": {
-    "commitCount": 39,
+    "commitCount": 40,
     "byDay": [
       {
         "date": "2026-11-29",
@@ -29,19 +29,23 @@
       },
       {
         "date": "2026-12-05",
-        "count": 11
+        "count": 12
       }
     ]
   },
   "byDirectory": {
     "scrap": 10,
     "ideas": 1,
-    "health": 10,
+    "health": 11,
     "books": 3,
     "portfolio": 0,
     "other": 29
   },
   "recentCommits": [
+    {
+      "date": "2026-12-05",
+      "message": "CLAUDE.md: ランニング取り込みで build_race_plans.py も自動実行されることを追記"
+    },
     {
       "date": "2026-12-05",
       "message": "Running: レース別の走行計画ページ「🏁 レース計画」を追加（v1.76）"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-05",
       "message": "clips: YouTube字幕由来の誤変換を一括修正（汚職・超党派・蒸留・協調介入など約400箇所）"
-    },
-    {
-      "date": "2026-12-05",
-      "message": "ランニング分析: 有塩ようかんの栄養成分と12/05の補給量を追記"
     }
   ]
 }
