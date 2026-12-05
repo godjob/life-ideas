@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T12:37:32+09:00",
+  "generatedAt": "2026-12-05T12:48:54+09:00",
   "weekly": {
-    "commitCount": 32,
+    "commitCount": 33,
     "byDay": [
       {
         "date": "2026-11-29",
@@ -29,19 +29,23 @@
       },
       {
         "date": "2026-12-05",
-        "count": 4
+        "count": 5
       }
     ]
   },
   "byDirectory": {
     "scrap": 11,
     "ideas": 1,
-    "health": 9,
+    "health": 10,
     "books": 2,
     "portfolio": 0,
     "other": 27
   },
   "recentCommits": [
+    {
+      "date": "2026-12-05",
+      "message": "ランニング分析: アミノサウルスジェル02の製品名と栄養成分を追記"
+    },
     {
       "date": "2026-12-05",
       "message": "ランニング分析: 2026-12-05 奈良前最後のロング走18km・補給とワセリンを追記"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-05",
       "message": "朝刊: 2026-12-05 Morning Edition生成"
-    },
-    {
-      "date": "2026-12-04",
-      "message": "朝刊: 2026-12-04 Morning Edition生成"
     }
   ]
 }
