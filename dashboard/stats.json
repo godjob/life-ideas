@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T07:15:43+09:00",
+  "generatedAt": "2026-12-05T12:36:32+09:00",
   "weekly": {
-    "commitCount": 28,
+    "commitCount": 31,
     "byDay": [
       {
         "date": "2026-11-29",
@@ -29,19 +29,31 @@
       },
       {
         "date": "2026-12-05",
-        "count": 0
+        "count": 3
       }
     ]
   },
   "byDirectory": {
     "scrap": 11,
     "ideas": 1,
-    "health": 7,
+    "health": 8,
     "books": 2,
     "portfolio": 0,
-    "other": 26
+    "other": 27
   },
   "recentCommits": [
+    {
+      "date": "2026-12-05",
+      "message": "scrap: 2026-12-05 【AI2027】人類絶滅は阻止できる？迫りくる「7・【公聴会を速報解説：NVIDIA vs 米議会。6・【絶望】アンソロピック、まもなくノーベル賞を超えま"
+    },
+    {
+      "date": "2026-12-05",
+      "message": "ランニング記録更新: import_running.py実行"
+    },
+    {
+      "date": "2026-12-05",
+      "message": "朝刊: 2026-12-05 Morning Edition生成"
+    },
     {
       "date": "2026-12-04",
       "message": "朝刊: 2026-12-04 Morning Edition生成"
@@ -49,18 +61,6 @@
     {
       "date": "2026-12-04",
       "message": "news: 2026-12-04 記事まとめを自動生成"
-    },
-    {
-      "date": "2026-12-04",
-      "message": "朝刊: 2026-12-03 Morning Edition生成"
-    },
-    {
-      "date": "2026-12-04",
-      "message": "wiki: テーピング動画で無関係な2ページに混入した内容を取り消し"
-    },
-    {
-      "date": "2026-12-03",
-      "message": "scrap: 2026-12-03 長距離を走る時の筋肉サポートでテーピングを活用しま・［トレラングッズ］店長がコレは売れていると太鼓判！"
     }
   ]
 }
