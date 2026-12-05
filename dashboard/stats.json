@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T12:48:54+09:00",
+  "generatedAt": "2026-12-05T12:57:22+09:00",
   "weekly": {
-    "commitCount": 33,
+    "commitCount": 34,
     "byDay": [
       {
         "date": "2026-11-29",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-05",
-        "count": 5
+        "count": 6
       }
     ]
   },
@@ -37,11 +37,15 @@
     "scrap": 11,
     "ideas": 1,
     "health": 10,
-    "books": 2,
+    "books": 3,
     "portfolio": 0,
     "other": 27
   },
   "recentCommits": [
+    {
+      "date": "2026-12-05",
+      "message": "読書記録: ハイライトが増えた本はファイル名の日付を最終更新日に付け替え、過去10冊も履歴から修正"
+    },
     {
       "date": "2026-12-05",
       "message": "ランニング分析: アミノサウルスジェル02の製品名と栄養成分を追記"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-05",
       "message": "ランニング記録更新: import_running.py実行"
-    },
-    {
-      "date": "2026-12-05",
-      "message": "朝刊: 2026-12-05 Morning Edition生成"
     }
   ]
 }
