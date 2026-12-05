@@ -1,5 +1,17 @@
 # Wiki 更新ログ
 
+## [2026-12-05] ingest | 【絶望】アンソロピック、まもなくノーベル賞を超えます（リーマン予想／数学／Claude／OpenAI
+- 更新ページ: [AIエージェント時代における品質と深い洞察：人間の役割と専門知識の価値](ai-agent-quality-deep-insight-human-role.md), [科学的ツールとしてのAI：継続的検証ループと予期リスク早期発見](ai-as-scientific-instrument-verification-loop.md), [OpenAI vs Anthropic：競争力学とB2B戦略シフト、次世代モデル競争の経営戦略](openai-anthropic-competitive-dynamics-market-shift.md), [AI支援による数学的証明と最難問への挑戦：リーマン予想と高度専門家ディレクション](ai-assisted-mathematical-proof-riemann-hypothesis.md)
+- 出典: [【絶望】アンソロピック、まもなくノーベル賞を超えます（リーマン予想／数学／Cla](https://www.youtube.com/watch?v=_V7IBEOE8OU)
+
+## [2026-12-05] ingest | 【公聴会を速報解説：NVIDIA vs 米議会。6つの新事実】率直で正直なキャラが消えた？／「思い出
+- 更新ページ: [カリスマ経営者依存リスクと企業ガバナンス：NVIDIA事例にみる組織継続性](key-person-dependence-corporate-governance-risk.md), [NVIDIA一強体制の変化とCPU再評価：電力効率とAIエージェント](nvidia-dominance-shift-cpu-revaluation.md), [AIモデル規制と地政学：国家戦略と企業の立ち位置](ai-model-regulation-geopolitics.md), [半導体輸出規制・コンプライアンスとガバナンス：地政学リスクとトレーサビリティ管理](semiconductor-export-control-compliance-governance.md)
+- 出典: [【公聴会を速報解説：NVIDIA vs 米議会。6つの新事実】率直で正直なキャラ](https://www.youtube.com/watch?v=R_we13wc9hc)
+
+## [2026-12-05] ingest | 【AI2027】人類絶滅は阻止できる？迫りくる「7つの試練」／AI失業で戦争へ…資本主義・民主主義は
+- 更新ページ: [AIの存亡リスクとガバナンス：開発競争と国際規制](ai-existential-risk-governance.md), [AI失業危機とUBI移行戦略：20～50%失業率時代の経済構造転換と個人生存戦略](ai-unemployment-crisis-ubi-transition-strategy.md), [ASIエコノミーと社会変革：2040年を見据えた未来予測](asi-economy-societal-transformation.md)
+- 出典: [【AI2027】人類絶滅は阻止できる？迫りくる「7つの試練」／AI失業で戦争へ…](https://www.youtube.com/watch?v=xMZZs33FrjY)
+
 ## [2026-12-03] ingest | ［トレラングッズ］店長がコレは売れていると太鼓判！オススメのアイテム紹介（Trippers店舗にて撮
 - 更新ページ: [ウルトラマラソン攻略戦略：フルマラソン逆算ペース・補給計画・アクシデント対処とAI最適化](ultra-marathon-strategy-ai-pacing-nutrition-mental.md), [AIコーチングの個別化とウェアラブル連携](ai-coaching-personalization-wearable-integration.md), [動画コンテンツのメタデータ収集戦略：YouTubeスクラップの効率化とナレッジ管理](video-content-metadata-collection-strategy.md)
 - 出典: [［トレラングッズ］店長がコレは売れていると太鼓判！オススメのアイテム紹介（Tri](https://www.youtube.com/watch?v=Mb6TXJdq6yI)

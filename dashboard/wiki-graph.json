@@ -43,7 +43,7 @@
       "id": "agent-harness-reliability-framework",
       "label": "エージェントハーネス：長期連続運用における誤り蓄積対策と制御・監視基盤",
       "group": "AIエージェント設計",
-      "value": 45,
+      "value": 46,
       "tags": [
         "誤り蓄積対策",
         "信頼性確保",
@@ -55,7 +55,7 @@
       "id": "agentic-engineering-supervisor-model",
       "label": "Agentic Engineeringの監督者モデル：直接実行から検証・調整へのシフト",
       "group": "AIエージェント設計",
-      "value": 51,
+      "value": 52,
       "tags": [
         "監督者モデル",
         "ハーネスエンジニアリング",
@@ -224,7 +224,7 @@
       "id": "ai-agent-quality-deep-insight-human-role",
       "label": "AIエージェント時代における品質と深い洞察：人間の役割と専門知識の価値",
       "group": "キャリア・働き方",
-      "value": 4,
+      "value": 5,
       "tags": [
         "ドメイン知識",
         "価値創造",
@@ -276,13 +276,26 @@
       "id": "ai-as-scientific-instrument-verification-loop",
       "label": "科学的ツールとしてのAI：継続的検証ループと予期リスク早期発見",
       "group": "AIエージェント設計",
-      "value": 12,
+      "value": 13,
       "tags": [
         "信頼性確保",
         "リスク管理",
         "継続的改善",
         "因果推論",
         "ガバナンス"
+      ]
+    },
+    {
+      "id": "ai-assisted-mathematical-proof-riemann-hypothesis",
+      "label": "AI支援による数学的証明と最難問への挑戦：リーマン予想と高度専門家ディレクション",
+      "group": "AI戦略・社会",
+      "value": 3,
+      "tags": [
+        "ドメイン知識",
+        "労働市場",
+        "ハーネスエンジニアリング",
+        "AI投資",
+        "リーダーシップ"
       ]
     },
     {
@@ -743,7 +756,7 @@
       "id": "ai-governance-human-oversight-framework",
       "label": "AIガバナンスと人間監視フレームワーク：上場会社におけるAI導入とリスク管理",
       "group": "ビジネス・組織",
-      "value": 27,
+      "value": 28,
       "tags": [
         "AIガバナンス",
         "リスク管理",
@@ -782,7 +795,7 @@
       "id": "ai-implicit-assumption-discovery",
       "label": "AIによる暗黙の前提・未知の課題発見：対話型顕在化プロセス",
       "group": "プロンプト・AI活用",
-      "value": 5,
+      "value": 6,
       "tags": [
         "暗黙の前提",
         "未知の課題",
@@ -808,7 +821,7 @@
       "id": "ai-labor-market-shift-capital-strategy",
       "label": "AI時代の労働市場シフトと資本戦略：職位から人的・社会・金融資本への転換",
       "group": "AI戦略・社会",
-      "value": 15,
+      "value": 16,
       "tags": [
         "労働市場",
         "資本戦略",
@@ -873,7 +886,7 @@
       "id": "ai-mindset-human-thought-ai-execution",
       "label": "AIマインドセット：人間は思考、AIは実行の役割分担モデル",
       "group": "キャリア・働き方",
-      "value": 21,
+      "value": 22,
       "tags": [
         "AIマインドセット",
         "思考と実行",
@@ -925,7 +938,7 @@
       "id": "ai-model-regulation-geopolitics",
       "label": "AIモデル規制と地政学：国家戦略と企業の立ち位置",
       "group": "AI戦略・社会",
-      "value": 10,
+      "value": 12,
       "tags": [
         "AIモデル規制",
         "地政学リスク",
@@ -938,7 +951,7 @@
       "id": "ai-orchestrator-role",
       "label": "AIオーケストレーター：100倍エンジニアの役割",
       "group": "キャリア・働き方",
-      "value": 30,
+      "value": 31,
       "tags": [
         "AIオーケストレーター",
         "100倍エンジニア",
@@ -1003,7 +1016,7 @@
       "id": "ai-prompt-engineering-leadership-career",
       "label": "AIプロンプト指示設計リーダーシップ：コード書きからAI使いこなし人材への転換戦略",
       "group": "キャリア・働き方",
-      "value": 9,
+      "value": 10,
       "tags": [
         "指示設計",
         "AIリーダーシップ",
@@ -1172,7 +1185,7 @@
       "id": "ai-understanding-resolution-human-value",
       "label": "AI時代の理解力・解像度と人間が磨くべき価値",
       "group": "キャリア・働き方",
-      "value": 16,
+      "value": 18,
       "tags": [
         "理解力",
         "解像度",
@@ -1185,7 +1198,7 @@
       "id": "ai-unemployment-crisis-ubi-transition-strategy",
       "label": "AI失業危機とUBI移行戦略：20～50%失業率時代の経済構造転換と個人生存戦略",
       "group": "AI戦略・社会",
-      "value": 20,
+      "value": 22,
       "tags": [
         "AI失業危機",
         "ベーシックインカム",
@@ -1301,7 +1314,7 @@
       "id": "assumption-reevaluation-cycle-continuous-improvement",
       "label": "仮定の再評価サイクル：ルール削減と継続的改善の運用設計",
       "group": "ビジネス・組織",
-      "value": 19,
+      "value": 20,
       "tags": [
         "継続的改善",
         "組織変革",
@@ -1456,7 +1469,7 @@
       "id": "china-ai-semiconductor-geopolitics",
       "label": "中国AI・半導体産業の地政学的影響：Kimi K3とCXMTが変える世界情勢",
       "group": "AI戦略・社会",
-      "value": 11,
+      "value": 12,
       "tags": [
         "地政学リスク",
         "国際競争力",
@@ -1931,7 +1944,7 @@
       "id": "data-integration-visualization-manufacturing-application",
       "label": "データ統合可視化技術の製造業応用：バラバラなデータを統一的マップへ変換",
       "group": "製造業・業務DX",
-      "value": 24,
+      "value": 25,
       "tags": [
         "データ統合",
         "サプライチェーン",
@@ -2009,7 +2022,7 @@
       "id": "digital-socialism-ai-economy-transformation",
       "label": "デジタル社会主義とAI経済の崩壊：知能コスト暴落がもたらす構造変化",
       "group": "AI戦略・社会",
-      "value": 4,
+      "value": 5,
       "tags": [
         "労働市場",
         "ASIエコノミー",
@@ -2035,7 +2048,7 @@
       "id": "domain-expertise-ai-boundary-design",
       "label": "ドメイン専門知識とAIの境界設計：人間が設計、AIが実行する分業モデル",
       "group": "AIエージェント設計",
-      "value": 37,
+      "value": 38,
       "tags": [
         "ドメイン知識",
         "境界設計",
@@ -2411,7 +2424,7 @@
       "id": "inference-era-gpu-infrastructure-strategy",
       "label": "推論時代のGPUインフラ戦略：学習から推論へのシフトとNVIDIAベンダーロックイン対策",
       "group": "AI戦略・社会",
-      "value": 18,
+      "value": 19,
       "tags": [
         "GPUインフラ",
         "ベンダーロックイン",
@@ -2606,7 +2619,7 @@
       "id": "key-person-dependence-corporate-governance-risk",
       "label": "カリスマ経営者依存リスクと企業ガバナンス：NVIDIA事例にみる組織継続性",
       "group": "ビジネス・組織",
-      "value": 8,
+      "value": 10,
       "tags": [
         "リスク管理",
         "ガバナンス",
@@ -3409,7 +3422,7 @@
       "id": "process-ax-ai-reconstruction-strategy",
       "label": "プロセスAX：AIによる経営再構築戦略",
       "group": "ビジネス・組織",
-      "value": 9,
+      "value": 10,
       "tags": [
         "組織変革",
         "AI導入",
@@ -3654,13 +3667,26 @@
       "id": "self-directed-learning-ai-era-survival-strategy",
       "label": "AI時代の個人生存戦略：自己学習とIT新スキル習得による競争力確保",
       "group": "キャリア・働き方",
-      "value": 45,
+      "value": 46,
       "tags": [
         "自己学習",
         "継続学習",
         "アンラーン",
         "メタスキル",
         "アイデンティティ変革"
+      ]
+    },
+    {
+      "id": "semiconductor-export-control-compliance-governance",
+      "label": "半導体輸出規制・コンプライアンスとガバナンス：地政学リスクとトレーサビリティ管理",
+      "group": "AI戦略・社会",
+      "value": 3,
+      "tags": [
+        "地政学リスク",
+        "サプライチェーン",
+        "AIガバナンス",
+        "半導体市場",
+        "リスク管理"
       ]
     },
     {
@@ -3822,7 +3848,7 @@
       "id": "sovereign-ai-national-security-strategy",
       "label": "ソブリンAI（AI主権）と安全保障：米中依存回避と自国データ・インフラ保護戦略",
       "group": "AI戦略・社会",
-      "value": 8,
+      "value": 11,
       "tags": [
         "地政学リスク",
         "デジタル赤字",
@@ -5202,6 +5228,10 @@
     },
     {
       "from": "ai-agent-quality-deep-insight-human-role",
+      "to": "ai-assisted-mathematical-proof-riemann-hypothesis"
+    },
+    {
+      "from": "ai-agent-quality-deep-insight-human-role",
       "to": "ai-assisted-system-building-non-programmers"
     },
     {
@@ -5390,6 +5420,14 @@
     },
     {
       "from": "ai-as-scientific-instrument-verification-loop",
+      "to": "ai-agent-quality-deep-insight-human-role"
+    },
+    {
+      "from": "ai-as-scientific-instrument-verification-loop",
+      "to": "ai-assisted-mathematical-proof-riemann-hypothesis"
+    },
+    {
+      "from": "ai-as-scientific-instrument-verification-loop",
       "to": "ai-ceo-delegation-protocol"
     },
     {
@@ -5411,6 +5449,10 @@
     {
       "from": "ai-as-scientific-instrument-verification-loop",
       "to": "ai-system-monitoring-cost-visibility-tools"
+    },
+    {
+      "from": "ai-as-scientific-instrument-verification-loop",
+      "to": "ai-understanding-resolution-human-value"
     },
     {
       "from": "ai-as-scientific-instrument-verification-loop",
@@ -5447,6 +5489,46 @@
     {
       "from": "ai-as-scientific-instrument-verification-loop",
       "to": "multi-agent-task-dependency-management"
+    },
+    {
+      "from": "ai-assisted-mathematical-proof-riemann-hypothesis",
+      "to": "agent-harness-reliability-framework"
+    },
+    {
+      "from": "ai-assisted-mathematical-proof-riemann-hypothesis",
+      "to": "agentic-engineering-supervisor-model"
+    },
+    {
+      "from": "ai-assisted-mathematical-proof-riemann-hypothesis",
+      "to": "ai-as-scientific-instrument-verification-loop"
+    },
+    {
+      "from": "ai-assisted-mathematical-proof-riemann-hypothesis",
+      "to": "ai-implicit-assumption-discovery"
+    },
+    {
+      "from": "ai-assisted-mathematical-proof-riemann-hypothesis",
+      "to": "ai-labor-market-shift-capital-strategy"
+    },
+    {
+      "from": "ai-assisted-mathematical-proof-riemann-hypothesis",
+      "to": "ai-mindset-human-thought-ai-execution"
+    },
+    {
+      "from": "ai-assisted-mathematical-proof-riemann-hypothesis",
+      "to": "ai-orchestrator-role"
+    },
+    {
+      "from": "ai-assisted-mathematical-proof-riemann-hypothesis",
+      "to": "ai-prompt-engineering-leadership-career"
+    },
+    {
+      "from": "ai-assisted-mathematical-proof-riemann-hypothesis",
+      "to": "ai-understanding-resolution-human-value"
+    },
+    {
+      "from": "ai-assisted-mathematical-proof-riemann-hypothesis",
+      "to": "domain-expertise-ai-boundary-design"
     },
     {
       "from": "ai-assisted-system-building-non-programmers",
@@ -7186,11 +7268,27 @@
     },
     {
       "from": "ai-existential-risk-governance",
+      "to": "ai-unemployment-crisis-ubi-transition-strategy"
+    },
+    {
+      "from": "ai-existential-risk-governance",
       "to": "asi-economy-societal-transformation"
     },
     {
       "from": "ai-existential-risk-governance",
+      "to": "process-ax-ai-reconstruction-strategy"
+    },
+    {
+      "from": "ai-existential-risk-governance",
+      "to": "self-directed-learning-ai-era-survival-strategy"
+    },
+    {
+      "from": "ai-existential-risk-governance",
       "to": "singularity-loop-ai-self-acceleration"
+    },
+    {
+      "from": "ai-existential-risk-governance",
+      "to": "sovereign-ai-national-security-strategy"
     },
     {
       "from": "ai-expert-ensemble-prompting",
@@ -8098,6 +8196,10 @@
     },
     {
       "from": "ai-model-regulation-geopolitics",
+      "to": "key-person-dependence-corporate-governance-risk"
+    },
+    {
+      "from": "ai-model-regulation-geopolitics",
       "to": "kimi-k3-moonshot-ai-model-comparison"
     },
     {
@@ -8123,6 +8225,14 @@
     {
       "from": "ai-model-regulation-geopolitics",
       "to": "openai-anthropic-competitive-dynamics-market-shift"
+    },
+    {
+      "from": "ai-model-regulation-geopolitics",
+      "to": "semiconductor-export-control-compliance-governance"
+    },
+    {
+      "from": "ai-model-regulation-geopolitics",
+      "to": "sovereign-ai-national-security-strategy"
     },
     {
       "from": "ai-orchestrator-role",
@@ -9487,6 +9597,14 @@
     {
       "from": "asi-economy-societal-transformation",
       "to": "ai-data-center-energy-demand-strategy"
+    },
+    {
+      "from": "asi-economy-societal-transformation",
+      "to": "ai-unemployment-crisis-ubi-transition-strategy"
+    },
+    {
+      "from": "asi-economy-societal-transformation",
+      "to": "digital-socialism-ai-economy-transformation"
     },
     {
       "from": "asi-economy-societal-transformation",
@@ -13794,6 +13912,10 @@
     },
     {
       "from": "key-person-dependence-corporate-governance-risk",
+      "to": "semiconductor-export-control-compliance-governance"
+    },
+    {
+      "from": "key-person-dependence-corporate-governance-risk",
       "to": "sovereign-ai-national-security-strategy"
     },
     {
@@ -16354,6 +16476,10 @@
     },
     {
       "from": "nvidia-dominance-shift-cpu-revaluation",
+      "to": "ai-model-regulation-geopolitics"
+    },
+    {
+      "from": "nvidia-dominance-shift-cpu-revaluation",
       "to": "china-ai-semiconductor-geopolitics"
     },
     {
@@ -16379,6 +16505,10 @@
     {
       "from": "nvidia-dominance-shift-cpu-revaluation",
       "to": "self-directed-learning-ai-era-survival-strategy"
+    },
+    {
+      "from": "nvidia-dominance-shift-cpu-revaluation",
+      "to": "semiconductor-export-control-compliance-governance"
     },
     {
       "from": "onboarding-friction-design-saas-growth",
@@ -16495,6 +16625,10 @@
     {
       "from": "openai-anthropic-competitive-dynamics-market-shift",
       "to": "ai-agent-operations"
+    },
+    {
+      "from": "openai-anthropic-competitive-dynamics-market-shift",
+      "to": "ai-assisted-mathematical-proof-riemann-hypothesis"
     },
     {
       "from": "openai-anthropic-competitive-dynamics-market-shift",
@@ -18191,6 +18325,38 @@
     {
       "from": "self-directed-learning-ai-era-survival-strategy",
       "to": "wellness-eq-capital-ai-era-competitive-advantage"
+    },
+    {
+      "from": "semiconductor-export-control-compliance-governance",
+      "to": "ai-governance-human-oversight-framework"
+    },
+    {
+      "from": "semiconductor-export-control-compliance-governance",
+      "to": "ai-model-regulation-geopolitics"
+    },
+    {
+      "from": "semiconductor-export-control-compliance-governance",
+      "to": "assumption-reevaluation-cycle-continuous-improvement"
+    },
+    {
+      "from": "semiconductor-export-control-compliance-governance",
+      "to": "china-ai-semiconductor-geopolitics"
+    },
+    {
+      "from": "semiconductor-export-control-compliance-governance",
+      "to": "data-integration-visualization-manufacturing-application"
+    },
+    {
+      "from": "semiconductor-export-control-compliance-governance",
+      "to": "inference-era-gpu-infrastructure-strategy"
+    },
+    {
+      "from": "semiconductor-export-control-compliance-governance",
+      "to": "key-person-dependence-corporate-governance-risk"
+    },
+    {
+      "from": "semiconductor-export-control-compliance-governance",
+      "to": "sovereign-ai-national-security-strategy"
     },
     {
       "from": "seniority-employment-ai-debt-transition-strategy",
