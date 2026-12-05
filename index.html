@@ -842,7 +842,7 @@
 <script>
   const REPO = 'godjob/life-ideas';
   const BRANCH = 'main';
-  const VERSION = 'v1.76';
+  const VERSION = 'v1.77';
   let currentTab = 'clips';
   let allFiles = [];
   let currentFileIndex = -1;
@@ -1793,7 +1793,7 @@
     if (dir !== 'wiki') {
       wikiHistoryIdx = 0; wikiHistoryMax = 0; wikiScrollByIdx = {}; wikiCurrentPath = null;
       // Running の詳細（#run=<id>）は Running タブを開くときだけ残す
-      if (location.hash && !(dir === 'running' && runIdFromHash())) {
+      if (location.hash && !(dir === 'running' && (runIdFromHash() || eventIdFromHash()))) {
         try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { /* noop */ }
       }
     }
@@ -1853,16 +1853,21 @@
     // Runningタブ: レポート（build_running_public.py が生成する単一md）と
     // 走行一覧／走行詳細（analyze_runs.py が生成する runs/*.json）を上部の切替で行き来する
     if (dir === 'running') {
-      // 2つ目はトレーニング計画、3つ目はレース別の走行計画、4つ目は奈良ウルトラ（スマホでは file-list が隠れるので上部の切替からも開ける）
-      listEl.innerHTML = '<div class="file-item active">ランニング記録</div><div class="file-item">📅 計画</div><div class="file-item">🏁 レース計画</div><div class="file-item">🏔 奈良ウルトラ2027</div>';
+      // 2つ目はトレーニング計画、3つ目は大会ごとの概要（レース一覧）、4つ目はレース別の走行計画、5つ目は奈良ウルトラ
+      // （スマホでは file-list が隠れるので上部の切替からも開ける）
+      listEl.innerHTML = '<div class="file-item active">ランニング記録</div><div class="file-item">📅 計画</div><div class="file-item">🏅 レース一覧</div><div class="file-item">🏁 レース計画</div><div class="file-item">🏔 奈良ウルトラ2027</div>';
       listEl.children[0].onclick = () => (runView === 'list' ? showRunList() : showRunReport());
       listEl.children[1].onclick = () => showRunPlan();
-      listEl.children[2].onclick = () => showRunRaces();
-      listEl.children[3].onclick = () => showRunUltra();
+      listEl.children[2].onclick = () => showRunEvents();
+      listEl.children[3].onclick = () => showRunRaces();
+      listEl.children[4].onclick = () => showRunUltra();
       const runId = runIdFromHash();
       if (runId) { await openRunDetail(runId); return; }
+      const eventId = eventIdFromHash();
+      if (eventId) { await openRunEvent(eventId); return; }
       if (runView === 'list') { await showRunList(); return; }
       if (runView === 'plan') { await showRunPlan(); return; }
+      if (runView === 'events') { await showRunEvents(); return; }
       if (runView === 'races') { await showRunRaces(); return; }
       if (runView === 'ultra') { await showRunUltra(); return; }
       await showRunReport();
@@ -3365,10 +3370,11 @@
   // グラフは CDN ライブラリを使わず手書き SVG（marked の 404 で全タブ停止した前例があるため）
   const RUNS_DIR = 'ideas/running/runs';
   const RUN_VIEW_KEY = 'running-view';
-  let runView = (() => { try { const v = localStorage.getItem(RUN_VIEW_KEY); return ['list', 'plan', 'races', 'ultra'].includes(v) ? v : 'report'; } catch (e) { return 'report'; } })();
+  let runView = (() => { try { const v = localStorage.getItem(RUN_VIEW_KEY); return ['list', 'plan', 'events', 'races', 'ultra'].includes(v) ? v : 'report'; } catch (e) { return 'report'; } })();
   const PLAN_MD = 'ideas/running/plan/index.md';     // build_training_plan.py の生成物
   const RACES_MD = 'ideas/running/races/index.md';   // build_race_plans.py の生成物（レース別の区間ペース）
   const ULTRA_MD = 'ideas/running/ultra/index.md';   // build_ultra_plan.py の生成物
+  const EVENTS_DIR = 'ideas/running/events';         // build_event_pages.py の生成物（index.md と大会ごとの <id>.md）
   let runsIndex = null;          // index.json の runs（1回だけ取得）
   let runRenderSeq = 0;          // 非同期描画の追い越し防止
   let runCurrentDetail = null;   // リサイズ時のグラフ再描画用
@@ -3425,6 +3431,7 @@
     return `<div class="run-switch">
       <button type="button" class="${active === 'report' ? 'active' : ''}" onclick="showRunReport()">📝 レポート</button>
       <button type="button" class="${active === 'plan' ? 'active' : ''}" onclick="showRunPlan()">📅 計画</button>
+      <button type="button" class="${active === 'events' ? 'active' : ''}" onclick="showRunEvents()">🏅 レース一覧</button>
       <button type="button" class="${active === 'races' ? 'active' : ''}" onclick="showRunRaces()">🏁 レース計画</button>
       <button type="button" class="${active === 'list' ? 'active' : ''}" onclick="showRunList()">🗂 走行一覧</button>
       <button type="button" class="${active === 'ultra' ? 'active' : ''}" onclick="showRunUltra()">🏔 奈良ウルトラ</button>
@@ -3451,16 +3458,16 @@
     if (!contentEl.querySelector('.run-switch')) contentEl.insertAdjacentHTML('afterbegin', runSwitchHtml('report'));
   }
 
-  // サイドバーの「ランニング記録」(0) /「計画」(1) /「レース計画」(2) /「奈良ウルトラ」(3) の選択表示
+  // サイドバーの「ランニング記録」(0) /「計画」(1) /「レース一覧」(2) /「レース計画」(3) /「奈良ウルトラ」(4) の選択表示
   function runSetListActive(i) {
     const items = document.querySelectorAll('#file-list .file-item');
     items.forEach((el, j) => el.classList.toggle('active', j === i));
   }
 
   // 幅の広い表を持つ単一 md（計画・奈良ウルトラ）の表示。描画の追い越しがあれば null を返す
-  async function showRunDoc(view, path, itemEl) {
+  async function showRunDoc(view, path, itemEl, opts) {
     setRunView(view);
-    setRunHash(null, false);
+    if (!(opts && opts.keepHash)) setRunHash(null, false);
     runCurrentDetail = null;
     const seq = ++runRenderSeq;
     await openFile(path, itemEl);
@@ -3484,8 +3491,47 @@
         t.parentNode.insertBefore(w, t);
         w.appendChild(t);
       });
+      // ページ内の切替リンク（#events・#event=<id>・#run=<id>・#races・#ultra）を Running の画面遷移に読み替える
+      runHookDocLinks(body);
     }
     return { contentEl, seq };
+  }
+  function runHookDocLinks(body) {
+    body.querySelectorAll('a[href^="#event="], a[href^="#run="], a[href="#events"], a[href="#races"], a[href="#ultra"]').forEach(a => {
+      a.addEventListener('click', e => {
+        e.preventDefault();
+        const href = a.getAttribute('href');
+        if (href.startsWith('#event=')) openRunEvent(href.slice(7), { push: true });
+        else if (href.startsWith('#run=')) openRunDetail(href.slice(5), { push: true });
+        else if (href === '#events') showRunEvents();
+        else if (href === '#races') showRunRaces();
+        else showRunUltra();
+      });
+    });
+  }
+
+  // 🏅 レース一覧: 出場した／出場予定の大会の一覧（index.md）と、大会ごとの概要ページ（#event=<id>）
+  function eventIdFromHash() {
+    const m = location.hash.match(/^#event=([a-z0-9-]+)$/);
+    return m ? m[1] : null;
+  }
+  async function showRunEvents() {
+    const listEl = document.getElementById('file-list');
+    await showRunDoc('events', `${EVENTS_DIR}/index.md`, listEl.children[2] || null);
+  }
+  async function openRunEvent(id, opts) {
+    opts = opts || {};
+    if (!/^[a-z0-9-]+$/.test(id)) return showRunEvents();
+    const want = '#event=' + id;
+    if (!opts.fromPop && location.hash !== want) {
+      try {
+        const url = location.pathname + location.search + want;
+        if (opts.push) history.pushState({ event: id }, '', url); else history.replaceState({ event: id }, '', url);
+      } catch (e) { /* noop */ }
+    }
+    const listEl = document.getElementById('file-list');
+    const r = await showRunDoc('events', `${EVENTS_DIR}/${id}.md`, listEl.children[2] || null, { keepHash: true });
+    if (r) r.contentEl.scrollTop = 0;
   }
 
   // 📅 計画: シーズン全体のトレーニング計画（特定の大会に限らない）
@@ -3497,13 +3543,13 @@
   // 🏁 レース計画: 大会ごとの区間ペース・通過タイム（h2 が大会ごとなので上部チップで大会へ飛べる）
   async function showRunRaces() {
     const listEl = document.getElementById('file-list');
-    await showRunDoc('races', RACES_MD, listEl.children[2] || null);
+    await showRunDoc('races', RACES_MD, listEl.children[3] || null);
   }
 
   // 🏔 奈良ウルトラ: 大会ページ（標高図などの SVG は相対パスで同じフォルダ）
   async function showRunUltra() {
     const listEl = document.getElementById('file-list');
-    const r = await showRunDoc('ultra', ULTRA_MD, listEl.children[3] || null);
+    const r = await showRunDoc('ultra', ULTRA_MD, listEl.children[4] || null);
     if (r) await ultraEnhanceProfile(r.contentEl, r.seq);
   }
 
@@ -4064,11 +4110,14 @@
   window.addEventListener('popstate', () => {
     if (wikiSlugFromHash()) return;  // Wiki 側のリスナーが処理する
     const id = runIdFromHash();
+    const ev = eventIdFromHash();
     if (currentTab !== 'running') {
-      if (id) switchTab('running', document.querySelector(`.tab-btn[onclick*="'running'"]`));
+      if (id || ev) switchTab('running', document.querySelector(`.tab-btn[onclick*="'running'"]`));
       return;
     }
     if (id) openRunDetail(id, { fromPop: true });
+    else if (ev) openRunEvent(ev, { fromPop: true });
+    else if (runView === 'events' && document.querySelector('.markdown-body h1') && !/レース一覧/.test(document.querySelector('.markdown-body h1').textContent)) showRunEvents();
     else if (document.querySelector('.run-detail')) showRunList({ keepHash: true });
   });
   // =====================
@@ -4081,7 +4130,7 @@
   // 初期表示（最後のタブを復元。URL が #wiki/<slug> なら保存タブに関係なく Wiki を開く）
   // #run=<id> なら Running タブの走行詳細を開く
   let savedTab = wikiSlugFromHash() ? 'wiki'
-    : runIdFromHash() ? 'running'
+    : (runIdFromHash() || eventIdFromHash()) ? 'running'
     : (localStorage.getItem('lastTab') || 'clips');
   // v1.73 で Daily・URLs を Clips に統合した。前回それらを開いていたら Clips を開く
   if (['daily', 'urls'].includes(savedTab)) savedTab = 'clips';
