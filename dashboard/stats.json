@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T12:36:32+09:00",
+  "generatedAt": "2026-12-05T12:37:32+09:00",
   "weekly": {
-    "commitCount": 31,
+    "commitCount": 32,
     "byDay": [
       {
         "date": "2026-11-29",
@@ -29,19 +29,23 @@
       },
       {
         "date": "2026-12-05",
-        "count": 3
+        "count": 4
       }
     ]
   },
   "byDirectory": {
     "scrap": 11,
     "ideas": 1,
-    "health": 8,
+    "health": 9,
     "books": 2,
     "portfolio": 0,
     "other": 27
   },
   "recentCommits": [
+    {
+      "date": "2026-12-05",
+      "message": "ランニング分析: 2026-12-05 奈良前最後のロング走18km・補給とワセリンを追記"
+    },
     {
       "date": "2026-12-05",
       "message": "scrap: 2026-12-05 【AI2027】人類絶滅は阻止できる？迫りくる「7・【公聴会を速報解説：NVIDIA vs 米議会。6・【絶望】アンソロピック、まもなくノーベル賞を超えま"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-04",
       "message": "朝刊: 2026-12-04 Morning Edition生成"
-    },
-    {
-      "date": "2026-12-04",
-      "message": "news: 2026-12-04 記事まとめを自動生成"
     }
   ]
 }
