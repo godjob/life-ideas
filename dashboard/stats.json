@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T07:05:57+09:00",
+  "generatedAt": "2026-12-06T22:17:59+09:00",
   "weekly": {
-    "commitCount": 37,
+    "commitCount": 39,
     "byDay": [
       {
         "date": "2026-11-30",
@@ -29,19 +29,27 @@
       },
       {
         "date": "2026-12-06",
-        "count": 0
+        "count": 2
       }
     ]
   },
   "byDirectory": {
-    "scrap": 10,
+    "scrap": 9,
     "ideas": 1,
     "health": 14,
-    "books": 3,
+    "books": 2,
     "portfolio": 0,
-    "other": 30
+    "other": 31
   },
   "recentCommits": [
+    {
+      "date": "2026-12-06",
+      "message": "news: 2026-12-06 記事まとめを自動生成"
+    },
+    {
+      "date": "2026-12-06",
+      "message": "朝刊: 2026-12-06 Morning Edition生成"
+    },
     {
       "date": "2026-12-05",
       "message": "news: 2026-12-05 記事まとめを自動生成"
@@ -53,14 +61,6 @@
     {
       "date": "2026-12-05",
       "message": "CLAUDE.md: ランニング取り込みで build_event_pages.py も自動実行されることを追記"
-    },
-    {
-      "date": "2026-12-05",
-      "message": "Running: 大会ごとの概要ページ「🏅 レース一覧」を追加（v1.77）"
-    },
-    {
-      "date": "2026-12-05",
-      "message": "レース計画: 大阪マラソン2027の標高を公式の高低図から読み取った値に差し替え"
     }
   ]
 }
