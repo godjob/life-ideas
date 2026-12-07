@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T07:11:08+09:00",
+  "generatedAt": "2026-12-07T19:07:10+09:00",
   "weekly": {
-    "commitCount": 36,
+    "commitCount": 38,
     "byDay": [
       {
         "date": "2026-12-01",
@@ -29,19 +29,27 @@
       },
       {
         "date": "2026-12-07",
-        "count": 0
+        "count": 2
       }
     ]
   },
   "byDirectory": {
     "scrap": 9,
     "ideas": 1,
-    "health": 14,
+    "health": 12,
     "books": 2,
     "portfolio": 0,
-    "other": 30
+    "other": 26
   },
   "recentCommits": [
+    {
+      "date": "2026-12-07",
+      "message": "scrap: 2026-12-07 もしも、実際にシンギュラリティが起きたら？【202"
+    },
+    {
+      "date": "2026-12-07",
+      "message": "朝刊: 2026-12-07 Morning Edition生成"
+    },
     {
       "date": "2026-12-06",
       "message": "news: 2026-12-06 記事まとめを自動生成"
@@ -53,14 +61,6 @@
     {
       "date": "2026-12-05",
       "message": "news: 2026-12-05 記事まとめを自動生成"
-    },
-    {
-      "date": "2026-12-05",
-      "message": "Running: 「📖 ランニング記録手法」を追加（v1.78）"
-    },
-    {
-      "date": "2026-12-05",
-      "message": "CLAUDE.md: ランニング取り込みで build_event_pages.py も自動実行されることを追記"
     }
   ]
 }
