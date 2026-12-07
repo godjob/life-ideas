@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T19:07:10+09:00",
+  "generatedAt": "2026-12-07T19:07:39+09:00",
   "weekly": {
-    "commitCount": 38,
+    "commitCount": 39,
     "byDay": [
       {
         "date": "2026-12-01",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-07",
-        "count": 2
+        "count": 3
       }
     ]
   },
@@ -39,9 +39,13 @@
     "health": 12,
     "books": 2,
     "portfolio": 0,
-    "other": 26
+    "other": 27
   },
   "recentCommits": [
+    {
+      "date": "2026-12-07",
+      "message": "wiki: AI時代のシステム管理者の差別化戦略の誤字修正と関連ページ3件の復元"
+    },
     {
       "date": "2026-12-07",
       "message": "scrap: 2026-12-07 もしも、実際にシンギュラリティが起きたら？【202"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-06",
       "message": "朝刊: 2026-12-06 Morning Edition生成"
-    },
-    {
-      "date": "2026-12-05",
-      "message": "news: 2026-12-05 記事まとめを自動生成"
     }
   ]
 }
