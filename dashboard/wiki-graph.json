@@ -315,7 +315,7 @@
       "id": "ai-automation-system-admin-differentiation-strategy",
       "label": "システム管理業務のAI自動化と差別化戦略：物量作戦・クローズドネットワーク・宇宙サイバー脅威対応",
       "group": "AI戦略・社会",
-      "value": 13,
+      "value": 15,
       "tags": [
         "システム管理",
         "自動化",
@@ -2801,7 +2801,7 @@
       "id": "long-running-ai-agent-design-patterns",
       "label": "長期連続稼働AIエージェント設計：1ヶ月以上の自律運用と推論最適化パターン",
       "group": "AIエージェント設計",
-      "value": 31,
+      "value": 30,
       "tags": [
         "長期連続稼働",
         "推論最適化",
@@ -2995,7 +2995,7 @@
       "id": "meaning-creation-post-work-society-ai-era",
       "label": "仕事消滅社会での生きがい創出：AIが自動化した先の人間的価値と幸福設計",
       "group": "AI戦略・社会",
-      "value": 11,
+      "value": 12,
       "tags": [
         "生きがい",
         "人間的価値",
@@ -3719,7 +3719,7 @@
       "id": "singularity-loop-ai-self-acceleration",
       "label": "シンギュラリティループ：AIが自律的に進化を加速させるメカニズム",
       "group": "AI戦略・社会",
-      "value": 10,
+      "value": 12,
       "tags": [
         "シンギュラリティ",
         "ASIエコノミー",
@@ -5669,6 +5669,10 @@
     {
       "from": "ai-automation-system-admin-differentiation-strategy",
       "to": "satellite-constellation-internet-infrastructure"
+    },
+    {
+      "from": "ai-automation-system-admin-differentiation-strategy",
+      "to": "singularity-loop-ai-self-acceleration"
     },
     {
       "from": "ai-automation-system-admin-differentiation-strategy",
@@ -9596,6 +9600,10 @@
     },
     {
       "from": "asi-economy-societal-transformation",
+      "to": "ai-automation-system-admin-differentiation-strategy"
+    },
+    {
+      "from": "asi-economy-societal-transformation",
       "to": "ai-data-center-energy-demand-strategy"
     },
     {
@@ -9616,11 +9624,19 @@
     },
     {
       "from": "asi-economy-societal-transformation",
+      "to": "meaning-creation-post-work-society-ai-era"
+    },
+    {
+      "from": "asi-economy-societal-transformation",
       "to": "meta-skills-ai-era"
     },
     {
       "from": "asi-economy-societal-transformation",
       "to": "self-directed-learning-ai-era-survival-strategy"
+    },
+    {
+      "from": "asi-economy-societal-transformation",
+      "to": "singularity-loop-ai-self-acceleration"
     },
     {
       "from": "assumption-reevaluation-cycle-continuous-improvement",
@@ -18440,6 +18456,10 @@
     },
     {
       "from": "singularity-loop-ai-self-acceleration",
+      "to": "ai-automation-system-admin-differentiation-strategy"
+    },
+    {
+      "from": "singularity-loop-ai-self-acceleration",
       "to": "ai-data-center-energy-demand-strategy"
     },
     {
@@ -18477,10 +18497,6 @@
     {
       "from": "singularity-loop-ai-self-acceleration",
       "to": "environment-engineering"
-    },
-    {
-      "from": "singularity-loop-ai-self-acceleration",
-      "to": "long-running-ai-agent-design-patterns"
     },
     {
       "from": "singularity-loop-ai-self-acceleration",
