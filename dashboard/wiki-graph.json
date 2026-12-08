@@ -55,7 +55,7 @@
       "id": "agentic-engineering-supervisor-model",
       "label": "Agentic Engineeringの監督者モデル：直接実行から検証・調整へのシフト",
       "group": "AIエージェント設計",
-      "value": 52,
+      "value": 53,
       "tags": [
         "監督者モデル",
         "ハーネスエンジニアリング",
@@ -211,7 +211,7 @@
       "id": "ai-agent-permission-model-least-privilege",
       "label": "AIエージェント権限モデル：最小権限原則とエアギャップアーキテクチャによるシステム保護",
       "group": "AIエージェント設計",
-      "value": 29,
+      "value": 30,
       "tags": [
         "最小権限原則",
         "エアギャップ",
@@ -302,7 +302,7 @@
       "id": "ai-assisted-system-building-non-programmers",
       "label": "プログラミング経験なしのAIによるシステム構築",
       "group": "プロンプト・AI活用",
-      "value": 14,
+      "value": 15,
       "tags": [
         "非エンジニア",
         "システム開発",
@@ -873,7 +873,7 @@
       "id": "ai-manager-role-transition-code-craftsman",
       "label": "コード職人からAIマネジャーへ：エンジニアキャリア転換期の市場価値設計",
       "group": "キャリア・働き方",
-      "value": 13,
+      "value": 14,
       "tags": [
         "AIマネジャー",
         "キャリア転換",
@@ -1055,7 +1055,7 @@
       "id": "ai-sandboxing-isolation-architecture-manufacturing",
       "label": "AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計",
       "group": "製造業・業務DX",
-      "value": 29,
+      "value": 30,
       "tags": [
         "セキュリティ",
         "リスク管理",
@@ -1068,7 +1068,7 @@
       "id": "ai-security-non-engineer-governance-framework",
       "label": "非エンジニア向けAIセキュリティガバナンス：分ける・残す・防ぐ3原則と権限管理の実装",
       "group": "ビジネス・組織",
-      "value": 29,
+      "value": 30,
       "tags": [
         "AIガバナンス",
         "セキュリティ",
@@ -2320,7 +2320,7 @@
       "id": "harness-engineering-autonomous-development",
       "label": "ハーネスエンジニアリング：Planner-Generator-Evaluator自律開発パターン",
       "group": "AIエージェント設計",
-      "value": 16,
+      "value": 17,
       "tags": [
         "ハーネスエンジニアリング",
         "自動改善ループ",
@@ -2710,7 +2710,7 @@
       "id": "llm-infrastructure-foundation-provider-redundancy",
       "label": "LLMを基幹インフラとして設計：複数プロバイダー冗長化とシステム信頼性確保の運用戦略",
       "group": "技術実装・エンジニアリング",
-      "value": 12,
+      "value": 13,
       "tags": [
         "冗長化",
         "フェイルオーバー",
@@ -3719,7 +3719,7 @@
       "id": "singularity-loop-ai-self-acceleration",
       "label": "シンギュラリティループ：AIが自律的に進化を加速させるメカニズム",
       "group": "AI戦略・社会",
-      "value": 12,
+      "value": 13,
       "tags": [
         "シンギュラリティ",
         "ASIエコノミー",
@@ -5056,6 +5056,10 @@
     },
     {
       "from": "ai-agent-governance-human-criteria",
+      "to": "ai-agent-permission-model-least-privilege"
+    },
+    {
+      "from": "ai-agent-governance-human-criteria",
       "to": "ai-content-pipeline-differentiation"
     },
     {
@@ -5073,6 +5077,10 @@
     {
       "from": "ai-agent-governance-human-criteria",
       "to": "ai-managed-service-operational-design"
+    },
+    {
+      "from": "ai-agent-governance-human-criteria",
+      "to": "ai-security-non-engineer-governance-framework"
     },
     {
       "from": "ai-agent-governance-human-criteria",
@@ -5189,6 +5197,10 @@
     {
       "from": "ai-agent-permission-model-least-privilege",
       "to": "ai-orchestrator-role"
+    },
+    {
+      "from": "ai-agent-permission-model-least-privilege",
+      "to": "ai-sandboxing-isolation-architecture-manufacturing"
     },
     {
       "from": "ai-agent-permission-model-least-privilege",
@@ -5581,6 +5593,10 @@
     {
       "from": "ai-assisted-system-building-non-programmers",
       "to": "prompt-engineering-manufacturing-application"
+    },
+    {
+      "from": "ai-assisted-system-building-non-programmers",
+      "to": "singularity-loop-ai-self-acceleration"
     },
     {
       "from": "ai-assisted-system-building-non-programmers",
@@ -18244,6 +18260,10 @@
     },
     {
       "from": "self-directed-learning-ai-era-survival-strategy",
+      "to": "agentic-engineering-supervisor-model"
+    },
+    {
+      "from": "self-directed-learning-ai-era-survival-strategy",
       "to": "ai-adoption-resistance-mitigation"
     },
     {
@@ -18285,6 +18305,10 @@
     {
       "from": "self-directed-learning-ai-era-survival-strategy",
       "to": "llm-api-rag-deployment-fundamentals"
+    },
+    {
+      "from": "self-directed-learning-ai-era-survival-strategy",
+      "to": "llm-infrastructure-foundation-provider-redundancy"
     },
     {
       "from": "self-directed-learning-ai-era-survival-strategy",
@@ -18456,6 +18480,10 @@
     },
     {
       "from": "singularity-loop-ai-self-acceleration",
+      "to": "ai-assisted-system-building-non-programmers"
+    },
+    {
+      "from": "singularity-loop-ai-self-acceleration",
       "to": "ai-automation-system-admin-differentiation-strategy"
     },
     {
@@ -18465,6 +18493,10 @@
     {
       "from": "singularity-loop-ai-self-acceleration",
       "to": "ai-labor-policy-governance-framework"
+    },
+    {
+      "from": "singularity-loop-ai-self-acceleration",
+      "to": "ai-manager-role-transition-code-craftsman"
     },
     {
       "from": "singularity-loop-ai-self-acceleration",
@@ -18497,6 +18529,10 @@
     {
       "from": "singularity-loop-ai-self-acceleration",
       "to": "environment-engineering"
+    },
+    {
+      "from": "singularity-loop-ai-self-acceleration",
+      "to": "harness-engineering-autonomous-development"
     },
     {
       "from": "singularity-loop-ai-self-acceleration",

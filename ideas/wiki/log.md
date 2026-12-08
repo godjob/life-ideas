@@ -1,5 +1,13 @@
 # Wiki 更新ログ
 
+## [2026-12-08] ingest | 【AIエージェントは“育成”しないと暴走する】「Museはあなたが雇ったバイト」米セキュリティ企業幹
+- 更新ページ: [AIエージェント権限モデル：最小権限原則とエアギャップアーキテクチャによるシステム保護](ai-agent-permission-model-least-privilege.md), [非エンジニア向けAIセキュリティガバナンス：分ける・残す・防ぐ3原則と権限管理の実装](ai-security-non-engineer-governance-framework.md), [AIエージェント組織のガバナンスと人間による選別基準設計](ai-agent-governance-human-criteria.md)
+- 出典: [【AIエージェントは“育成”しないと暴走する】「Museはあなたが雇ったバイト」](https://www.youtube.com/watch?v=5aA6m7Nngtw)
+
+## [2026-12-08] ingest | 「プログラミングはもうAIに越された」伝説のエンジニア中島聡×野田クリスタル、AIが自分で進化し始め
+- 更新ページ: [シンギュラリティループ：AIが自律的に進化を加速させるメカニズム](singularity-loop-ai-self-acceleration.md), [プログラミング経験なしのAIによるシステム構築](ai-assisted-system-building-non-programmers.md), [AI時代の個人生存戦略：自己学習とIT新スキル習得による競争力確保](self-directed-learning-ai-era-survival-strategy.md)
+- 出典: [「プログラミングはもうAIに越された」伝説のエンジニア中島聡×野田クリスタル、A](https://www.youtube.com/watch?v=pNxWeRIzRaA)
+
 ## [2026-12-07] ingest | もしも、実際にシンギュラリティが起きたら？【2026→2100年 完全版】
 - 更新ページ: [シンギュラリティループ：AIが自律的に進化を加速させるメカニズム](singularity-loop-ai-self-acceleration.md), [ASIエコノミーと社会変革：2040年を見据えた未来予測](asi-economy-societal-transformation.md), [システム管理業務のAI自動化と差別化戦略：物量作戦・クローズドネットワーク・宇宙サイバー脅威対応](ai-automation-system-admin-differentiation-strategy.md)
 - 出典: [もしも、実際にシンギュラリティが起きたら？【2026→2100年 完全版】](https://www.youtube.com/watch?v=ABzx7g1GG-4)
