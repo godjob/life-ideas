@@ -68,7 +68,7 @@
       "id": "agi-architecture-limitation-continuous-learning-long-horizon-reasoning",
       "label": "AGI実現に向けた現在のアーキテクチャ制限：継続的学習・長期推論・記憶能力の課題",
       "group": "AIエージェント設計",
-      "value": 11,
+      "value": 12,
       "tags": [
         "AGI",
         "継続学習",
@@ -133,7 +133,7 @@
       "id": "ai-adoption-resistance-mitigation",
       "label": "AI導入の抵抗感排除：ターミナル心理障壁と成功体験の設計",
       "group": "ビジネス・組織",
-      "value": 55,
+      "value": 56,
       "tags": [
         "AI導入",
         "組織変革",
@@ -302,7 +302,7 @@
       "id": "ai-assisted-system-building-non-programmers",
       "label": "プログラミング経験なしのAIによるシステム構築",
       "group": "プロンプト・AI活用",
-      "value": 15,
+      "value": 16,
       "tags": [
         "非エンジニア",
         "システム開発",
@@ -315,7 +315,7 @@
       "id": "ai-automation-system-admin-differentiation-strategy",
       "label": "システム管理業務のAI自動化と差別化戦略：物量作戦・クローズドネットワーク・宇宙サイバー脅威対応",
       "group": "AI戦略・社会",
-      "value": 15,
+      "value": 17,
       "tags": [
         "システム管理",
         "自動化",
@@ -393,7 +393,7 @@
       "id": "ai-budget-management-roi-optimization",
       "label": "AI予算管理とROI最適化：隠れたコスト削減ポイントと運用効率化",
       "group": "技術実装・エンジニアリング",
-      "value": 28,
+      "value": 29,
       "tags": [
         "コスト最適化",
         "プロンプト最適化",
@@ -821,7 +821,7 @@
       "id": "ai-labor-market-shift-capital-strategy",
       "label": "AI時代の労働市場シフトと資本戦略：職位から人的・社会・金融資本への転換",
       "group": "AI戦略・社会",
-      "value": 16,
+      "value": 17,
       "tags": [
         "労働市場",
         "資本戦略",
@@ -1055,7 +1055,7 @@
       "id": "ai-sandboxing-isolation-architecture-manufacturing",
       "label": "AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計",
       "group": "製造業・業務DX",
-      "value": 30,
+      "value": 31,
       "tags": [
         "セキュリティ",
         "リスク管理",
@@ -1068,7 +1068,7 @@
       "id": "ai-security-non-engineer-governance-framework",
       "label": "非エンジニア向けAIセキュリティガバナンス：分ける・残す・防ぐ3原則と権限管理の実装",
       "group": "ビジネス・組織",
-      "value": 30,
+      "value": 31,
       "tags": [
         "AIガバナンス",
         "セキュリティ",
@@ -1288,7 +1288,7 @@
       "id": "as-little-ai-as-possible-principle",
       "label": "As Little AI As Possible原則：AIと従来ロジックの適切な使い分け設計",
       "group": "技術実装・エンジニアリング",
-      "value": 22,
+      "value": 23,
       "tags": [
         "システム設計",
         "AI導入",
@@ -1418,7 +1418,7 @@
       "id": "capability-overhang-user-activation-gap",
       "label": "Capability Overhang：AIモデル能力とユーザー活用ギャップの埋め方",
       "group": "ビジネス・組織",
-      "value": 6,
+      "value": 7,
       "tags": [
         "AI導入",
         "組織変革",
@@ -1456,7 +1456,7 @@
       "id": "ceo-technical-background-operational-excellence",
       "label": "CEO技術背景と組織実行力：エンジニア出身リーダーが実現する品質・改善文化",
       "group": "ビジネス・組織",
-      "value": 5,
+      "value": 7,
       "tags": [
         "経営判断",
         "リーダーシップ",
@@ -1469,7 +1469,7 @@
       "id": "china-ai-semiconductor-geopolitics",
       "label": "中国AI・半導体産業の地政学的影響：Kimi K3とCXMTが変える世界情勢",
       "group": "AI戦略・社会",
-      "value": 12,
+      "value": 13,
       "tags": [
         "地政学リスク",
         "国際競争力",
@@ -1482,7 +1482,7 @@
       "id": "citizen-development-ai-manufacturing",
       "label": "市民開発：製造業におけるAIツール活用と生産性向上",
       "group": "製造業・業務DX",
-      "value": 5,
+      "value": 6,
       "tags": [
         "市民開発",
         "人手不足",
@@ -1789,7 +1789,7 @@
       "id": "construction-industry-ai-agent-dx",
       "label": "建設業界におけるAIエージェントと現場DX：ベテランノウハウのデータ化と施工管理効率化",
       "group": "製造業・業務DX",
-      "value": 3,
+      "value": 4,
       "tags": [
         "業務効率化",
         "暗黙知",
@@ -1815,7 +1815,7 @@
       "id": "context-window-scaling-limitation-smart-extraction-architecture",
       "label": "コンテキストウィンドウスケーリングの限界と賢い抽出・統合アーキテクチャ：ダクトテープ的解決からの脱却",
       "group": "AIエージェント設計",
-      "value": 6,
+      "value": 7,
       "tags": [
         "AGI",
         "コンテキスト管理",
@@ -1892,7 +1892,7 @@
       "id": "custom-tool-development-ai-empowerment",
       "label": "カスタムツール自前開発とAI化：ニッチ市場向けサービス創出の新パターン",
       "group": "ビジネス・組織",
-      "value": 10,
+      "value": 11,
       "tags": [
         "ニッチ市場",
         "カスタムツール",
@@ -2087,7 +2087,7 @@
       "id": "edge-ai-system-design-production-skills",
       "label": "エッジAIシステム設計：本番環境のメモリ最適化とハードウェア制約実装スキル",
       "group": "技術実装・エンジニアリング",
-      "value": 14,
+      "value": 15,
       "tags": [
         "エッジAI",
         "メモリ最適化",
@@ -2320,7 +2320,7 @@
       "id": "harness-engineering-autonomous-development",
       "label": "ハーネスエンジニアリング：Planner-Generator-Evaluator自律開発パターン",
       "group": "AIエージェント設計",
-      "value": 17,
+      "value": 18,
       "tags": [
         "ハーネスエンジニアリング",
         "自動改善ループ",
@@ -2450,7 +2450,7 @@
       "id": "innovation-productivity-national-competitiveness",
       "label": "イノベーションと生産性が国家競争力に与える影響",
       "group": "AI戦略・社会",
-      "value": 6,
+      "value": 7,
       "tags": [
         "国家競争力",
         "イノベーション",
@@ -2593,7 +2593,7 @@
       "id": "judgment-ai-model-manufacturing-application",
       "label": "判定特化型AIモデルの製造業応用：品質検査と異常検知",
       "group": "製造業・業務DX",
-      "value": 6,
+      "value": 7,
       "tags": [
         "品質検査",
         "異常検知",
@@ -2736,7 +2736,7 @@
       "id": "llm-tiered-execution-pattern",
       "label": "段階的LLM実行パターン：大規模モデルで計画、軽量ローカルモデルで実装する効率化設計",
       "group": "技術実装・エンジニアリング",
-      "value": 14,
+      "value": 16,
       "tags": [
         "LLM運用",
         "コスト最適化",
@@ -2775,7 +2775,7 @@
       "id": "local-llm-deployment-architecture",
       "label": "ローカルLLMデプロイメント・アーキテクチャ：Ollama・OpenClawによるオンプレミスAI運用",
       "group": "技術実装・エンジニアリング",
-      "value": 26,
+      "value": 27,
       "tags": [
         "ローカルLLM",
         "オンプレミスAI",
@@ -2852,7 +2852,7 @@
       "id": "management-delegation-socks-theory-approval-risk",
       "label": "マネジメントにおける仕事の任せ方と責任構造：靴下理論と「承認」によるリスク引き受け",
       "group": "ビジネス・組織",
-      "value": 4,
+      "value": 5,
       "tags": [
         "リーダーシップ",
         "組織設計",
@@ -2865,7 +2865,7 @@
       "id": "manufacturing-ai-opportunities",
       "label": "製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革",
       "group": "製造業・業務DX",
-      "value": 100,
+      "value": 101,
       "tags": [
         "デジタル変革",
         "自動化",
@@ -2878,7 +2878,7 @@
       "id": "manufacturing-ai-quick-wins",
       "label": "製造業のAI即日適用パターン：資料処理と修正要望の自動化",
       "group": "製造業・業務DX",
-      "value": 51,
+      "value": 54,
       "tags": [
         "AI導入",
         "自動化",
@@ -2917,7 +2917,7 @@
       "id": "manufacturing-email-automation-adoption-resistance",
       "label": "製造業のメール自動化導入：現場スタッフの抵抗感排除と既存知識資産の活用",
       "group": "製造業・業務DX",
-      "value": 5,
+      "value": 6,
       "tags": [
         "メール自動化",
         "抵抗感排除",
@@ -3073,7 +3073,7 @@
       "id": "missing-link-ai-productivity-gap",
       "label": "AI生産性向上のミッシングリンク：個の効率化から組織変革へ",
       "group": "ビジネス・組織",
-      "value": 6,
+      "value": 7,
       "tags": [
         "組織変革",
         "生産性向上",
@@ -3306,7 +3306,7 @@
       "id": "palantir-fde-user-centric-deployment",
       "label": "パランティアのFDE戦略：現場密着型開発とユーザー共創による導入成功",
       "group": "ビジネス・組織",
-      "value": 12,
+      "value": 13,
       "tags": [
         "FDE戦略",
         "ユーザー共創",
@@ -3409,7 +3409,7 @@
       "id": "preemptive-workflow-optimization-ai-migration",
       "label": "AI導入前の先制的業務フロー最適化：スムーズな移行設計と運用ナレッジ標準化",
       "group": "ビジネス・組織",
-      "value": 10,
+      "value": 11,
       "tags": [
         "AI導入",
         "業務フロー再設計",
@@ -3422,7 +3422,7 @@
       "id": "process-ax-ai-reconstruction-strategy",
       "label": "プロセスAX：AIによる経営再構築戦略",
       "group": "ビジネス・組織",
-      "value": 10,
+      "value": 12,
       "tags": [
         "組織変革",
         "AI導入",
@@ -3461,7 +3461,7 @@
       "id": "prompt-clarity-management-feedback-loop",
       "label": "プロンプト明確性とマネジメント：AIフィードバックループによるスキル向上",
       "group": "プロンプト・AI活用",
-      "value": 18,
+      "value": 19,
       "tags": [
         "プロンプト設計",
         "指示設計",
@@ -3551,7 +3551,7 @@
       "id": "quantified-self-ai-feedback-loop",
       "label": "量的自己記録とAI分析の相乗効果：データ資産化と継続的改善",
       "group": "個人OS・知識管理",
-      "value": 26,
+      "value": 27,
       "tags": [
         "量的自己記録",
         "AI分析",
@@ -3642,7 +3642,7 @@
       "id": "saas-decline-ai-replacement-strategy",
       "label": "AI台頭によるSaaS終焉予測とポストSaaS時代のシステム戦略",
       "group": "AI戦略・社会",
-      "value": 3,
+      "value": 5,
       "tags": [
         "ビジネス戦略",
         "システム設計",
@@ -3654,7 +3654,7 @@
       "id": "satellite-constellation-internet-infrastructure",
       "label": "衛星コンステレーションとインターネットインフラ：Starlinkによる通信革命",
       "group": "AI戦略・社会",
-      "value": 3,
+      "value": 4,
       "tags": [
         "宇宙ビジネス",
         "衛星通信",
@@ -3680,7 +3680,7 @@
       "id": "semiconductor-export-control-compliance-governance",
       "label": "半導体輸出規制・コンプライアンスとガバナンス：地政学リスクとトレーサビリティ管理",
       "group": "AI戦略・社会",
-      "value": 3,
+      "value": 5,
       "tags": [
         "地政学リスク",
         "サプライチェーン",
@@ -3835,7 +3835,7 @@
       "id": "software-paradigm-evolution-1-0-2-0-3-0",
       "label": "ソフトウェアパラダイムの進化：Software 1.0→2.0→3.0の段階的移行と使い分け戦略",
       "group": "技術実装・エンジニアリング",
-      "value": 5,
+      "value": 6,
       "tags": [
         "ソフトウェアパラダイム",
         "LLM基盤",
@@ -3900,7 +3900,7 @@
       "id": "speed-first-prototyping",
       "label": "速さが命題：検討より先にプロトタイプを出す姿勢",
       "group": "ビジネス・組織",
-      "value": 22,
+      "value": 24,
       "tags": [
         "組織変革",
         "プロトタイピング",
@@ -3952,7 +3952,7 @@
       "id": "system-development-velocity-acceleration-ai-tools",
       "label": "システム開発速度の劇的加速：数週間から1日への実装期間短縮と現場課題解決の民主化",
       "group": "ビジネス・組織",
-      "value": 18,
+      "value": 19,
       "tags": [
         "組織変革",
         "AI導入",
@@ -3978,7 +3978,7 @@
       "id": "tesla-cybercab-vertical-integration-strategy",
       "label": "テスラ サイバーキャブ：完全無人自動運転と垂直統合戦略",
       "group": "ビジネス・組織",
-      "value": 4,
+      "value": 5,
       "tags": [
         "自動運転",
         "垂直統合",
@@ -3991,7 +3991,7 @@
       "id": "tiered-ai-model-planning-verification-execution",
       "label": "段階的AIモデル活用の3フェーズ設計：軽量モデル計画→中堅モデル検証→高級モデル実行",
       "group": "技術実装・エンジニアリング",
-      "value": 9,
+      "value": 10,
       "tags": [
         "コスト最適化",
         "API利用",
@@ -4037,6 +4037,19 @@
         "リーダーシップ",
         "継続学習",
         "生産性格差"
+      ]
+    },
+    {
+      "id": "two-frontiers-of-intelligence-economic-utility",
+      "label": "知能の2つのフロンティア：技術的進化と経済的ユーティリティの実装戦略",
+      "group": "AI戦略・社会",
+      "value": 3,
+      "tags": [
+        "AI導入",
+        "ビジネス戦略",
+        "生産性格差",
+        "業務フロー再設計",
+        "コスト最適化"
       ]
     },
     {
@@ -4166,6 +4179,19 @@
         "開発フロー",
         "コンテキスト管理",
         "環境最適化"
+      ]
+    },
+    {
+      "id": "zero-app-os-ephemeral-software-paradigm",
+      "label": "Zero-App OS：AIによる即時プログラム生成とアプリ不要のオペレーティングシステム",
+      "group": "技術実装・エンジニアリング",
+      "value": 3,
+      "tags": [
+        "システム設計",
+        "AIアーキテクチャ",
+        "ローカルLLM",
+        "SaaS終焉",
+        "自動化"
       ]
     }
   ],
@@ -5548,6 +5574,10 @@
     },
     {
       "from": "ai-assisted-system-building-non-programmers",
+      "to": "ai-automation-system-admin-differentiation-strategy"
+    },
+    {
+      "from": "ai-assisted-system-building-non-programmers",
       "to": "ai-self-improvement-development-acceleration"
     },
     {
@@ -5596,11 +5626,23 @@
     },
     {
       "from": "ai-assisted-system-building-non-programmers",
+      "to": "saas-decline-ai-replacement-strategy"
+    },
+    {
+      "from": "ai-assisted-system-building-non-programmers",
       "to": "singularity-loop-ai-self-acceleration"
     },
     {
       "from": "ai-assisted-system-building-non-programmers",
+      "to": "speed-first-prototyping"
+    },
+    {
+      "from": "ai-assisted-system-building-non-programmers",
       "to": "system-development-velocity-acceleration-ai-tools"
+    },
+    {
+      "from": "ai-assisted-system-building-non-programmers",
+      "to": "zero-app-os-ephemeral-software-paradigm"
     },
     {
       "from": "ai-automation-system-admin-differentiation-strategy",
@@ -7453,6 +7495,10 @@
     {
       "from": "ai-first-strategy-enterprise-adoption",
       "to": "system-development-velocity-acceleration-ai-tools"
+    },
+    {
+      "from": "ai-first-strategy-enterprise-adoption",
+      "to": "two-frontiers-of-intelligence-economic-utility"
     },
     {
       "from": "ai-frontier-diffusion-control",
@@ -9528,11 +9574,19 @@
     },
     {
       "from": "approval-workflow-simplification-competitive-advantage",
+      "to": "ceo-technical-background-operational-excellence"
+    },
+    {
+      "from": "approval-workflow-simplification-competitive-advantage",
       "to": "claude-code-virtual-company"
     },
     {
       "from": "approval-workflow-simplification-competitive-advantage",
       "to": "claude-md-governance"
+    },
+    {
+      "from": "approval-workflow-simplification-competitive-advantage",
+      "to": "management-delegation-socks-theory-approval-risk"
     },
     {
       "from": "approval-workflow-simplification-competitive-advantage",
@@ -9552,7 +9606,15 @@
     },
     {
       "from": "approval-workflow-simplification-competitive-advantage",
+      "to": "prompt-clarity-management-feedback-loop"
+    },
+    {
+      "from": "approval-workflow-simplification-competitive-advantage",
       "to": "qms-style-ai-prompt-governance"
+    },
+    {
+      "from": "approval-workflow-simplification-competitive-advantage",
+      "to": "speed-first-prototyping"
     },
     {
       "from": "as-little-ai-as-possible-principle",
@@ -9975,6 +10037,10 @@
       "to": "system-development-velocity-acceleration-ai-tools"
     },
     {
+      "from": "capability-overhang-user-activation-gap",
+      "to": "two-frontiers-of-intelligence-economic-utility"
+    },
+    {
       "from": "causal-inference-ai-personalized-medicine",
       "to": "ai-as-scientific-instrument-verification-loop"
     },
@@ -10060,7 +10126,19 @@
     },
     {
       "from": "ceo-technical-background-operational-excellence",
+      "to": "manufacturing-ai-quick-wins"
+    },
+    {
+      "from": "ceo-technical-background-operational-excellence",
+      "to": "process-ax-ai-reconstruction-strategy"
+    },
+    {
+      "from": "ceo-technical-background-operational-excellence",
       "to": "smile-curve-strategy"
+    },
+    {
+      "from": "ceo-technical-background-operational-excellence",
+      "to": "tesla-cybercab-vertical-integration-strategy"
     },
     {
       "from": "ceo-technical-background-operational-excellence",
@@ -10101,6 +10179,10 @@
     {
       "from": "china-ai-semiconductor-geopolitics",
       "to": "open-vs-closed-ai-model-strategy"
+    },
+    {
+      "from": "china-ai-semiconductor-geopolitics",
+      "to": "semiconductor-export-control-compliance-governance"
     },
     {
       "from": "china-ai-semiconductor-geopolitics",
@@ -12660,6 +12742,10 @@
     },
     {
       "from": "geopolitical-narrative-multidimensional-analysis",
+      "to": "china-ai-semiconductor-geopolitics"
+    },
+    {
+      "from": "geopolitical-narrative-multidimensional-analysis",
       "to": "claude-md-governance"
     },
     {
@@ -12697,6 +12783,10 @@
     {
       "from": "geopolitical-narrative-multidimensional-analysis",
       "to": "self-directed-learning-ai-era-survival-strategy"
+    },
+    {
+      "from": "geopolitical-narrative-multidimensional-analysis",
+      "to": "semiconductor-export-control-compliance-governance"
     },
     {
       "from": "geopolitical-narrative-multidimensional-analysis",
@@ -13693,6 +13783,10 @@
     {
       "from": "jaxa-space-strategy-fund",
       "to": "japan-ai-strategy-global-competition"
+    },
+    {
+      "from": "jaxa-space-strategy-fund",
+      "to": "satellite-constellation-internet-infrastructure"
     },
     {
       "from": "jaxa-space-strategy-fund",
@@ -15980,7 +16074,15 @@
     },
     {
       "from": "missing-link-ai-productivity-gap",
+      "to": "ai-labor-market-shift-capital-strategy"
+    },
+    {
+      "from": "missing-link-ai-productivity-gap",
       "to": "meta-skills-ai-era"
+    },
+    {
+      "from": "missing-link-ai-productivity-gap",
+      "to": "two-frontiers-of-intelligence-economic-utility"
     },
     {
       "from": "missing-link-ai-productivity-gap",
@@ -18224,7 +18326,15 @@
     },
     {
       "from": "saas-decline-ai-replacement-strategy",
+      "to": "manufacturing-ai-quick-wins"
+    },
+    {
+      "from": "saas-decline-ai-replacement-strategy",
       "to": "software-paradigm-evolution-1-0-2-0-3-0"
+    },
+    {
+      "from": "saas-decline-ai-replacement-strategy",
+      "to": "zero-app-os-ephemeral-software-paradigm"
     },
     {
       "from": "satellite-constellation-internet-infrastructure",
@@ -18880,11 +18990,19 @@
     },
     {
       "from": "software-paradigm-evolution-1-0-2-0-3-0",
+      "to": "custom-tool-development-ai-empowerment"
+    },
+    {
+      "from": "software-paradigm-evolution-1-0-2-0-3-0",
       "to": "daily-habit-routine-design-productivity-multiplication"
     },
     {
       "from": "software-paradigm-evolution-1-0-2-0-3-0",
       "to": "github-life-management"
+    },
+    {
+      "from": "software-paradigm-evolution-1-0-2-0-3-0",
+      "to": "judgment-ai-model-manufacturing-application"
     },
     {
       "from": "software-paradigm-evolution-1-0-2-0-3-0",
@@ -18913,6 +19031,10 @@
     {
       "from": "software-paradigm-evolution-1-0-2-0-3-0",
       "to": "saas-decline-ai-replacement-strategy"
+    },
+    {
+      "from": "software-paradigm-evolution-1-0-2-0-3-0",
+      "to": "zero-app-os-ephemeral-software-paradigm"
     },
     {
       "from": "sovereign-ai-national-security-strategy",
@@ -18949,6 +19071,10 @@
     {
       "from": "sovereign-ai-national-security-strategy",
       "to": "inference-era-gpu-infrastructure-strategy"
+    },
+    {
+      "from": "sovereign-ai-national-security-strategy",
+      "to": "innovation-productivity-national-competitiveness"
     },
     {
       "from": "sovereign-ai-national-security-strategy",
@@ -19113,6 +19239,10 @@
     {
       "from": "speed-first-prototyping",
       "to": "automated-content-distribution"
+    },
+    {
+      "from": "speed-first-prototyping",
+      "to": "ceo-technical-background-operational-excellence"
     },
     {
       "from": "speed-first-prototyping",
@@ -19631,6 +19761,66 @@
       "to": "unlearning-capability-ai-era-competition"
     },
     {
+      "from": "two-frontiers-of-intelligence-economic-utility",
+      "to": "agi-architecture-limitation-continuous-learning-long-horizon-reasoning"
+    },
+    {
+      "from": "two-frontiers-of-intelligence-economic-utility",
+      "to": "ai-adoption-resistance-mitigation"
+    },
+    {
+      "from": "two-frontiers-of-intelligence-economic-utility",
+      "to": "ai-budget-management-roi-optimization"
+    },
+    {
+      "from": "two-frontiers-of-intelligence-economic-utility",
+      "to": "as-little-ai-as-possible-principle"
+    },
+    {
+      "from": "two-frontiers-of-intelligence-economic-utility",
+      "to": "capability-overhang-user-activation-gap"
+    },
+    {
+      "from": "two-frontiers-of-intelligence-economic-utility",
+      "to": "construction-industry-ai-agent-dx"
+    },
+    {
+      "from": "two-frontiers-of-intelligence-economic-utility",
+      "to": "context-window-scaling-limitation-smart-extraction-architecture"
+    },
+    {
+      "from": "two-frontiers-of-intelligence-economic-utility",
+      "to": "harness-engineering-autonomous-development"
+    },
+    {
+      "from": "two-frontiers-of-intelligence-economic-utility",
+      "to": "llm-tiered-execution-pattern"
+    },
+    {
+      "from": "two-frontiers-of-intelligence-economic-utility",
+      "to": "manufacturing-ai-opportunities"
+    },
+    {
+      "from": "two-frontiers-of-intelligence-economic-utility",
+      "to": "manufacturing-email-automation-adoption-resistance"
+    },
+    {
+      "from": "two-frontiers-of-intelligence-economic-utility",
+      "to": "missing-link-ai-productivity-gap"
+    },
+    {
+      "from": "two-frontiers-of-intelligence-economic-utility",
+      "to": "palantir-fde-user-centric-deployment"
+    },
+    {
+      "from": "two-frontiers-of-intelligence-economic-utility",
+      "to": "preemptive-workflow-optimization-ai-migration"
+    },
+    {
+      "from": "two-frontiers-of-intelligence-economic-utility",
+      "to": "process-ax-ai-reconstruction-strategy"
+    },
+    {
       "from": "ultra-marathon-strategy-ai-pacing-nutrition-mental",
       "to": "ai-coaching-personalization-wearable-integration"
     },
@@ -20041,6 +20231,62 @@
     {
       "from": "worktree-parallel-task-workflow",
       "to": "speed-first-prototyping"
+    },
+    {
+      "from": "zero-app-os-ephemeral-software-paradigm",
+      "to": "ai-assisted-system-building-non-programmers"
+    },
+    {
+      "from": "zero-app-os-ephemeral-software-paradigm",
+      "to": "ai-automation-system-admin-differentiation-strategy"
+    },
+    {
+      "from": "zero-app-os-ephemeral-software-paradigm",
+      "to": "ai-sandboxing-isolation-architecture-manufacturing"
+    },
+    {
+      "from": "zero-app-os-ephemeral-software-paradigm",
+      "to": "ai-security-non-engineer-governance-framework"
+    },
+    {
+      "from": "zero-app-os-ephemeral-software-paradigm",
+      "to": "citizen-development-ai-manufacturing"
+    },
+    {
+      "from": "zero-app-os-ephemeral-software-paradigm",
+      "to": "edge-ai-system-design-production-skills"
+    },
+    {
+      "from": "zero-app-os-ephemeral-software-paradigm",
+      "to": "llm-tiered-execution-pattern"
+    },
+    {
+      "from": "zero-app-os-ephemeral-software-paradigm",
+      "to": "local-llm-deployment-architecture"
+    },
+    {
+      "from": "zero-app-os-ephemeral-software-paradigm",
+      "to": "manufacturing-ai-quick-wins"
+    },
+    {
+      "from": "zero-app-os-ephemeral-software-paradigm",
+      "to": "quantified-self-ai-feedback-loop"
+    },
+    {
+      "from": "zero-app-os-ephemeral-software-paradigm",
+      "to": "saas-decline-ai-replacement-strategy"
+    },
+    {
+      "from": "zero-app-os-ephemeral-software-paradigm",
+      "to": "software-paradigm-evolution-1-0-2-0-3-0"
+    },
+    {
+      "from": "zero-app-os-ephemeral-software-paradigm",
+      "to": "system-development-velocity-acceleration-ai-tools"
+    },
+    {
+      "from": "zero-app-os-ephemeral-software-paradigm",
+      "to": "tiered-ai-model-planning-verification-execution"
     }
   ]
 }
