@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T10:04:52+09:00",
+  "generatedAt": "2026-12-09T19:08:50+09:00",
   "weekly": {
-    "commitCount": 33,
+    "commitCount": 35,
     "byDay": [
       {
         "date": "2026-12-03",
@@ -29,12 +29,12 @@
       },
       {
         "date": "2026-12-09",
-        "count": 1
+        "count": 3
       }
     ]
   },
   "byDirectory": {
-    "scrap": 8,
+    "scrap": 9,
     "ideas": 0,
     "health": 12,
     "books": 2,
@@ -42,6 +42,14 @@
     "other": 24
   },
   "recentCommits": [
+    {
+      "date": "2026-12-09",
+      "message": "scrap: 2026-12-09 元テスラ社長がイーロン・マスク率いるテスラでの急成・XユーザーのSatya Nadellaさん: 「T・【SPEXA2026取材】宇宙産業の全体像をつかむほか2件"
+    },
+    {
+      "date": "2026-12-09",
+      "message": "朝刊: 2026-12-09 Morning Edition生成"
+    },
     {
       "date": "2026-12-09",
       "message": "news: 2026-12-09 記事まとめを自動生成"
@@ -53,14 +61,6 @@
     {
       "date": "2026-12-08",
       "message": "朝刊: 2026-12-08 Morning Edition生成"
-    },
-    {
-      "date": "2026-12-08",
-      "message": "news: 2026-12-08 記事まとめを自動生成"
-    },
-    {
-      "date": "2026-12-07",
-      "message": "wiki: AI時代のシステム管理者の差別化戦略の誤字修正と関連ページ3件の復元"
     }
   ]
 }
