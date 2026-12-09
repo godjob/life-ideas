@@ -1,12 +1,8 @@
 {
-  "generatedAt": "2026-12-09T19:08:50+09:00",
+  "generatedAt": "2026-12-10T02:50:12+09:00",
   "weekly": {
-    "commitCount": 35,
+    "commitCount": 33,
     "byDay": [
-      {
-        "date": "2026-12-03",
-        "count": 3
-      },
       {
         "date": "2026-12-04",
         "count": 4
@@ -30,18 +26,26 @@
       {
         "date": "2026-12-09",
         "count": 3
+      },
+      {
+        "date": "2026-12-10",
+        "count": 1
       }
     ]
   },
   "byDirectory": {
-    "scrap": 9,
+    "scrap": 8,
     "ideas": 0,
-    "health": 12,
+    "health": 11,
     "books": 2,
     "portfolio": 0,
     "other": 24
   },
   "recentCommits": [
+    {
+      "date": "2026-12-10",
+      "message": "news: 2026-12-10 記事まとめを自動生成"
+    },
     {
       "date": "2026-12-09",
       "message": "scrap: 2026-12-09 元テスラ社長がイーロン・マスク率いるテスラでの急成・XユーザーのSatya Nadellaさん: 「T・【SPEXA2026取材】宇宙産業の全体像をつかむほか2件"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-08",
       "message": "scrap: 2026-12-08 「プログラミングはもうAIに越された」伝説のエンジ・【AIエージェントは“育成”しないと暴走する】「M"
-    },
-    {
-      "date": "2026-12-08",
-      "message": "朝刊: 2026-12-08 Morning Edition生成"
     }
   ]
 }
