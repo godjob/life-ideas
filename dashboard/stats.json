@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T16:23:30+09:00",
+  "generatedAt": "2026-12-11T22:31:52+09:00",
   "weekly": {
-    "commitCount": 31,
+    "commitCount": 33,
     "byDay": [
       {
         "date": "2026-12-05",
@@ -29,19 +29,27 @@
       },
       {
         "date": "2026-12-11",
-        "count": 1
+        "count": 3
       }
     ]
   },
   "byDirectory": {
-    "scrap": 6,
+    "scrap": 5,
     "ideas": 0,
-    "health": 9,
-    "books": 2,
+    "health": 10,
+    "books": 1,
     "portfolio": 0,
     "other": 24
   },
   "recentCommits": [
+    {
+      "date": "2026-12-11",
+      "message": "ランニング記録更新: import_running.py実行"
+    },
+    {
+      "date": "2026-12-11",
+      "message": "朝刊: 2026-12-11 Morning Edition生成"
+    },
     {
       "date": "2026-12-11",
       "message": "news: 2026-12-11 記事まとめを自動生成"
@@ -53,14 +61,6 @@
     {
       "date": "2026-12-10",
       "message": "news: 2026-12-10 記事まとめを自動生成"
-    },
-    {
-      "date": "2026-12-09",
-      "message": "scrap: 2026-12-09 元テスラ社長がイーロン・マスク率いるテスラでの急成・XユーザーのSatya Nadellaさん: 「T・【SPEXA2026取材】宇宙産業の全体像をつかむほか2件"
-    },
-    {
-      "date": "2026-12-09",
-      "message": "朝刊: 2026-12-09 Morning Edition生成"
     }
   ]
 }
