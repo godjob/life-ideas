@@ -1,7 +1,32 @@
 {
  "version": 1,
- "generated": "2026-12-05",
+ "generated": "2026-12-11",
  "runs": [
+  {
+   "id": "2026-12-10_0512",
+   "date": "2026-12-10",
+   "weekday": "木",
+   "dist_km": 3.27,
+   "duration_s": 1066,
+   "pace_s": 326,
+   "moving_pace_s": 326,
+   "stop_s": 0,
+   "climb_m": 23,
+   "hr_avg": 141,
+   "hr_max": 154,
+   "drift_bpm": -6,
+   "zone_pct": [
+    0,
+    13,
+    83,
+    4,
+    0
+   ],
+   "headline": "前半の5:10/kmから後半にかけて大きく失速した3.27km",
+   "memo": "奈良マラソン最後の刺激入れ",
+   "race": null,
+   "file": "2026/2026-12-10_0512.json"
+  },
   {
    "id": "2026-12-05_0848",
    "date": "2026-12-05",
