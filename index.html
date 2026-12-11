@@ -448,20 +448,27 @@
     .run-race-kpis { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 0; }
     .run-race-kpis .run-kpi { background: #f8f9fc; }
     .run-race .run-h { margin-top: 14px; }
-    .run-race table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
-    .run-race th { color: #888; font-weight: 600; font-size: 0.75rem; text-align: left; padding: 4px 4px; border-bottom: 1px solid #e2e2e8; white-space: nowrap; }
-    .run-race td { padding: 5px 4px; border-bottom: 1px solid #f0f0f0; white-space: nowrap; font-variant-numeric: tabular-nums; }
-    .run-race .num { text-align: right; }
-    .run-race tr[data-id] { cursor: pointer; }
-    .run-race tr[data-id]:hover { background: #fff4f6; }
-    .run-race tr.run-race-cur td { font-weight: 700; color: #1a1a2e; background: #f3f4f8; }
+    .run-race table, .race-embed table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+    .run-race th, .race-embed th { color: #888; font-weight: 600; font-size: 0.75rem; text-align: left; padding: 4px 4px; border-bottom: 1px solid #e2e2e8; white-space: nowrap; }
+    .run-race td, .race-embed td { padding: 5px 4px; border-bottom: 1px solid #f0f0f0; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .run-race .num, .race-embed .num { text-align: right; }
+    .run-race tr[data-id], .race-embed tr[data-id] { cursor: pointer; }
+    .run-race tr[data-id]:hover, .race-embed tr[data-id]:hover { background: #fff4f6; }
+    .run-race tr.run-race-cur td, .race-embed tr.run-race-cur td { font-weight: 700; color: #1a1a2e; background: #f3f4f8; }
     .run-race-bar { display: inline-block; height: 10px; border-radius: 0 3px 3px 0; background: #6b7a90; vertical-align: -1px; }
     .run-race-cur .run-race-bar { background: #e94560; }
     .run-race-ahead { color: #1d7a6e; }
     .run-race-behind { color: #c0392b; }
     .run-race-gap { display: block; width: 100%; max-width: 560px; height: auto; margin: 4px 0 6px; }
-    .run-race details summary { cursor: pointer; color: #1a1a2e; font-weight: 600; padding: 6px 0; font-size: 0.85rem; }
+    .run-race details summary, .race-embed details summary { cursor: pointer; color: #1a1a2e; font-weight: 600; padding: 6px 0; font-size: 0.85rem; }
     .run-race-mark { margin-right: 4px; }
+    /* 大会ページに差し込んだ走行の部品（build_event_pages.py の目印） */
+    .race-embed { margin: 0 0 8px; }
+    .race-embed .run-kpis { margin-top: 12px; }
+    .race-embed .run-chart { margin-bottom: 8px; }
+    .markdown-body .race-embed table { display: table; margin: 0; }
+    .race-embed .run-pager { margin-top: 12px; }
+    .race-embed .run-cmp-name { font-weight: 600; color: #1a1a2e; font-size: 0.9rem; margin: 0 0 4px; }
 
     /* ===== Booksタブ専用スタイル ===== */
     .book-cover-wrap {
@@ -842,7 +849,7 @@
 <script>
   const REPO = 'godjob/life-ideas';
   const BRANCH = 'main';
-  const VERSION = 'v1.78';
+  const VERSION = 'v1.79';
   let currentTab = 'clips';
   let allFiles = [];
   let currentFileIndex = -1;
@@ -3393,13 +3400,14 @@
     const m = location.hash.match(/^#run=([\w-]+)$/);
     return m ? m[1] : null;
   }
-  function setRunHash(id, push) {
+  function setRunHash(id, push, raw) {
     const want = id ? '#run=' + id : '';
     if (location.hash === want) return;
     try {
       const url = location.pathname + location.search + want;
-      if (push) history.pushState(id ? { run: id } : null, '', url);
-      else history.replaceState(id ? { run: id } : null, '', url);
+      const st = id ? (raw ? { run: id, raw: true } : { run: id }) : null;  // raw=レースの走行を大会ページへ移さず素の詳細で見る
+      if (push) history.pushState(st, '', url);
+      else history.replaceState(st, '', url);
     } catch (e) { /* noop */ }
   }
   function setRunView(v) {
@@ -3536,6 +3544,99 @@
     const listEl = document.getElementById('file-list');
     const r = await showRunDoc('events', `${EVENTS_DIR}/${id}.md`, listEl.children[2] || null, { keepHash: true });
     if (r) r.contentEl.scrollTop = 0;
+    if (r) await fillRaceEmbeds(r.contentEl, r.seq);
+  }
+
+  // 走行→大会の対応表（build_event_pages.py の runs.json）。取れたときだけ覚える
+  let runEventMapCache = null;
+  async function raceEventFor(runId) {
+    if (!runEventMapCache) {
+      try { runEventMapCache = JSON.parse(await fetchContent(`${EVENTS_DIR}/runs.json`)); }
+      catch (e) { return null; }
+    }
+    return runEventMapCache[runId] || null;
+  }
+
+  // 出場した大会のページに、走行の部品を差し込む。md 側の目印:
+  // <div class="race-embed" data-run="<走行id>" data-part="result|chart|compare|details"></div>
+  async function fillRaceEmbeds(contentEl, seq) {
+    const slots = [...contentEl.querySelectorAll('.race-embed[data-run]')];
+    if (!slots.length) return;
+    const id = slots[0].dataset.run;
+    let run, neighbors = {};
+    try {
+      const all = await loadRunsIndex();
+      const i = all.findIndex(r => r.id === id);
+      const entry = i >= 0 ? all[i] : null;
+      if (i >= 0) neighbors = { newer: all[i - 1] || null, older: all[i + 1] || null, scope: '' };
+      const file = entry && entry.file ? entry.file : `${id.slice(0, 4)}/${id}.json`;
+      run = JSON.parse(await fetchContent(`${RUNS_DIR}/${file}`));
+    } catch (e) {
+      if (seq !== runRenderSeq) return;
+      slots[0].innerHTML = `<p class="run-error">走行データを読み込めませんでした（${runEsc(id)}）</p>`;
+      return;
+    }
+    if (currentTab !== 'running' || seq !== runRenderSeq) return;
+    const rc = run.race || {};
+    const s = run.summary || {};
+    const d = runDetailParts(run);
+    const rp = run.race ? runRaceParts(rc) : null;
+    const c = rp && rp.c;
+    const fold = (title, inner) => inner ? `<details><summary>${title}</summary>${inner}</details>` : '';
+    const html = {
+      result: () => `<div class="race-embed">${resultHtml()}</div>`,
+    };
+    function resultHtml() {
+      const k = runKpi;
+      const kpis = [
+        k('ネットタイム', runFmtDur(rc.net_s), '', rc.is_pb ? '🏆 自己ベスト' : (rc.rank ? `${runEsc(rc.category)} ${rc.rank_of}本中 ${rc.rank}番目` : '')),
+        k('平均ペース', rc.net_s && rc.official_km ? runFmtPace(Math.round(rc.net_s / rc.official_km)) : runFmtPace(s.pace_s), '/km', `時計 ${runNum(s.dist_km, 2)}km`),
+        k('平均心拍', runNum(s.hr_avg), s.hr_avg != null ? 'bpm' : '', s.hr_max != null ? `最大 ${runNum(s.hr_max)}` : ''),
+        c ? k(`${runEsc(c.kind)}比`, `<span class="${runGapCls(c.diff_s)}">${runSignDur(c.diff_s)}</span>`, '', `${runEsc(c.name)} ${runFmtDur(c.net_s)}${c.same_course ? '' : '（別コース）'}`) : '',
+        k('上り', runNum(s.climb_m), 'm', s.descent_m != null ? `下り ${runNum(s.descent_m)}m` : ''),
+        rc.shoes ? k('シューズ', `<span style="font-size:0.9rem">${runEsc(rc.shoes)}</span>`, '', rc.flat ? `平坦換算 ${runEsc(rc.flat)}` : '') : '',
+      ].join('');
+      return `<div class="run-kpis">${kpis}</div>
+        ${run.headline ? `<div class="run-headline">${runEsc(run.headline)}</div>` : ''}
+        ${run.memo ? `<p class="run-memo">📝 ${runEsc(run.memo)}</p>` : ''}
+        ${run.review ? `<p class="run-review">${runEsc(run.review)}${run.review_source === 'gemini' ? '<span class="run-ai-badge">AI総評</span>' : ''}</p>` : ''}`;
+    }
+    Object.assign(html, {
+      chart: () => `<h2>レースの展開</h2><div class="race-embed">
+        <div class="run-readout"><span class="run-muted">グラフをなぞると各地点の値を表示</span></div>
+        <div class="run-chart"></div></div>`,
+      compare: () => c && rp.compareSvg ? `<h2>${runEsc(c.kind)}との比較</h2><div class="race-embed">
+        <p class="run-cmp-name">${runEsc(c.name)}（${runFmtDur(c.net_s)}）と比べる${c.same_course ? '・同じコース' : '・別コース'}</p>
+        <p class="run-muted">km ごとの累計タイム差（緑=今回が先行・赤=遅れ）</p>${rp.compareSvg}${rp.compareHalves}${rp.compareTable}</div>` : '',
+      details: () => `<h2>詳しいデータ</h2><div class="race-embed">
+        ${fold(`1kmごとのスプリット（${d.splits.length}km）`, d.splitsTable)}
+        ${fold('心拍ゾーン・出来事', (d.zonesHtml + d.notesHtml) || '')}
+        ${rp ? fold('直前の練習量', rp.buildupTable) : ''}
+        ${rp ? rp.afterHtml : ''}
+        <p class="run-muted"><a href="#run=${runEsc(run.id)}" data-raw="1">走行データだけを見る</a></p>
+        ${buildRunPagerHtml(neighbors, 'run-pager-bottom')}</div>`,
+    });
+    // 見出し（h2）を本文の直下に出す（上部のチップナビは直下の h2 から作るため）
+    slots.forEach(el => {
+      const f = html[el.dataset.part];
+      el.insertAdjacentHTML('beforebegin', f ? f() : '');
+      el.remove();
+    });
+    const md = contentEl.querySelector('.markdown-body');
+    if (md && md.dataset.reportLayout === '1') {
+      md.querySelectorAll(':scope > nav.report-toc').forEach(n => n.remove());
+      md.dataset.reportLayout = '';
+      applyReportPageLayout(md, contentEl);
+    }
+    contentEl.querySelectorAll('.race-embed').forEach(el => el.addEventListener('click', e => {
+      const a = e.target.closest('a[href^="#run="]');
+      if (!a) return;
+      e.preventDefault();
+      openRunDetail(a.getAttribute('href').slice(5), { push: true, raw: !!a.dataset.raw });
+    }));
+    const box = contentEl.querySelector('.race-embed .run-chart');
+    runCurrentDetail = run;
+    if (box) renderRunChart(box, run, contentEl.querySelector('.race-embed .run-readout'));
   }
 
   // 📖 ランニング記録手法: 記録の取り方と、GPX を取れるアプリの比較（手書きの単一 md）
@@ -3764,8 +3865,13 @@
   // 走行詳細
   async function openRunDetail(id, opts) {
     opts = opts || {};
+    // レース本番の走行は大会ページ（大会の情報と走行の詳細をまとめたもの）で見せる
+    if (!opts.raw) {
+      const ev = await raceEventFor(id);
+      if (ev) return openRunEvent(ev, { push: !!opts.push && !opts.fromPop });
+    }
     setRunView('list');  // 「一覧へ戻る」・再訪時の戻り先
-    if (!opts.fromPop) setRunHash(id, !!opts.push);
+    if (!opts.fromPop) setRunHash(id, !!opts.push, !!opts.raw);
     const seq = ++runRenderSeq;
     const view = runPrepareContent('list');
     const contentEl = document.getElementById('content-area');
@@ -3827,11 +3933,13 @@
     return `<div class="run-meta">${parts.map(p => `<span>${p}</span>`).join('')}</div>`;
   }
 
-  function buildRunDetailHtml(run, neighbors) {
-    neighbors = neighbors || {};
-    const s = run.summary || {};
-    const kpi = (label, val, unit, sub) => `<div class="run-kpi"><div class="run-kpi-label">${label}</div>
+  const runKpi = (label, val, unit, sub) => `<div class="run-kpi"><div class="run-kpi-label">${label}</div>
       <div class="run-kpi-val">${val}${unit ? `<small>${unit}</small>` : ''}</div>${sub ? `<div class="run-kpi-sub">${sub}</div>` : ''}</div>`;
+
+  // 走行詳細の部品（走行の詳細ページと、大会ページへの差し込みの両方で使う）
+  function runDetailParts(run) {
+    const s = run.summary || {};
+    const kpi = runKpi;
     const kpis = [
       kpi('距離', runNum(s.dist_km, 2), 'km'),
       kpi('時間', runFmtDur(s.duration_s), '', s.stop_s ? `停止 ${runFmtDur(s.stop_s)}` : ''),
@@ -3872,6 +3980,15 @@
     const notesHtml = notes.length
       ? `<div class="run-notes"><h3 class="run-h">出来事</h3><ul>${notes.map(n => `<li>${runEsc(n)}</li>`).join('')}</ul></div>` : '';
 
+    const splitsTable = splits.length ? `<div class="run-table-wrap"><table class="run-splits">
+        <thead><tr><th>km</th><th>ペース /km</th><th class="num">通過</th><th class="num">心拍</th><th class="num">上りm</th></tr></thead>
+        <tbody>${splitRows}</tbody></table></div>` : '';
+    return { kpis, splits, splitsTable, zonesHtml, notesHtml };
+  }
+
+  function buildRunDetailHtml(run, neighbors) {
+    neighbors = neighbors || {};
+    const { kpis, splits, splitsTable, zonesHtml, notesHtml } = runDetailParts(run);
     return `<div class="run-detail">
       <div class="run-detail-head">
         <button type="button" class="run-back" onclick="showRunList()">← 一覧へ戻る</button>
@@ -3879,7 +3996,7 @@
       </div>
       ${buildRunMetaHtml(run)}
       ${buildRunPagerHtml(neighbors)}
-      ${run.race ? buildRunRaceHtml(run.race, kpi) : ''}
+      ${run.race ? buildRunRaceHtml(run.race) : ''}
       <div class="run-kpis">${kpis}</div>
       ${run.headline ? `<div class="run-headline">${runEsc(run.headline)}</div>` : ''}
       ${run.memo ? `<p class="run-memo">📝 ${runEsc(run.memo)}</p>` : ''}
@@ -3887,9 +4004,7 @@
       <h3 class="run-h">距離ごとの推移</h3>
       <div class="run-readout"><span class="run-muted">グラフをなぞると各地点の値を表示</span></div>
       <div class="run-chart"></div>
-      ${splits.length ? `<h3 class="run-h">スプリット</h3><div class="run-table-wrap"><table class="run-splits">
-        <thead><tr><th>km</th><th>ペース /km</th><th class="num">通過</th><th class="num">心拍</th><th class="num">上りm</th></tr></thead>
-        <tbody>${splitRows}</tbody></table></div>` : ''}
+      ${splits.length ? `<h3 class="run-h">スプリット</h3>${splitsTable}` : ''}
       ${zonesHtml}
       ${notesHtml}
       ${buildRunPagerHtml(neighbors, 'run-pager-bottom')}
@@ -3902,7 +4017,8 @@
     return (s < 0 ? '−' : s > 0 ? '+' : '±') + runFmtDur(Math.abs(s));
   }
   const runGapCls = s => s < 0 ? 'run-race-ahead' : s > 0 ? 'run-race-behind' : '';
-  function buildRunRaceHtml(rc, kpi) {
+  function runRaceParts(rc) {
+    const kpi = runKpi;
     const c = rc.compare;
     const badge = rc.is_pb ? '<span class="run-race-badge">🏆 自己ベスト</span>' : '';
     const kpis = [
@@ -3930,11 +4046,12 @@
     };
     const sh = rc.series_history || [], ch = rc.category_history || [];
     // 初出場の大会は 1 行だけの表になるので、種目の全記録を代わりに出す
-    let html = sh.length > 1 || ch.length <= 1 ? histTable(sh, '同じ大会の記録') : histTable(ch, `${runEsc(rc.category)}の全記録`);
+    let histHtml = sh.length > 1 || ch.length <= 1 ? histTable(sh, '同じ大会の記録') : histTable(ch, `${runEsc(rc.category)}の全記録`);
     const others = sh.length > 1 && ch.length > sh.length;
-    if (others) html += `<details><summary>${runEsc(rc.category)}の全記録（${rc.category_history.length}本）</summary>${histTable(rc.category_history, '').replace('<h3 class="run-h"></h3>', '')}</details>`;
+    if (others) histHtml += `<details><summary>${runEsc(rc.category)}の全記録（${rc.category_history.length}本）</summary>${histTable(rc.category_history, '').replace('<h3 class="run-h"></h3>', '')}</details>`;
 
     const sc = rc.split_compare || [];
+    let compareHtml = '', compareSvg = '', compareHalves = '', compareTable = '';
     if (c && sc.length) {
       // 累計差の棒グラフ（下=今回が先行、上=遅れ）
       const W = 360, H = 120, L = 30, R = 6, T = 8, B = 16;
@@ -3960,14 +4077,16 @@
       }).join('');
       const hv = rc.halves || {}, hc = hv.current, hp = hv.compare;
       const halves = hc ? `<p class="run-muted">前半→後半: 今回 ${runFmtPace(hc.first_pace_s)} → ${runFmtPace(hc.second_pace_s)}/km${hp ? `、${runEsc(c.name)} ${runFmtPace(hp.first_pace_s)} → ${runFmtPace(hp.second_pace_s)}/km` : ''}</p>` : '';
-      html += `<h3 class="run-h">${runEsc(c.name)}との比較${c.same_course ? '（同じコース）' : '（別コース）'}</h3>
-        <p class="run-muted">km ごとの累計タイム差（緑=今回が先行・赤=遅れ）</p>${svg}${halves}
-        <details><summary>km ごとのペース比較（${sc.length}km）</summary><div class="run-table-wrap"><table class="run-race-cmp">
+      compareSvg = svg; compareHalves = halves;
+      compareTable = `<details><summary>km ごとのペース比較（${sc.length}km）</summary><div class="run-table-wrap"><table class="run-race-cmp">
         <thead><tr><th>km</th><th class="num">今回</th><th class="num">${runEsc(c.name)}</th><th class="num">差</th><th class="num">累計差</th><th class="num">心拍 今回/前回</th></tr></thead>
         <tbody>${rows}</tbody></table></div></details>`;
+      compareHtml = `<h3 class="run-h">${runEsc(c.name)}との比較${c.same_course ? '（同じコース）' : '（別コース）'}</h3>
+        <p class="run-muted">km ごとの累計タイム差（緑=今回が先行・赤=遅れ）</p>${svg}${halves}${compareTable}`;
     }
 
     const bu = rc.buildup || [];
+    let buildupTable = '';
     if (bu.length) {
       const th = bu[0].long_threshold_km;
       const rows = bu.map(b => `<tr><td title="${runEsc(b.name)}">${runEsc(b.label)}</td>
@@ -3976,15 +4095,20 @@
         <td class="num">${b.longest_km != null ? `${runNum(b.longest_km, 1)}km<br><small class="run-muted">${b.longest_days_before}日前</small>` : '—'}</td>
         <td class="num">${b.long_runs_8w}回</td></tr>`).join('');
       const racesIn = bu.filter(b => (b.races_8w || []).length).map(b => `${runEsc(b.label)}: ${b.races_8w.map(runEsc).join('・')}`).join('／');
-      html += `<h3 class="run-h">直前の練習量</h3><div class="run-table-wrap"><table class="run-race-build">
+      buildupTable = `<div class="run-table-wrap"><table class="run-race-build">
         <thead><tr><th></th><th class="num">8週</th><th class="num">4週</th><th class="num">2週</th><th class="num">最長</th><th class="num">${th}km+</th></tr></thead>
         <tbody>${rows}</tbody></table></div>${racesIn ? `<p class="run-muted">期間内のレース（最長に含まれることがある）— ${racesIn}</p>` : ''}`;
     }
-    if (rc.after) html += `<p class="run-muted">レース後の初ラン: <a href="#run=${runEsc(rc.after.id)}" data-id="${runEsc(rc.after.id)}">${rc.after.days}日後・${runNum(rc.after.dist_km, 2)}km</a></p>`;
+    const afterHtml = rc.after ? `<p class="run-muted">レース後の初ラン: <a href="#run=${runEsc(rc.after.id)}" data-id="${runEsc(rc.after.id)}">${rc.after.days}日後・${runNum(rc.after.dist_km, 2)}km</a></p>` : '';
+    return { c, badge, kpis, histHtml, compareHtml, compareSvg, compareHalves, compareTable, buildupTable, afterHtml };
+  }
 
+  function buildRunRaceHtml(rc) {
+    const p = runRaceParts(rc);
+    const html = p.histHtml + p.compareHtml + (p.buildupTable ? `<h3 class="run-h">直前の練習量</h3>${p.buildupTable}` : '') + p.afterHtml;
     return `<section class="run-race">
-      <div class="run-race-title">🏁 ${runEsc(rc.name)} <span class="run-muted">${runEsc(rc.category)}マラソン</span>${badge}</div>
-      <div class="run-race-kpis">${kpis}</div>
+      <div class="run-race-title">🏁 ${runEsc(rc.name)} <span class="run-muted">${runEsc(rc.category)}マラソン</span>${p.badge}</div>
+      <div class="run-race-kpis">${p.kpis}</div>
       ${html}
     </section>`;
   }
@@ -4052,7 +4176,12 @@
       }).join('');
       let xlabels = '';
       if (isLast) {
-        for (let k = 0; k <= dmax + 1e-9; k++) xlabels += `<text x="${X(k).toFixed(1)}" y="${PT + PH + PB + 11}" font-size="9" fill="#888" text-anchor="middle">${k}</text>`;
+        // 目盛りの数字は 18px 以上空ける（42km をスマホ幅に毎km 並べると重なって読めない）
+        const kStep = [1, 2, 5, 10, 20].find(n => X(n) - X(0) >= 18) || 50;
+        for (let k = 0; k <= dmax + 1e-9; k += kStep) {
+          if (dmax - k < kStep * 0.6 && k > 0 && X(dmax) - X(k) < 18) continue;  // 末尾の「km」と重ならない
+          xlabels += `<text x="${X(k).toFixed(1)}" y="${PT + PH + PB + 11}" font-size="9" fill="#888" text-anchor="middle">${k}</text>`;
+        }
         xlabels += `<text x="${W - R}" y="${PT + PH + PB + 11}" font-size="9" fill="#888" text-anchor="end">km</text>`;
       }
       return `<svg class="run-panel" data-key="${p.key}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${p.label}の推移">
@@ -4111,8 +4240,8 @@
     if (!runCurrentDetail) return;
     clearTimeout(runResizeTimer);
     runResizeTimer = setTimeout(() => {
-      const box = document.querySelector('.run-detail .run-chart');
-      if (box && runCurrentDetail) renderRunChart(box, runCurrentDetail, document.querySelector('.run-detail .run-readout'));
+      const box = document.querySelector('#content-area .run-chart');
+      if (box && runCurrentDetail) renderRunChart(box, runCurrentDetail, document.querySelector('#content-area .run-readout'));
     }, 200);
   });
 
@@ -4125,7 +4254,7 @@
       if (id || ev) switchTab('running', document.querySelector(`.tab-btn[onclick*="'running'"]`));
       return;
     }
-    if (id) openRunDetail(id, { fromPop: true });
+    if (id) openRunDetail(id, { fromPop: true, raw: !!(history.state && history.state.raw) });
     else if (ev) openRunEvent(ev, { fromPop: true });
     else if (runView === 'events' && document.querySelector('.markdown-body h1') && !/レース一覧/.test(document.querySelector('.markdown-body h1').textContent)) showRunEvents();
     else if (document.querySelector('.run-detail')) showRunList({ keepHash: true });
