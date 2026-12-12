@@ -1,12 +1,8 @@
 {
-  "generatedAt": "2026-12-12T20:17:23+09:00",
+  "generatedAt": "2026-12-13T04:30:04+09:00",
   "weekly": {
     "commitCount": 20,
     "byDay": [
-      {
-        "date": "2026-12-06",
-        "count": 2
-      },
       {
         "date": "2026-12-07",
         "count": 3
@@ -29,19 +25,31 @@
       },
       {
         "date": "2026-12-12",
-        "count": 2
+        "count": 3
+      },
+      {
+        "date": "2026-12-13",
+        "count": 1
       }
     ]
   },
   "byDirectory": {
-    "scrap": 6,
+    "scrap": 5,
     "ideas": 0,
     "health": 12,
     "books": 1,
     "portfolio": 0,
-    "other": 23
+    "other": 25
   },
   "recentCommits": [
+    {
+      "date": "2026-12-13",
+      "message": "news: 2026-12-13 記事まとめを自動生成"
+    },
+    {
+      "date": "2026-12-12",
+      "message": "朝刊: 2026-12-12 Morning Edition生成"
+    },
     {
       "date": "2026-12-12",
       "message": "scrap: 2026-12-12 【AI暴走を予言した2014年の本】今井翔太が読み・【日本人注意】AIバブルの裏側で、悲惨な事件が起き"
@@ -53,14 +61,6 @@
     {
       "date": "2026-12-11",
       "message": "Running: 出場した大会のページに走行の詳細をまとめる（v1.79）"
-    },
-    {
-      "date": "2026-12-11",
-      "message": "ランニング分析: 12/10 奈良マラソン前の最後の刺激入れを追記"
-    },
-    {
-      "date": "2026-12-11",
-      "message": "ランニング記録更新: import_running.py実行"
     }
   ]
 }
