@@ -146,7 +146,7 @@
       "id": "ai-age-human-adaptability-strategy",
       "label": "AI時代の人間適応戦略：落合陽一の提言",
       "group": "キャリア・働き方",
-      "value": 11,
+      "value": 12,
       "tags": [
         "AI適応",
         "探求行動",
@@ -756,7 +756,7 @@
       "id": "ai-governance-human-oversight-framework",
       "label": "AIガバナンスと人間監視フレームワーク：上場会社におけるAI導入とリスク管理",
       "group": "ビジネス・組織",
-      "value": 28,
+      "value": 29,
       "tags": [
         "AIガバナンス",
         "リスク管理",
@@ -821,7 +821,7 @@
       "id": "ai-labor-market-shift-capital-strategy",
       "label": "AI時代の労働市場シフトと資本戦略：職位から人的・社会・金融資本への転換",
       "group": "AI戦略・社会",
-      "value": 17,
+      "value": 18,
       "tags": [
         "労働市場",
         "資本戦略",
@@ -873,7 +873,7 @@
       "id": "ai-manager-role-transition-code-craftsman",
       "label": "コード職人からAIマネジャーへ：エンジニアキャリア転換期の市場価値設計",
       "group": "キャリア・働き方",
-      "value": 14,
+      "value": 15,
       "tags": [
         "AIマネジャー",
         "キャリア転換",
@@ -938,7 +938,7 @@
       "id": "ai-model-regulation-geopolitics",
       "label": "AIモデル規制と地政学：国家戦略と企業の立ち位置",
       "group": "AI戦略・社会",
-      "value": 12,
+      "value": 13,
       "tags": [
         "AIモデル規制",
         "地政学リスク",
@@ -1185,7 +1185,7 @@
       "id": "ai-understanding-resolution-human-value",
       "label": "AI時代の理解力・解像度と人間が磨くべき価値",
       "group": "キャリア・働き方",
-      "value": 18,
+      "value": 19,
       "tags": [
         "理解力",
         "解像度",
@@ -1353,7 +1353,7 @@
       "id": "background-automation-design-competitive-advantage",
       "label": "バックグラウンド自動化設計：運動時間・待機時間の活用による他者差別化戦略",
       "group": "キャリア・働き方",
-      "value": 14,
+      "value": 15,
       "tags": [
         "自動化設計",
         "生産性向上",
@@ -3021,7 +3021,7 @@
       "id": "meta-skills-ai-era",
       "label": "AI時代のメタスキル：学び方・情報収集・AI活用能力",
       "group": "キャリア・働き方",
-      "value": 27,
+      "value": 28,
       "tags": [
         "メタスキル",
         "学び方",
@@ -3913,7 +3913,7 @@
       "id": "sre-agent-incident-automation-manufacturing",
       "label": "SREエージェントによるインシデント自動化：製造業への応用",
       "group": "製造業・業務DX",
-      "value": 9,
+      "value": 10,
       "tags": [
         "SRE",
         "インシデント自動化",
@@ -4056,7 +4056,7 @@
       "id": "ultra-marathon-strategy-ai-pacing-nutrition-mental",
       "label": "ウルトラマラソン攻略戦略：フルマラソン逆算ペース・補給計画・アクシデント対処とAI最適化",
       "group": "健康・習慣",
-      "value": 17,
+      "value": 18,
       "tags": [
         "ウェルネス",
         "意思決定",
@@ -5958,6 +5958,14 @@
     },
     {
       "from": "ai-bubble-sustainability-strategy",
+      "to": "ai-labor-market-shift-capital-strategy"
+    },
+    {
+      "from": "ai-bubble-sustainability-strategy",
+      "to": "ai-model-regulation-geopolitics"
+    },
+    {
+      "from": "ai-bubble-sustainability-strategy",
       "to": "commodity-prompt-engineering-vs-architecture-differentiation"
     },
     {
@@ -7330,11 +7338,19 @@
     },
     {
       "from": "ai-existential-risk-governance",
+      "to": "ai-understanding-resolution-human-value"
+    },
+    {
+      "from": "ai-existential-risk-governance",
       "to": "ai-unemployment-crisis-ubi-transition-strategy"
     },
     {
       "from": "ai-existential-risk-governance",
       "to": "asi-economy-societal-transformation"
+    },
+    {
+      "from": "ai-existential-risk-governance",
+      "to": "meta-skills-ai-era"
     },
     {
       "from": "ai-existential-risk-governance",
@@ -9254,6 +9270,10 @@
     },
     {
       "from": "ai-understanding-resolution-human-value",
+      "to": "background-automation-design-competitive-advantage"
+    },
+    {
+      "from": "ai-understanding-resolution-human-value",
       "to": "controlled-language-llm-output-optimization"
     },
     {
@@ -9830,6 +9850,10 @@
     },
     {
       "from": "background-automation-design-competitive-advantage",
+      "to": "ai-age-human-adaptability-strategy"
+    },
+    {
+      "from": "background-automation-design-competitive-advantage",
       "to": "ai-agent-operations"
     },
     {
@@ -9838,11 +9862,27 @@
     },
     {
       "from": "background-automation-design-competitive-advantage",
+      "to": "ai-governance-human-oversight-framework"
+    },
+    {
+      "from": "background-automation-design-competitive-advantage",
+      "to": "ai-manager-role-transition-code-craftsman"
+    },
+    {
+      "from": "background-automation-design-competitive-advantage",
       "to": "sleep-priority-performance-management"
     },
     {
       "from": "background-automation-design-competitive-advantage",
+      "to": "sre-agent-incident-automation-manufacturing"
+    },
+    {
+      "from": "background-automation-design-competitive-advantage",
       "to": "time-capital-health-investment-narrative"
+    },
+    {
+      "from": "background-automation-design-competitive-advantage",
+      "to": "ultra-marathon-strategy-ai-pacing-nutrition-mental"
     },
     {
       "from": "backoffice-automation-ai-cowork",

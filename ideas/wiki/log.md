@@ -1,5 +1,13 @@
 # Wiki 更新ログ
 
+## [2026-12-12] ingest | 【日本人注意】AIバブルの裏側で、悲惨な事件が起きていた
+- 更新ページ: [AIバブル崩壊後の持続可能性戦略：本質的価値創出と生存要件](ai-bubble-sustainability-strategy.md), [AI失業危機とUBI移行戦略：20～50%失業率時代の経済構造転換と個人生存戦略](ai-unemployment-crisis-ubi-transition-strategy.md)
+- 出典: [【日本人注意】AIバブルの裏側で、悲惨な事件が起きていた](https://www.youtube.com/watch?v=bMZNwSIFkq0)
+
+## [2026-12-12] ingest | 【AI暴走を予言した2014年の本】今井翔太が読み解く『スーパーインテリジェンス』／人類の価値観とズ
+- 更新ページ: [AIの存亡リスクとガバナンス：開発競争と国際規制](ai-existential-risk-governance.md), [バックグラウンド自動化設計：運動時間・待機時間の活用による他者差別化戦略](background-automation-design-competitive-advantage.md), [AI時代の理解力・解像度と人間が磨くべき価値](ai-understanding-resolution-human-value.md)
+- 出典: [【AI暴走を予言した2014年の本】今井翔太が読み解く『スーパーインテリジェンス](https://www.youtube.com/watch?v=Xl4IufXPrZ0)
+
 ## [2026-12-09] ingest | 【新型OS】もうアプリを買う必要なし？「Zero-App OS」の衝撃！AIが自分専用のソフトを即生
 - 更新ページ: [AI台頭によるSaaS終焉予測とポストSaaS時代のシステム戦略](saas-decline-ai-replacement-strategy.md), [ソフトウェアパラダイムの進化：Software 1.0→2.0→3.0の段階的移行と使い分け戦略](software-paradigm-evolution-1-0-2-0-3-0.md), [プログラミング経験なしのAIによるシステム構築](ai-assisted-system-building-non-programmers.md), [Zero-App OS：AIによる即時プログラム生成とアプリ不要のオペレーティングシステム](zero-app-os-ephemeral-software-paradigm.md)
 - 出典: [【新型OS】もうアプリを買う必要なし？「Zero-App OS」の衝撃！AIが自](https://www.youtube.com/watch?v=yNfuvFxPLDA)
