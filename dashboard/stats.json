@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T16:19:37+09:00",
+  "generatedAt": "2026-12-12T20:17:23+09:00",
   "weekly": {
-    "commitCount": 19,
+    "commitCount": 20,
     "byDay": [
       {
         "date": "2026-12-06",
@@ -29,12 +29,12 @@
       },
       {
         "date": "2026-12-12",
-        "count": 1
+        "count": 2
       }
     ]
   },
   "byDirectory": {
-    "scrap": 5,
+    "scrap": 6,
     "ideas": 0,
     "health": 12,
     "books": 1,
@@ -42,6 +42,10 @@
     "other": 23
   },
   "recentCommits": [
+    {
+      "date": "2026-12-12",
+      "message": "scrap: 2026-12-12 【AI暴走を予言した2014年の本】今井翔太が読み・【日本人注意】AIバブルの裏側で、悲惨な事件が起き"
+    },
     {
       "date": "2026-12-12",
       "message": "news: 2026-12-12 記事まとめを自動生成"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-11",
       "message": "ランニング記録更新: import_running.py実行"
-    },
-    {
-      "date": "2026-12-11",
-      "message": "朝刊: 2026-12-11 Morning Edition生成"
     }
   ]
 }
