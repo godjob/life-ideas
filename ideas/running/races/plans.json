@@ -6,7 +6,7 @@
    "date": "2026-12-13",
    "target_s": 14280,
    "dist_km": 43.28,
-   "base_pace_s": 311.7,
+   "base_pace_s": 312.0,
    "up_m": 588,
    "temp": [
     8.0,
@@ -20,7 +20,7 @@
      "up_m": 7,
      "down_m": 25,
      "fixed": true,
-     "terrain_s": -9.4,
+     "terrain_s": -9.8,
      "extra_s": 0.0,
      "temp_c": 10.5,
      "pace_s": 340,
@@ -33,7 +33,7 @@
      "up_m": 14,
      "down_m": 14,
      "fixed": true,
-     "terrain_s": 3.2,
+     "terrain_s": 2.9,
      "extra_s": 0.0,
      "temp_c": 10.6,
      "pace_s": 340,
@@ -46,7 +46,7 @@
      "up_m": 7,
      "down_m": 14,
      "fixed": true,
-     "terrain_s": -2.0,
+     "terrain_s": -2.3,
      "extra_s": 0.0,
      "temp_c": 10.7,
      "pace_s": 340,
@@ -59,7 +59,7 @@
      "up_m": 8,
      "down_m": 14,
      "fixed": true,
-     "terrain_s": -1.5,
+     "terrain_s": -1.8,
      "extra_s": 0.0,
      "temp_c": 10.9,
      "pace_s": 340,
@@ -72,7 +72,7 @@
      "up_m": 12,
      "down_m": 9,
      "fixed": true,
-     "terrain_s": 4.6,
+     "terrain_s": 4.3,
      "extra_s": 0.0,
      "temp_c": 11.0,
      "pace_s": 340,
@@ -85,12 +85,12 @@
      "up_m": 8,
      "down_m": 10,
      "fixed": false,
-     "terrain_s": 0.4,
+     "terrain_s": 0.2,
      "extra_s": 0.0,
      "temp_c": 11.2,
-     "pace_s": 313.5,
-     "sec": 313.5,
-     "cum_s": 2013.5
+     "pace_s": 313.6,
+     "sec": 313.6,
+     "cum_s": 2013.6
     },
     {
      "km": 7,
@@ -98,12 +98,12 @@
      "up_m": 15,
      "down_m": 7,
      "fixed": false,
-     "terrain_s": 8.0,
+     "terrain_s": 7.7,
      "extra_s": 0.0,
      "temp_c": 11.3,
-     "pace_s": 321.3,
-     "sec": 321.3,
-     "cum_s": 2334.8
+     "pace_s": 321.4,
+     "sec": 321.4,
+     "cum_s": 2335.0
     },
     {
      "km": 8,
@@ -111,12 +111,12 @@
      "up_m": 7,
      "down_m": 11,
      "fixed": false,
-     "terrain_s": -0.8,
+     "terrain_s": -1.0,
      "extra_s": 0.0,
      "temp_c": 11.4,
-     "pace_s": 312.7,
-     "sec": 312.7,
-     "cum_s": 2647.5
+     "pace_s": 312.8,
+     "sec": 312.8,
+     "cum_s": 2647.8
     },
     {
      "km": 9,
@@ -124,12 +124,12 @@
      "up_m": 29,
      "down_m": 3,
      "fixed": false,
-     "terrain_s": 21.7,
+     "terrain_s": 21.3,
      "extra_s": 0.0,
      "temp_c": 11.6,
      "pace_s": 335.4,
      "sec": 335.4,
-     "cum_s": 2982.9
+     "cum_s": 2983.2
     },
     {
      "km": 10,
@@ -137,12 +137,12 @@
      "up_m": 28,
      "down_m": 9,
      "fixed": false,
-     "terrain_s": 18.1,
+     "terrain_s": 17.7,
      "extra_s": 0.0,
      "temp_c": 11.7,
-     "pace_s": 332.1,
-     "sec": 332.1,
-     "cum_s": 3315.0
+     "pace_s": 332.0,
+     "sec": 332.0,
+     "cum_s": 3315.2
     },
     {
      "km": 11,
@@ -150,12 +150,12 @@
      "up_m": 7,
      "down_m": 15,
      "fixed": false,
-     "terrain_s": -2.8,
+     "terrain_s": -3.0,
      "extra_s": 0.0,
      "temp_c": 11.9,
-     "pace_s": 311.2,
-     "sec": 311.2,
-     "cum_s": 3626.2
+     "pace_s": 311.3,
+     "sec": 311.3,
+     "cum_s": 3626.5
     },
     {
      "km": 12,
@@ -163,12 +163,12 @@
      "up_m": 6,
      "down_m": 23,
      "fixed": false,
-     "terrain_s": -8.5,
+     "terrain_s": -8.9,
      "extra_s": 0.0,
      "temp_c": 12.0,
-     "pace_s": 305.6,
-     "sec": 305.6,
-     "cum_s": 3931.8
+     "pace_s": 305.5,
+     "sec": 305.5,
+     "cum_s": 3932.1
     },
     {
      "km": 13,
@@ -176,12 +176,12 @@
      "up_m": 1,
      "down_m": 10,
      "fixed": false,
-     "terrain_s": -4.7,
+     "terrain_s": -4.9,
      "extra_s": 0.0,
      "temp_c": 12.1,
-     "pace_s": 309.6,
-     "sec": 309.6,
-     "cum_s": 4241.4
+     "pace_s": 309.7,
+     "sec": 309.7,
+     "cum_s": 4241.8
     },
     {
      "km": 14,
@@ -189,12 +189,12 @@
      "up_m": 2,
      "down_m": 14,
      "fixed": false,
-     "terrain_s": -6.7,
+     "terrain_s": -6.9,
      "extra_s": 0.0,
      "temp_c": 12.3,
-     "pace_s": 307.8,
-     "sec": 307.8,
-     "cum_s": 4549.1
+     "pace_s": 307.9,
+     "sec": 307.9,
+     "cum_s": 4549.7
     },
     {
      "km": 15,
@@ -202,12 +202,12 @@
      "up_m": 9,
      "down_m": 6,
      "fixed": false,
-     "terrain_s": 3.9,
+     "terrain_s": 3.8,
      "extra_s": 0.0,
      "temp_c": 12.4,
-     "pace_s": 318.7,
-     "sec": 318.7,
-     "cum_s": 4867.8
+     "pace_s": 318.8,
+     "sec": 318.8,
+     "cum_s": 4868.5
     },
     {
      "km": 16,
@@ -215,12 +215,12 @@
      "up_m": 8,
      "down_m": 11,
      "fixed": false,
-     "terrain_s": -0.2,
+     "terrain_s": -0.4,
      "extra_s": 0.0,
      "temp_c": 12.6,
-     "pace_s": 314.6,
-     "sec": 314.6,
-     "cum_s": 5182.4
+     "pace_s": 314.7,
+     "sec": 314.7,
+     "cum_s": 5183.3
     },
     {
      "km": 17,
@@ -228,12 +228,12 @@
      "up_m": 21,
      "down_m": 1,
      "fixed": false,
-     "terrain_s": 16.3,
+     "terrain_s": 16.1,
      "extra_s": 0.0,
      "temp_c": 12.7,
-     "pace_s": 331.5,
-     "sec": 331.5,
-     "cum_s": 5513.9
+     "pace_s": 331.6,
+     "sec": 331.6,
+     "cum_s": 5514.9
     },
     {
      "km": 18,
@@ -241,12 +241,12 @@
      "up_m": 25,
      "down_m": 4,
      "fixed": false,
-     "terrain_s": 17.9,
+     "terrain_s": 17.6,
      "extra_s": 0.0,
      "temp_c": 12.8,
      "pace_s": 333.3,
      "sec": 333.3,
-     "cum_s": 5847.2
+     "cum_s": 5848.2
     },
     {
      "km": 19,
@@ -254,12 +254,12 @@
      "up_m": 50,
      "down_m": 11,
      "fixed": false,
-     "terrain_s": 34.6,
+     "terrain_s": 33.9,
      "extra_s": 0.0,
      "temp_c": 13.0,
-     "pace_s": 350.3,
-     "sec": 350.3,
-     "cum_s": 6197.6
+     "pace_s": 350.0,
+     "sec": 350.0,
+     "cum_s": 6198.2
     },
     {
      "km": 20,
@@ -267,12 +267,12 @@
      "up_m": 4,
      "down_m": 18,
      "fixed": false,
-     "terrain_s": -7.5,
+     "terrain_s": -7.7,
      "extra_s": 0.0,
      "temp_c": 13.1,
      "pace_s": 308.0,
      "sec": 308.0,
-     "cum_s": 6505.6
+     "cum_s": 6506.3
     },
     {
      "km": 21,
@@ -280,12 +280,12 @@
      "up_m": 7,
      "down_m": 28,
      "fixed": false,
-     "terrain_s": -10.9,
+     "terrain_s": -11.3,
      "extra_s": 0.0,
      "temp_c": 13.2,
-     "pace_s": 304.7,
-     "sec": 304.7,
-     "cum_s": 6810.3
+     "pace_s": 304.6,
+     "sec": 304.6,
+     "cum_s": 6810.9
     },
     {
      "km": 22,
@@ -293,12 +293,12 @@
      "up_m": 15,
      "down_m": 51,
      "fixed": false,
-     "terrain_s": -17.5,
+     "terrain_s": -18.3,
      "extra_s": 0.0,
      "temp_c": 13.4,
-     "pace_s": 298.2,
-     "sec": 298.2,
-     "cum_s": 7108.4
+     "pace_s": 297.7,
+     "sec": 297.7,
+     "cum_s": 7108.6
     },
     {
      "km": 23,
@@ -306,12 +306,12 @@
      "up_m": 4,
      "down_m": 11,
      "fixed": false,
-     "terrain_s": -3.7,
+     "terrain_s": -3.8,
      "extra_s": 0.0,
      "temp_c": 13.5,
-     "pace_s": 312.3,
-     "sec": 312.3,
-     "cum_s": 7420.7
+     "pace_s": 312.5,
+     "sec": 312.5,
+     "cum_s": 7421.0
     },
     {
      "km": 24,
@@ -319,12 +319,12 @@
      "up_m": 14,
      "down_m": 4,
      "fixed": false,
-     "terrain_s": 9.3,
+     "terrain_s": 9.1,
      "extra_s": 0.0,
      "temp_c": 13.6,
-     "pace_s": 325.6,
-     "sec": 325.6,
-     "cum_s": 7746.4
+     "pace_s": 325.8,
+     "sec": 325.8,
+     "cum_s": 7746.8
     },
     {
      "km": 25,
@@ -332,12 +332,12 @@
      "up_m": 4,
      "down_m": 15,
      "fixed": false,
-     "terrain_s": -5.7,
+     "terrain_s": -5.9,
      "extra_s": 0.0,
      "temp_c": 13.7,
-     "pace_s": 310.5,
-     "sec": 310.5,
-     "cum_s": 8056.9
+     "pace_s": 310.6,
+     "sec": 310.6,
+     "cum_s": 8057.4
     },
     {
      "km": 26,
@@ -345,12 +345,12 @@
      "up_m": 20,
      "down_m": 6,
      "fixed": false,
-     "terrain_s": 12.2,
-     "extra_s": 8.0,
+     "terrain_s": 11.9,
+     "extra_s": 7.9,
      "temp_c": 13.9,
-     "pace_s": 337.0,
-     "sec": 337.0,
-     "cum_s": 8393.9
+     "pace_s": 336.9,
+     "sec": 336.9,
+     "cum_s": 8394.4
     },
     {
      "km": 27,
@@ -358,12 +358,12 @@
      "up_m": 14,
      "down_m": 13,
      "fixed": false,
-     "terrain_s": 3.9,
-     "extra_s": 8.0,
+     "terrain_s": 3.6,
+     "extra_s": 7.9,
      "temp_c": 14.0,
-     "pace_s": 328.7,
-     "sec": 328.7,
-     "cum_s": 8722.6
+     "pace_s": 328.6,
+     "sec": 328.6,
+     "cum_s": 8723.0
     },
     {
      "km": 28,
@@ -371,12 +371,12 @@
      "up_m": 3,
      "down_m": 14,
      "fixed": false,
-     "terrain_s": -5.4,
-     "extra_s": 8.0,
+     "terrain_s": -5.6,
+     "extra_s": 7.9,
      "temp_c": 14.1,
      "pace_s": 319.4,
      "sec": 319.4,
-     "cum_s": 9042.0
+     "cum_s": 9042.4
     },
     {
      "km": 29,
@@ -384,12 +384,12 @@
      "up_m": 5,
      "down_m": 7,
      "fixed": false,
-     "terrain_s": -0.0,
-     "extra_s": 8.0,
+     "terrain_s": -0.2,
+     "extra_s": 7.9,
      "temp_c": 14.2,
-     "pace_s": 325.0,
-     "sec": 325.0,
-     "cum_s": 9367.0
+     "pace_s": 325.1,
+     "sec": 325.1,
+     "cum_s": 9367.5
     },
     {
      "km": 30,
@@ -397,12 +397,12 @@
      "up_m": 57,
      "down_m": 6,
      "fixed": false,
-     "terrain_s": 43.0,
-     "extra_s": 8.0,
+     "terrain_s": 42.3,
+     "extra_s": 7.9,
      "temp_c": 14.4,
-     "pace_s": 368.9,
-     "sec": 368.9,
-     "cum_s": 9735.9
+     "pace_s": 368.5,
+     "sec": 368.5,
+     "cum_s": 9736.0
     },
     {
      "km": 31,
@@ -410,12 +410,12 @@
      "up_m": 22,
      "down_m": 17,
      "fixed": false,
-     "terrain_s": 8.0,
-     "extra_s": 21.3,
+     "terrain_s": 7.5,
+     "extra_s": 21.4,
      "temp_c": 14.5,
      "pace_s": 347.0,
      "sec": 347.0,
-     "cum_s": 10082.9
+     "cum_s": 10083.0
     },
     {
      "km": 32,
@@ -423,12 +423,12 @@
      "up_m": 17,
      "down_m": 4,
      "fixed": false,
-     "terrain_s": 11.6,
-     "extra_s": 21.3,
+     "terrain_s": 11.3,
+     "extra_s": 21.4,
      "temp_c": 14.6,
-     "pace_s": 350.8,
-     "sec": 350.8,
-     "cum_s": 10433.8
+     "pace_s": 351.0,
+     "sec": 351.0,
+     "cum_s": 10434.1
     },
     {
      "km": 33,
@@ -436,12 +436,12 @@
      "up_m": 17,
      "down_m": 38,
      "fixed": false,
-     "terrain_s": -8.8,
-     "extra_s": 21.3,
+     "terrain_s": -9.4,
+     "extra_s": 21.4,
      "temp_c": 14.7,
-     "pace_s": 330.3,
-     "sec": 330.3,
-     "cum_s": 10764.0
+     "pace_s": 330.0,
+     "sec": 330.0,
+     "cum_s": 10764.1
     },
     {
      "km": 34,
@@ -449,12 +449,12 @@
      "up_m": 8,
      "down_m": 25,
      "fixed": false,
-     "terrain_s": -7.9,
-     "extra_s": 21.3,
+     "terrain_s": -8.3,
+     "extra_s": 21.4,
      "temp_c": 14.8,
-     "pace_s": 331.3,
-     "sec": 331.3,
-     "cum_s": 11095.4
+     "pace_s": 331.4,
+     "sec": 331.4,
+     "cum_s": 11095.5
     },
     {
      "km": 35,
@@ -462,12 +462,12 @@
      "up_m": 10,
      "down_m": 24,
      "fixed": false,
-     "terrain_s": -6.6,
-     "extra_s": 21.3,
+     "terrain_s": -7.0,
+     "extra_s": 21.4,
      "temp_c": 14.9,
      "pace_s": 332.8,
      "sec": 332.8,
-     "cum_s": 11428.2
+     "cum_s": 11428.3
     },
     {
      "km": 36,
@@ -475,12 +475,12 @@
      "up_m": 5,
      "down_m": 17,
      "fixed": false,
-     "terrain_s": -5.6,
+     "terrain_s": -5.9,
      "extra_s": 22.5,
      "temp_c": 15.0,
      "pace_s": 335.1,
      "sec": 335.1,
-     "cum_s": 11763.3
+     "cum_s": 11763.4
     },
     {
      "km": 37,
@@ -488,12 +488,12 @@
      "up_m": 25,
      "down_m": 4,
      "fixed": false,
-     "terrain_s": 18.1,
+     "terrain_s": 17.8,
      "extra_s": 22.5,
      "temp_c": 15.1,
      "pace_s": 359.5,
      "sec": 359.5,
-     "cum_s": 12122.8
+     "cum_s": 12122.9
     },
     {
      "km": 38,
@@ -501,12 +501,12 @@
      "up_m": 11,
      "down_m": 11,
      "fixed": false,
-     "terrain_s": 2.5,
+     "terrain_s": 2.3,
      "extra_s": 22.5,
      "temp_c": 15.2,
-     "pace_s": 343.7,
-     "sec": 343.7,
-     "cum_s": 12466.5
+     "pace_s": 343.8,
+     "sec": 343.8,
+     "cum_s": 12466.7
     },
     {
      "km": 39,
@@ -514,12 +514,12 @@
      "up_m": 10,
      "down_m": 4,
      "fixed": false,
-     "terrain_s": 6.2,
+     "terrain_s": 6.0,
      "extra_s": 22.5,
      "temp_c": 15.3,
-     "pace_s": 347.6,
-     "sec": 347.6,
-     "cum_s": 12814.1
+     "pace_s": 347.7,
+     "sec": 347.7,
+     "cum_s": 12814.3
     },
     {
      "km": 40,
@@ -527,12 +527,12 @@
      "up_m": 13,
      "down_m": 14,
      "fixed": false,
-     "terrain_s": 2.5,
+     "terrain_s": 2.2,
      "extra_s": 22.5,
      "temp_c": 15.4,
      "pace_s": 343.9,
      "sec": 343.9,
-     "cum_s": 13158.0
+     "cum_s": 13158.3
     },
     {
      "km": 41,
@@ -540,12 +540,12 @@
      "up_m": 8,
      "down_m": 23,
      "fixed": false,
-     "terrain_s": -7.0,
-     "extra_s": 22.7,
+     "terrain_s": -7.3,
+     "extra_s": 22.6,
      "temp_c": 15.5,
-     "pace_s": 334.6,
-     "sec": 334.6,
-     "cum_s": 13492.6
+     "pace_s": 334.4,
+     "sec": 334.4,
+     "cum_s": 13492.7
     },
     {
      "km": 42,
@@ -553,12 +553,12 @@
      "up_m": 1,
      "down_m": 16,
      "fixed": false,
-     "terrain_s": -8.7,
-     "extra_s": 22.7,
+     "terrain_s": -8.9,
+     "extra_s": 22.6,
      "temp_c": 15.5,
      "pace_s": 332.9,
      "sec": 332.9,
-     "cum_s": 13825.5
+     "cum_s": 13825.6
     },
     {
      "km": 43,
@@ -566,11 +566,11 @@
      "up_m": 25,
      "down_m": 7,
      "fixed": false,
-     "terrain_s": 15.6,
-     "extra_s": 22.7,
+     "terrain_s": 15.3,
+     "extra_s": 22.6,
      "temp_c": 15.6,
-     "pace_s": 357.9,
-     "sec": 357.9,
+     "pace_s": 357.8,
+     "sec": 357.8,
      "cum_s": 14183.4
     },
     {
@@ -579,8 +579,8 @@
      "up_m": 3,
      "down_m": 3,
      "fixed": false,
-     "terrain_s": 3.5,
-     "extra_s": 22.7,
+     "terrain_s": 3.2,
+     "extra_s": 22.6,
      "temp_c": 15.7,
      "pace_s": 345.5,
      "sec": 96.6,
@@ -615,7 +615,7 @@
       12.6
      ],
      "extra_s": 0.0,
-     "sec": 3482.5
+     "sec": 3483.1
     },
     {
      "from_km": 16.0,
@@ -623,13 +623,13 @@
      "kind": "上り",
      "climb_m": 96,
      "drop_m": 16,
-     "pace_s": 338.4,
+     "pace_s": 338.3,
      "temp_c": [
       12.7,
       13.0
      ],
      "extra_s": 0.0,
-     "sec": 1015.1
+     "sec": 1014.9
     },
     {
      "from_km": 19.0,
@@ -643,7 +643,7 @@
       13.7
      ],
      "extra_s": 0.0,
-     "sec": 1859.3
+     "sec": 1859.2
     },
     {
      "from_km": 25.0,
@@ -656,8 +656,8 @@
       13.9,
       14.2
      ],
-     "extra_s": 8.0,
-     "sec": 1310.1
+     "extra_s": 7.9,
+     "sec": 1310.0
     },
     {
      "from_km": 29.0,
@@ -665,13 +665,13 @@
      "kind": "上り",
      "climb_m": 96,
      "drop_m": 27,
-     "pace_s": 355.6,
+     "pace_s": 355.5,
      "temp_c": [
       14.4,
       14.6
      ],
      "extra_s": 16.9,
-     "sec": 1066.7
+     "sec": 1066.5
     },
     {
      "from_km": 32.0,
@@ -679,13 +679,13 @@
      "kind": "下り",
      "climb_m": 40,
      "drop_m": 104,
-     "pace_s": 332.4,
+     "pace_s": 332.3,
      "temp_c": [
       14.7,
       15.0
      ],
-     "extra_s": 21.6,
-     "sec": 1329.5
+     "extra_s": 21.7,
+     "sec": 1329.3
     },
     {
      "from_km": 36.0,
@@ -713,7 +713,7 @@
       15.7
      ],
      "extra_s": 22.6,
-     "sec": 2157.2
+     "sec": 2157.1
     }
    ],
    "passes": [
@@ -769,7 +769,7 @@
    "date": "2027-02-21",
    "target_s": 15300,
    "dist_km": 43.058,
-   "base_pace_s": 348.2,
+   "base_pace_s": 348.4,
    "up_m": 378,
    "temp": [
     0.0,
@@ -783,7 +783,7 @@
      "up_m": 5,
      "down_m": 6,
      "fixed": true,
-     "terrain_s": 0.4,
+     "terrain_s": 0.3,
      "extra_s": 0.0,
      "temp_c": 3.1,
      "pace_s": 360,
@@ -796,7 +796,7 @@
      "up_m": 10,
      "down_m": 5,
      "fixed": true,
-     "terrain_s": 5.5,
+     "terrain_s": 5.4,
      "extra_s": 0.0,
      "temp_c": 3.3,
      "pace_s": 360,
@@ -809,7 +809,7 @@
      "up_m": 9,
      "down_m": 8,
      "fixed": true,
-     "terrain_s": 2.8,
+     "terrain_s": 2.6,
      "extra_s": 0.0,
      "temp_c": 3.5,
      "pace_s": 360,
@@ -822,7 +822,7 @@
      "up_m": 6,
      "down_m": 8,
      "fixed": true,
-     "terrain_s": 0.2,
+     "terrain_s": 0.0,
      "extra_s": 0.0,
      "temp_c": 3.6,
      "pace_s": 360,
@@ -835,7 +835,7 @@
      "up_m": 13,
      "down_m": 10,
      "fixed": true,
-     "terrain_s": 4.1,
+     "terrain_s": 3.8,
      "extra_s": 0.0,
      "temp_c": 3.8,
      "pace_s": 360,
@@ -848,12 +848,12 @@
      "up_m": 14,
      "down_m": 9,
      "fixed": false,
-     "terrain_s": 5.6,
+     "terrain_s": 5.4,
      "extra_s": 0.0,
      "temp_c": 4.0,
-     "pace_s": 353.8,
-     "sec": 353.8,
-     "cum_s": 2153.8
+     "pace_s": 353.7,
+     "sec": 353.7,
+     "cum_s": 2153.7
     },
     {
      "km": 7,
@@ -861,7 +861,7 @@
      "up_m": 13,
      "down_m": 2,
      "fixed": false,
-     "terrain_s": 9.8,
+     "terrain_s": 9.6,
      "extra_s": 0.0,
      "temp_c": 4.2,
      "pace_s": 358.0,
@@ -874,11 +874,11 @@
      "up_m": 5,
      "down_m": 6,
      "fixed": false,
-     "terrain_s": 0.6,
+     "terrain_s": 0.5,
      "extra_s": 0.0,
      "temp_c": 4.4,
-     "pace_s": 348.8,
-     "sec": 348.8,
+     "pace_s": 348.9,
+     "sec": 348.9,
      "cum_s": 2860.6
     },
     {
@@ -887,7 +887,7 @@
      "up_m": 10,
      "down_m": 10,
      "fixed": false,
-     "terrain_s": 2.0,
+     "terrain_s": 1.8,
      "extra_s": 0.0,
      "temp_c": 4.6,
      "pace_s": 350.2,
@@ -900,12 +900,12 @@
      "up_m": 34,
      "down_m": 2,
      "fixed": false,
-     "terrain_s": 26.7,
+     "terrain_s": 26.4,
      "extra_s": 0.0,
      "temp_c": 4.8,
-     "pace_s": 374.9,
-     "sec": 374.9,
-     "cum_s": 3585.7
+     "pace_s": 374.7,
+     "sec": 374.7,
+     "cum_s": 3585.5
     },
     {
      "km": 11,
@@ -913,12 +913,12 @@
      "up_m": 15,
      "down_m": 17,
      "fixed": false,
-     "terrain_s": 2.0,
+     "terrain_s": 1.6,
      "extra_s": 0.0,
      "temp_c": 5.0,
-     "pace_s": 350.2,
-     "sec": 350.2,
-     "cum_s": 3935.8
+     "pace_s": 350.0,
+     "sec": 350.0,
+     "cum_s": 3935.5
     },
     {
      "km": 12,
@@ -926,12 +926,12 @@
      "up_m": 18,
      "down_m": 11,
      "fixed": false,
-     "terrain_s": 8.0,
+     "terrain_s": 7.7,
      "extra_s": 0.0,
      "temp_c": 5.2,
-     "pace_s": 356.2,
-     "sec": 356.2,
-     "cum_s": 4292.0
+     "pace_s": 356.1,
+     "sec": 356.1,
+     "cum_s": 4291.6
     },
     {
      "km": 13,
@@ -939,12 +939,12 @@
      "up_m": 15,
      "down_m": 18,
      "fixed": false,
-     "terrain_s": 1.2,
+     "terrain_s": 0.8,
      "extra_s": 0.0,
      "temp_c": 5.4,
-     "pace_s": 349.4,
-     "sec": 349.4,
-     "cum_s": 4641.4
+     "pace_s": 349.2,
+     "sec": 349.2,
+     "cum_s": 4640.8
     },
     {
      "km": 14,
@@ -952,12 +952,12 @@
      "up_m": 15,
      "down_m": 8,
      "fixed": false,
-     "terrain_s": 7.1,
+     "terrain_s": 6.9,
      "extra_s": 0.0,
      "temp_c": 5.6,
-     "pace_s": 355.3,
-     "sec": 355.3,
-     "cum_s": 4996.7
+     "pace_s": 355.2,
+     "sec": 355.2,
+     "cum_s": 4996.1
     },
     {
      "km": 15,
@@ -965,12 +965,12 @@
      "up_m": 16,
      "down_m": 9,
      "fixed": false,
-     "terrain_s": 7.7,
+     "terrain_s": 7.4,
      "extra_s": 0.0,
      "temp_c": 5.8,
      "pace_s": 355.8,
      "sec": 355.8,
-     "cum_s": 5352.5
+     "cum_s": 5351.8
     },
     {
      "km": 16,
@@ -978,12 +978,12 @@
      "up_m": 8,
      "down_m": 10,
      "fixed": false,
-     "terrain_s": 0.3,
+     "terrain_s": 0.1,
      "extra_s": 0.0,
-     "temp_c": 6.0,
+     "temp_c": 5.9,
      "pace_s": 348.4,
      "sec": 348.4,
-     "cum_s": 5701.0
+     "cum_s": 5700.2
     },
     {
      "km": 17,
@@ -991,12 +991,12 @@
      "up_m": 9,
      "down_m": 4,
      "fixed": false,
-     "terrain_s": 4.6,
+     "terrain_s": 4.4,
      "extra_s": 0.0,
      "temp_c": 6.1,
-     "pace_s": 352.7,
-     "sec": 352.7,
-     "cum_s": 6053.7
+     "pace_s": 352.8,
+     "sec": 352.8,
+     "cum_s": 6053.0
     },
     {
      "km": 18,
@@ -1004,12 +1004,12 @@
      "up_m": 0,
      "down_m": 10,
      "fixed": false,
-     "terrain_s": -5.6,
+     "terrain_s": -5.7,
      "extra_s": 0.0,
      "temp_c": 6.3,
-     "pace_s": 342.6,
-     "sec": 342.6,
-     "cum_s": 6396.3
+     "pace_s": 342.7,
+     "sec": 342.7,
+     "cum_s": 6395.7
     },
     {
      "km": 19,
@@ -1017,12 +1017,12 @@
      "up_m": 9,
      "down_m": 2,
      "fixed": false,
-     "terrain_s": 6.3,
+     "terrain_s": 6.2,
      "extra_s": 0.0,
      "temp_c": 6.5,
-     "pace_s": 354.4,
-     "sec": 354.4,
-     "cum_s": 6750.7
+     "pace_s": 354.5,
+     "sec": 354.5,
+     "cum_s": 6750.2
     },
     {
      "km": 20,
@@ -1030,12 +1030,12 @@
      "up_m": 5,
      "down_m": 15,
      "fixed": false,
-     "terrain_s": -4.9,
+     "terrain_s": -5.1,
      "extra_s": 0.0,
      "temp_c": 6.7,
      "pace_s": 343.3,
      "sec": 343.3,
-     "cum_s": 7094.1
+     "cum_s": 7093.5
     },
     {
      "km": 21,
@@ -1043,12 +1043,12 @@
      "up_m": 4,
      "down_m": 9,
      "fixed": false,
-     "terrain_s": -1.8,
+     "terrain_s": -1.9,
      "extra_s": 0.0,
      "temp_c": 6.9,
      "pace_s": 346.4,
      "sec": 346.4,
-     "cum_s": 7440.4
+     "cum_s": 7439.9
     },
     {
      "km": 22,
@@ -1056,12 +1056,12 @@
      "up_m": 4,
      "down_m": 11,
      "fixed": false,
-     "terrain_s": -3.8,
+     "terrain_s": -4.0,
      "extra_s": 0.0,
      "temp_c": 7.0,
-     "pace_s": 344.3,
-     "sec": 344.3,
-     "cum_s": 7784.8
+     "pace_s": 344.4,
+     "sec": 344.4,
+     "cum_s": 7784.3
     },
     {
      "km": 23,
@@ -1069,12 +1069,12 @@
      "up_m": 4,
      "down_m": 3,
      "fixed": false,
-     "terrain_s": 1.3,
+     "terrain_s": 1.2,
      "extra_s": 0.0,
      "temp_c": 7.2,
-     "pace_s": 349.4,
-     "sec": 349.4,
-     "cum_s": 8134.2
+     "pace_s": 349.6,
+     "sec": 349.6,
+     "cum_s": 8133.9
     },
     {
      "km": 24,
@@ -1082,12 +1082,12 @@
      "up_m": 7,
      "down_m": 4,
      "fixed": false,
-     "terrain_s": 3.2,
+     "terrain_s": 3.0,
      "extra_s": 0.0,
      "temp_c": 7.4,
-     "pace_s": 351.3,
-     "sec": 351.3,
-     "cum_s": 8485.6
+     "pace_s": 351.4,
+     "sec": 351.4,
+     "cum_s": 8485.3
     },
     {
      "km": 25,
@@ -1095,12 +1095,12 @@
      "up_m": 1,
      "down_m": 6,
      "fixed": false,
-     "terrain_s": -2.4,
+     "terrain_s": -2.5,
      "extra_s": 0.0,
      "temp_c": 7.5,
-     "pace_s": 345.8,
-     "sec": 345.8,
-     "cum_s": 8831.3
+     "pace_s": 345.9,
+     "sec": 345.9,
+     "cum_s": 8831.1
     },
     {
      "km": 26,
@@ -1108,12 +1108,12 @@
      "up_m": 4,
      "down_m": 6,
      "fixed": false,
-     "terrain_s": -0.8,
-     "extra_s": 4.0,
+     "terrain_s": -0.9,
+     "extra_s": 3.9,
      "temp_c": 7.7,
      "pace_s": 351.4,
      "sec": 351.4,
-     "cum_s": 9182.7
+     "cum_s": 9182.6
     },
     {
      "km": 27,
@@ -1121,11 +1121,11 @@
      "up_m": 8,
      "down_m": 2,
      "fixed": false,
-     "terrain_s": 5.1,
-     "extra_s": 4.0,
+     "terrain_s": 5.0,
+     "extra_s": 3.9,
      "temp_c": 7.9,
-     "pace_s": 357.2,
-     "sec": 357.2,
+     "pace_s": 357.3,
+     "sec": 357.3,
      "cum_s": 9539.9
     },
     {
@@ -1134,12 +1134,12 @@
      "up_m": 9,
      "down_m": 4,
      "fixed": false,
-     "terrain_s": 5.1,
-     "extra_s": 4.0,
+     "terrain_s": 4.9,
+     "extra_s": 3.9,
      "temp_c": 8.0,
      "pace_s": 357.2,
      "sec": 357.2,
-     "cum_s": 9897.2
+     "cum_s": 9897.1
     },
     {
      "km": 29,
@@ -1147,11 +1147,11 @@
      "up_m": 6,
      "down_m": 6,
      "fixed": false,
-     "terrain_s": 1.4,
-     "extra_s": 4.0,
+     "terrain_s": 1.3,
+     "extra_s": 3.9,
      "temp_c": 8.2,
-     "pace_s": 353.5,
-     "sec": 353.5,
+     "pace_s": 353.6,
+     "sec": 353.6,
      "cum_s": 10250.7
     },
     {
@@ -1160,8 +1160,8 @@
      "up_m": 2,
      "down_m": 9,
      "fixed": false,
-     "terrain_s": -4.2,
-     "extra_s": 4.0,
+     "terrain_s": -4.3,
+     "extra_s": 3.9,
      "temp_c": 8.3,
      "pace_s": 348.0,
      "sec": 348.0,
@@ -1173,8 +1173,8 @@
      "up_m": 3,
      "down_m": 15,
      "fixed": false,
-     "terrain_s": -6.4,
-     "extra_s": 10.6,
+     "terrain_s": -6.6,
+     "extra_s": 10.7,
      "temp_c": 8.5,
      "pace_s": 352.4,
      "sec": 352.4,
@@ -1186,12 +1186,12 @@
      "up_m": 3,
      "down_m": 10,
      "fixed": false,
-     "terrain_s": -3.6,
-     "extra_s": 10.6,
+     "terrain_s": -3.8,
+     "extra_s": 10.7,
      "temp_c": 8.6,
-     "pace_s": 355.2,
-     "sec": 355.2,
-     "cum_s": 11306.3
+     "pace_s": 355.3,
+     "sec": 355.3,
+     "cum_s": 11306.4
     },
     {
      "km": 33,
@@ -1199,12 +1199,12 @@
      "up_m": 6,
      "down_m": 10,
      "fixed": false,
-     "terrain_s": -0.7,
-     "extra_s": 10.6,
+     "terrain_s": -0.9,
+     "extra_s": 10.7,
      "temp_c": 8.7,
      "pace_s": 358.1,
      "sec": 358.1,
-     "cum_s": 11664.3
+     "cum_s": 11664.5
     },
     {
      "km": 34,
@@ -1212,12 +1212,12 @@
      "up_m": 9,
      "down_m": 3,
      "fixed": false,
-     "terrain_s": 5.5,
-     "extra_s": 10.6,
+     "terrain_s": 5.3,
+     "extra_s": 10.7,
      "temp_c": 8.9,
-     "pace_s": 364.3,
-     "sec": 364.3,
-     "cum_s": 12028.6
+     "pace_s": 364.4,
+     "sec": 364.4,
+     "cum_s": 12028.9
     },
     {
      "km": 35,
@@ -1225,12 +1225,12 @@
      "up_m": 3,
      "down_m": 8,
      "fixed": false,
-     "terrain_s": -2.1,
-     "extra_s": 10.6,
+     "terrain_s": -2.3,
+     "extra_s": 10.7,
      "temp_c": 9.0,
-     "pace_s": 356.7,
-     "sec": 356.7,
-     "cum_s": 12385.3
+     "pace_s": 356.8,
+     "sec": 356.8,
+     "cum_s": 12385.7
     },
     {
      "km": 36,
@@ -1238,12 +1238,12 @@
      "up_m": 12,
      "down_m": 11,
      "fixed": false,
-     "terrain_s": 3.2,
-     "extra_s": 11.3,
+     "terrain_s": 3.0,
+     "extra_s": 11.2,
      "temp_c": 9.1,
      "pace_s": 362.6,
      "sec": 362.6,
-     "cum_s": 12747.9
+     "cum_s": 12748.3
     },
     {
      "km": 37,
@@ -1251,12 +1251,12 @@
      "up_m": 9,
      "down_m": 13,
      "fixed": false,
-     "terrain_s": -0.8,
-     "extra_s": 11.3,
+     "terrain_s": -1.0,
+     "extra_s": 11.2,
      "temp_c": 9.2,
-     "pace_s": 358.7,
-     "sec": 358.7,
-     "cum_s": 13106.6
+     "pace_s": 358.6,
+     "sec": 358.6,
+     "cum_s": 13106.9
     },
     {
      "km": 38,
@@ -1264,12 +1264,12 @@
      "up_m": 11,
      "down_m": 3,
      "fixed": false,
-     "terrain_s": 7.3,
-     "extra_s": 11.3,
+     "terrain_s": 7.2,
+     "extra_s": 11.2,
      "temp_c": 9.3,
      "pace_s": 366.8,
      "sec": 366.8,
-     "cum_s": 13473.4
+     "cum_s": 13473.6
     },
     {
      "km": 39,
@@ -1277,12 +1277,12 @@
      "up_m": 12,
      "down_m": 1,
      "fixed": false,
-     "terrain_s": 8.6,
-     "extra_s": 11.3,
+     "terrain_s": 8.5,
+     "extra_s": 11.2,
      "temp_c": 9.4,
-     "pace_s": 368.0,
-     "sec": 368.0,
-     "cum_s": 13841.4
+     "pace_s": 368.1,
+     "sec": 368.1,
+     "cum_s": 13841.7
     },
     {
      "km": 40,
@@ -1290,12 +1290,12 @@
      "up_m": 18,
      "down_m": 3,
      "fixed": false,
-     "terrain_s": 12.9,
-     "extra_s": 11.3,
+     "terrain_s": 12.7,
+     "extra_s": 11.2,
      "temp_c": 9.5,
      "pace_s": 372.3,
      "sec": 372.3,
-     "cum_s": 14213.8
+     "cum_s": 14214.0
     },
     {
      "km": 41,
@@ -1303,12 +1303,12 @@
      "up_m": 3,
      "down_m": 19,
      "fixed": false,
-     "terrain_s": -9.3,
-     "extra_s": 11.4,
+     "terrain_s": -9.5,
+     "extra_s": 11.3,
      "temp_c": 9.6,
-     "pace_s": 350.3,
-     "sec": 350.3,
-     "cum_s": 14564.0
+     "pace_s": 350.2,
+     "sec": 350.2,
+     "cum_s": 14564.2
     },
     {
      "km": 42,
@@ -1316,12 +1316,12 @@
      "up_m": 8,
      "down_m": 10,
      "fixed": false,
-     "terrain_s": 0.6,
-     "extra_s": 11.4,
+     "terrain_s": 0.3,
+     "extra_s": 11.3,
      "temp_c": 9.7,
-     "pace_s": 360.1,
-     "sec": 360.1,
-     "cum_s": 14924.1
+     "pace_s": 360.0,
+     "sec": 360.0,
+     "cum_s": 14924.2
     },
     {
      "km": 43,
@@ -1329,11 +1329,11 @@
      "up_m": 7,
      "down_m": 16,
      "fixed": false,
-     "terrain_s": -4.2,
-     "extra_s": 11.4,
+     "terrain_s": -4.5,
+     "extra_s": 11.3,
      "temp_c": 9.7,
-     "pace_s": 355.3,
-     "sec": 355.3,
+     "pace_s": 355.2,
+     "sec": 355.2,
      "cum_s": 15279.5
     },
     {
@@ -1342,8 +1342,8 @@
      "up_m": 0,
      "down_m": 1,
      "fixed": false,
-     "terrain_s": -7.2,
-     "extra_s": 11.4,
+     "terrain_s": -7.4,
+     "extra_s": 11.3,
      "temp_c": 9.8,
      "pace_s": 352.3,
      "sec": 20.5,
@@ -1378,7 +1378,7 @@
       4.2
      ],
      "extra_s": 0.0,
-     "sec": 711.8
+     "sec": 711.7
     },
     {
      "from_km": 7.0,
@@ -1392,7 +1392,7 @@
       4.6
      ],
      "extra_s": 0.0,
-     "sec": 699.0
+     "sec": 699.1
     },
     {
      "from_km": 9.0,
@@ -1400,13 +1400,13 @@
      "kind": "上り",
      "climb_m": 34,
      "drop_m": 2,
-     "pace_s": 374.9,
+     "pace_s": 374.7,
      "temp_c": [
       4.8,
       4.8
      ],
      "extra_s": 0.0,
-     "sec": 374.9
+     "sec": 374.7
     },
     {
      "from_km": 10.0,
@@ -1420,7 +1420,7 @@
       7.5
      ],
      "extra_s": 0.0,
-     "sec": 5245.5
+     "sec": 5245.7
     },
     {
      "from_km": 25.0,
@@ -1433,8 +1433,8 @@
       7.7,
       8.5
      ],
-     "extra_s": 5.1,
-     "sec": 2119.7
+     "extra_s": 5.0,
+     "sec": 2119.9
     },
     {
      "from_km": 31.0,
@@ -1459,17 +1459,17 @@
     },
     {
      "km": 10,
-     "plan_s": 3586,
+     "plan_s": 3585,
      "prev_s": 3071
     },
     {
      "km": 15,
-     "plan_s": 5353,
+     "plan_s": 5352,
      "prev_s": 4629
     },
     {
      "km": 20,
-     "plan_s": 7094,
+     "plan_s": 7093,
      "prev_s": 6167
     },
     {
@@ -1479,12 +1479,12 @@
     },
     {
      "km": 30,
-     "plan_s": 10598,
+     "plan_s": 10599,
      "prev_s": 9500
     },
     {
      "km": 35,
-     "plan_s": 12385,
+     "plan_s": 12386,
      "prev_s": 11375
     },
     {
@@ -1504,7 +1504,7 @@
    "date": "2027-02-28",
    "target_s": 13470,
    "dist_km": 42.7,
-   "base_pace_s": 303.8,
+   "base_pace_s": 303.9,
    "up_m": 38,
    "temp": [
     3.0,
@@ -1531,7 +1531,7 @@
      "up_m": 1,
      "down_m": 2,
      "fixed": true,
-     "terrain_s": -0.1,
+     "terrain_s": -0.2,
      "extra_s": 0.0,
      "temp_c": 6.3,
      "pace_s": 325,
@@ -1614,7 +1614,7 @@
      "temp_c": 7.3,
      "pace_s": 303.3,
      "sec": 303.3,
-     "cum_s": 2536.6
+     "cum_s": 2536.7
     },
     {
      "km": 9,
@@ -1627,7 +1627,7 @@
      "temp_c": 7.4,
      "pace_s": 303.6,
      "sec": 303.6,
-     "cum_s": 2840.2
+     "cum_s": 2840.3
     },
     {
      "km": 10,
@@ -1640,7 +1640,7 @@
      "temp_c": 7.6,
      "pace_s": 303.7,
      "sec": 303.7,
-     "cum_s": 3143.9
+     "cum_s": 3144.1
     },
     {
      "km": 11,
@@ -1653,7 +1653,7 @@
      "temp_c": 7.7,
      "pace_s": 304.3,
      "sec": 304.3,
-     "cum_s": 3448.2
+     "cum_s": 3448.3
     },
     {
      "km": 12,
@@ -1666,7 +1666,7 @@
      "temp_c": 7.9,
      "pace_s": 303.5,
      "sec": 303.5,
-     "cum_s": 3751.7
+     "cum_s": 3751.8
     },
     {
      "km": 13,
@@ -1679,7 +1679,7 @@
      "temp_c": 8.0,
      "pace_s": 302.7,
      "sec": 302.7,
-     "cum_s": 4054.4
+     "cum_s": 4054.5
     },
     {
      "km": 14,
@@ -1687,12 +1687,12 @@
      "up_m": 3,
      "down_m": 1,
      "fixed": false,
-     "terrain_s": 1.9,
+     "terrain_s": 1.8,
      "extra_s": 0.0,
      "temp_c": 8.2,
      "pace_s": 305.7,
      "sec": 305.7,
-     "cum_s": 4360.1
+     "cum_s": 4360.2
     },
     {
      "km": 15,
@@ -1700,12 +1700,12 @@
      "up_m": 0,
      "down_m": 2,
      "fixed": false,
-     "terrain_s": -0.7,
+     "terrain_s": -0.8,
      "extra_s": 0.0,
      "temp_c": 8.3,
      "pace_s": 303.1,
      "sec": 303.1,
-     "cum_s": 4663.2
+     "cum_s": 4663.3
     },
     {
      "km": 16,
@@ -1713,12 +1713,12 @@
      "up_m": 0,
      "down_m": 1,
      "fixed": false,
-     "terrain_s": -0.4,
+     "terrain_s": -0.5,
      "extra_s": 0.0,
      "temp_c": 8.5,
      "pace_s": 303.4,
      "sec": 303.4,
-     "cum_s": 4966.6
+     "cum_s": 4966.8
     },
     {
      "km": 17,
@@ -1729,9 +1729,9 @@
      "terrain_s": 0.0,
      "extra_s": 0.0,
      "temp_c": 8.6,
-     "pace_s": 303.8,
-     "sec": 303.8,
-     "cum_s": 5270.4
+     "pace_s": 303.9,
+     "sec": 303.9,
+     "cum_s": 5270.6
     },
     {
      "km": 18,
@@ -1742,9 +1742,9 @@
      "terrain_s": 0.0,
      "extra_s": 0.0,
      "temp_c": 8.7,
-     "pace_s": 303.8,
-     "sec": 303.8,
-     "cum_s": 5574.3
+     "pace_s": 303.9,
+     "sec": 303.9,
+     "cum_s": 5574.5
     },
     {
      "km": 19,
@@ -1757,7 +1757,7 @@
      "temp_c": 8.9,
      "pace_s": 304.5,
      "sec": 304.5,
-     "cum_s": 5878.7
+     "cum_s": 5879.0
     },
     {
      "km": 20,
@@ -1770,7 +1770,7 @@
      "temp_c": 9.0,
      "pace_s": 305.6,
      "sec": 305.6,
-     "cum_s": 6184.3
+     "cum_s": 6184.6
     },
     {
      "km": 21,
@@ -1783,7 +1783,7 @@
      "temp_c": 9.2,
      "pace_s": 302.2,
      "sec": 302.2,
-     "cum_s": 6486.6
+     "cum_s": 6486.8
     },
     {
      "km": 22,
@@ -1794,9 +1794,9 @@
      "terrain_s": 0.0,
      "extra_s": 0.0,
      "temp_c": 9.3,
-     "pace_s": 303.8,
-     "sec": 303.8,
-     "cum_s": 6790.4
+     "pace_s": 303.9,
+     "sec": 303.9,
+     "cum_s": 6790.7
     },
     {
      "km": 23,
@@ -1807,9 +1807,9 @@
      "terrain_s": 0.0,
      "extra_s": 0.0,
      "temp_c": 9.4,
-     "pace_s": 303.8,
-     "sec": 303.8,
-     "cum_s": 7094.2
+     "pace_s": 303.9,
+     "sec": 303.9,
+     "cum_s": 7094.6
     },
     {
      "km": 24,
@@ -1822,7 +1822,7 @@
      "temp_c": 9.6,
      "pace_s": 304.6,
      "sec": 304.6,
-     "cum_s": 7398.8
+     "cum_s": 7399.2
     },
     {
      "km": 25,
@@ -1833,9 +1833,9 @@
      "terrain_s": 0.0,
      "extra_s": 0.0,
      "temp_c": 9.7,
-     "pace_s": 303.8,
-     "sec": 303.8,
-     "cum_s": 7702.7
+     "pace_s": 303.9,
+     "sec": 303.9,
+     "cum_s": 7703.0
     },
     {
      "km": 26,
@@ -1848,7 +1848,7 @@
      "temp_c": 9.8,
      "pace_s": 318.0,
      "sec": 318.0,
-     "cum_s": 8020.7
+     "cum_s": 8021.0
     },
     {
      "km": 27,
@@ -1861,7 +1861,7 @@
      "temp_c": 10.0,
      "pace_s": 317.6,
      "sec": 317.6,
-     "cum_s": 8338.3
+     "cum_s": 8338.6
     },
     {
      "km": 28,
@@ -1874,7 +1874,7 @@
      "temp_c": 10.1,
      "pace_s": 318.3,
      "sec": 318.3,
-     "cum_s": 8656.6
+     "cum_s": 8656.9
     },
     {
      "km": 29,
@@ -1887,7 +1887,7 @@
      "temp_c": 10.2,
      "pace_s": 320.2,
      "sec": 320.2,
-     "cum_s": 8976.8
+     "cum_s": 8977.1
     },
     {
      "km": 30,
@@ -1900,7 +1900,7 @@
      "temp_c": 10.3,
      "pace_s": 319.1,
      "sec": 319.1,
-     "cum_s": 9296.0
+     "cum_s": 9296.2
     },
     {
      "km": 31,
@@ -1908,12 +1908,12 @@
      "up_m": 0,
      "down_m": 0,
      "fixed": false,
-     "terrain_s": -0.0,
+     "terrain_s": -0.1,
      "extra_s": 20.1,
      "temp_c": 10.5,
-     "pace_s": 324.5,
-     "sec": 324.5,
-     "cum_s": 9620.5
+     "pace_s": 324.6,
+     "sec": 324.6,
+     "cum_s": 9620.8
     },
     {
      "km": 32,
@@ -1921,12 +1921,12 @@
      "up_m": 9,
      "down_m": 0,
      "fixed": false,
-     "terrain_s": 7.7,
+     "terrain_s": 7.6,
      "extra_s": 20.1,
      "temp_c": 10.6,
      "pace_s": 332.4,
      "sec": 332.4,
-     "cum_s": 9952.9
+     "cum_s": 9953.2
     },
     {
      "km": 33,
@@ -1934,12 +1934,12 @@
      "up_m": 7,
      "down_m": 1,
      "fixed": false,
-     "terrain_s": 5.3,
+     "terrain_s": 5.2,
      "extra_s": 20.1,
      "temp_c": 10.7,
      "pace_s": 330.2,
      "sec": 330.2,
-     "cum_s": 10283.1
+     "cum_s": 10283.3
     },
     {
      "km": 34,
@@ -1950,9 +1950,9 @@
      "terrain_s": -0.4,
      "extra_s": 20.1,
      "temp_c": 10.8,
-     "pace_s": 324.6,
-     "sec": 324.6,
-     "cum_s": 10607.7
+     "pace_s": 324.7,
+     "sec": 324.7,
+     "cum_s": 10608.0
     },
     {
      "km": 35,
@@ -1960,12 +1960,12 @@
      "up_m": 0,
      "down_m": 11,
      "fixed": false,
-     "terrain_s": -6.3,
+     "terrain_s": -6.5,
      "extra_s": 20.1,
      "temp_c": 10.9,
-     "pace_s": 318.8,
-     "sec": 318.8,
-     "cum_s": 10926.5
+     "pace_s": 318.7,
+     "sec": 318.7,
+     "cum_s": 10926.7
     },
     {
      "km": 36,
@@ -1973,8 +1973,8 @@
      "up_m": 0,
      "down_m": 4,
      "fixed": false,
-     "terrain_s": -2.5,
-     "extra_s": 29.3,
+     "terrain_s": -2.6,
+     "extra_s": 29.2,
      "temp_c": 11.0,
      "pace_s": 331.9,
      "sec": 331.9,
@@ -1987,7 +1987,7 @@
      "down_m": 1,
      "fixed": false,
      "terrain_s": -0.5,
-     "extra_s": 29.3,
+     "extra_s": 29.2,
      "temp_c": 11.1,
      "pace_s": 334.1,
      "sec": 334.1,
@@ -1999,8 +1999,8 @@
      "up_m": 0,
      "down_m": 1,
      "fixed": false,
-     "terrain_s": -0.5,
-     "extra_s": 29.3,
+     "terrain_s": -0.6,
+     "extra_s": 29.2,
      "temp_c": 11.2,
      "pace_s": 334.2,
      "sec": 334.2,
@@ -2013,7 +2013,7 @@
      "down_m": 1,
      "fixed": false,
      "terrain_s": -0.8,
-     "extra_s": 29.3,
+     "extra_s": 29.2,
      "temp_c": 11.3,
      "pace_s": 334.0,
      "sec": 334.0,
@@ -2026,11 +2026,11 @@
      "down_m": 0,
      "fixed": false,
      "terrain_s": 1.1,
-     "extra_s": 29.3,
+     "extra_s": 29.2,
      "temp_c": 11.4,
      "pace_s": 336.0,
      "sec": 336.0,
-     "cum_s": 12596.9
+     "cum_s": 12596.8
     },
     {
      "km": 41,
@@ -2043,7 +2043,7 @@
      "temp_c": 11.5,
      "pace_s": 321.8,
      "sec": 321.8,
-     "cum_s": 12918.7
+     "cum_s": 12918.6
     },
     {
      "km": 42,
@@ -2054,8 +2054,8 @@
      "terrain_s": 0.8,
      "extra_s": 16.7,
      "temp_c": 11.5,
-     "pace_s": 323.3,
-     "sec": 323.3,
+     "pace_s": 323.4,
+     "sec": 323.4,
      "cum_s": 13242.0
     },
     {
@@ -2100,7 +2100,7 @@
       9.7
      ],
      "extra_s": 0.0,
-     "sec": 6077.6
+     "sec": 6078.1
     },
     {
      "from_km": 25.0,
@@ -2128,7 +2128,7 @@
       10.9
      ],
      "extra_s": 20.1,
-     "sec": 1630.5
+     "sec": 1630.6
     },
     {
      "from_km": 35.0,
@@ -2141,7 +2141,7 @@
       11.0,
       11.4
      ],
-     "extra_s": 29.3,
+     "extra_s": 29.2,
      "sec": 1670.2
     },
     {
@@ -2156,7 +2156,7 @@
       11.6
      ],
      "extra_s": 16.7,
-     "sec": 873.1
+     "sec": 873.2
     }
    ],
    "passes": [
@@ -2174,7 +2174,7 @@
     },
     {
      "km": 20,
-     "plan_s": 6184
+     "plan_s": 6185
     },
     {
      "km": 25,
@@ -2186,7 +2186,7 @@
     },
     {
      "km": 35,
-     "plan_s": 10926
+     "plan_s": 10927
     },
     {
      "km": 40,
