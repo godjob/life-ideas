@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T18:17:03+09:00",
+  "generatedAt": "2026-12-14T21:07:13+09:00",
   "weekly": {
-    "commitCount": 42,
+    "commitCount": 44,
     "byDay": [
       {
         "date": "2026-12-08",
@@ -29,19 +29,27 @@
       },
       {
         "date": "2026-12-14",
-        "count": 16
+        "count": 18
       }
     ]
   },
   "byDirectory": {
     "scrap": 6,
     "ideas": 0,
-    "health": 17,
+    "health": 13,
     "books": 0,
     "portfolio": 0,
-    "other": 31
+    "other": 32
   },
   "recentCommits": [
+    {
+      "date": "2026-12-14",
+      "message": "健康: クレアチンを2026-12-15に中止（京都・大阪マラソンに向けた減量のため）"
+    },
+    {
+      "date": "2026-12-14",
+      "message": "朝刊: 2026-12-14 Morning Edition生成"
+    },
     {
       "date": "2026-12-14",
       "message": "git_scrap: wiki 品質チェックを後半の再付与後に移し、長いページの誤警告をなくす"
@@ -53,14 +61,6 @@
     {
       "date": "2026-12-14",
       "message": "ランニング: SNS 画像を手元へ移したので、リポジトリから外し記事のリンクを削除"
-    },
-    {
-      "date": "2026-12-14",
-      "message": "scrap: 2026-12-14 XユーザーのBookNoteさん: 「How to・【G20展望。日本に試練の1月】主は米中、他国は「"
-    },
-    {
-      "date": "2026-12-14",
-      "message": "ランニング: 奈良マラソン2026 振り返りの SNS 用画像（縦型 1080×1350）を追加"
     }
   ]
 }
