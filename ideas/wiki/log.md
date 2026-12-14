@@ -1,5 +1,13 @@
 # Wiki 更新ログ
 
+## [2026-12-14] ingest | 【G20展望。日本に試練の1月】主は米中、他国は「背景」／議題は3つ／招待国はトランプのお友達／取引
+- 更新ページ: [AIモデル規制と地政学：国家戦略と企業の立ち位置](ai-model-regulation-geopolitics.md), [ソブリンAI（AI主権）と安全保障：米中依存回避と自国データ・インフラ保護戦略](sovereign-ai-national-security-strategy.md), [地政学とナラティブ分析：5次元思考による複雑システム理解とエリート学習法](geopolitical-narrative-multidimensional-analysis.md)
+- 出典: [【G20展望。日本に試練の1月】主は米中、他国は「背景」／議題は3つ／招待国はト](https://www.youtube.com/watch?v=TKB4ss8qlZY)
+
+## [2026-12-14] ingest | XユーザーのBookNoteさん: 「How to use Systems Thinking to 
+- 更新ページ: [日次習慣ルーチン設計：『心の渋滞』排除による生産性倍増と10年継続の仕組み](daily-habit-routine-design-productivity-multiplication.md), [アイデンティティ変革による習慣形成：AI時代の自己再定義](identity-transformation-habit-formation-ai-era.md), [GitHubで人生を管理する：lifeリポジトリの運用と実践](github-life-management.md)
+- 出典: [XユーザーのBookNoteさん: 「How to use Systems Th](https://x.com/BookNoteApp/status/2132106701067411949)
+
 ## [2026-12-12] ingest | 【日本人注意】AIバブルの裏側で、悲惨な事件が起きていた
 - 更新ページ: [AIバブル崩壊後の持続可能性戦略：本質的価値創出と生存要件](ai-bubble-sustainability-strategy.md), [AI失業危機とUBI移行戦略：20～50%失業率時代の経済構造転換と個人生存戦略](ai-unemployment-crisis-ubi-transition-strategy.md)
 - 出典: [【日本人注意】AIバブルの裏側で、悲惨な事件が起きていた](https://www.youtube.com/watch?v=bMZNwSIFkq0)

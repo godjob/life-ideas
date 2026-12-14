@@ -1957,7 +1957,7 @@
       "id": "decision-fatigue-sop-standardization-cognitive-load-reduction",
       "label": "意思決定疲労とSOP標準化：ルーチン化による心理的負荷削減と品質保証",
       "group": "ビジネス・組織",
-      "value": 28,
+      "value": 29,
       "tags": [
         "意思決定疲労",
         "SOP標準化",
@@ -2450,7 +2450,7 @@
       "id": "innovation-productivity-national-competitiveness",
       "label": "イノベーションと生産性が国家競争力に与える影響",
       "group": "AI戦略・社会",
-      "value": 7,
+      "value": 6,
       "tags": [
         "国家競争力",
         "イノベーション",
@@ -3848,7 +3848,7 @@
       "id": "sovereign-ai-national-security-strategy",
       "label": "ソブリンAI（AI主権）と安全保障：米中依存回避と自国データ・インフラ保護戦略",
       "group": "AI戦略・社会",
-      "value": 11,
+      "value": 12,
       "tags": [
         "地政学リスク",
         "デジタル赤字",
@@ -12830,6 +12830,10 @@
     },
     {
       "from": "geopolitical-narrative-multidimensional-analysis",
+      "to": "sovereign-ai-national-security-strategy"
+    },
+    {
+      "from": "geopolitical-narrative-multidimensional-analysis",
       "to": "spacex-defense-infrastructure-strategy"
     },
     {
@@ -13223,6 +13227,10 @@
     {
       "from": "identity-transformation-habit-formation-ai-era",
       "to": "daily-habit-routine-design-productivity-multiplication"
+    },
+    {
+      "from": "identity-transformation-habit-formation-ai-era",
+      "to": "decision-fatigue-sop-standardization-cognitive-load-reduction"
     },
     {
       "from": "identity-transformation-habit-formation-ai-era",
@@ -19111,10 +19119,6 @@
     {
       "from": "sovereign-ai-national-security-strategy",
       "to": "inference-era-gpu-infrastructure-strategy"
-    },
-    {
-      "from": "sovereign-ai-national-security-strategy",
-      "to": "innovation-productivity-national-competitiveness"
     },
     {
       "from": "sovereign-ai-national-security-strategy",
