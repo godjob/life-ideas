@@ -1,5 +1,9 @@
 # Wiki 更新ログ
 
+## [2026-12-14] ingest | XユーザーのDAN KOEさん: 「I'm 30. If you feel lost in your
+- 更新ページ: [アンラーン能力：既存知識の手放しとAI時代の個人競争力](unlearning-capability-ai-era-competition.md), [アイデンティティ変革による習慣形成：AI時代の自己再定義](identity-transformation-habit-formation-ai-era.md), [AI時代の人間適応戦略：落合陽一の提言](ai-age-human-adaptability-strategy.md)
+- 出典: [XユーザーのDAN KOEさん: 「I'm 30. If you feel lo](https://x.com/thedankoe/status/2132159151375876178?s=12)
+
 ## [2026-12-14] ingest | 【G20展望。日本に試練の1月】主は米中、他国は「背景」／議題は3つ／招待国はトランプのお友達／取引
 - 更新ページ: [AIモデル規制と地政学：国家戦略と企業の立ち位置](ai-model-regulation-geopolitics.md), [ソブリンAI（AI主権）と安全保障：米中依存回避と自国データ・インフラ保護戦略](sovereign-ai-national-security-strategy.md), [地政学とナラティブ分析：5次元思考による複雑システム理解とエリート学習法](geopolitical-narrative-multidimensional-analysis.md)
 - 出典: [【G20展望。日本に試練の1月】主は米中、他国は「背景」／議題は3つ／招待国はト](https://www.youtube.com/watch?v=TKB4ss8qlZY)

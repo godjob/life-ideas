@@ -1918,7 +1918,7 @@
       "id": "daily-habit-routine-design-productivity-multiplication",
       "label": "日次習慣ルーチン設計：『心の渋滞』排除による生産性倍増と10年継続の仕組み",
       "group": "キャリア・働き方",
-      "value": 34,
+      "value": 35,
       "tags": [
         "習慣化",
         "生産性向上",
@@ -2385,7 +2385,7 @@
       "id": "identity-transformation-habit-formation-ai-era",
       "label": "アイデンティティ変革による習慣形成：AI時代の自己再定義",
       "group": "キャリア・働き方",
-      "value": 10,
+      "value": 11,
       "tags": [
         "アイデンティティ変革",
         "習慣形成",
@@ -3176,7 +3176,7 @@
       "id": "narrative-positioning-career-strategy",
       "label": "物語思考とキャラ設定（ポジショニング）によるキャリア戦略",
       "group": "キャリア・働き方",
-      "value": 8,
+      "value": 9,
       "tags": [
         "キャリア戦略",
         "自己投資",
@@ -4030,7 +4030,7 @@
       "id": "trial-and-error-adaptive-capacity-building-long-term-asset",
       "label": "試行錯誤による適応能力構築：短期KPI外の長期資産化と組織学習能力向上メカニズム",
       "group": "ビジネス・組織",
-      "value": 20,
+      "value": 21,
       "tags": [
         "組織変革",
         "AI導入",
@@ -4943,6 +4943,10 @@
     {
       "from": "ai-age-human-adaptability-strategy",
       "to": "crystallized-intelligence-ai-era-strategy"
+    },
+    {
+      "from": "ai-age-human-adaptability-strategy",
+      "to": "daily-habit-routine-design-productivity-multiplication"
     },
     {
       "from": "ai-age-human-adaptability-strategy",
@@ -13254,6 +13258,10 @@
     },
     {
       "from": "identity-transformation-habit-formation-ai-era",
+      "to": "trial-and-error-adaptive-capacity-building-long-term-asset"
+    },
+    {
+      "from": "identity-transformation-habit-formation-ai-era",
       "to": "unlearning-capability-ai-era-competition"
     },
     {
@@ -19954,6 +19962,10 @@
     },
     {
       "from": "unlearning-capability-ai-era-competition",
+      "to": "identity-transformation-habit-formation-ai-era"
+    },
+    {
+      "from": "unlearning-capability-ai-era-competition",
       "to": "intellectual-production-sensibility-ai-era"
     },
     {
@@ -19971,6 +19983,10 @@
     {
       "from": "unlearning-capability-ai-era-competition",
       "to": "missing-link-ai-productivity-gap"
+    },
+    {
+      "from": "unlearning-capability-ai-era-competition",
+      "to": "narrative-positioning-career-strategy"
     },
     {
       "from": "unlearning-capability-ai-era-competition",
