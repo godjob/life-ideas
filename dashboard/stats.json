@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T14:23:12+09:00",
+  "generatedAt": "2026-12-14T16:13:26+09:00",
   "weekly": {
-    "commitCount": 40,
+    "commitCount": 41,
     "byDay": [
       {
         "date": "2026-12-08",
@@ -29,12 +29,12 @@
       },
       {
         "date": "2026-12-14",
-        "count": 14
+        "count": 15
       }
     ]
   },
   "byDirectory": {
-    "scrap": 5,
+    "scrap": 6,
     "ideas": 0,
     "health": 17,
     "books": 0,
@@ -42,6 +42,10 @@
     "other": 33
   },
   "recentCommits": [
+    {
+      "date": "2026-12-14",
+      "message": "scrap: 2026-12-14 XユーザーのDAN KOEさん: 「I'm 30."
+    },
     {
       "date": "2026-12-14",
       "message": "ランニング: SNS 画像を手元へ移したので、リポジトリから外し記事のリンクを削除"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-14",
       "message": "計画: 30km走②の後半15kmを本番ペース（5:20〜5:30/km）に変更"
-    },
-    {
-      "date": "2026-12-14",
-      "message": "CLAUDE.md: ランニング分析のエントリ形式に3行のまとめを追加"
     }
   ]
 }
