@@ -1,12 +1,8 @@
 {
-  "generatedAt": "2026-12-14T21:07:13+09:00",
+  "generatedAt": "2026-12-15T05:42:14+09:00",
   "weekly": {
-    "commitCount": 44,
+    "commitCount": 42,
     "byDay": [
-      {
-        "date": "2026-12-08",
-        "count": 3
-      },
       {
         "date": "2026-12-09",
         "count": 3
@@ -30,18 +26,26 @@
       {
         "date": "2026-12-14",
         "count": 18
+      },
+      {
+        "date": "2026-12-15",
+        "count": 1
       }
     ]
   },
   "byDirectory": {
     "scrap": 6,
     "ideas": 0,
-    "health": 13,
+    "health": 12,
     "books": 0,
     "portfolio": 0,
     "other": 32
   },
   "recentCommits": [
+    {
+      "date": "2026-12-15",
+      "message": "news: 2026-12-15 記事まとめを自動生成"
+    },
     {
       "date": "2026-12-14",
       "message": "健康: クレアチンを2026-12-15に中止（京都・大阪マラソンに向けた減量のため）"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-14",
       "message": "scrap: 2026-12-14 XユーザーのDAN KOEさん: 「I'm 30."
-    },
-    {
-      "date": "2026-12-14",
-      "message": "ランニング: SNS 画像を手元へ移したので、リポジトリから外し記事のリンクを削除"
     }
   ]
 }
