@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T11:43:01+09:00",
+  "generatedAt": "2026-12-14T12:07:52+09:00",
   "weekly": {
-    "commitCount": 39,
+    "commitCount": 40,
     "byDay": [
       {
         "date": "2026-12-08",
@@ -29,19 +29,23 @@
       },
       {
         "date": "2026-12-14",
-        "count": 13
+        "count": 14
       }
     ]
   },
   "byDirectory": {
     "scrap": 6,
     "ideas": 0,
-    "health": 20,
+    "health": 21,
     "books": 1,
     "portfolio": 0,
     "other": 34
   },
   "recentCommits": [
+    {
+      "date": "2026-12-14",
+      "message": "ランニング: SNS 画像を手元へ移したので、リポジトリから外し記事のリンクを削除"
+    },
     {
       "date": "2026-12-14",
       "message": "scrap: 2026-12-14 XユーザーのBookNoteさん: 「How to・【G20展望。日本に試練の1月】主は米中、他国は「"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-14",
       "message": "CLAUDE.md: ランニング分析のエントリ形式に3行のまとめを追加"
-    },
-    {
-      "date": "2026-12-14",
-      "message": "ランニング分析: 全21本の記事の冒頭に3行のまとめを追加"
     }
   ]
 }
