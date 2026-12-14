@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T08:10:29+09:00",
+  "generatedAt": "2026-12-14T09:14:20+09:00",
   "weekly": {
-    "commitCount": 31,
+    "commitCount": 32,
     "byDay": [
       {
         "date": "2026-12-08",
@@ -29,19 +29,23 @@
       },
       {
         "date": "2026-12-14",
-        "count": 5
+        "count": 6
       }
     ]
   },
   "byDirectory": {
     "scrap": 5,
     "ideas": 0,
-    "health": 15,
+    "health": 16,
     "books": 1,
     "portfolio": 0,
     "other": 32
   },
   "recentCommits": [
+    {
+      "date": "2026-12-14",
+      "message": "ランニング分析: 奈良マラソン2026 の補給（本人申告）を追記し塩分量を評価"
+    },
     {
       "date": "2026-12-14",
       "message": "ルール: レース一覧の大会当日の扱いを追記"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-14",
       "message": "レース計画: 飛鳥ハーフ2027 に塩分補給の計画を追加"
-    },
-    {
-      "date": "2026-12-14",
-      "message": "news: 2026-12-14 記事まとめを自動生成"
     }
   ]
 }
