@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T21:52:11+09:00",
+  "generatedAt": "2026-12-16T22:05:53+09:00",
   "weekly": {
-    "commitCount": 43,
+    "commitCount": 44,
     "byDay": [
       {
         "date": "2026-12-10",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-16",
-        "count": 4
+        "count": 5
       }
     ]
   },
@@ -37,11 +37,15 @@
     "scrap": 6,
     "ideas": 0,
     "health": 12,
-    "books": 0,
+    "books": 1,
     "portfolio": 0,
     "other": 31
   },
   "recentCommits": [
+    {
+      "date": "2026-12-16",
+      "message": "読書記録: 1件追加・更新"
+    },
     {
       "date": "2026-12-16",
       "message": "scrap: 2026-12-16 中島聡×小飼弾「人類のデフォルトはもうニートになる"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-16",
       "message": "朝刊: 2026-12-15 Morning Edition生成"
-    },
-    {
-      "date": "2026-12-15",
-      "message": "news: 2026-12-15 記事まとめを自動生成"
     }
   ]
 }
