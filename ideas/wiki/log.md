@@ -1,5 +1,9 @@
 # Wiki 更新ログ
 
+## [2026-12-16] ingest | 中島聡×小飼弾「人類のデフォルトはもうニートになる」AGIの後、人働くのか | Fullstack 
+- 更新ページ: [AI前提の業務フロー再設計：効率化からビジネスモデル変革へのシフト](ai-driven-workflow-reengineering.md), [仕事消滅社会での生きがい創出：AIが自動化した先の人間的価値と幸福設計](meaning-creation-post-work-society-ai-era.md), [AI失業危機とUBI移行戦略：20～50%失業率時代の経済構造転換と個人生存戦略](ai-unemployment-crisis-ubi-transition-strategy.md), [AIネイティブな業務プロセス再設計：システム1とシステム2の使い分けとゼロベース思考](ai-native-business-process-redesign.md)
+- 出典: [中島聡×小飼弾「人類のデフォルトはもうニートになる」AGIの後、人働くのか | ](https://www.youtube.com/watch?v=-_jMGhiYtds)
+
 ## [2026-12-14] ingest | XユーザーのDAN KOEさん: 「I'm 30. If you feel lost in your
 - 更新ページ: [アンラーン能力：既存知識の手放しとAI時代の個人競争力](unlearning-capability-ai-era-competition.md), [アイデンティティ変革による習慣形成：AI時代の自己再定義](identity-transformation-habit-formation-ai-era.md), [AI時代の人間適応戦略：落合陽一の提言](ai-age-human-adaptability-strategy.md)
 - 出典: [XユーザーのDAN KOEさん: 「I'm 30. If you feel lo](https://x.com/thedankoe/status/2132159151375876178?s=12)

@@ -600,7 +600,7 @@
       "id": "ai-driven-workflow-reengineering",
       "label": "AI前提の業務フロー再設計：効率化からビジネスモデル変革へのシフト",
       "group": "ビジネス・組織",
-      "value": 37,
+      "value": 39,
       "tags": [
         "業務フロー再設計",
         "組織変革",
@@ -652,7 +652,7 @@
       "id": "ai-era-work-inversion",
       "label": "AI時代の働き方の逆転：長時間労働からの解放と自動化による価値創造",
       "group": "キャリア・働き方",
-      "value": 43,
+      "value": 44,
       "tags": [
         "AI時代の働き方",
         "自動化",
@@ -912,7 +912,7 @@
       "id": "ai-model-orchestration-judgment-generation",
       "label": "AIモデルオーケストレーション：判定モデルと生成モデルの組み合わせ戦略",
       "group": "ビジネス・組織",
-      "value": 3,
+      "value": 4,
       "tags": [
         "AIモデル連携",
         "業務効率化",
@@ -945,6 +945,19 @@
         "国家戦略",
         "経済安全保障",
         "オープンソースAI"
+      ]
+    },
+    {
+      "id": "ai-native-business-process-redesign",
+      "label": "AIネイティブな業務プロセス再設計：システム1とシステム2の使い分けとゼロベース思考",
+      "group": "ビジネス・組織",
+      "value": 3,
+      "tags": [
+        "業務フロー再設計",
+        "システム設計",
+        "信頼性確保",
+        "業務効率化",
+        "自動化"
       ]
     },
     {
@@ -1288,7 +1301,7 @@
       "id": "as-little-ai-as-possible-principle",
       "label": "As Little AI As Possible原則：AIと従来ロジックの適切な使い分け設計",
       "group": "技術実装・エンジニアリング",
-      "value": 23,
+      "value": 24,
       "tags": [
         "システム設計",
         "AI導入",
@@ -1340,7 +1353,7 @@
       "id": "automation-efficiency-dividend-work-reduction",
       "label": "効率配当制度：自動化削減分の労働者還元と週32時間制の実装",
       "group": "AI戦略・社会",
-      "value": 11,
+      "value": 12,
       "tags": [
         "週32時間制",
         "労働者還元",
@@ -1776,7 +1789,7 @@
       "id": "commodity-prompt-engineering-vs-architecture-differentiation",
       "label": "プロンプトエンジニアリングのコモディティ化と差別化要因としてのシステムアーキテクチャ設計",
       "group": "キャリア・働き方",
-      "value": 9,
+      "value": 10,
       "tags": [
         "システムアーキテクチャ",
         "エッジAI",
@@ -2035,7 +2048,7 @@
       "id": "document-format-conversion-markdown-standardization",
       "label": "ドキュメント形式変換とMarkdown標準化：複数形式資料の統一化によるAI分析効率向上",
       "group": "製造業・業務DX",
-      "value": 8,
+      "value": 9,
       "tags": [
         "ドキュメント変換",
         "Markdown標準化",
@@ -2074,7 +2087,7 @@
       "id": "e2e-ai-model-manufacturing-application",
       "label": "E2E AIモデルの製造業応用：データ学習による物理現象理解と自動化",
       "group": "製造業・業務DX",
-      "value": 5,
+      "value": 4,
       "tags": [
         "E2E AI",
         "自動運転",
@@ -2113,7 +2126,7 @@
       "id": "embodied-ai-body-extension-design-philosophy",
       "label": "身体拡張技術とEmbodied AI：服と道具の間のデザイン思想と身体所有感メカニズム",
       "group": "AI戦略・社会",
-      "value": 2,
+      "value": 3,
       "tags": [
         "身体拡張",
         "Embodied AI",
@@ -2865,7 +2878,7 @@
       "id": "manufacturing-ai-opportunities",
       "label": "製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革",
       "group": "製造業・業務DX",
-      "value": 101,
+      "value": 102,
       "tags": [
         "デジタル変革",
         "自動化",
@@ -2995,7 +3008,7 @@
       "id": "meaning-creation-post-work-society-ai-era",
       "label": "仕事消滅社会での生きがい創出：AIが自動化した先の人間的価値と幸福設計",
       "group": "AI戦略・社会",
-      "value": 12,
+      "value": 14,
       "tags": [
         "生きがい",
         "人間的価値",
@@ -3409,7 +3422,7 @@
       "id": "preemptive-workflow-optimization-ai-migration",
       "label": "AI導入前の先制的業務フロー最適化：スムーズな移行設計と運用ナレッジ標準化",
       "group": "ビジネス・組織",
-      "value": 11,
+      "value": 12,
       "tags": [
         "AI導入",
         "業務フロー再設計",
@@ -6894,6 +6907,10 @@
     },
     {
       "from": "ai-driven-workflow-reengineering",
+      "to": "ai-native-business-process-redesign"
+    },
+    {
+      "from": "ai-driven-workflow-reengineering",
       "to": "approval-workflow-simplification-competitive-advantage"
     },
     {
@@ -6914,15 +6931,15 @@
     },
     {
       "from": "ai-driven-workflow-reengineering",
-      "to": "e2e-ai-model-manufacturing-application"
-    },
-    {
-      "from": "ai-driven-workflow-reengineering",
       "to": "manufacturing-automation-cost-disruption"
     },
     {
       "from": "ai-driven-workflow-reengineering",
       "to": "manufacturing-in-ai-solo-era"
+    },
+    {
+      "from": "ai-driven-workflow-reengineering",
+      "to": "meaning-creation-post-work-society-ai-era"
     },
     {
       "from": "ai-driven-workflow-reengineering",
@@ -8321,6 +8338,50 @@
       "to": "sovereign-ai-national-security-strategy"
     },
     {
+      "from": "ai-native-business-process-redesign",
+      "to": "agentic-engineering-supervisor-model"
+    },
+    {
+      "from": "ai-native-business-process-redesign",
+      "to": "ai-driven-workflow-reengineering"
+    },
+    {
+      "from": "ai-native-business-process-redesign",
+      "to": "ai-era-work-inversion"
+    },
+    {
+      "from": "ai-native-business-process-redesign",
+      "to": "ai-model-orchestration-judgment-generation"
+    },
+    {
+      "from": "ai-native-business-process-redesign",
+      "to": "as-little-ai-as-possible-principle"
+    },
+    {
+      "from": "ai-native-business-process-redesign",
+      "to": "automation-efficiency-dividend-work-reduction"
+    },
+    {
+      "from": "ai-native-business-process-redesign",
+      "to": "commodity-prompt-engineering-vs-architecture-differentiation"
+    },
+    {
+      "from": "ai-native-business-process-redesign",
+      "to": "document-format-conversion-markdown-standardization"
+    },
+    {
+      "from": "ai-native-business-process-redesign",
+      "to": "manufacturing-ai-opportunities"
+    },
+    {
+      "from": "ai-native-business-process-redesign",
+      "to": "meaning-creation-post-work-society-ai-era"
+    },
+    {
+      "from": "ai-native-business-process-redesign",
+      "to": "preemptive-workflow-optimization-ai-migration"
+    },
+    {
       "from": "ai-orchestrator-role",
       "to": "agentic-engineering-supervisor-model"
     },
@@ -9310,10 +9371,6 @@
     },
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
-      "to": "agentic-engineering-supervisor-model"
-    },
-    {
-      "from": "ai-unemployment-crisis-ubi-transition-strategy",
       "to": "ai-automation-system-admin-differentiation-strategy"
     },
     {
@@ -9343,6 +9400,10 @@
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
       "to": "ai-model-provider-vertical-integration"
+    },
+    {
+      "from": "ai-unemployment-crisis-ubi-transition-strategy",
+      "to": "ai-native-business-process-redesign"
     },
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
@@ -15814,6 +15875,14 @@
     },
     {
       "from": "meaning-creation-post-work-society-ai-era",
+      "to": "ai-driven-workflow-reengineering"
+    },
+    {
+      "from": "meaning-creation-post-work-society-ai-era",
+      "to": "ai-native-business-process-redesign"
+    },
+    {
+      "from": "meaning-creation-post-work-society-ai-era",
       "to": "ai-physical-world-reasoning-intuition-acquisition"
     },
     {
@@ -15847,6 +15916,10 @@
     {
       "from": "meaning-creation-post-work-society-ai-era",
       "to": "domain-expertise-digital-product-monetization"
+    },
+    {
+      "from": "meaning-creation-post-work-society-ai-era",
+      "to": "embodied-ai-body-extension-design-philosophy"
     },
     {
       "from": "meaning-creation-post-work-society-ai-era",
