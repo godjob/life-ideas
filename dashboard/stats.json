@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T07:27:03+09:00",
+  "generatedAt": "2026-12-17T19:13:13+09:00",
   "weekly": {
-    "commitCount": 43,
+    "commitCount": 45,
     "byDay": [
       {
         "date": "2026-12-11",
@@ -29,12 +29,12 @@
       },
       {
         "date": "2026-12-17",
-        "count": 1
+        "count": 3
       }
     ]
   },
   "byDirectory": {
-    "scrap": 6,
+    "scrap": 7,
     "ideas": 0,
     "health": 12,
     "books": 1,
@@ -42,6 +42,14 @@
     "other": 31
   },
   "recentCommits": [
+    {
+      "date": "2026-12-17",
+      "message": "scrap: 2026-12-17 【AI時代、教育は何を育むべきか】 落合陽一教授/・【「GPT‑6.3 Astra」は音声認識と推論を・中島聡、コードはAIに抜かれた。コードを見ない今、"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "朝刊: 2026-12-17 Morning Edition生成"
+    },
     {
       "date": "2026-12-17",
       "message": "news: 2026-12-17 記事まとめを自動生成"
@@ -53,14 +61,6 @@
     {
       "date": "2026-12-16",
       "message": "scrap: 2026-12-16 中島聡×小飼弾「人類のデフォルトはもうニートになる"
-    },
-    {
-      "date": "2026-12-16",
-      "message": "朝刊: 2026-12-16 Morning Edition生成"
-    },
-    {
-      "date": "2026-12-16",
-      "message": "news: 2026-12-16 記事まとめを自動生成"
     }
   ]
 }
