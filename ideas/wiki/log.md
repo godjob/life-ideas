@@ -1,5 +1,17 @@
 # Wiki 更新ログ
 
+## [2026-12-17] ingest | 中島聡、コードはAIに抜かれた。コードを見ない今、何を見て開発しているのか
+- 更新ページ: [Agentic Engineeringの監督者モデル：直接実行から検証・調整へのシフト](agentic-engineering-supervisor-model.md), [AIエージェント組織のガバナンスと人間による選別基準設計](ai-agent-governance-human-criteria.md), [システム開発速度の劇的加速：数週間から1日への実装期間短縮と現場課題解決の民主化](system-development-velocity-acceleration-ai-tools.md), [AI時代の使い捨てアプリとエフェメラルソフトウェア](disposable-app-ephemeral-software-ai-era.md)
+- 出典: [中島聡、コードはAIに抜かれた。コードを見ない今、何を見て開発しているのか](https://www.youtube.com/watch?v=OS9inxb42xA)
+
+## [2026-12-17] ingest | 【「GPT‑6.3 Astra」は音声認識と推論を融合させた】OpenAI CEO「完全復活だ」／「
+- 更新ページ: [GPT-X Astraの能力：推論・PC操作・未知環境適応](gpt-x-astra-capabilities.md), [OpenAI vs Anthropic：競争力学とB2B戦略シフト、次世代モデル競争の経営戦略](openai-anthropic-competitive-dynamics-market-shift.md)
+- 出典: [【「GPT‑6.3 Astra」は音声認識と推論を融合させた】OpenAI CE](https://www.youtube.com/watch?v=tYL6thgoWzk)
+
+## [2026-12-17] ingest | 【AI時代、教育は何を育むべきか】 落合陽一教授/山中伸弥教授が語る2040年以降の人間と社会
+- 更新ページ: [AI時代の人間適応戦略：落合陽一の提言](ai-age-human-adaptability-strategy.md), [システム管理業務のAI自動化と差別化戦略：物量作戦・クローズドネットワーク・宇宙サイバー脅威対応](ai-automation-system-admin-differentiation-strategy.md), [AI時代における知的生産のセンスと環境づくり](intellectual-production-sensibility-ai-era.md)
+- 出典: [【AI時代、教育は何を育むべきか】 落合陽一教授/山中伸弥教授が語る2040年以](https://www.youtube.com/watch?v=LP5l8qkDu4g)
+
 ## [2026-12-16] ingest | 中島聡×小飼弾「人類のデフォルトはもうニートになる」AGIの後、人働くのか | Fullstack 
 - 更新ページ: [AI前提の業務フロー再設計：効率化からビジネスモデル変革へのシフト](ai-driven-workflow-reengineering.md), [仕事消滅社会での生きがい創出：AIが自動化した先の人間的価値と幸福設計](meaning-creation-post-work-society-ai-era.md), [AI失業危機とUBI移行戦略：20～50%失業率時代の経済構造転換と個人生存戦略](ai-unemployment-crisis-ubi-transition-strategy.md), [AIネイティブな業務プロセス再設計：システム1とシステム2の使い分けとゼロベース思考](ai-native-business-process-redesign.md)
 - 出典: [中島聡×小飼弾「人類のデフォルトはもうニートになる」AGIの後、人働くのか | ](https://www.youtube.com/watch?v=-_jMGhiYtds)

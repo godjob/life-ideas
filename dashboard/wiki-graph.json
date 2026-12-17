@@ -43,7 +43,7 @@
       "id": "agent-harness-reliability-framework",
       "label": "エージェントハーネス：長期連続運用における誤り蓄積対策と制御・監視基盤",
       "group": "AIエージェント設計",
-      "value": 46,
+      "value": 50,
       "tags": [
         "誤り蓄積対策",
         "信頼性確保",
@@ -55,7 +55,7 @@
       "id": "agentic-engineering-supervisor-model",
       "label": "Agentic Engineeringの監督者モデル：直接実行から検証・調整へのシフト",
       "group": "AIエージェント設計",
-      "value": 53,
+      "value": 54,
       "tags": [
         "監督者モデル",
         "ハーネスエンジニアリング",
@@ -146,7 +146,7 @@
       "id": "ai-age-human-adaptability-strategy",
       "label": "AI時代の人間適応戦略：落合陽一の提言",
       "group": "キャリア・働き方",
-      "value": 12,
+      "value": 14,
       "tags": [
         "AI適応",
         "探求行動",
@@ -224,7 +224,7 @@
       "id": "ai-agent-quality-deep-insight-human-role",
       "label": "AIエージェント時代における品質と深い洞察：人間の役割と専門知識の価値",
       "group": "キャリア・働き方",
-      "value": 5,
+      "value": 6,
       "tags": [
         "ドメイン知識",
         "価値創造",
@@ -302,7 +302,7 @@
       "id": "ai-assisted-system-building-non-programmers",
       "label": "プログラミング経験なしのAIによるシステム構築",
       "group": "プロンプト・AI活用",
-      "value": 16,
+      "value": 17,
       "tags": [
         "非エンジニア",
         "システム開発",
@@ -535,7 +535,7 @@
       "id": "ai-creativity-self-reflection-limitation-human-judgment-necessity",
       "label": "AIの『創造性』『自己内省』限界と人間判断の必須性：問題解決優位性の認識",
       "group": "AIエージェント設計",
-      "value": 20,
+      "value": 19,
       "tags": [
         "AGI",
         "創造性",
@@ -873,7 +873,7 @@
       "id": "ai-manager-role-transition-code-craftsman",
       "label": "コード職人からAIマネジャーへ：エンジニアキャリア転換期の市場価値設計",
       "group": "キャリア・働き方",
-      "value": 15,
+      "value": 16,
       "tags": [
         "AIマネジャー",
         "キャリア転換",
@@ -886,7 +886,7 @@
       "id": "ai-mindset-human-thought-ai-execution",
       "label": "AIマインドセット：人間は思考、AIは実行の役割分担モデル",
       "group": "キャリア・働き方",
-      "value": 22,
+      "value": 23,
       "tags": [
         "AIマインドセット",
         "思考と実行",
@@ -1029,7 +1029,7 @@
       "id": "ai-prompt-engineering-leadership-career",
       "label": "AIプロンプト指示設計リーダーシップ：コード書きからAI使いこなし人材への転換戦略",
       "group": "キャリア・働き方",
-      "value": 10,
+      "value": 9,
       "tags": [
         "指示設計",
         "AIリーダーシップ",
@@ -1068,7 +1068,7 @@
       "id": "ai-sandboxing-isolation-architecture-manufacturing",
       "label": "AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計",
       "group": "製造業・業務DX",
-      "value": 31,
+      "value": 32,
       "tags": [
         "セキュリティ",
         "リスク管理",
@@ -1081,7 +1081,7 @@
       "id": "ai-security-non-engineer-governance-framework",
       "label": "非エンジニア向けAIセキュリティガバナンス：分ける・残す・防ぐ3原則と権限管理の実装",
       "group": "ビジネス・組織",
-      "value": 31,
+      "value": 32,
       "tags": [
         "AIガバナンス",
         "セキュリティ",
@@ -1198,7 +1198,7 @@
       "id": "ai-understanding-resolution-human-value",
       "label": "AI時代の理解力・解像度と人間が磨くべき価値",
       "group": "キャリア・働き方",
-      "value": 19,
+      "value": 21,
       "tags": [
         "理解力",
         "解像度",
@@ -2045,6 +2045,19 @@
       ]
     },
     {
+      "id": "disposable-app-ephemeral-software-ai-era",
+      "label": "AI時代の使い捨てアプリとエフェメラルソフトウェア",
+      "group": "AI戦略・社会",
+      "value": 3,
+      "tags": [
+        "ハーネスエンジニアリング",
+        "システム設計",
+        "AI駆動開発",
+        "AIガバナンス",
+        "プロトタイピング"
+      ]
+    },
+    {
       "id": "document-format-conversion-markdown-standardization",
       "label": "ドキュメント形式変換とMarkdown標準化：複数形式資料の統一化によるAI分析効率向上",
       "group": "製造業・業務DX",
@@ -2320,7 +2333,7 @@
       "id": "gpt-x-astra-capabilities",
       "label": "GPT-X Astraの能力：推論・PC操作・未知環境適応",
       "group": "製造業・業務DX",
-      "value": 4,
+      "value": 5,
       "tags": [
         "AI導入",
         "業務効率化",
@@ -2333,7 +2346,7 @@
       "id": "harness-engineering-autonomous-development",
       "label": "ハーネスエンジニアリング：Planner-Generator-Evaluator自律開発パターン",
       "group": "AIエージェント設計",
-      "value": 18,
+      "value": 20,
       "tags": [
         "ハーネスエンジニアリング",
         "自動改善ループ",
@@ -2476,7 +2489,7 @@
       "id": "instruction-design-three-elements",
       "label": "指示設計の3要素フレームワーク：背景・目的・期待アウトプット形式",
       "group": "プロンプト・AI活用",
-      "value": 30,
+      "value": 31,
       "tags": [
         "指示設計",
         "プロンプト設計",
@@ -2814,7 +2827,7 @@
       "id": "long-running-ai-agent-design-patterns",
       "label": "長期連続稼働AIエージェント設計：1ヶ月以上の自律運用と推論最適化パターン",
       "group": "AIエージェント設計",
-      "value": 30,
+      "value": 31,
       "tags": [
         "長期連続稼働",
         "推論最適化",
@@ -2878,7 +2891,7 @@
       "id": "manufacturing-ai-opportunities",
       "label": "製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革",
       "group": "製造業・業務DX",
-      "value": 102,
+      "value": 101,
       "tags": [
         "デジタル変革",
         "自動化",
@@ -2891,7 +2904,7 @@
       "id": "manufacturing-ai-quick-wins",
       "label": "製造業のAI即日適用パターン：資料処理と修正要望の自動化",
       "group": "製造業・業務DX",
-      "value": 54,
+      "value": 55,
       "tags": [
         "AI導入",
         "自動化",
@@ -2969,7 +2982,7 @@
       "id": "manufacturing-system-vulnerability-preemptive-audit",
       "label": "製造業システム脆弱性の先制監査：AIによる未検出バグ発見時代の予防的セキュリティ体系",
       "group": "製造業・業務DX",
-      "value": 30,
+      "value": 31,
       "tags": [
         "セキュリティ監査",
         "リスク管理",
@@ -3034,7 +3047,7 @@
       "id": "meta-skills-ai-era",
       "label": "AI時代のメタスキル：学び方・情報収集・AI活用能力",
       "group": "キャリア・働き方",
-      "value": 28,
+      "value": 29,
       "tags": [
         "メタスキル",
         "学び方",
@@ -3202,7 +3215,7 @@
       "id": "non-engineer-ai-tool-development",
       "label": "非エンジニアがAIと共にツールを育てる：実践的アプローチと変化への適応",
       "group": "プロンプト・AI活用",
-      "value": 22,
+      "value": 23,
       "tags": [
         "非エンジニア",
         "ツール開発",
@@ -3267,7 +3280,7 @@
       "id": "openai-anthropic-competitive-dynamics-market-shift",
       "label": "OpenAI vs Anthropic：競争力学とB2B戦略シフト、次世代モデル競争の経営戦略",
       "group": "ビジネス・組織",
-      "value": 13,
+      "value": 14,
       "tags": [
         "ビジネス戦略",
         "AI導入",
@@ -3655,7 +3668,7 @@
       "id": "saas-decline-ai-replacement-strategy",
       "label": "AI台頭によるSaaS終焉予測とポストSaaS時代のシステム戦略",
       "group": "AI戦略・社会",
-      "value": 5,
+      "value": 6,
       "tags": [
         "ビジネス戦略",
         "システム設計",
@@ -3913,7 +3926,7 @@
       "id": "speed-first-prototyping",
       "label": "速さが命題：検討より先にプロトタイプを出す姿勢",
       "group": "ビジネス・組織",
-      "value": 24,
+      "value": 25,
       "tags": [
         "組織変革",
         "プロトタイピング",
@@ -3965,7 +3978,7 @@
       "id": "system-development-velocity-acceleration-ai-tools",
       "label": "システム開発速度の劇的加速：数週間から1日への実装期間短縮と現場課題解決の民主化",
       "group": "ビジネス・組織",
-      "value": 19,
+      "value": 21,
       "tags": [
         "組織変革",
         "AI導入",
@@ -4017,7 +4030,7 @@
       "id": "time-capital-health-investment-narrative",
       "label": "時間資本から人的資本への変換：健康管理を自己投資として正当化するナラティブ",
       "group": "キャリア・働き方",
-      "value": 19,
+      "value": 20,
       "tags": [
         "自己投資",
         "ウェルネス",
@@ -4198,7 +4211,7 @@
       "id": "zero-app-os-ephemeral-software-paradigm",
       "label": "Zero-App OS：AIによる即時プログラム生成とアプリ不要のオペレーティングシステム",
       "group": "技術実装・エンジニアリング",
-      "value": 3,
+      "value": 5,
       "tags": [
         "システム設計",
         "AIアーキテクチャ",
@@ -4527,6 +4540,10 @@
     },
     {
       "from": "agentic-engineering-supervisor-model",
+      "to": "disposable-app-ephemeral-software-ai-era"
+    },
+    {
+      "from": "agentic-engineering-supervisor-model",
       "to": "factory-model-software-development"
     },
     {
@@ -4556,6 +4573,10 @@
     {
       "from": "agentic-engineering-supervisor-model",
       "to": "prompt-clarity-management-feedback-loop"
+    },
+    {
+      "from": "agentic-engineering-supervisor-model",
+      "to": "system-development-velocity-acceleration-ai-tools"
     },
     {
       "from": "agi-architecture-limitation-continuous-learning-long-horizon-reasoning",
@@ -5091,6 +5112,10 @@
     },
     {
       "from": "ai-agent-governance-human-criteria",
+      "to": "agent-harness-reliability-framework"
+    },
+    {
+      "from": "ai-agent-governance-human-criteria",
       "to": "ai-agent-boom-end-human-core-strength"
     },
     {
@@ -5131,11 +5156,19 @@
     },
     {
       "from": "ai-agent-governance-human-criteria",
+      "to": "disposable-app-ephemeral-software-ai-era"
+    },
+    {
+      "from": "ai-agent-governance-human-criteria",
       "to": "multi-agent-pipeline-error-handling-checkpoint"
     },
     {
       "from": "ai-agent-governance-human-criteria",
       "to": "multi-agent-task-dependency-management"
+    },
+    {
+      "from": "ai-agent-governance-human-criteria",
+      "to": "non-engineer-ai-tool-development"
     },
     {
       "from": "ai-agent-governance-human-criteria",
@@ -5667,6 +5700,10 @@
     },
     {
       "from": "ai-automation-system-admin-differentiation-strategy",
+      "to": "ai-age-human-adaptability-strategy"
+    },
+    {
+      "from": "ai-automation-system-admin-differentiation-strategy",
       "to": "ai-agent-boom-end-human-core-strength"
     },
     {
@@ -5679,10 +5716,6 @@
     },
     {
       "from": "ai-automation-system-admin-differentiation-strategy",
-      "to": "ai-creativity-self-reflection-limitation-human-judgment-necessity"
-    },
-    {
-      "from": "ai-automation-system-admin-differentiation-strategy",
       "to": "ai-era-work-inversion"
     },
     {
@@ -5692,6 +5725,10 @@
     {
       "from": "ai-automation-system-admin-differentiation-strategy",
       "to": "ai-solo-entrepreneurship-impact"
+    },
+    {
+      "from": "ai-automation-system-admin-differentiation-strategy",
+      "to": "ai-understanding-resolution-human-value"
     },
     {
       "from": "ai-automation-system-admin-differentiation-strategy",
@@ -5764,6 +5801,10 @@
     {
       "from": "ai-automation-system-admin-differentiation-strategy",
       "to": "sre-agent-incident-automation-manufacturing"
+    },
+    {
+      "from": "ai-automation-system-admin-differentiation-strategy",
+      "to": "time-capital-health-investment-narrative"
     },
     {
       "from": "ai-automation-system-admin-differentiation-strategy",
@@ -12210,6 +12251,70 @@
       "to": "wellness-eq-capital-ai-era-competitive-advantage"
     },
     {
+      "from": "disposable-app-ephemeral-software-ai-era",
+      "to": "agent-harness-reliability-framework"
+    },
+    {
+      "from": "disposable-app-ephemeral-software-ai-era",
+      "to": "agentic-engineering-supervisor-model"
+    },
+    {
+      "from": "disposable-app-ephemeral-software-ai-era",
+      "to": "ai-assisted-system-building-non-programmers"
+    },
+    {
+      "from": "disposable-app-ephemeral-software-ai-era",
+      "to": "ai-manager-role-transition-code-craftsman"
+    },
+    {
+      "from": "disposable-app-ephemeral-software-ai-era",
+      "to": "ai-mindset-human-thought-ai-execution"
+    },
+    {
+      "from": "disposable-app-ephemeral-software-ai-era",
+      "to": "ai-sandboxing-isolation-architecture-manufacturing"
+    },
+    {
+      "from": "disposable-app-ephemeral-software-ai-era",
+      "to": "ai-security-non-engineer-governance-framework"
+    },
+    {
+      "from": "disposable-app-ephemeral-software-ai-era",
+      "to": "ai-understanding-resolution-human-value"
+    },
+    {
+      "from": "disposable-app-ephemeral-software-ai-era",
+      "to": "harness-engineering-autonomous-development"
+    },
+    {
+      "from": "disposable-app-ephemeral-software-ai-era",
+      "to": "instruction-design-three-elements"
+    },
+    {
+      "from": "disposable-app-ephemeral-software-ai-era",
+      "to": "manufacturing-ai-quick-wins"
+    },
+    {
+      "from": "disposable-app-ephemeral-software-ai-era",
+      "to": "meta-skills-ai-era"
+    },
+    {
+      "from": "disposable-app-ephemeral-software-ai-era",
+      "to": "saas-decline-ai-replacement-strategy"
+    },
+    {
+      "from": "disposable-app-ephemeral-software-ai-era",
+      "to": "speed-first-prototyping"
+    },
+    {
+      "from": "disposable-app-ephemeral-software-ai-era",
+      "to": "system-development-velocity-acceleration-ai-tools"
+    },
+    {
+      "from": "disposable-app-ephemeral-software-ai-era",
+      "to": "zero-app-os-ephemeral-software-paradigm"
+    },
+    {
       "from": "document-format-conversion-markdown-standardization",
       "to": "book-metadata-completion-system"
     },
@@ -13070,6 +13175,18 @@
       "to": "information-processing-efficiency-ai-integration"
     },
     {
+      "from": "gpt-x-astra-capabilities",
+      "to": "long-running-ai-agent-design-patterns"
+    },
+    {
+      "from": "gpt-x-astra-capabilities",
+      "to": "manufacturing-system-vulnerability-preemptive-audit"
+    },
+    {
+      "from": "gpt-x-astra-capabilities",
+      "to": "openai-anthropic-competitive-dynamics-market-shift"
+    },
+    {
       "from": "harness-engineering-autonomous-development",
       "to": "agent-harness-reliability-framework"
     },
@@ -13572,6 +13689,14 @@
     {
       "from": "intellectual-production-sensibility-ai-era",
       "to": "agentic-engineering-supervisor-model"
+    },
+    {
+      "from": "intellectual-production-sensibility-ai-era",
+      "to": "ai-age-human-adaptability-strategy"
+    },
+    {
+      "from": "intellectual-production-sensibility-ai-era",
+      "to": "ai-agent-quality-deep-insight-human-role"
     },
     {
       "from": "intellectual-production-sensibility-ai-era",
@@ -16887,6 +17012,10 @@
     },
     {
       "from": "openai-anthropic-competitive-dynamics-market-shift",
+      "to": "agent-harness-reliability-framework"
+    },
+    {
+      "from": "openai-anthropic-competitive-dynamics-market-shift",
       "to": "ai-agent-operations"
     },
     {
@@ -16979,6 +17108,10 @@
     },
     {
       "from": "openai-anthropic-competitive-dynamics-market-shift",
+      "to": "gpt-x-astra-capabilities"
+    },
+    {
+      "from": "openai-anthropic-competitive-dynamics-market-shift",
       "to": "inference-era-gpu-infrastructure-strategy"
     },
     {
@@ -16996,10 +17129,6 @@
     {
       "from": "openai-anthropic-competitive-dynamics-market-shift",
       "to": "managed-agents-interface-decoupling-design"
-    },
-    {
-      "from": "openai-anthropic-competitive-dynamics-market-shift",
-      "to": "manufacturing-ai-opportunities"
     },
     {
       "from": "openai-anthropic-competitive-dynamics-market-shift",
@@ -19499,6 +19628,10 @@
     },
     {
       "from": "system-development-velocity-acceleration-ai-tools",
+      "to": "agent-harness-reliability-framework"
+    },
+    {
+      "from": "system-development-velocity-acceleration-ai-tools",
       "to": "agentic-engineering-supervisor-model"
     },
     {
@@ -19527,10 +19660,6 @@
     },
     {
       "from": "system-development-velocity-acceleration-ai-tools",
-      "to": "ai-prompt-engineering-leadership-career"
-    },
-    {
-      "from": "system-development-velocity-acceleration-ai-tools",
       "to": "ai-unemployment-crisis-ubi-transition-strategy"
     },
     {
@@ -19543,7 +19672,15 @@
     },
     {
       "from": "system-development-velocity-acceleration-ai-tools",
+      "to": "disposable-app-ephemeral-software-ai-era"
+    },
+    {
+      "from": "system-development-velocity-acceleration-ai-tools",
       "to": "executive-ai-hands-on-learning-organizational-transformation"
+    },
+    {
+      "from": "system-development-velocity-acceleration-ai-tools",
+      "to": "harness-engineering-autonomous-development"
     },
     {
       "from": "system-development-velocity-acceleration-ai-tools",
@@ -19572,6 +19709,10 @@
     {
       "from": "system-development-velocity-acceleration-ai-tools",
       "to": "speed-first-prototyping"
+    },
+    {
+      "from": "system-development-velocity-acceleration-ai-tools",
+      "to": "zero-app-os-ephemeral-software-paradigm"
     },
     {
       "from": "task-delegation-automation-decision-framework",
