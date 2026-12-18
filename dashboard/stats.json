@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T04:28:41+09:00",
+  "generatedAt": "2026-12-18T19:28:43+09:00",
   "weekly": {
-    "commitCount": 42,
+    "commitCount": 44,
     "byDay": [
       {
         "date": "2026-12-12",
@@ -29,19 +29,27 @@
       },
       {
         "date": "2026-12-18",
-        "count": 0
+        "count": 2
       }
     ]
   },
   "byDirectory": {
-    "scrap": 6,
+    "scrap": 5,
     "ideas": 0,
     "health": 12,
     "books": 2,
     "portfolio": 0,
-    "other": 31
+    "other": 32
   },
   "recentCommits": [
+    {
+      "date": "2026-12-18",
+      "message": "news: 2026-12-18 記事まとめを自動生成"
+    },
+    {
+      "date": "2026-12-18",
+      "message": "朝刊: 2026-12-18 Morning Edition生成"
+    },
     {
       "date": "2026-12-17",
       "message": "読書記録: 1件追加・更新"
@@ -53,14 +61,6 @@
     {
       "date": "2026-12-17",
       "message": "scrap: 2026-12-17 【AI時代、教育は何を育むべきか】 落合陽一教授/・【「GPT‑6.3 Astra」は音声認識と推論を・中島聡、コードはAIに抜かれた。コードを見ない今、"
-    },
-    {
-      "date": "2026-12-17",
-      "message": "朝刊: 2026-12-17 Morning Edition生成"
-    },
-    {
-      "date": "2026-12-17",
-      "message": "news: 2026-12-17 記事まとめを自動生成"
     }
   ]
 }
