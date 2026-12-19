@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T20:55:08+09:00",
+  "generatedAt": "2026-12-19T20:55:53+09:00",
   "weekly": {
-    "commitCount": 45,
+    "commitCount": 46,
     "byDay": [
       {
         "date": "2026-12-13",
@@ -29,19 +29,23 @@
       },
       {
         "date": "2026-12-19",
-        "count": 4
+        "count": 5
       }
     ]
   },
   "byDirectory": {
     "scrap": 6,
     "ideas": 0,
-    "health": 13,
+    "health": 14,
     "books": 2,
     "portfolio": 0,
     "other": 32
   },
   "recentCommits": [
+    {
+      "date": "2026-12-19",
+      "message": "ランニング分析: 2026-12-19 奈良明けの10km＋流し5.5km"
+    },
     {
       "date": "2026-12-19",
       "message": "ランニング記録更新: import_running.py実行"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-19",
       "message": "朝刊: 2026-12-19 Morning Edition生成"
-    },
-    {
-      "date": "2026-12-18",
-      "message": "news: 2026-12-18 記事まとめを自動生成"
     }
   ]
 }
