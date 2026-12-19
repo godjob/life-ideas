@@ -1,5 +1,13 @@
 # Wiki 更新ログ
 
+## [2026-12-19] ingest | XユーザーのElad Gilさん: 「AI 10X acceleration in 2027 」 /
+- 更新ページ: [Capability Overhang：AIモデル能力とユーザー活用ギャップの埋め方](capability-overhang-user-activation-gap.md), [AI能力期待値の現実的校正：10年単位の長期時間軸と段階的導入ロードマップ](ai-capability-expectation-calibration-realistic-timeline.md), [AI時代のプロダクトマネジメント：指数関数的進化への適応](pm-exponential-adaptation.md)
+- 出典: [XユーザーのElad Gilさん: 「AI 10X acceleration i](https://x.com/eladgil/status/2133665154470683001?s=12)
+
+## [2026-12-19] ingest | 2026年度 年末年始におけるセキュリティ対策について | 情報セキュリティ | IPA 独立行政法
+- 更新ページ: [AIエージェントブームの終焉と人間の本体力：運用負荷とセキュリティ](ai-agent-boom-end-human-core-strength.md), [製造業システム脆弱性の先制監査：AIによる未検出バグ発見時代の予防的セキュリティ体系](manufacturing-system-vulnerability-preemptive-audit.md), [長期休暇におけるセキュリティ運用体制と事前事前対策](holiday-security-operational-readiness.md)
+- 出典: [2026年度 年末年始におけるセキュリティ対策について | 情報セキュリティ |](https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html#sel2)
+
 ## [2026-12-17] ingest | 中島聡、コードはAIに抜かれた。コードを見ない今、何を見て開発しているのか
 - 更新ページ: [Agentic Engineeringの監督者モデル：直接実行から検証・調整へのシフト](agentic-engineering-supervisor-model.md), [AIエージェント組織のガバナンスと人間による選別基準設計](ai-agent-governance-human-criteria.md), [システム開発速度の劇的加速：数週間から1日への実装期間短縮と現場課題解決の民主化](system-development-velocity-acceleration-ai-tools.md), [AI時代の使い捨てアプリとエフェメラルソフトウェア](disposable-app-ephemeral-software-ai-era.md)
 - 出典: [中島聡、コードはAIに抜かれた。コードを見ない今、何を見て開発しているのか](https://www.youtube.com/watch?v=OS9inxb42xA)

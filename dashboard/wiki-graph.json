@@ -172,7 +172,7 @@
       "id": "ai-agent-cli-automation-pattern",
       "label": "AIエージェントのCLI自律操作：ログ確認・定期メンテナンスの自動化パターン",
       "group": "AIエージェント設計",
-      "value": 25,
+      "value": 26,
       "tags": [
         "運用自動化",
         "システム管理",
@@ -431,7 +431,7 @@
       "id": "ai-capability-expectation-calibration-realistic-timeline",
       "label": "AI能力期待値の現実的校正：10年単位の長期時間軸と段階的導入ロードマップ",
       "group": "AI戦略・社会",
-      "value": 6,
+      "value": 7,
       "tags": [
         "AI導入",
         "AGI",
@@ -1068,7 +1068,7 @@
       "id": "ai-sandboxing-isolation-architecture-manufacturing",
       "label": "AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計",
       "group": "製造業・業務DX",
-      "value": 32,
+      "value": 33,
       "tags": [
         "セキュリティ",
         "リスク管理",
@@ -1081,7 +1081,7 @@
       "id": "ai-security-non-engineer-governance-framework",
       "label": "非エンジニア向けAIセキュリティガバナンス：分ける・残す・防ぐ3原則と権限管理の実装",
       "group": "ビジネス・組織",
-      "value": 32,
+      "value": 33,
       "tags": [
         "AIガバナンス",
         "セキュリティ",
@@ -1146,7 +1146,7 @@
       "id": "ai-system-monitoring-cost-visibility-tools",
       "label": "AIシステムモニタリング・コスト可視化：Langfuseによる本番運用の予測可能性確保",
       "group": "技術実装・エンジニアリング",
-      "value": 16,
+      "value": 17,
       "tags": [
         "AIモニタリング",
         "コスト可視化",
@@ -1456,7 +1456,7 @@
       "id": "causal-inference-manufacturing-process-improvement",
       "label": "製造業における因果推論：設備故障・品質問題の真因特定とAI活用",
       "group": "製造業・業務DX",
-      "value": 11,
+      "value": 12,
       "tags": [
         "因果推論",
         "設備故障",
@@ -1970,7 +1970,7 @@
       "id": "decision-fatigue-sop-standardization-cognitive-load-reduction",
       "label": "意思決定疲労とSOP標準化：ルーチン化による心理的負荷削減と品質保証",
       "group": "ビジネス・組織",
-      "value": 29,
+      "value": 30,
       "tags": [
         "意思決定疲労",
         "SOP標準化",
@@ -2356,6 +2356,19 @@
       ]
     },
     {
+      "id": "holiday-security-operational-readiness",
+      "label": "長期休暇におけるセキュリティ運用体制と事前事前対策",
+      "group": "技術実装・エンジニアリング",
+      "value": 2,
+      "tags": [
+        "セキュリティ",
+        "リスク管理",
+        "権限管理",
+        "システム管理",
+        "ガバナンス"
+      ]
+    },
+    {
       "id": "hook-design-patterns-ai-workflow",
       "label": "Hook設計パターン：SessionEnd・PreCompact・PreToolUseの活用法",
       "group": "Claude/AI開発ツール",
@@ -2398,7 +2411,7 @@
       "id": "identity-based-security-shift-left-strategy",
       "label": "認証情報保護とシフトレフトセキュリティ戦略：AI時代のアイデンティティガバナンス",
       "group": "AI戦略・社会",
-      "value": 4,
+      "value": 5,
       "tags": [
         "セキュリティ",
         "権限管理",
@@ -2801,7 +2814,7 @@
       "id": "local-llm-deployment-architecture",
       "label": "ローカルLLMデプロイメント・アーキテクチャ：Ollama・OpenClawによるオンプレミスAI運用",
       "group": "技術実装・エンジニアリング",
-      "value": 27,
+      "value": 28,
       "tags": [
         "ローカルLLM",
         "オンプレミスAI",
@@ -2982,7 +2995,7 @@
       "id": "manufacturing-system-vulnerability-preemptive-audit",
       "label": "製造業システム脆弱性の先制監査：AIによる未検出バグ発見時代の予防的セキュリティ体系",
       "group": "製造業・業務DX",
-      "value": 31,
+      "value": 33,
       "tags": [
         "セキュリティ監査",
         "リスク管理",
@@ -3423,7 +3436,7 @@
       "id": "pm-exponential-adaptation",
       "label": "AI時代のプロダクトマネジメント：指数関数的進化への適応",
       "group": "ビジネス・組織",
-      "value": 23,
+      "value": 24,
       "tags": [
         "プロダクトマネジメント",
         "学習駆動",
@@ -3693,7 +3706,7 @@
       "id": "self-directed-learning-ai-era-survival-strategy",
       "label": "AI時代の個人生存戦略：自己学習とIT新スキル習得による競争力確保",
       "group": "キャリア・働き方",
-      "value": 46,
+      "value": 47,
       "tags": [
         "自己学習",
         "継続学習",
@@ -3939,7 +3952,7 @@
       "id": "sre-agent-incident-automation-manufacturing",
       "label": "SREエージェントによるインシデント自動化：製造業への応用",
       "group": "製造業・業務DX",
-      "value": 10,
+      "value": 11,
       "tags": [
         "SRE",
         "インシデント自動化",
@@ -4094,7 +4107,7 @@
       "id": "unlearning-capability-ai-era-competition",
       "label": "アンラーン能力：既存知識の手放しとAI時代の個人競争力",
       "group": "キャリア・働き方",
-      "value": 31,
+      "value": 32,
       "tags": [
         "アンラーン",
         "継続学習",
@@ -5045,6 +5058,14 @@
     {
       "from": "ai-agent-boom-end-human-core-strength",
       "to": "ai-governance-human-oversight-framework"
+    },
+    {
+      "from": "ai-agent-boom-end-human-core-strength",
+      "to": "holiday-security-operational-readiness"
+    },
+    {
+      "from": "ai-agent-boom-end-human-core-strength",
+      "to": "manufacturing-system-vulnerability-preemptive-audit"
     },
     {
       "from": "ai-agent-boom-end-human-core-strength",
@@ -6224,6 +6245,10 @@
     },
     {
       "from": "ai-capability-expectation-calibration-realistic-timeline",
+      "to": "ai-agent-cli-automation-pattern"
+    },
+    {
+      "from": "ai-capability-expectation-calibration-realistic-timeline",
       "to": "ai-bubble-sustainability-strategy"
     },
     {
@@ -6277,6 +6302,10 @@
     {
       "from": "ai-capability-expectation-calibration-realistic-timeline",
       "to": "multimodal-embodied-ai-integration-roadmap-manufacturing"
+    },
+    {
+      "from": "ai-capability-expectation-calibration-realistic-timeline",
+      "to": "pm-exponential-adaptation"
     },
     {
       "from": "ai-capability-expectation-calibration-realistic-timeline",
@@ -10172,6 +10201,10 @@
     },
     {
       "from": "capability-overhang-user-activation-gap",
+      "to": "self-directed-learning-ai-era-survival-strategy"
+    },
+    {
+      "from": "capability-overhang-user-activation-gap",
       "to": "skill-system"
     },
     {
@@ -13259,6 +13292,38 @@
       "to": "skill-system"
     },
     {
+      "from": "holiday-security-operational-readiness",
+      "to": "ai-sandboxing-isolation-architecture-manufacturing"
+    },
+    {
+      "from": "holiday-security-operational-readiness",
+      "to": "ai-security-non-engineer-governance-framework"
+    },
+    {
+      "from": "holiday-security-operational-readiness",
+      "to": "ai-system-monitoring-cost-visibility-tools"
+    },
+    {
+      "from": "holiday-security-operational-readiness",
+      "to": "decision-fatigue-sop-standardization-cognitive-load-reduction"
+    },
+    {
+      "from": "holiday-security-operational-readiness",
+      "to": "identity-based-security-shift-left-strategy"
+    },
+    {
+      "from": "holiday-security-operational-readiness",
+      "to": "local-llm-deployment-architecture"
+    },
+    {
+      "from": "holiday-security-operational-readiness",
+      "to": "manufacturing-system-vulnerability-preemptive-audit"
+    },
+    {
+      "from": "holiday-security-operational-readiness",
+      "to": "sre-agent-incident-automation-manufacturing"
+    },
+    {
       "from": "hook-design-patterns-ai-workflow",
       "to": "ai-failure-log"
     },
@@ -15836,6 +15901,10 @@
     },
     {
       "from": "manufacturing-system-vulnerability-preemptive-audit",
+      "to": "holiday-security-operational-readiness"
+    },
+    {
+      "from": "manufacturing-system-vulnerability-preemptive-audit",
       "to": "identity-based-security-shift-left-strategy"
     },
     {
@@ -17688,6 +17757,10 @@
     },
     {
       "from": "pm-exponential-adaptation",
+      "to": "ai-capability-expectation-calibration-realistic-timeline"
+    },
+    {
+      "from": "pm-exponential-adaptation",
       "to": "ai-orchestrator-role"
     },
     {
@@ -17697,6 +17770,10 @@
     {
       "from": "pm-exponential-adaptation",
       "to": "capability-overhang-user-activation-gap"
+    },
+    {
+      "from": "pm-exponential-adaptation",
+      "to": "causal-inference-manufacturing-process-improvement"
     },
     {
       "from": "pm-exponential-adaptation",
@@ -17737,6 +17814,10 @@
     {
       "from": "pm-exponential-adaptation",
       "to": "speed-first-prototyping"
+    },
+    {
+      "from": "pm-exponential-adaptation",
+      "to": "unlearning-capability-ai-era-competition"
     },
     {
       "from": "preemptive-workflow-optimization-ai-migration",

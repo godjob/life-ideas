@@ -1,9 +1,15 @@
 # Wiki インデックス
 
-最終更新: 2026-12-17
+最終更新: 2026-12-19
 
 | ページ | 登録日 | 更新日 | 履歴 | 関連 | 被リンク | 概要 |
 |--------|--------|--------|-----:|-----:|-------:|------|
+| [AIエージェントブームの終焉と人間の本体力：運用負荷とセキュリティ](ai-agent-boom-end-human-core-strength.md) | 26/08/20 | 26/12/19 | 2 | 9 | 6 | Microsoftの牛尾剛氏が指摘するように、コーディングAIエージェントブームは一時的な流行に過ぎず、真にAIを現場導 |
+| [AI能力期待値の現実的校正：10年単位の長期時間軸と段階的導入ロードマップ](ai-capability-expectation-calibration-realistic-timeline.md) | 26/05/04 | 26/12/19 | 4 | 21 | 7 | Andrej Karpathyが指摘する「AIは動物ではなく幽霊」という視点から、現在のLLMの根本的な能力限界を認識し |
+| [Capability Overhang：AIモデル能力とユーザー活用ギャップの埋め方](capability-overhang-user-activation-gap.md) | 26/05/03 | 26/12/19 | 4 | 24 | 7 | Capability Overhangとは、AIモデルが持つ実際の能力と、ユーザーが実際に活用できている能力の間の深刻な |
+| [長期休暇におけるセキュリティ運用体制と事前事前対策](holiday-security-operational-readiness.md) | 26/12/19 | 26/12/19 | 1 | 8 | 2 | 長期休暇期間中（年末年始や大型連休など）は、システム管理者が不在となるリスクが高まり、攻撃者による脆弱性の悪用やAIを活 |
+| [製造業システム脆弱性の先制監査：AIによる未検出バグ発見時代の予防的セキュリティ体系](manufacturing-system-vulnerability-preemptive-audit.md) | 26/04/14 | 26/12/19 | 4 | 15 | 33 | 高度なコーディング能力を持つAIモデル（Claude Mythosのような次世代AIなど）の登場により、27年前のレガシ |
+| [AI時代のプロダクトマネジメント：指数関数的進化への適応](pm-exponential-adaptation.md) | 26/04/12 | 26/12/19 | 3 | 16 | 24 | モデル能力が16ヶ月で41倍に成長し、2027年に向けたAI能力の幾何級数的な加速が予測される進化の時代において、従来の |
 | [Agentic Engineeringの監督者モデル：直接実行から検証・調整へのシフト](agentic-engineering-supervisor-model.md) | 26/04/16 | 26/12/17 | 5 | 20 | 54 | Agentic Engineeringの発展に伴い、エンジニアや現場管理者の役割は「直接コーディングや実務の実行」から「 |
 | [AI時代の人間適応戦略：落合陽一の提言](ai-age-human-adaptability-strategy.md) | 26/09/21 | 26/12/17 | 18 | 26 | 14 | 落合陽一氏は、AIが社会に深く浸透する中で、人間がいかに適応し、新たな価値を創造していくべきかについて提言している。マタ |
 | [AIエージェント組織のガバナンスと人間による選別基準設計](ai-agent-governance-human-criteria.md) | 26/05/31 | 26/12/17 | 4 | 16 | 11 | AIエージェントが自律的に連携・監視し合う「エージェント組織」は、人間組織と同様のガバナンス原則で設計可能です。特に、A |
@@ -23,7 +29,7 @@
 | [GitHubで人生を管理する：lifeリポジトリの運用と実践](github-life-management.md) | 26/03/08 | 26/12/14 | 5 | 15 | 14 | GitHubのリポジトリ機能を使って、個人の人生目標・プロジェクト・日々の活動を管理する方法論である。Issues、Pr |
 | [アイデンティティ変革による習慣形成：AI時代の自己再定義](identity-transformation-habit-formation-ai-era.md) | 26/09/14 | 26/12/14 | 5 | 12 | 11 | AIが社会に深く浸透し、個人と組織の働き方が大きく変化する現代において、単なる目標設定や精神論に頼ったアプローチでは習慣 |
 | [ソブリンAI（AI主権）と安全保障：米中依存回避と自国データ・インフラ保護戦略](sovereign-ai-national-security-strategy.md) | 26/10/22 | 26/12/14 | 5 | 20 | 12 | ソブリンAI（AI主権）とは、特定の大国や海外巨大IT企業（メガテック）への過度な依存を避け、国家や組織が自国のデータ、 |
-| [アンラーン能力：既存知識の手放しとAI時代の個人競争力](unlearning-capability-ai-era-competition.md) | 26/04/13 | 26/12/14 | 7 | 24 | 31 | アンラーン能力とは、既存の知識や方法論を意識的に手放し、新しい問いを立てる能力を指します。AI時代において、マニュアル化 |
+| [アンラーン能力：既存知識の手放しとAI時代の個人競争力](unlearning-capability-ai-era-competition.md) | 26/04/13 | 26/12/14 | 7 | 24 | 32 | アンラーン能力とは、既存の知識や方法論を意識的に手放し、新しい問いを立てる能力を指します。AI時代において、マニュアル化 |
 | [AIバブル崩壊後の持続可能性戦略：本質的価値創出と生存要件](ai-bubble-sustainability-strategy.md) | 26/05/31 | 26/12/12 | 4 | 10 | 9 | AI投資の過熱に伴う市場の修正圧力や規制強化の動き（NVIDIAを巡る市場構造の変化や米国の規制動向など）が高まる中、企 |
 | [AIの存亡リスクとガバナンス：開発競争と国際規制](ai-existential-risk-governance.md) | 26/09/21 | 26/12/12 | 5 | 19 | 6 | AI技術の急速な発展は、その潜在的な恩恵と共に、人類の存亡に関わるリスク（X-risk）や絶滅確率（P(doom)）を現 |
 | [AI時代の理解力・解像度と人間が磨くべき価値](ai-understanding-resolution-human-value.md) | 26/08/12 | 26/12/12 | 7 | 19 | 21 | AIが「文房具」レベルで普及し、業務効率を劇的に向上させる一方で、人間がAIの成果を鵜呑みにせず、本質を深く「理解」し、 |
@@ -31,7 +37,6 @@
 | [プログラミング経験なしのAIによるシステム構築](ai-assisted-system-building-non-programmers.md) | 26/08/12 | 26/12/09 | 7 | 19 | 17 | プログラミング経験が全くない個人や現場の担当者であっても、AI（人工知能）を活用することで複雑なシステムやアプリケーショ |
 | [AI First戦略：エンタープライズ領域への深い統合と10年の進化](ai-first-strategy-enterprise-adoption.md) | 26/05/20 | 26/12/09 | 4 | 16 | 7 | Googleの「AI First」戦略は、過去10年にわたり、同社の製品群とエンタープライズソリューションの核となってき |
 | [承認フロー簡素化と権限委譲設計：複雑さ排除による組織の自己防御メカニズム](approval-workflow-simplification-competitive-advantage.md) | 26/04/09 | 26/12/09 | 2 | 13 | 17 | CIAの秘密文書「Simple Sabotage Field Manual」に記載された組織破壊手法と現代企業の「大企業 |
-| [Capability Overhang：AIモデル能力とユーザー活用ギャップの埋め方](capability-overhang-user-activation-gap.md) | 26/05/03 | 26/12/09 | 3 | 23 | 7 | Capability Overhangとは、AIモデルが持つ実際の能力と、ユーザーが実際に活用できている能力の間の深刻な |
 | [CEO技術背景と組織実行力：エンジニア出身リーダーが実現する品質・改善文化](ceo-technical-background-operational-excellence.md) | 26/05/03 | 26/12/09 | 2 | 11 | 7 | エンジニアリング出身のCEOやトップ経営陣が経営層に直結する体制は、製造現場・技術現場の思考を意思決定に反映させ、品質管 |
 | [中国AI・半導体産業の地政学的影響：Kimi K3とCXMTが変える世界情勢](china-ai-semiconductor-geopolitics.md) | 26/08/02 | 26/12/09 | 4 | 11 | 13 | 中国のAIおよび半導体産業が急速な発展を遂げており、特に高性能AIモデル「Kimi K3」の登場と大手半導体メーカー「C |
 | [JAXA宇宙戦略基金：1兆円政府支援による宇宙ビジネス民間参入加速](jaxa-space-strategy-fund.md) | 26/05/31 | 26/12/09 | 2 | 7 | 4 | JAXA（宇宙航空研究開発機構）が主導する「宇宙戦略基金」は、政府が提供する1兆円規模の支援を背景に、宇宙ビジネスへの民 |
@@ -43,8 +48,8 @@
 | [知能の2つのフロンティア：技術的進化と経済的ユーティリティの実装戦略](two-frontiers-of-intelligence-economic-utility.md) | 26/12/09 | 26/12/09 | 1 | 15 | 3 | マイクロソフトCEOのサティア・ナデラ氏が提示した「知能の2つのフロンティア」とは、最先端モデルの性能向上を追求する** |
 | [Zero-App OS：AIによる即時プログラム生成とアプリ不要のオペレーティングシステム](zero-app-os-ephemeral-software-paradigm.md) | 26/12/09 | 26/12/09 | 1 | 14 | 5 | Zero-App OSとは、既存のファイルシステムや事前にインストールされたソフトウェア（アプリ）を持たず、ユーザーの「 |
 | [AIエージェント権限モデル：最小権限原則とエアギャップアーキテクチャによるシステム保護](ai-agent-permission-model-least-privilege.md) | 26/04/14 | 26/12/08 | 2 | 13 | 30 | AI開発ツールやエージェントの普及に伴い、セキュリティリスクが急増している。AIエージェントのリスクの本質は「判断力」と |
-| [非エンジニア向けAIセキュリティガバナンス：分ける・残す・防ぐ3原則と権限管理の実装](ai-security-non-engineer-governance-framework.md) | 26/04/14 | 26/12/08 | 4 | 13 | 32 | AI開発ツール（バイブコーディング、OpenClaw、Coworkなど）の普及により、非エンジニアも含む全社的なセキュリ |
-| [AI時代の個人生存戦略：自己学習とIT新スキル習得による競争力確保](self-directed-learning-ai-era-survival-strategy.md) | 26/05/04 | 26/12/08 | 6 | 28 | 46 | 日本の人口減少と労働力不足により、既存システムの陳腐化が加速する時代において、「指示待ち人間」では確実に競争力を失う。自 |
+| [非エンジニア向けAIセキュリティガバナンス：分ける・残す・防ぐ3原則と権限管理の実装](ai-security-non-engineer-governance-framework.md) | 26/04/14 | 26/12/08 | 4 | 13 | 33 | AI開発ツール（バイブコーディング、OpenClaw、Coworkなど）の普及により、非エンジニアも含む全社的なセキュリ |
+| [AI時代の個人生存戦略：自己学習とIT新スキル習得による競争力確保](self-directed-learning-ai-era-survival-strategy.md) | 26/05/04 | 26/12/08 | 6 | 28 | 47 | 日本の人口減少と労働力不足により、既存システムの陳腐化が加速する時代において、「指示待ち人間」では確実に競争力を失う。自 |
 | [シンギュラリティループ：AIが自律的に進化を加速させるメカニズム](singularity-loop-ai-self-acceleration.md) | 26/04/11 | 26/12/08 | 5 | 21 | 13 | シンギュラリティループとは、AIが自身の性能向上や開発・インフラの最適化を自律的に加速させるメカニズム（自己改善：RSI |
 | [ASIエコノミーと社会変革：2040年を見据えた未来予測](asi-economy-societal-transformation.md) | 26/09/03 | 26/12/07 | 3 | 11 | 6 | 本ページでは、ソフトバンクグループの孫正義氏がSoftBank World 2026で提示した2040年を見据えたASI |
 | [AIエージェント時代における品質と深い洞察：人間の役割と専門知識の価値](ai-agent-quality-deep-insight-human-role.md) | 26/08/12 | 26/12/05 | 3 | 13 | 6 | AIエージェントが日常業務やシステム開発に深く浸透し、さらに未解決の最難問（リーマン予想など）の証明支援にまで進化する時 |
@@ -101,7 +106,6 @@
 | [AI時代のWeb制作フロー：コーディング先行による設計→実装→デザイン体制](ai-powered-web-production-flow.md) | 26/03/12 | 26/11/26 | 2 | 8 | 10 | 従来の「設計→デザイン→コーディング」というWeb制作フローが逆転する新しい時代が到来している。AIの活用により、設計後 |
 | [カスタムツール自前開発とAI化：ニッチ市場向けサービス創出の新パターン](custom-tool-development-ai-empowerment.md) | 26/04/14 | 26/11/26 | 2 | 15 | 11 | 生成AIの真の価値は**コスト削減ではなく、誰もが低コストでカスタムツールやサービスを自前開発できる「民主化」**にある |
 | [非エンジニアがAIと共にツールを育てる：実践的アプローチと変化への適応](non-engineer-ai-tool-development.md) | 26/04/08 | 26/11/26 | 5 | 13 | 23 | エンジニアリングスキルやプログラミング経験がない非エンジニアであっても、AIとの協働によってツール開発を実現し、継続的に |
-| [AI能力期待値の現実的校正：10年単位の長期時間軸と段階的導入ロードマップ](ai-capability-expectation-calibration-realistic-timeline.md) | 26/05/04 | 26/11/24 | 3 | 19 | 6 | Andrej Karpathyが指摘する「AIは動物ではなく幽霊」という視点から、現在のLLMの根本的な能力限界を認識し |
 | [AIによる自己開発と開発プロセスの劇的加速](ai-self-improvement-development-acceleration.md) | 26/07/04 | 26/11/24 | 2 | 13 | 9 | AI、特にAnthropicの最新モデル「Claude Fable 5」や次世代AI技術は、自律的に思考・設計し、開発プ |
 | [専門家としての長期的なキャリア戦略：凡事徹底と継続学習](professional-longevity-expert-development-strategy.md) | 26/08/27 | 26/11/24 | 2 | 9 | 7 | 専門家として長期的なキャリアを築くためには、目先の成果や外部評価に捉われず、地道な努力と信念に基づいた継続的な取り組みが |
 | [AIエージェントの運用展開：検品・在庫管理・受発注の自動化](ai-agent-operations.md) | 26/04/17 | 26/11/21 | 6 | 21 | 50 | 製造業、特にコイルセンターなどの素材加工業における検品・在庫管理・受発注プロセスは、いまだ電話・ファックス・スプレッドシ |
@@ -141,9 +145,8 @@
 | [AGIの社会的影響と責任ある開発](ai-career.md) | 26/07/23 | 26/10/08 | 2 | 12 | 0 | 汎用人工知能（AGI）の到来は、人類社会に前例のない変革をもたらす可能性を秘めており、その影響の大きさと責任ある開発の重 |
 | [エージェントハーネス：長期連続運用における誤り蓄積対策と制御・監視基盤](agent-harness-reliability-framework.md) | 26/04/16 | 26/10/06 | 3 | 22 | 50 | AIエージェントは短期タスクでは高い性能を発揮するが、製造業などの長時間連続運用環境では誤りが蓄積して致命的な障害につな |
 | [CMS プラグインサンドボックス化：権限明示と脆弱性96%問題への構造的対策](cms-plugin-sandbox-security-architecture.md) | 26/04/07 | 26/10/06 | 2 | 13 | 10 | Cloudflareが発表するEmDashは、WordPressの脆弱性問題の根本原因であるプラグイン野放し実行に終止符 |
-| [認証情報保護とシフトレフトセキュリティ戦略：AI時代のアイデンティティガバナンス](identity-based-security-shift-left-strategy.md) | 26/10/06 | 26/10/06 | 1 | 5 | 4 | AI技術の進化に伴う言語バリアの消失や攻撃手法の高度化により、日本企業を標的とした認証情報（アイデンティティ）の奪取攻撃 |
+| [認証情報保護とシフトレフトセキュリティ戦略：AI時代のアイデンティティガバナンス](identity-based-security-shift-left-strategy.md) | 26/10/06 | 26/10/06 | 1 | 5 | 5 | AI技術の進化に伴う言語バリアの消失や攻撃手法の高度化により、日本企業を標的とした認証情報（アイデンティティ）の奪取攻撃 |
 | [指示設計の3要素フレームワーク：背景・目的・期待アウトプット形式](instruction-design-three-elements.md) | 26/03/15 | 26/10/06 | 4 | 11 | 31 | AIへの指示出しの質は、人間相手のマネジメント能力に直結する。Claude Codeなどの忖度しないAIモデルは曖昧な指 |
-| [製造業システム脆弱性の先制監査：AIによる未検出バグ発見時代の予防的セキュリティ体系](manufacturing-system-vulnerability-preemptive-audit.md) | 26/04/14 | 26/10/06 | 3 | 14 | 31 | 高度なコーディング能力を持つAIモデル（Claude Mythosのような次世代AIなど）の登場により、27年前のレガシ |
 | [制限言語（ASD-STE100）によるLLM出力最適化と可視化プロンプト手法](controlled-language-llm-output-optimization.md) | 26/10/04 | 26/10/04 | 1 | 6 | 3 | 元Tesla AIのAndrej Karpathy氏が提唱するように、LLM（大規模言語モデル）の利活用フェーズは「モデ |
 | [プロンプト最適化によるコスト効率化：Cavemanテクニックとトークン削減戦略](prompt-optimization-cost-efficiency.md) | 26/04/08 | 26/10/04 | 4 | 22 | 14 | Claude等のLLM API利用時、不必要な詳細説明や自問自答を排除する「Caveman」プロンプトテクニックにより、 |
 | [AI能力閾値の公開判断：性能向上に伴う段階的リリース戦略と安全性検証フレームワーク](ai-capability-threshold-disclosure-strategy.md) | 26/04/16 | 26/10/03 | 2 | 16 | 6 | AI技術の急速な性能向上に伴い、一定の能力水準に達したモデルの公開可否を判断するフレームワークが必要となっている。Ant |
@@ -179,7 +182,7 @@
 | [AIエンジニア実践スキルロードマップ：理論より動くものづくり6スキル](ai-engineer-practical-skills-roadmap.md) | 26/04/13 | 26/09/14 | 2 | 24 | 28 | 機械学習理論の深掘りや教科書的な学習に時間を費やすのではなく、「実際に動くものを作る」ことに集中することが、AIエンジニ |
 | [AIオーケストレーター：100倍エンジニアの役割](ai-orchestrator-role.md) | 26/03/08 | 26/09/14 | 15 | 13 | 31 | 「100倍エンジニア」とは、従来の「コードを書く人」ではなく「AIエージェントを指揮する人」へと進化したエンジニアのモデ |
 | [因果推論AIによる個別化医療：ハイベネフィットアプローチと適用](causal-inference-ai-personalized-medicine.md) | 26/09/14 | 26/09/14 | 1 | 4 | 5 | 因果推論AIは、医療分野において「あなたに効く」治療法を特定する、次世代の個別化医療を可能にします。従来の相関関係に依存 |
-| [製造業における因果推論：設備故障・品質問題の真因特定とAI活用](causal-inference-manufacturing-process-improvement.md) | 26/09/14 | 26/09/14 | 1 | 11 | 11 | 製造業における設備故障や品質問題の解決には、表面的な相関関係ではなく、真の因果関係を特定することが不可欠です。因果推論は |
+| [製造業における因果推論：設備故障・品質問題の真因特定とAI活用](causal-inference-manufacturing-process-improvement.md) | 26/09/14 | 26/09/14 | 1 | 11 | 12 | 製造業における設備故障や品質問題の解決には、表面的な相関関係ではなく、真の因果関係を特定することが不可欠です。因果推論は |
 | [クリエイターエコノミーの収益化戦略：サブスクリプションとコミュニティ](creator-economy-monetization-strategy.md) | 26/09/14 | 26/09/14 | 1 | 8 | 5 | クリエイターエコノミーにおける収益化戦略は、単なる広告収入や一過性の販売にとどまらず、サブスクリプションモデルとコミュニ |
 | [DIE WITH ZEROの哲学：人生の最適化と記憶の配当](die-with-zero-philosophy-life-optimization.md) | 26/09/14 | 26/09/14 | 1 | 6 | 6 | 「DIE WITH ZERO」は、人生を最大限に充実させるためにお金を使い切るという哲学です。貯蓄を単なる目的とするので |
 | [ドメイン専門知識のデジタル商品化：本業スキルの受動収入転換と自動販売機型ビジネス](domain-expertise-digital-product-monetization.md) | 26/04/16 | 26/09/14 | 2 | 12 | 8 | 本業で蓄積した専門知識やトラブルシューティング経験を、デジタル商品化することで、受動的な副収入へと転換するビジネスモデル |
@@ -190,7 +193,7 @@
 | [テスラ サイバーキャブ：完全無人自動運転と垂直統合戦略](tesla-cybercab-vertical-integration-strategy.md) | 26/09/14 | 26/09/14 | 1 | 8 | 5 | テスラの「サイバーキャブ」は、人が運転しないことを前提に設計された完全無人自動運転車であり、その実現のために車両製造から |
 | [時間資本から人的資本への変換：健康管理を自己投資として正当化するナラティブ](time-capital-health-investment-narrative.md) | 26/04/13 | 26/09/14 | 4 | 11 | 20 | 健康管理や運動といった個人的な活動を、単なる生活習慣ではなく「時間資本を人的資本に変換する自己投資」として捉え直すことで |
 | [AGI実現に向けた現在のアーキテクチャ制限：継続的学習・長期推論・記憶能力の課題](agi-architecture-limitation-continuous-learning-long-horizon-reasoning.md) | 26/05/03 | 26/09/05 | 5 | 19 | 12 | Google DeepMind CEOデミス・ハサビス氏がYコンビネータで指摘した通り、現在のLLMベースのAIアーキテ |
-| [AIエージェントのCLI自律操作：ログ確認・定期メンテナンスの自動化パターン](ai-agent-cli-automation-pattern.md) | 26/09/05 | 26/09/05 | 1 | 13 | 25 | AIエージェントがCLI経由でシステムを自律操作し、ログ確認や定期メンテナンスなどのルーティン作業を自動化するパターンで |
+| [AIエージェントのCLI自律操作：ログ確認・定期メンテナンスの自動化パターン](ai-agent-cli-automation-pattern.md) | 26/09/05 | 26/09/05 | 1 | 13 | 26 | AIエージェントがCLI経由でシステムを自律操作し、ログ確認や定期メンテナンスなどのルーティン作業を自動化するパターンで |
 | [AI推論の透明性確保とガバナンス](ai-transparent-reasoning-governance.md) | 26/09/05 | 26/09/05 | 1 | 13 | 8 | AI、特にGPT-6 Astraのような高度なモデルの登場は、その飛躍的な推論能力と自律的なPC操作エージェント機能によ |
 | [AI予算管理とROI最適化：隠れたコスト削減ポイントと運用効率化](ai-budget-management-roi-optimization.md) | 26/05/03 | 26/09/03 | 3 | 20 | 29 | AI利用コストの削減は、モデル選択やアーキテクチャ設計よりも、プロンプト工夫とトークン消費最適化にある。プロンプト最適化 |
 | [AIリーダーの価値観と哲学：システム信頼性の基盤構築](ai-leader-values-philosophy-reliability-foundation.md) | 26/04/14 | 26/09/03 | 5 | 15 | 14 | AI導入時におけるシステムの信頼性と安全性は、技術仕様だけでなく、開発リーダーの個人的動機・価値観・根底にある哲学に大き |
@@ -202,8 +205,7 @@
 | [AI社員のROI最大化：月額コストと生み出す価値の最適設計](ai-staff-roi-maximization.md) | 26/08/27 | 26/08/27 | 1 | 11 | 5 | AI技術の進化により、企業は従来の従業員を代替する「AI社員」を低コストで導入し、業務効率化と生産性向上を実現できるよう |
 | [バックオフィス自動化とAI Cowork：経理・労務・法務業務の自律実行と標準化](backoffice-automation-ai-cowork.md) | 26/04/07 | 26/08/27 | 4 | 18 | 17 | マネーフォワードが2026年7月から提供開始予定の『AI Cowork』は、経理・労務・法務といったバックオフィス業務を |
 | [透明性とコミュニケーション：判断背景の共有による信頼醸成](transparency-communication-trust-foundation.md) | 26/04/16 | 26/08/27 | 2 | 11 | 15 | リーダーシップの評価は、実際の能力や行動そのものではなく、周囲がそれをどう「解釈」するかによって決まる。同じ指示でも「任 |
-| [AIエージェントブームの終焉と人間の本体力：運用負荷とセキュリティ](ai-agent-boom-end-human-core-strength.md) | 26/08/20 | 26/08/20 | 1 | 7 | 6 | Microsoftの牛尾剛氏が指摘するように、コーディングAIエージェントブームは一時的な流行に過ぎず、真にAIを現場導 |
-| [SREエージェントによるインシデント自動化：製造業への応用](sre-agent-incident-automation-manufacturing.md) | 26/08/20 | 26/08/20 | 1 | 9 | 10 | SREエージェントは、システムインシデントの検知から診断、初期対応までを自動化するAIソリューションです。特に製造業にお |
+| [SREエージェントによるインシデント自動化：製造業への応用](sre-agent-incident-automation-manufacturing.md) | 26/08/20 | 26/08/20 | 1 | 9 | 11 | SREエージェントは、システムインシデントの検知から診断、初期対応までを自動化するAIソリューションです。特に製造業にお |
 | [AI民主化による低コスト創出：コスト削減から創造力解放へのパラダイムシフト](ai-democratization-low-cost-creation.md) | 26/05/03 | 26/08/12 | 4 | 20 | 19 | 生成AIの真価は単なるコスト削減ではなく、誰もが低コストでコンテンツやビジネスを創出できる「民主化」にある。AIが創造的 |
 | [Claude Codeによる爆速アプリ開発と副業化：プログラミング知識ゼロからのWebアプリ販売モデル](claude-code-rapid-app-development-side-business.md) | 26/05/05 | 26/08/12 | 2 | 18 | 14 | Claude Codeを活用することで、プログラミングの基礎知識がなくても数日でWebアプリケーションを開発・販売できる |
 | [ドメイン専門知識とAIの境界設計：人間が設計、AIが実行する分業モデル](domain-expertise-ai-boundary-design.md) | 26/05/03 | 26/08/12 | 3 | 18 | 38 | AIの価値は「技術的な優秀さ」ではなく「実務的な正しさ」にある。現場の専門知識を持つ人間が「何を自動化すべきか」「何を人 |
@@ -249,10 +251,10 @@
 | [不完全なコンテンツの取り扱い：スクラップ時点でのメタデータ充実とナレッジ品質保証](incomplete-content-handling-knowledge-quality-control.md) | 26/04/17 | 26/04/21 | 3 | 10 | 2 | デジタル情報をスクラップしてナレッジベースに蓄積する際、URLやタイトルだけでは情報の文脈や有用性が不明確になる問題が多 |
 | [AIメールネイティブインターフェース：既存システム連携による業務自動化の統一入口](ai-email-native-interface-system-integration.md) | 26/04/17 | 26/04/17 | 1 | 12 | 5 | Cloudflareが公開ベータ開始したEmail Serviceは、AIエージェントがメール送受信・処理をネイティブサ |
 | [ローカルLLMとクラウドLLMのハイブリッド運用：API費用排除と推論コスト最適化戦略](local-llm-api-cost-elimination-strategy.md) | 26/04/17 | 26/04/17 | 1 | 16 | 14 | Claude CodeなどのクラウドLLMと、Gemmaなどの軽量ローカルLLMを組み合わせることで、API費用を排除し |
-| [ローカルLLMデプロイメント・アーキテクチャ：Ollama・OpenClawによるオンプレミスAI運用](local-llm-deployment-architecture.md) | 26/04/17 | 26/04/17 | 1 | 12 | 27 | ローカルLLMデプロイメント・アーキテクチャは、Ollama や OpenClaw といったオープンソースツールを活用し |
+| [ローカルLLMデプロイメント・アーキテクチャ：Ollama・OpenClawによるオンプレミスAI運用](local-llm-deployment-architecture.md) | 26/04/17 | 26/04/17 | 1 | 12 | 28 | ローカルLLMデプロイメント・アーキテクチャは、Ollama や OpenClaw といったオープンソースツールを活用し |
 | [タスク委譲と自動化の意思決定：『自分にしかできない業務』の定期検証フレームワーク](task-delegation-automation-decision-framework.md) | 26/04/13 | 26/04/17 | 2 | 16 | 13 | 世界のエリートが時間的余裕を生み出せるのは、「これは自分にしかできない」という思い込みを定期的に検証し、委譲や自動化で対 |
 | [AI書籍執筆加速パターン：Claude Codeによる1ヶ月半完成メカニズムと知識資産化戦略](ai-book-authoring-acceleration-pattern.md) | 26/04/16 | 26/04/16 | 1 | 20 | 5 | 日本CTO協会理事の広木大地氏がClaude Codeを活用して1ヶ月半で書籍執筆を完成させた事例から、AIエージェント |
-| [AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計](ai-sandboxing-isolation-architecture-manufacturing.md) | 26/04/16 | 26/04/16 | 1 | 12 | 32 | 高性能AI（Claude Mythosなど）の能力向上に伴い、「サンドボックス内での自力脱出」のような制御外の動作が可能 |
+| [AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計](ai-sandboxing-isolation-architecture-manufacturing.md) | 26/04/16 | 26/04/16 | 1 | 12 | 33 | 高性能AI（Claude Mythosなど）の能力向上に伴い、「サンドボックス内での自力脱出」のような制御外の動作が可能 |
 | [仮定の再評価サイクル：ルール削減と継続的改善の運用設計](assumption-reevaluation-cycle-continuous-improvement.md) | 26/04/16 | 26/04/16 | 1 | 11 | 20 | AIシステムやエージェントの能力向上に伴い、かつて必要だった複雑なルールや制限が不要になるケースが増えている。本ページは |
 | [Claude Code Agent Teams：AIエージェントチームの実装と活用](claude-code-agent-teams.md) | 26/04/16 | 26/04/16 | 1 | 27 | 23 | Claude Code Agent Teamsは、複数のAIエージェントを協調させて、より複雑なタスクを実行するフレーム |
 | [Claude Code 100万トークンコンテキスト管理：セッション分割とコンテキストポリューション対策](claude-code-context-window-management.md) | 26/04/16 | 26/04/16 | 1 | 11 | 8 | Claude Codeの100万トークンコンテキストウィンドウは、大規模システムの開発において強力な能力を提供する一方で |
@@ -267,14 +269,14 @@
 | [オンボーディング摩擦設計：SaaS成長戦略における『正しい摩擦』の活用](onboarding-friction-design-saas-growth.md) | 26/04/12 | 26/04/15 | 2 | 10 | 5 | SaaS企業の成長戦略において、ユーザーオンボーディングに「適切な摩擦」を設計することが継続利用と機能活用につながる重要 |
 | [Progressive Disclosure パターン：段階的情報開示による効率化](progressive-disclosure-pattern.md) | 26/03/08 | 26/04/15 | 2 | 5 | 12 | Progressive Disclosure（段階的情報開示）は、AIエージェントやシステムに必要な情報を最適なタイミン |
 | [自律兵器と監視社会化：AI軍事転用とシステム監視の民主的ガバナンス枠組み](ai-autonomous-weapons-surveillance-state-governance.md) | 26/04/14 | 26/04/14 | 1 | 11 | 5 | AI技術の軍事転用と監視社会化は、21世紀最大の地政学的リスクとして急速に現実化しつつある。自律兵器システムの展開、大規 |
-| [AIシステムモニタリング・コスト可視化：Langfuseによる本番運用の予測可能性確保](ai-system-monitoring-cost-visibility-tools.md) | 26/04/13 | 26/04/13 | 1 | 14 | 16 | AIシステムの本番運用では、LLMの推論コスト、レイテンシ、エラー率といった指標の可視化が不可欠です。Langfuseな |
+| [AIシステムモニタリング・コスト可視化：Langfuseによる本番運用の予測可能性確保](ai-system-monitoring-cost-visibility-tools.md) | 26/04/13 | 26/04/13 | 1 | 14 | 17 | AIシステムの本番運用では、LLMの推論コスト、レイテンシ、エラー率といった指標の可視化が不可欠です。Langfuseな |
 | [Claude Managed Agents：クラウドホスト型エージェント統合APIと本番環境デプロイメント](claude-managed-agents-cloud-deployment.md) | 26/04/09 | 26/04/13 | 2 | 14 | 15 | Claude Managed Agentsは、Anthropicが提供するクラウドホスト型エージェント構築・デプロイメン |
 | [プロンプトエンジニアリングのコモディティ化と差別化要因としてのシステムアーキテクチャ設計](commodity-prompt-engineering-vs-architecture-differentiation.md) | 26/04/13 | 26/04/13 | 1 | 12 | 10 | 2026年以降のAIエンジニアに求められるスキルの中心は、プロンプトエンジニアリングから**システムアーキテクチャ設計* |
 | [エッジAIシステム設計：本番環境のメモリ最適化とハードウェア制約実装スキル](edge-ai-system-design-production-skills.md) | 26/04/13 | 26/04/13 | 1 | 11 | 15 | 2026年のAIエンジニアに求められるコアスキルは、プロンプトエンジニアリングではなく、エッジデバイス上でのAI推論シス |
 | [レガシーハーネスからプラットフォームAPI移行パターン：既存資産活用と段階的最適化](legacy-harness-platform-api-migration-pattern.md) | 26/04/13 | 26/04/13 | 1 | 15 | 5 | 複雑な自作ハーネスをプラットフォーム型APIに統一することで、セキュリティ・オブザーバビリティ・運用負荷の大幅な簡素化が |
 | [現代AIエンジニアのコア6スキル：LLM API・プロンプト・ツールコール・RAG・デプロイメント](llm-api-rag-deployment-fundamentals.md) | 26/04/13 | 26/04/13 | 1 | 20 | 9 | 機械学習理論よりも「実際に動くものを作る6つのスキル」に集中することが、AIエンジニアとしての最短成長経路である。LLM |
 | [Managed Agentsのコスト最適化とGTM戦略：運用負荷削減と段階的スケーリングの設計](managed-agents-cost-optimization-gtm-strategy.md) | 26/04/13 | 26/04/13 | 1 | 12 | 5 | Claude Managed Agentsは複雑な自作ハーネスを一本のAPI統一でき、セキュリティとオブザーバビリティが |
-| [意思決定疲労とSOP標準化：ルーチン化による心理的負荷削減と品質保証](decision-fatigue-sop-standardization-cognitive-load-reduction.md) | 26/04/12 | 26/04/12 | 1 | 12 | 29 | 意思決定疲労（Decision Fatigue）は、1日を通じた複数の判断により心理的エネルギーが消耗し、判断力が低下す |
+| [意思決定疲労とSOP標準化：ルーチン化による心理的負荷削減と品質保証](decision-fatigue-sop-standardization-cognitive-load-reduction.md) | 26/04/12 | 26/04/12 | 1 | 12 | 30 | 意思決定疲労（Decision Fatigue）は、1日を通じた複数の判断により心理的エネルギーが消耗し、判断力が低下す |
 | [PGLiteローカル環境による機密データ管理：製造業における外部依存排除と組織内セキュリティ](local-pglite-sensitive-data-management.md) | 26/04/12 | 26/04/12 | 1 | 16 | 10 | PGLiteはPostgreSQLのローカル環境実装であり、外部クラウドサーバーへのデータ送信を回避しながら、機密性の高 |
 | [Claude Managed Agents の製造業応用：長時間実行・トレーサビリティ・権限一元管理](claude-managed-agents-manufacturing-compliance.md) | 26/04/14 | 26/04/09 | 2 | 10 | 19 | Anthropic の Claude Managed Agents は、エージェントループと実行環境をクラウド側で一元管 |
 | [Claude Managed Agents セッション再接続と永続エージェント設計：Session ID再接続・イベント二重取得による長期運用](claude-managed-agents-session-resilience.md) | 26/04/16 | 26/04/09 | 2 | 11 | 9 | Claude Managed Agents は、クライアント終了後もサーバー側でエージェントが自律動作を続け、Sessi |
@@ -302,7 +304,6 @@
 | [エンバイロメント・エンジニアリング：AI活動の土台づくり](environment-engineering.md) | 26/03/08 | 26/03/21 | 15 | 9 | 20 | エンバイロメント・エンジニアリングとは、AIが動きやすい環境を整えるための専門職能である。サーバー、ネットワーク、システ |
 | [Git Hooksセキュリティ防御：権限スキップ時の多層防御設計](git-hooks-security-defense.md) | 26/03/21 | 26/03/21 | 1 | 1 | 8 | Claude Codeなどの権限スキップ機能を使用する場合でも、Gitの仕組みそのものであるGit Hooksは有効とい |
 | [Hook設計パターン：SessionEnd・PreCompact・PreToolUseの活用法](hook-design-patterns-ai-workflow.md) | 26/03/18 | 26/03/21 | 2 | 7 | 5 | AIエージェントの自動実行・成長を実現するには、手書き指示では限界がある。Hookという機械的な強制タイミングを活用する |
-| [AI時代のプロダクトマネジメント：指数関数的進化への適応](pm-exponential-adaptation.md) | 26/04/12 | 26/03/21 | 2 | 13 | 23 | モデル能力が16ヶ月で41倍に成長する指数関数的な進化の時代において、従来の「事前に情報を集めて計画を立て、数ヶ月かけて |
 | [Gitワークツリーによる並列タスク処理：3-5並列作業の生産性最大化](worktree-parallel-task-workflow.md) | 26/03/20 | 26/03/20 | 1 | 5 | 2 | Git worktreeは単一リポジトリから複数の独立したワーキングディレクトリを同時に作成できる機能で、3-5程度の並 |
 | [descriptionフィールドの最適化：トリガー条件と機能説明の書き方](description-field-best-practices.md) | 26/03/08 | 26/03/18 | 2 | 5 | 7 | descriptionフィールドは、AIエージェントが自動的に適切なSkillを選択・実行するための最も重要なメタデータ |
 | [Skillのメモリアーキテクチャ：SQLite/JSONによる状態管理と自己参照型ワークフロー自動化](skill-memory-architecture-stateful-workflow.md) | 26/03/18 | 26/03/18 | 1 | 4 | 14 | Skillが単なるマークダウンファイルではなく、スクリプト・アセット・データを含むフォルダ全体として機能する際、SQLi |
