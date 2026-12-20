@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T03:58:11+09:00",
+  "generatedAt": "2026-12-20T19:02:25+09:00",
   "weekly": {
-    "commitCount": 36,
+    "commitCount": 38,
     "byDay": [
       {
         "date": "2026-12-14",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-20",
-        "count": 0
+        "count": 2
       }
     ]
   },
@@ -39,9 +39,17 @@
     "health": 14,
     "books": 2,
     "portfolio": 0,
-    "other": 32
+    "other": 33
   },
   "recentCommits": [
+    {
+      "date": "2026-12-20",
+      "message": "news: 2026-12-20 記事まとめを自動生成"
+    },
+    {
+      "date": "2026-12-20",
+      "message": "朝刊: 2026-12-20 Morning Edition生成"
+    },
     {
       "date": "2026-12-19",
       "message": "ランニング分析: 2026-12-19 奈良明けの10km＋流し5.5km"
@@ -53,14 +61,6 @@
     {
       "date": "2026-12-19",
       "message": "scrap: 2026-12-19 2026年度 年末年始におけるセキュリティ対策につ・XユーザーのElad Gilさん: 「AI 10X"
-    },
-    {
-      "date": "2026-12-19",
-      "message": "news: 2026-12-19 記事まとめを自動生成"
-    },
-    {
-      "date": "2026-12-19",
-      "message": "朝刊: 2026-12-19 Morning Edition生成"
     }
   ]
 }
