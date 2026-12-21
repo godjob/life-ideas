@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T03:58:27+09:00",
+  "generatedAt": "2026-12-21T18:42:48+09:00",
   "weekly": {
-    "commitCount": 20,
+    "commitCount": 22,
     "byDay": [
       {
         "date": "2026-12-15",
@@ -29,12 +29,12 @@
       },
       {
         "date": "2026-12-21",
-        "count": 0
+        "count": 2
       }
     ]
   },
   "byDirectory": {
-    "scrap": 6,
+    "scrap": 7,
     "ideas": 0,
     "health": 11,
     "books": 2,
@@ -42,6 +42,14 @@
     "other": 32
   },
   "recentCommits": [
+    {
+      "date": "2026-12-21",
+      "message": "scrap: 2026-12-21 XユーザーのSatya Nadellaさん: 「T・【AI失業時代を生き抜く一流の習慣】なぜ「いい人」・【天国と地獄】AI時代の「就職氷河期」がやってきたほか1件"
+    },
+    {
+      "date": "2026-12-21",
+      "message": "朝刊: 2026-12-21 Morning Edition生成"
+    },
     {
       "date": "2026-12-20",
       "message": "news: 2026-12-20 記事まとめを自動生成"
@@ -53,14 +61,6 @@
     {
       "date": "2026-12-19",
       "message": "ランニング分析: 2026-12-19 奈良明けの10km＋流し5.5km"
-    },
-    {
-      "date": "2026-12-19",
-      "message": "ランニング記録更新: import_running.py実行"
-    },
-    {
-      "date": "2026-12-19",
-      "message": "scrap: 2026-12-19 2026年度 年末年始におけるセキュリティ対策につ・XユーザーのElad Gilさん: 「AI 10X"
     }
   ]
 }
