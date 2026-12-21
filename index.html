@@ -849,7 +849,7 @@
 <script>
   const REPO = 'godjob/life-ideas';
   const BRANCH = 'main';
-  const VERSION = 'v1.79';
+  const VERSION = 'v1.80';
   let currentTab = 'clips';
   let allFiles = [];
   let currentFileIndex = -1;
@@ -2454,6 +2454,7 @@
     root.innerHTML = `
       <div class="clips-toolbar">
         <button type="button" class="clips-btn" data-act="overview">📊 年表</button>
+        <button type="button" class="clips-btn" data-act="memos">📝 メモ</button>
         <select class="clips-month-select" aria-label="月を選ぶ">
           ${months.map(m => `<option value="${m.ym}">${clipsYm(m.ym)}（${m.count}）</option>`).join('')}
         </select>
@@ -2474,7 +2475,9 @@
     const listEl = document.getElementById('file-list');
     const months = clipsMonths();
     const years = [...new Set(months.map(m => m.ym.slice(0, 4)))];
-    let h = '<div class="file-item clips-nav" data-clips="overview">📊 年表</div>';
+    const memoN = clipsIndex.filter(it => it.kind === 'memo').length;
+    let h = '<div class="file-item clips-nav" data-clips="overview">📊 年表</div>'
+      + `<div class="file-item clips-nav" data-clips="memos">📝 メモ<span class="clips-badge">${memoN}</span></div>`;
     years.forEach((y, yi) => {
       const ms = months.filter(m => m.ym.startsWith(y));
       const total = ms.reduce((a, m) => a + m.count, 0);
@@ -2488,13 +2491,13 @@
     listEl.querySelectorAll('.clips-nav').forEach(el => {
       el.onclick = () => {
         const v = el.dataset.clips;
-        clipsShow(v === 'overview' ? { view: 'overview' } : { view: 'month', ym: v });
+        clipsShow(v === 'overview' || v === 'memos' ? { view: v } : { view: 'month', ym: v });
       };
     });
   }
 
   function clipsMarkActive() {
-    const key = clipsState.view === 'overview' ? 'overview' : clipsState.view === 'month' ? clipsState.ym : '';
+    const key = clipsState.view === 'overview' || clipsState.view === 'memos' ? clipsState.view : clipsState.view === 'month' ? clipsState.ym : '';
     document.querySelectorAll('#file-list .clips-nav').forEach(el => {
       const on = el.dataset.clips === key;
       el.classList.toggle('active', on);
@@ -2503,6 +2506,7 @@
     const root = document.querySelector('.clips-root');
     if (!root) return;
     root.querySelector('[data-act="overview"]').classList.toggle('active', clipsState.view === 'overview');
+    root.querySelector('[data-act="memos"]').classList.toggle('active', clipsState.view === 'memos');
     const sel = root.querySelector('.clips-month-select');
     if (clipsState.view === 'month') sel.value = clipsState.ym;
   }
@@ -2539,6 +2543,7 @@
       const el = ev.target.closest('[data-act], [data-tag], [data-ym], [data-day], [data-ch], [data-jump]');
       if (!el || !root.contains(el)) return;
       if (el.dataset.act === 'overview') { clipsShow({ view: 'overview' }); return; }
+      if (el.dataset.act === 'memos') { clipsShow({ view: 'memos' }); return; }
       if (el.dataset.act === 'clear') { clipsClearFilter(); return; }
       if (el.dataset.tag !== undefined) {
         ev.preventDefault();
@@ -2605,6 +2610,7 @@
     try {
       if (opts.view === 'overview') view.innerHTML = clipsOverviewHtml();
       else if (opts.view === 'month') view.innerHTML = await clipsMonthHtml(opts.ym);
+      else if (opts.view === 'memos') view.innerHTML = await clipsMemosHtml();
       else view.innerHTML = await clipsSearchHtml();
     } catch (e) {
       view.innerHTML = `<div class="placeholder"><p style="color:#e94560;">読み込みエラー<br><small>${escapeHtml(e.message)}</small></p></div>`;
@@ -2693,6 +2699,26 @@
       </div>
       <div class="clips-days">${chips}</div>
       ${body}`;
+  }
+
+  // 📝 メモだけの一覧（URL の無い自分の気づき。v1.80）。新しい順・月ごとに見出し
+  async function clipsMemosHtml() {
+    const memos = clipsIndex.filter(it => it.kind === 'memo');
+    if (!memos.length) return '<div class="placeholder"><p>メモはまだありません</p></div>';
+    const yms = [...new Set(memos.map(it => it.date.slice(0, 7)))];
+    const months = await Promise.all(yms.map(ym => loadClipsMonth(ym)));
+    const entries = months.flat().flatMap(d => d.entries).filter(e => e.kind === 'memo')
+      .sort((a, b) => b.date.localeCompare(a.date));
+    let html = `<div class="clips-summary">📝 メモ <b>${entries.length}</b> 件（URL の無い自分の気づき）</div>`;
+    let curYm = null;
+    entries.forEach((e, i) => {
+      const ym = e.date.slice(0, 7);
+      if (ym !== curYm) { html += `<h3 class="clips-day-h">${clipsYm(ym)}</h3>`; curYm = ym; }
+      let card = clipCardHtml(e, false);
+      if (i === 0) card = card.replace('<details class="clip-detail">', '<details class="clip-detail" open>');
+      html += card;
+    });
+    return html;
   }
 
   function clipCardHtml(e, insightOpen) {
