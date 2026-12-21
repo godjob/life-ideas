@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T20:58:20+09:00",
+  "generatedAt": "2026-12-21T21:00:21+09:00",
   "weekly": {
-    "commitCount": 26,
+    "commitCount": 27,
     "byDay": [
       {
         "date": "2026-12-15",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-21",
-        "count": 6
+        "count": 7
       }
     ]
   },
@@ -39,9 +39,13 @@
     "health": 11,
     "books": 2,
     "portfolio": 0,
-    "other": 33
+    "other": 34
   },
   "recentCommits": [
+    {
+      "date": "2026-12-21",
+      "message": "dashboard v1.80: Clips に「📝 メモ」だけを並べる表示を追加"
+    },
     {
       "date": "2026-12-21",
       "message": "scrap: 2026-12-21 【物理学が激変!?】天才・野村泰紀が明かす研究最前"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-21",
       "message": "scrap: 2026-12-21 【AIの最大のリスクは、AIが止まることだ】AIな"
-    },
-    {
-      "date": "2026-12-21",
-      "message": "scrap: 2026-12-21 XユーザーのSatya Nadellaさん: 「T・【AI失業時代を生き抜く一流の習慣】なぜ「いい人」・【天国と地獄】AI時代の「就職氷河期」がやってきたほか1件"
     }
   ]
 }
