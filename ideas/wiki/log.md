@@ -1,5 +1,21 @@
 # Wiki 更新ログ
 
+## [2026-12-21] ingest | 落合陽一・野口聡一・川邊健太郎 AI識者3氏に聞く、AI社会で人間に必要な能力とは
+- 更新ページ: [AI時代の人間適応戦略：落合陽一の提言](ai-age-human-adaptability-strategy.md), [AI時代の理解力・解像度と人間が磨くべき価値](ai-understanding-resolution-human-value.md), [無限に働く部下としてのAI：活用と管理の原則](ai-as-infinite-subordinate-management.md)
+- 出典: [落合陽一・野口聡一・川邊健太郎 AI識者3氏に聞く、AI社会で人間に必要な能力と](https://www.youtube.com/watch?v=8GTNFZjQrAM)
+
+## [2026-12-21] ingest | 【天国と地獄】AI時代の「就職氷河期」がやってきた（アンソロピック/コンサル/新卒/就活/学生/東大
+- 更新ページ: [AI時代の労働市場シフトと資本戦略：職位から人的・社会・金融資本への転換](ai-labor-market-shift-capital-strategy.md), [AI失業危機とUBI移行戦略：20～50%失業率時代の経済構造転換と個人生存戦略](ai-unemployment-crisis-ubi-transition-strategy.md), [AI時代の就職活動戦略：飽きるまでやり抜く「核」の育成](job-hunting-strategy-ai-era.md)
+- 出典: [【天国と地獄】AI時代の「就職氷河期」がやってきた（アンソロピック/コンサル/新](https://www.youtube.com/watch?v=quD3-UwAc8E)
+
+## [2026-12-21] ingest | 【AI失業時代を生き抜く一流の習慣】なぜ「いい人」は「どうでもいい人」になるのか｜トップ5％社員が朝
+- 更新ページ: [AIハイパフォーマーの思考法とマインドセット](ai-hyper-performer-mindset.md), [AI失業危機とUBI移行戦略：20～50%失業率時代の経済構造転換と個人生存戦略](ai-unemployment-crisis-ubi-transition-strategy.md), [日次習慣ルーチン設計：『心の渋滞』排除による生産性倍増と10年継続の仕組み](daily-habit-routine-design-productivity-multiplication.md)
+- 出典: [【AI失業時代を生き抜く一流の習慣】なぜ「いい人」は「どうでもいい人」になるのか](https://www.youtube.com/watch?v=g0nMZf4pacY)
+
+## [2026-12-21] ingest | XユーザーのSatya Nadellaさん: 「The asymmetry of fire and 
+- 更新ページ: [AI認知戦と情報セキュリティ](ai-cognitive-warfare-information-security.md), [製造業システム脆弱性の先制監査：AIによる未検出バグ発見時代の予防的セキュリティ体系](manufacturing-system-vulnerability-preemptive-audit.md), [AIの存亡リスクとガバナンス：開発競争と国際規制](ai-existential-risk-governance.md), [AIによるサイバー攻撃・防御の非対称性とリアルタイムセキュリティシフト](ai-cybersecurity-asymmetry-defense-shift.md)
+- 出典: [XユーザーのSatya Nadellaさん: 「The asymmetry of](https://x.com/satyanadella/status/2134674194805731805?s=12)
+
 ## [2026-12-19] ingest | XユーザーのElad Gilさん: 「AI 10X acceleration in 2027 」 /
 - 更新ページ: [Capability Overhang：AIモデル能力とユーザー活用ギャップの埋め方](capability-overhang-user-activation-gap.md), [AI能力期待値の現実的校正：10年単位の長期時間軸と段階的導入ロードマップ](ai-capability-expectation-calibration-realistic-timeline.md), [AI時代のプロダクトマネジメント：指数関数的進化への適応](pm-exponential-adaptation.md)
 - 出典: [XユーザーのElad Gilさん: 「AI 10X acceleration i](https://x.com/eladgil/status/2133665154470683001?s=12)

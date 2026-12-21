@@ -55,7 +55,7 @@
       "id": "agentic-engineering-supervisor-model",
       "label": "Agentic Engineeringの監督者モデル：直接実行から検証・調整へのシフト",
       "group": "AIエージェント設計",
-      "value": 54,
+      "value": 57,
       "tags": [
         "監督者モデル",
         "ハーネスエンジニアリング",
@@ -146,7 +146,7 @@
       "id": "ai-age-human-adaptability-strategy",
       "label": "AI時代の人間適応戦略：落合陽一の提言",
       "group": "キャリア・働き方",
-      "value": 14,
+      "value": 15,
       "tags": [
         "AI適応",
         "探求行動",
@@ -211,7 +211,7 @@
       "id": "ai-agent-permission-model-least-privilege",
       "label": "AIエージェント権限モデル：最小権限原則とエアギャップアーキテクチャによるシステム保護",
       "group": "AIエージェント設計",
-      "value": 30,
+      "value": 32,
       "tags": [
         "最小権限原則",
         "エアギャップ",
@@ -545,6 +545,19 @@
       ]
     },
     {
+      "id": "ai-cybersecurity-asymmetry-defense-shift",
+      "label": "AIによるサイバー攻撃・防御の非対称性とリアルタイムセキュリティシフト",
+      "group": "AI戦略・社会",
+      "value": 3,
+      "tags": [
+        "セキュリティ",
+        "AIガバナンス",
+        "リスク管理",
+        "権限管理",
+        "自動化"
+      ]
+    },
+    {
       "id": "ai-data-center-energy-demand-strategy",
       "label": "AIデータセンターとエネルギー需要：電力消費量増大への対応戦略",
       "group": "AI戦略・社会",
@@ -834,7 +847,7 @@
       "id": "ai-labor-policy-governance-framework",
       "label": "AI時代の労働政策ガバナンス：民主的意思決定と規制キャプチャ防止",
       "group": "AI戦略・社会",
-      "value": 12,
+      "value": 13,
       "tags": [
         "AIガバナンス",
         "規制キャプチャ",
@@ -1081,7 +1094,7 @@
       "id": "ai-security-non-engineer-governance-framework",
       "label": "非エンジニア向けAIセキュリティガバナンス：分ける・残す・防ぐ3原則と権限管理の実装",
       "group": "ビジネス・組織",
-      "value": 33,
+      "value": 34,
       "tags": [
         "AIガバナンス",
         "セキュリティ",
@@ -1198,7 +1211,7 @@
       "id": "ai-understanding-resolution-human-value",
       "label": "AI時代の理解力・解像度と人間が磨くべき価値",
       "group": "キャリア・働き方",
-      "value": 21,
+      "value": 23,
       "tags": [
         "理解力",
         "解像度",
@@ -1211,7 +1224,7 @@
       "id": "ai-unemployment-crisis-ubi-transition-strategy",
       "label": "AI失業危機とUBI移行戦略：20～50%失業率時代の経済構造転換と個人生存戦略",
       "group": "AI戦略・社会",
-      "value": 22,
+      "value": 23,
       "tags": [
         "AI失業危機",
         "ベーシックインカム",
@@ -1288,7 +1301,7 @@
       "id": "approval-workflow-simplification-competitive-advantage",
       "label": "承認フロー簡素化と権限委譲設計：複雑さ排除による組織の自己防御メカニズム",
       "group": "ビジネス・組織",
-      "value": 17,
+      "value": 18,
       "tags": [
         "承認フロー",
         "権限委譲",
@@ -1327,7 +1340,7 @@
       "id": "assumption-reevaluation-cycle-continuous-improvement",
       "label": "仮定の再評価サイクル：ルール削減と継続的改善の運用設計",
       "group": "ビジネス・組織",
-      "value": 20,
+      "value": 21,
       "tags": [
         "継続的改善",
         "組織変革",
@@ -1366,7 +1379,7 @@
       "id": "background-automation-design-competitive-advantage",
       "label": "バックグラウンド自動化設計：運動時間・待機時間の活用による他者差別化戦略",
       "group": "キャリア・働き方",
-      "value": 15,
+      "value": 16,
       "tags": [
         "自動化設計",
         "生産性向上",
@@ -1970,7 +1983,7 @@
       "id": "decision-fatigue-sop-standardization-cognitive-load-reduction",
       "label": "意思決定疲労とSOP標準化：ルーチン化による心理的負荷削減と品質保証",
       "group": "ビジネス・組織",
-      "value": 30,
+      "value": 31,
       "tags": [
         "意思決定疲労",
         "SOP標準化",
@@ -2268,7 +2281,7 @@
       "id": "git-hooks-security-defense",
       "label": "Git Hooksセキュリティ防御：権限スキップ時の多層防御設計",
       "group": "技術実装・エンジニアリング",
-      "value": 8,
+      "value": 9,
       "tags": [
         "Git Hooks",
         "セキュリティ防御",
@@ -2359,7 +2372,7 @@
       "id": "holiday-security-operational-readiness",
       "label": "長期休暇におけるセキュリティ運用体制と事前事前対策",
       "group": "技術実装・エンジニアリング",
-      "value": 2,
+      "value": 3,
       "tags": [
         "セキュリティ",
         "リスク管理",
@@ -2554,7 +2567,7 @@
       "id": "japan-ai-strategy-global-competition",
       "label": "日本のAI戦略：米中競争下の現状認識と国際競争力確保への課題",
       "group": "AI戦略・社会",
-      "value": 15,
+      "value": 14,
       "tags": [
         "国際競争力",
         "デジタル赤字",
@@ -2606,7 +2619,7 @@
       "id": "job-hunting-strategy-ai-era",
       "label": "AI時代の就職活動戦略：飽きるまでやり抜く「核」の育成",
       "group": "キャリア・働き方",
-      "value": 3,
+      "value": 5,
       "tags": [
         "キャリア戦略",
         "継続学習",
@@ -2645,7 +2658,7 @@
       "id": "junior-engineer-retention-ai-era-succession-planning",
       "label": "ジュニアエンジニア育成と世代継承：AI効率化時代における長期競争力の維持",
       "group": "ビジネス・組織",
-      "value": 14,
+      "value": 15,
       "tags": [
         "世代継承",
         "若手育成",
@@ -2995,7 +3008,7 @@
       "id": "manufacturing-system-vulnerability-preemptive-audit",
       "label": "製造業システム脆弱性の先制監査：AIによる未検出バグ発見時代の予防的セキュリティ体系",
       "group": "製造業・業務DX",
-      "value": 33,
+      "value": 34,
       "tags": [
         "セキュリティ監査",
         "リスク管理",
@@ -3939,7 +3952,7 @@
       "id": "speed-first-prototyping",
       "label": "速さが命題：検討より先にプロトタイプを出す姿勢",
       "group": "ビジネス・組織",
-      "value": 25,
+      "value": 29,
       "tags": [
         "組織変革",
         "プロトタイピング",
@@ -3952,7 +3965,7 @@
       "id": "sre-agent-incident-automation-manufacturing",
       "label": "SREエージェントによるインシデント自動化：製造業への応用",
       "group": "製造業・業務DX",
-      "value": 11,
+      "value": 12,
       "tags": [
         "SRE",
         "インシデント自動化",
@@ -4004,7 +4017,7 @@
       "id": "task-delegation-automation-decision-framework",
       "label": "タスク委譲と自動化の意思決定：『自分にしかできない業務』の定期検証フレームワーク",
       "group": "キャリア・働き方",
-      "value": 13,
+      "value": 15,
       "tags": [
         "自己投資",
         "時間管理",
@@ -4069,7 +4082,7 @@
       "id": "trial-and-error-adaptive-capacity-building-long-term-asset",
       "label": "試行錯誤による適応能力構築：短期KPI外の長期資産化と組織学習能力向上メカニズム",
       "group": "ビジネス・組織",
-      "value": 21,
+      "value": 23,
       "tags": [
         "組織変革",
         "AI導入",
@@ -4185,7 +4198,7 @@
       "id": "wellness-eq-capital-ai-era-competitive-advantage",
       "label": "ウェルネス＆EQ資本：AI失業時代の生きがい資産と信頼構築による競争優位",
       "group": "キャリア・働き方",
-      "value": 21,
+      "value": 20,
       "tags": [
         "ウェルネス",
         "信頼構築",
@@ -4981,6 +4994,10 @@
     },
     {
       "from": "ai-age-human-adaptability-strategy",
+      "to": "ai-understanding-resolution-human-value"
+    },
+    {
+      "from": "ai-age-human-adaptability-strategy",
       "to": "background-automation-design-competitive-advantage"
     },
     {
@@ -5510,6 +5527,10 @@
     {
       "from": "ai-as-infinite-subordinate-management",
       "to": "self-directed-learning-ai-era-survival-strategy"
+    },
+    {
+      "from": "ai-as-infinite-subordinate-management",
+      "to": "speed-first-prototyping"
     },
     {
       "from": "ai-as-infinite-subordinate-management",
@@ -6505,6 +6526,14 @@
     },
     {
       "from": "ai-cognitive-warfare-information-security",
+      "to": "ai-agent-permission-model-least-privilege"
+    },
+    {
+      "from": "ai-cognitive-warfare-information-security",
+      "to": "ai-cybersecurity-asymmetry-defense-shift"
+    },
+    {
+      "from": "ai-cognitive-warfare-information-security",
       "to": "ai-data-center-energy-demand-strategy"
     },
     {
@@ -6734,6 +6763,30 @@
     {
       "from": "ai-creativity-self-reflection-limitation-human-judgment-necessity",
       "to": "tiered-ai-model-planning-verification-execution"
+    },
+    {
+      "from": "ai-cybersecurity-asymmetry-defense-shift",
+      "to": "ai-agent-permission-model-least-privilege"
+    },
+    {
+      "from": "ai-cybersecurity-asymmetry-defense-shift",
+      "to": "ai-security-non-engineer-governance-framework"
+    },
+    {
+      "from": "ai-cybersecurity-asymmetry-defense-shift",
+      "to": "assumption-reevaluation-cycle-continuous-improvement"
+    },
+    {
+      "from": "ai-cybersecurity-asymmetry-defense-shift",
+      "to": "git-hooks-security-defense"
+    },
+    {
+      "from": "ai-cybersecurity-asymmetry-defense-shift",
+      "to": "manufacturing-system-vulnerability-preemptive-audit"
+    },
+    {
+      "from": "ai-cybersecurity-asymmetry-defense-shift",
+      "to": "sre-agent-incident-automation-manufacturing"
     },
     {
       "from": "ai-data-center-energy-demand-strategy",
@@ -7405,6 +7458,10 @@
     },
     {
       "from": "ai-existential-risk-governance",
+      "to": "ai-cybersecurity-asymmetry-defense-shift"
+    },
+    {
+      "from": "ai-existential-risk-governance",
       "to": "ai-data-center-energy-demand-strategy"
     },
     {
@@ -7414,6 +7471,10 @@
     {
       "from": "ai-existential-risk-governance",
       "to": "ai-human-coexistence-risk-management"
+    },
+    {
+      "from": "ai-existential-risk-governance",
+      "to": "ai-labor-policy-governance-framework"
     },
     {
       "from": "ai-existential-risk-governance",
@@ -7438,6 +7499,14 @@
     {
       "from": "ai-existential-risk-governance",
       "to": "asi-economy-societal-transformation"
+    },
+    {
+      "from": "ai-existential-risk-governance",
+      "to": "background-automation-design-competitive-advantage"
+    },
+    {
+      "from": "ai-existential-risk-governance",
+      "to": "holiday-security-operational-readiness"
     },
     {
       "from": "ai-existential-risk-governance",
@@ -7737,6 +7806,10 @@
     },
     {
       "from": "ai-hyper-performer-mindset",
+      "to": "approval-workflow-simplification-competitive-advantage"
+    },
+    {
+      "from": "ai-hyper-performer-mindset",
       "to": "environment-engineering"
     },
     {
@@ -7766,6 +7839,18 @@
     {
       "from": "ai-hyper-performer-mindset",
       "to": "self-directed-learning-ai-era-survival-strategy"
+    },
+    {
+      "from": "ai-hyper-performer-mindset",
+      "to": "speed-first-prototyping"
+    },
+    {
+      "from": "ai-hyper-performer-mindset",
+      "to": "task-delegation-automation-decision-framework"
+    },
+    {
+      "from": "ai-hyper-performer-mindset",
+      "to": "trial-and-error-adaptive-capacity-building-long-term-asset"
     },
     {
       "from": "ai-hyper-performer-mindset",
@@ -7837,6 +7922,10 @@
     },
     {
       "from": "ai-labor-market-shift-capital-strategy",
+      "to": "agentic-engineering-supervisor-model"
+    },
+    {
+      "from": "ai-labor-market-shift-capital-strategy",
       "to": "ai-era-work-inversion"
     },
     {
@@ -7866,6 +7955,10 @@
     {
       "from": "ai-labor-market-shift-capital-strategy",
       "to": "human-capital-philosophy-ai-era"
+    },
+    {
+      "from": "ai-labor-market-shift-capital-strategy",
+      "to": "job-hunting-strategy-ai-era"
     },
     {
       "from": "ai-labor-market-shift-capital-strategy",
@@ -9373,6 +9466,10 @@
     },
     {
       "from": "ai-understanding-resolution-human-value",
+      "to": "ai-age-human-adaptability-strategy"
+    },
+    {
+      "from": "ai-understanding-resolution-human-value",
       "to": "ai-agent-permission-model-least-privilege"
     },
     {
@@ -9436,8 +9533,8 @@
       "to": "ultra-marathon-strategy-ai-pacing-nutrition-mental"
     },
     {
-      "from": "ai-understanding-resolution-human-value",
-      "to": "wellness-eq-capital-ai-era-competitive-advantage"
+      "from": "ai-unemployment-crisis-ubi-transition-strategy",
+      "to": "agentic-engineering-supervisor-model"
     },
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
@@ -9485,6 +9582,10 @@
     },
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
+      "to": "ai-understanding-resolution-human-value"
+    },
+    {
+      "from": "ai-unemployment-crisis-ubi-transition-strategy",
       "to": "asi-economy-societal-transformation"
     },
     {
@@ -9494,6 +9595,10 @@
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
       "to": "crystallized-intelligence-ai-era-strategy"
+    },
+    {
+      "from": "ai-unemployment-crisis-ubi-transition-strategy",
+      "to": "decision-fatigue-sop-standardization-cognitive-load-reduction"
     },
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
@@ -9509,11 +9614,15 @@
     },
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
-      "to": "japan-ai-strategy-global-competition"
+      "to": "japan-demographic-crisis-infrastructure-maintenance-strategy"
     },
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
-      "to": "japan-demographic-crisis-infrastructure-maintenance-strategy"
+      "to": "job-hunting-strategy-ai-era"
+    },
+    {
+      "from": "ai-unemployment-crisis-ubi-transition-strategy",
+      "to": "junior-engineer-retention-ai-era-succession-planning"
     },
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
@@ -9546,6 +9655,18 @@
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
       "to": "sleep-priority-performance-management"
+    },
+    {
+      "from": "ai-unemployment-crisis-ubi-transition-strategy",
+      "to": "speed-first-prototyping"
+    },
+    {
+      "from": "ai-unemployment-crisis-ubi-transition-strategy",
+      "to": "task-delegation-automation-decision-framework"
+    },
+    {
+      "from": "ai-unemployment-crisis-ubi-transition-strategy",
+      "to": "trial-and-error-adaptive-capacity-building-long-term-asset"
     },
     {
       "from": "ai-unemployment-crisis-ubi-transition-strategy",
@@ -12021,6 +12142,10 @@
     },
     {
       "from": "daily-habit-routine-design-productivity-multiplication",
+      "to": "speed-first-prototyping"
+    },
+    {
+      "from": "daily-habit-routine-design-productivity-multiplication",
       "to": "task-delegation-automation-decision-framework"
     },
     {
@@ -14109,6 +14234,10 @@
     },
     {
       "from": "job-hunting-strategy-ai-era",
+      "to": "agentic-engineering-supervisor-model"
+    },
+    {
+      "from": "job-hunting-strategy-ai-era",
       "to": "ai-age-human-adaptability-strategy"
     },
     {
@@ -14118,6 +14247,10 @@
     {
       "from": "job-hunting-strategy-ai-era",
       "to": "ai-disruption-hardware-advantage"
+    },
+    {
+      "from": "job-hunting-strategy-ai-era",
+      "to": "ai-unemployment-crisis-ubi-transition-strategy"
     },
     {
       "from": "job-hunting-strategy-ai-era",
@@ -15866,6 +15999,10 @@
     {
       "from": "manufacturing-system-vulnerability-preemptive-audit",
       "to": "ai-budget-management-roi-optimization"
+    },
+    {
+      "from": "manufacturing-system-vulnerability-preemptive-audit",
+      "to": "ai-cybersecurity-asymmetry-defense-shift"
     },
     {
       "from": "manufacturing-system-vulnerability-preemptive-audit",
