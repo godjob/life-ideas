@@ -1,5 +1,9 @@
 # Wiki 更新ログ
 
+## [2026-12-21] ingest | 【AIの最大のリスクは、AIが止まることだ】AIなしでやり切る力／稼働率99.3％／AIが止まる６つ
+- 更新ページ: [LLMを基幹インフラとして設計：複数プロバイダー冗長化とシステム信頼性確保の運用戦略](llm-infrastructure-foundation-provider-redundancy.md), [クラウド非依存AI戦略：オンプレミス実行によるセキュリティ・コスト最適化と現場導入障壁の低減](cloud-independence-ai-cost-security-strategy.md), [AIと人間の共存：過度な依存・セキュリティ・制御リスクと適切な距離感](ai-human-coexistence-risk-management.md), [AIシステム停止リスクとオフラインBCP：インフラ依存・稼働率の罠と自力業務能力の維持](ai-system-outage-bcp-physical-risk.md)
+- 出典: [【AIの最大のリスクは、AIが止まることだ】AIなしでやり切る力／稼働率99.3](https://www.youtube.com/watch?v=1kbPxHn5q6I)
+
 ## [2026-12-21] ingest | 落合陽一・野口聡一・川邊健太郎 AI識者3氏に聞く、AI社会で人間に必要な能力とは
 - 更新ページ: [AI時代の人間適応戦略：落合陽一の提言](ai-age-human-adaptability-strategy.md), [AI時代の理解力・解像度と人間が磨くべき価値](ai-understanding-resolution-human-value.md), [無限に働く部下としてのAI：活用と管理の原則](ai-as-infinite-subordinate-management.md)
 - 出典: [落合陽一・野口聡一・川邊健太郎 AI識者3氏に聞く、AI社会で人間に必要な能力と](https://www.youtube.com/watch?v=8GTNFZjQrAM)

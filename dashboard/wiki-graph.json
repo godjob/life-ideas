@@ -55,7 +55,7 @@
       "id": "agentic-engineering-supervisor-model",
       "label": "Agentic Engineeringの監督者モデル：直接実行から検証・調整へのシフト",
       "group": "AIエージェント設計",
-      "value": 57,
+      "value": 58,
       "tags": [
         "監督者モデル",
         "ハーネスエンジニアリング",
@@ -561,7 +561,7 @@
       "id": "ai-data-center-energy-demand-strategy",
       "label": "AIデータセンターとエネルギー需要：電力消費量増大への対応戦略",
       "group": "AI戦略・社会",
-      "value": 15,
+      "value": 16,
       "tags": [
         "ASIエコノミー",
         "電力消費量",
@@ -613,7 +613,7 @@
       "id": "ai-driven-workflow-reengineering",
       "label": "AI前提の業務フロー再設計：効率化からビジネスモデル変革へのシフト",
       "group": "ビジネス・組織",
-      "value": 39,
+      "value": 40,
       "tags": [
         "業務フロー再設計",
         "組織変革",
@@ -1081,7 +1081,7 @@
       "id": "ai-sandboxing-isolation-architecture-manufacturing",
       "label": "AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計",
       "group": "製造業・業務DX",
-      "value": 33,
+      "value": 34,
       "tags": [
         "セキュリティ",
         "リスク管理",
@@ -1169,6 +1169,19 @@
       ]
     },
     {
+      "id": "ai-system-outage-bcp-physical-risk",
+      "label": "AIシステム停止リスクとオフラインBCP：インフラ依存・稼働率の罠と自力業務能力の維持",
+      "group": "AI戦略・社会",
+      "value": 3,
+      "tags": [
+        "リスク管理",
+        "地政学リスク",
+        "システム設計",
+        "AIガバナンス",
+        "業務フロー再設計"
+      ]
+    },
+    {
       "id": "ai-talent-global-competition-manufacturing",
       "label": "AI人材のグローバル競争と製造業への影響",
       "group": "AI戦略・社会",
@@ -1198,7 +1211,7 @@
       "id": "ai-transparent-reasoning-governance",
       "label": "AI推論の透明性確保とガバナンス",
       "group": "AIエージェント設計",
-      "value": 8,
+      "value": 9,
       "tags": [
         "AIガバナンス",
         "透明性",
@@ -1495,7 +1508,7 @@
       "id": "china-ai-semiconductor-geopolitics",
       "label": "中国AI・半導体産業の地政学的影響：Kimi K3とCXMTが変える世界情勢",
       "group": "AI戦略・社会",
-      "value": 13,
+      "value": 14,
       "tags": [
         "地政学リスク",
         "国際競争力",
@@ -1776,7 +1789,7 @@
       "id": "cloud-independence-ai-cost-security-strategy",
       "label": "クラウド非依存AI戦略：オンプレミス実行によるセキュリティ・コスト最適化と現場導入障壁の低減",
       "group": "技術実装・エンジニアリング",
-      "value": 24,
+      "value": 26,
       "tags": [
         "オンプレミスAI",
         "コスト最適化",
@@ -2255,7 +2268,7 @@
       "id": "gemma-llm-model-selection-manufacturing",
       "label": "Gemma LLMモデル選択：製造業における段階導入戦略と軽量・重量モデルの使い分け",
       "group": "製造業・業務DX",
-      "value": 10,
+      "value": 11,
       "tags": [
         "Gemma",
         "LLM導入",
@@ -2281,7 +2294,7 @@
       "id": "git-hooks-security-defense",
       "label": "Git Hooksセキュリティ防御：権限スキップ時の多層防御設計",
       "group": "技術実装・エンジニアリング",
-      "value": 9,
+      "value": 10,
       "tags": [
         "Git Hooks",
         "セキュリティ防御",
@@ -2762,7 +2775,7 @@
       "id": "llm-infrastructure-foundation-provider-redundancy",
       "label": "LLMを基幹インフラとして設計：複数プロバイダー冗長化とシステム信頼性確保の運用戦略",
       "group": "技術実装・エンジニアリング",
-      "value": 13,
+      "value": 14,
       "tags": [
         "冗長化",
         "フェイルオーバー",
@@ -2814,7 +2827,7 @@
       "id": "local-llm-api-cost-elimination-strategy",
       "label": "ローカルLLMとクラウドLLMのハイブリッド運用：API費用排除と推論コスト最適化戦略",
       "group": "技術実装・エンジニアリング",
-      "value": 14,
+      "value": 13,
       "tags": [
         "ハイブリッドLLM",
         "ローカルLLM",
@@ -2827,7 +2840,7 @@
       "id": "local-llm-deployment-architecture",
       "label": "ローカルLLMデプロイメント・アーキテクチャ：Ollama・OpenClawによるオンプレミスAI運用",
       "group": "技術実装・エンジニアリング",
-      "value": 28,
+      "value": 29,
       "tags": [
         "ローカルLLM",
         "オンプレミスAI",
@@ -2840,7 +2853,7 @@
       "id": "local-pglite-sensitive-data-management",
       "label": "PGLiteローカル環境による機密データ管理：製造業における外部依存排除と組織内セキュリティ",
       "group": "技術実装・エンジニアリング",
-      "value": 10,
+      "value": 11,
       "tags": [
         "PGLite",
         "ローカルDB",
@@ -2891,7 +2904,7 @@
       "id": "managed-agents-model-update-compatibility-design",
       "label": "Managed Agentsのモデル更新互換性設計：アプリケーション改修を避ける抽象化レイヤー",
       "group": "AIエージェント設計",
-      "value": 8,
+      "value": 9,
       "tags": [
         "モデル互換性",
         "抽象化レイヤー",
@@ -3008,7 +3021,7 @@
       "id": "manufacturing-system-vulnerability-preemptive-audit",
       "label": "製造業システム脆弱性の先制監査：AIによる未検出バグ発見時代の予防的セキュリティ体系",
       "group": "製造業・業務DX",
-      "value": 34,
+      "value": 35,
       "tags": [
         "セキュリティ監査",
         "リスク管理",
@@ -3073,7 +3086,7 @@
       "id": "meta-skills-ai-era",
       "label": "AI時代のメタスキル：学び方・情報収集・AI活用能力",
       "group": "キャリア・働き方",
-      "value": 29,
+      "value": 30,
       "tags": [
         "メタスキル",
         "学び方",
@@ -3267,7 +3280,7 @@
       "id": "nvidia-dominance-shift-cpu-revaluation",
       "label": "NVIDIA一強体制の変化とCPU再評価：電力効率とAIエージェント",
       "group": "AI戦略・社会",
-      "value": 14,
+      "value": 15,
       "tags": [
         "半導体市場",
         "GPUインフラ",
@@ -3487,7 +3500,7 @@
       "id": "professional-longevity-expert-development-strategy",
       "label": "専門家としての長期的なキャリア戦略：凡事徹底と継続学習",
       "group": "キャリア・働き方",
-      "value": 7,
+      "value": 8,
       "tags": [
         "継続学習",
         "凡事徹底",
@@ -3577,7 +3590,7 @@
       "id": "qms-style-ai-prompt-governance",
       "label": "QMS様式のAIプロンプト統治：製造業の手順書運用をClaude Codeに適用",
       "group": "Claude/AI開発ツール",
-      "value": 40,
+      "value": 41,
       "tags": [
         "QMS",
         "CLAUDE.md",
@@ -3629,7 +3642,7 @@
       "id": "rapid-iteration-learning-loop-operational-design",
       "label": "高速反復学習ループの運用設計：カオス環験での適応能力とゼロ欠陥志向からの脱却",
       "group": "ビジネス・組織",
-      "value": 20,
+      "value": 21,
       "tags": [
         "組織変革",
         "高速学習",
@@ -3822,7 +3835,7 @@
       "id": "skill-reusable-process-definition-manufacturing-knowledge-management",
       "label": "再利用可能プロセス定義によるSKILL.md：製造業の保守手順・トラブルシューティングの標準化と新人育成効率化",
       "group": "製造業・業務DX",
-      "value": 6,
+      "value": 7,
       "tags": [
         "保守業務",
         "ナレッジ標準化",
@@ -3965,7 +3978,7 @@
       "id": "sre-agent-incident-automation-manufacturing",
       "label": "SREエージェントによるインシデント自動化：製造業への応用",
       "group": "製造業・業務DX",
-      "value": 12,
+      "value": 13,
       "tags": [
         "SRE",
         "インシデント自動化",
@@ -7774,6 +7787,10 @@
     },
     {
       "from": "ai-human-coexistence-risk-management",
+      "to": "ai-system-outage-bcp-physical-risk"
+    },
+    {
+      "from": "ai-human-coexistence-risk-management",
       "to": "ai-understanding-resolution-human-value"
     },
     {
@@ -9283,6 +9300,78 @@
     {
       "from": "ai-system-monitoring-cost-visibility-tools",
       "to": "prompt-optimization-cost-efficiency"
+    },
+    {
+      "from": "ai-system-outage-bcp-physical-risk",
+      "to": "agentic-engineering-supervisor-model"
+    },
+    {
+      "from": "ai-system-outage-bcp-physical-risk",
+      "to": "ai-data-center-energy-demand-strategy"
+    },
+    {
+      "from": "ai-system-outage-bcp-physical-risk",
+      "to": "ai-driven-workflow-reengineering"
+    },
+    {
+      "from": "ai-system-outage-bcp-physical-risk",
+      "to": "ai-sandboxing-isolation-architecture-manufacturing"
+    },
+    {
+      "from": "ai-system-outage-bcp-physical-risk",
+      "to": "ai-transparent-reasoning-governance"
+    },
+    {
+      "from": "ai-system-outage-bcp-physical-risk",
+      "to": "china-ai-semiconductor-geopolitics"
+    },
+    {
+      "from": "ai-system-outage-bcp-physical-risk",
+      "to": "cloud-independence-ai-cost-security-strategy"
+    },
+    {
+      "from": "ai-system-outage-bcp-physical-risk",
+      "to": "git-hooks-security-defense"
+    },
+    {
+      "from": "ai-system-outage-bcp-physical-risk",
+      "to": "llm-infrastructure-foundation-provider-redundancy"
+    },
+    {
+      "from": "ai-system-outage-bcp-physical-risk",
+      "to": "local-llm-deployment-architecture"
+    },
+    {
+      "from": "ai-system-outage-bcp-physical-risk",
+      "to": "local-pglite-sensitive-data-management"
+    },
+    {
+      "from": "ai-system-outage-bcp-physical-risk",
+      "to": "managed-agents-model-update-compatibility-design"
+    },
+    {
+      "from": "ai-system-outage-bcp-physical-risk",
+      "to": "manufacturing-system-vulnerability-preemptive-audit"
+    },
+    {
+      "from": "ai-system-outage-bcp-physical-risk",
+      "to": "meta-skills-ai-era"
+    },
+    {
+      "from": "ai-system-outage-bcp-physical-risk",
+      "to": "nvidia-dominance-shift-cpu-revaluation"
+    },
+    {
+      "from": "ai-system-outage-bcp-physical-risk",
+      "to": "professional-longevity-expert-development-strategy"
+    },
+    {
+      "from": "ai-system-outage-bcp-physical-risk",
+      "to": "qms-style-ai-prompt-governance"
+    },
+    {
+      "from": "ai-system-outage-bcp-physical-risk",
+      "to": "skill-reusable-process-definition-manufacturing-knowledge-management"
     },
     {
       "from": "ai-talent-global-competition-manufacturing",
@@ -11443,6 +11532,10 @@
     {
       "from": "cloud-independence-ai-cost-security-strategy",
       "to": "ai-model-license-compliance-manufacturing"
+    },
+    {
+      "from": "cloud-independence-ai-cost-security-strategy",
+      "to": "ai-system-outage-bcp-physical-risk"
     },
     {
       "from": "cloud-independence-ai-cost-security-strategy",
@@ -14818,15 +14911,23 @@
     },
     {
       "from": "llm-infrastructure-foundation-provider-redundancy",
+      "to": "ai-system-outage-bcp-physical-risk"
+    },
+    {
+      "from": "llm-infrastructure-foundation-provider-redundancy",
       "to": "claude-md-governance"
     },
     {
       "from": "llm-infrastructure-foundation-provider-redundancy",
-      "to": "llm-tiered-execution-pattern"
+      "to": "cloud-independence-ai-cost-security-strategy"
     },
     {
       "from": "llm-infrastructure-foundation-provider-redundancy",
-      "to": "local-llm-api-cost-elimination-strategy"
+      "to": "gemma-llm-model-selection-manufacturing"
+    },
+    {
+      "from": "llm-infrastructure-foundation-provider-redundancy",
+      "to": "llm-tiered-execution-pattern"
     },
     {
       "from": "llm-infrastructure-foundation-provider-redundancy",
@@ -14838,11 +14939,19 @@
     },
     {
       "from": "llm-infrastructure-foundation-provider-redundancy",
+      "to": "rapid-iteration-learning-loop-operational-design"
+    },
+    {
+      "from": "llm-infrastructure-foundation-provider-redundancy",
       "to": "self-directed-learning-ai-era-survival-strategy"
     },
     {
       "from": "llm-infrastructure-foundation-provider-redundancy",
       "to": "software-paradigm-evolution-1-0-2-0-3-0"
+    },
+    {
+      "from": "llm-infrastructure-foundation-provider-redundancy",
+      "to": "sre-agent-incident-automation-manufacturing"
     },
     {
       "from": "llm-integration-technical-documentation-automation",
