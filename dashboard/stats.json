@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T19:13:58+09:00",
+  "generatedAt": "2026-12-21T20:42:55+09:00",
   "weekly": {
-    "commitCount": 24,
+    "commitCount": 25,
     "byDay": [
       {
         "date": "2026-12-15",
@@ -29,19 +29,23 @@
       },
       {
         "date": "2026-12-21",
-        "count": 4
+        "count": 5
       }
     ]
   },
   "byDirectory": {
-    "scrap": 8,
+    "scrap": 7,
     "ideas": 0,
     "health": 11,
     "books": 2,
     "portfolio": 0,
-    "other": 33
+    "other": 34
   },
   "recentCommits": [
+    {
+      "date": "2026-12-21",
+      "message": "news: 2026-12-21 記事まとめを自動生成"
+    },
     {
       "date": "2026-12-21",
       "message": "clips: Elad Gil の記事から考えた「AIの1%側」に入る行動をメモ・CLAUDE.md: 本の問いの確認を毎回の実行後に"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-21",
       "message": "朝刊: 2026-12-21 Morning Edition生成"
-    },
-    {
-      "date": "2026-12-20",
-      "message": "news: 2026-12-20 記事まとめを自動生成"
     }
   ]
 }
