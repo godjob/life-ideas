@@ -289,7 +289,7 @@
       "id": "ai-assisted-mathematical-proof-riemann-hypothesis",
       "label": "AI支援による数学的証明と最難問への挑戦：リーマン予想と高度専門家ディレクション",
       "group": "AI戦略・社会",
-      "value": 3,
+      "value": 4,
       "tags": [
         "ドメイン知識",
         "労働市場",
@@ -665,7 +665,7 @@
       "id": "ai-era-work-inversion",
       "label": "AI時代の働き方の逆転：長時間労働からの解放と自動化による価値創造",
       "group": "キャリア・働き方",
-      "value": 44,
+      "value": 45,
       "tags": [
         "AI時代の働き方",
         "自動化",
@@ -1482,7 +1482,7 @@
       "id": "causal-inference-manufacturing-process-improvement",
       "label": "製造業における因果推論：設備故障・品質問題の真因特定とAI活用",
       "group": "製造業・業務DX",
-      "value": 12,
+      "value": 13,
       "tags": [
         "因果推論",
         "設備故障",
@@ -1892,7 +1892,7 @@
       "id": "creator-intuition-driven-design-philosophy",
       "label": "クリエイター直感駆動設計：内なるワクワク感と外部フィードバックの統合",
       "group": "ビジネス・組織",
-      "value": 8,
+      "value": 9,
       "tags": [
         "直感駆動",
         "フィードバックループ",
@@ -2567,7 +2567,7 @@
       "id": "japan-ai-robot-social-implementation",
       "label": "日本におけるAI・ロボットの社会実装加速：高齢化社会と労働力不足を背景としたチャンス",
       "group": "AI戦略・社会",
-      "value": 8,
+      "value": 7,
       "tags": [
         "高齢化社会",
         "労働力不足",
@@ -2930,7 +2930,7 @@
       "id": "manufacturing-ai-opportunities",
       "label": "製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革",
       "group": "製造業・業務DX",
-      "value": 101,
+      "value": 100,
       "tags": [
         "デジタル変革",
         "自動化",
@@ -3345,7 +3345,7 @@
       "id": "organizational-ai-knowledge-asset-management",
       "label": "組織的AI知識資産管理：議事録自動生成とドキュメント整理",
       "group": "ビジネス・組織",
-      "value": 8,
+      "value": 9,
       "tags": [
         "知識資産管理",
         "議事録自動生成",
@@ -3423,7 +3423,7 @@
       "id": "physical-ai-hardware-standardization-strategy",
       "label": "フィジカルAIと日本の標準化戦略：米中覇権争いにおける下層インターフェース統一による競争力構築",
       "group": "AI戦略・社会",
-      "value": 13,
+      "value": 14,
       "tags": [
         "フィジカルAI",
         "標準化戦略",
@@ -5671,7 +5671,19 @@
     },
     {
       "from": "ai-assisted-mathematical-proof-riemann-hypothesis",
+      "to": "creator-intuition-driven-design-philosophy"
+    },
+    {
+      "from": "ai-assisted-mathematical-proof-riemann-hypothesis",
       "to": "domain-expertise-ai-boundary-design"
+    },
+    {
+      "from": "ai-assisted-mathematical-proof-riemann-hypothesis",
+      "to": "organizational-ai-knowledge-asset-management"
+    },
+    {
+      "from": "ai-assisted-mathematical-proof-riemann-hypothesis",
+      "to": "physical-ai-hardware-standardization-strategy"
     },
     {
       "from": "ai-assisted-system-building-non-programmers",
@@ -17827,6 +17839,14 @@
     },
     {
       "from": "physical-ai-hardware-standardization-strategy",
+      "to": "ai-assisted-mathematical-proof-riemann-hypothesis"
+    },
+    {
+      "from": "physical-ai-hardware-standardization-strategy",
+      "to": "ai-era-work-inversion"
+    },
+    {
+      "from": "physical-ai-hardware-standardization-strategy",
       "to": "ai-failure-log"
     },
     {
@@ -17836,6 +17856,10 @@
     {
       "from": "physical-ai-hardware-standardization-strategy",
       "to": "ai-unemployment-crisis-ubi-transition-strategy"
+    },
+    {
+      "from": "physical-ai-hardware-standardization-strategy",
+      "to": "causal-inference-manufacturing-process-improvement"
     },
     {
       "from": "physical-ai-hardware-standardization-strategy",
@@ -17855,19 +17879,11 @@
     },
     {
       "from": "physical-ai-hardware-standardization-strategy",
-      "to": "japan-ai-robot-social-implementation"
-    },
-    {
-      "from": "physical-ai-hardware-standardization-strategy",
       "to": "long-running-ai-agent-design-patterns"
     },
     {
       "from": "physical-ai-hardware-standardization-strategy",
       "to": "managed-agents-interface-decoupling-design"
-    },
-    {
-      "from": "physical-ai-hardware-standardization-strategy",
-      "to": "manufacturing-ai-opportunities"
     },
     {
       "from": "physical-ai-hardware-standardization-strategy",

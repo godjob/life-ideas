@@ -1,5 +1,9 @@
 # Wiki 更新ログ
 
+## [2026-12-21] ingest | 【物理学が激変!?】天才・野村泰紀が明かす研究最前線／「リーマン予想」を解くAIの衝撃／2029年フ
+- 更新ページ: [AI支援による数学的証明と最難問への挑戦：リーマン予想と高度専門家ディレクション](ai-assisted-mathematical-proof-riemann-hypothesis.md), [フィジカルAIと日本の標準化戦略：米中覇権争いにおける下層インターフェース統一による競争力構築](physical-ai-hardware-standardization-strategy.md)
+- 出典: [【物理学が激変!?】天才・野村泰紀が明かす研究最前線／「リーマン予想」を解くAI](https://www.youtube.com/watch?v=T8hyfm3wodQ)
+
 ## [2026-12-21] ingest | 【AIの最大のリスクは、AIが止まることだ】AIなしでやり切る力／稼働率99.3％／AIが止まる６つ
 - 更新ページ: [LLMを基幹インフラとして設計：複数プロバイダー冗長化とシステム信頼性確保の運用戦略](llm-infrastructure-foundation-provider-redundancy.md), [クラウド非依存AI戦略：オンプレミス実行によるセキュリティ・コスト最適化と現場導入障壁の低減](cloud-independence-ai-cost-security-strategy.md), [AIと人間の共存：過度な依存・セキュリティ・制御リスクと適切な距離感](ai-human-coexistence-risk-management.md), [AIシステム停止リスクとオフラインBCP：インフラ依存・稼働率の罠と自力業務能力の維持](ai-system-outage-bcp-physical-risk.md)
 - 出典: [【AIの最大のリスクは、AIが止まることだ】AIなしでやり切る力／稼働率99.3](https://www.youtube.com/watch?v=1kbPxHn5q6I)
