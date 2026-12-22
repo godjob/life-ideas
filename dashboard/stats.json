@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T22:40:42+09:00",
+  "generatedAt": "2026-12-22T22:57:12+09:00",
   "weekly": {
-    "commitCount": 35,
+    "commitCount": 36,
     "byDay": [
       {
         "date": "2026-12-16",
@@ -29,12 +29,12 @@
       },
       {
         "date": "2026-12-22",
-        "count": 9
+        "count": 10
       }
     ]
   },
   "byDirectory": {
-    "scrap": 9,
+    "scrap": 10,
     "ideas": 0,
     "health": 8,
     "books": 2,
@@ -42,6 +42,10 @@
     "other": 35
   },
   "recentCommits": [
+    {
+      "date": "2026-12-22",
+      "message": "scrap: 2026-12-22 【最強はアンソロピック、でもGoogleが最も有利"
+    },
     {
       "date": "2026-12-22",
       "message": "clips/wiki: 架空の要約（ホリエモン）を削除し、Wiki の根拠のない記述を修正"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-22",
       "message": "pre-commit: 英語のままの記事をコミットさせない"
-    },
-    {
-      "date": "2026-12-22",
-      "message": "git_scrap: 全文訳していない英語記事があれば何も変更せずに中止する"
     }
   ]
 }
