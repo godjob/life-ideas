@@ -194,6 +194,32 @@ Claude Mythosのような高度なコーディング能力を持つAIが27年前
 
 ## 実装パターン：プロンプト軽量化の段階
 
+### Phase 1: Caveman化（即座）
+不要な表現を削除し、命令を短縮：
+- 「〜について詳しく説明してください」→「〜を出力」
+- 「以下の点を考慮してください」→ 実際に必要な制約のみ記載
+- 「ステップバイステップで」を削除（実行時にはAIが適切に進行）
+
+### Phase 3: エージェント出力の統一化（継続）
+[ワークフローのSkill化：業務手順の標準化と共有](workflow-skill-definition.md)で業務標準化を行う際、エージェント間通信フォーマットを圧縮：
+
+```json
+// ❌ 冗長版
+{
+  "task_id": "...",
+  "status": "completed",
+  "explanation": "長い説明文...",
+  "reasoning": "思考プロセス..."
+}
+
+// ✅ 最小化版
+{
+  "task_id": "...",
+  "status": "completed",
+  "result": "実行結果"
+}
+```
+
 ### Phase 4: 性能対効果による高性能モデルの段階的導入（継続）
 
 トークン削減で下地を整えた組織は、高性能モデルの導入判断がより効果的になる：
@@ -328,6 +354,32 @@ Managed Agents API費用: 月$8,000
 
 したがって、[AIエンジニア実践スキルロードマップ：理論より動くものづくり6スキル](ai-engineer-practical-skills-roadmap.md)で示される通り、継続的な学習と実装が一層重要になっている。
 
+## 運用効率化と予算管理の統合設計
+
+### [AI時代のプロダクトマネジメント：指数関数的進化への適応](pm-exponential-adaptation.md)との連動
+AI導入初期は「機能追加」がメトリクスになるが、運用期に入ると「コスト効率性」が最重要指標に転換：
+
+1. **導入初期（3ヶ月）**：機能数、タスク自動化率
+2. **運用期（3-12ヶ月）**：トークン効率、月間コスト、ROI
+3. **成熟期（12ヶ月以上）**：トークン/成果物、処理速度、ユーザー満足度
+
+## 隠れたコスト削減ポイント：業務フロー最適化との融合
+[AI導入前の先制的業務フロー最適化：スムーズな移行設計と運用ナレッジ標準化](preemptive-workflow-optimization-ai-migration.md)で業務プロセスを先に整理すれば、AIへの指示設計が簡潔化され、自動的にトークン削減につながる：
+
+1. 不要なステップを事前に排除
+2. データフロー最小化
+3. 出力形式を統一
+4. 判断基準を明確化
+
+これらを完了してからAI化すれば、最初からコスト効率的な運用が実現できる。
+
+## チェックリスト：実装の優先順位
+- [ ] **Week 1**: 現在のプロンプトを監査し、不要な説明を特定
+- [ ] **Week 2**: Caveman化テンプレートを作成、3つの主要タスクで試験
+- [ ] **Week 3**: トークン削減効果を測定、月間削減額を算出
+- [ ] **Week 4**: 組織全体への展開計画、CLAUDE.mdに出力制限を記載
+- [ ] **月2回**: パラメータ最適化レビュー会議を開催
+
 ## 関連ページ
 - [プロンプト最適化によるコスト効率化：Cavemanテクニックとトークン削減戦略](prompt-optimization-cost-efficiency.md): 不要な説明を排除するCavemanテクニックでAIコストを削減する方法。
 - [AI社員のROI最大化：月額コストと生み出す価値の最適設計](ai-staff-roi-maximization.md): 安価なAIモデルの活用とROI最大化の事例。
@@ -346,6 +398,17 @@ Managed Agents API費用: 月$8,000
 - [クラウド非依存AI戦略：オンプレミス実行によるセキュリティ・コスト最適化と現場導入障壁の低減](cloud-independence-ai-cost-security-strategy.md): オンプレミスでのAI運用によるセキュリティとコストの最適化戦略。
 - [製造業システム脆弱性の先制監査：AIによる未検出バグ発見時代の予防的セキュリティ体系](manufacturing-system-vulnerability-preemptive-audit.md): AIを活用したセキュリティ脆弱性診断と予防的対策。
 - [AI前提の業務フロー再設計：効率化からビジネスモデル変革へのシフト](ai-driven-workflow-reengineering.md): AIを前提とした業務フローの抜本的な再設計。
+- [QMS様式のAIプロンプト統治：製造業の手順書運用をClaude Codeに適用](qms-style-ai-prompt-governance.md): 組織規模での統治とプロンプト標準化
+- [AIシステムモニタリング・コスト可視化：Langfuseによる本番運用の予測可能性確保](ai-system-monitoring-cost-visibility-tools.md): コスト監視とパフォーマンス追跡
+- [Claude Code設定駆動ワークフロー：CLAUDE.mdの設計規約自動遵守と保守業務の並列化](claude-code-configuration-driven-workflow.md): CLAUDE.mdによる出力制御
+- [Agentic Engineeringの監督者モデル：直接実行から検証・調整へのシフト](agentic-engineering-supervisor-model.md): AI時代の開発者役割転換
+- [AIエンジニア実践スキルロードマップ：理論より動くものづくり6スキル](ai-engineer-practical-skills-roadmap.md): 必須スキル習得ロードマップ
+- [ワークフローのSkill化：業務手順の標準化と共有](workflow-skill-definition.md): 業務標準化とSkill設計
+- [AI能力閾値の公開判断：性能向上に伴う段階的リリース戦略と安全性検証フレームワーク](ai-capability-threshold-disclosure-strategy.md): 高性能モデルの段階的導入戦略
+- [エージェントハーネス：長期連続運用における誤り蓄積対策と制御・監視基盤](agent-harness-reliability-framework.md): 自作ハーネスの信頼性向上パターン
+- [AI導入前の先制的業務フロー最適化：スムーズな移行設計と運用ナレッジ標準化](preemptive-workflow-optimization-ai-migration.md): フロー最適化の方法論
+- [製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革](manufacturing-ai-opportunities.md): 業界別適用事例
+- [AI時代のプロダクトマネジメント：指数関数的進化への適応](pm-exponential-adaptation.md): メトリクス転換の戦略
 
 ## 更新履歴
 - 2026-05-03: [XユーザーのMiles Deutscherさん: 「Never Hit Claude Usage Limits Ever Again」](https://x.com/milesdeutscher/status/2049618781841031551)の情報を反映し、段階的モデル選択によるレート制限回避とプロセス設計重視への転換を追加。安価なモデル先行実行による予算確度向上を新たな知見として強調。

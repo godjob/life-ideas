@@ -195,6 +195,32 @@ AI時代のシステム管理者に求められるスキルセットは、根本
 - [製造業システム脆弱性の先制監査](manufacturing-system-vulnerability-preemptive-audit.md): 自動生成されるAIサイバー攻撃に対する先制的な自動監査・防御体制。
 - [AI理解力・解像度と人間が磨くべき価値](ai-understanding-resolution-human-value.md): AI出力の意味付けやディープインサイトを導く人間の知覚力。
 - [アンラーン能力：既存知識の手放しとAI時代の個人競争力](unlearning-capability-ai-era-competition.md): 高速なAI進化に対応するための過去の成功体験の手放しと再学習。
+- [シンギュラリティループ：AIが自律的に進化を加速させるメカニズム](singularity-loop-ai-self-acceleration.md): AIが自己改修・開発を推進し技術進化が加速する構造
+- [段階的LLM実行パターン：大規模モデルで計画、軽量ローカルモデルで実装する効率化設計](llm-tiered-execution-pattern.md): 軽量モデルと高級モデルの多段構成による効率的シミュレーション手法
+- [ローカルLLMデプロイメント・アーキテクチャ：Ollama・OpenClawによるオンプレミスAI運用](local-llm-deployment-architecture.md): オンプレミス環境で安全にAIエージェントを実行する基盤構成
+- [SREエージェントによるインシデント自動化：製造業への応用](sre-agent-incident-automation-manufacturing.md): 高負荷な運用保守作業を自動化しエンジニアの負担を軽減する手法
+- [結晶性知能とAI時代：経験価値の再構築と40代からのキャリア戦略](crystallized-intelligence-ai-era-strategy.md): 経験価値の再構築とミドルシニア層の競争力獲得
+- [睡眠優先のパフォーマンス管理：脳認知能力と40代以降のキャリア持続可能性](sleep-priority-performance-management.md): 体力維持と思考力向上のための習慣設計
+- [長期連続稼働AIエージェント設計：1ヶ月以上の自律運用と推論最適化パターン](long-running-ai-agent-design-patterns.md): 長期連続稼働AIエージェント設計：1ヶ月以上の自律運用と推論最適化パターン
+- [AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計](ai-sandboxing-isolation-architecture-manufacturing.md): AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計
+- [AIの『創造性』『自己内省』限界と人間判断の必須性：問題解決優位性の認識](ai-creativity-self-reflection-limitation-human-judgment-necessity.md): AIの『創造性』『自己内省』限界と人間判断の必須性：問題解決優位性の認識
+- [宇宙経済とビジネスモデル：衛星コンステレーション・通信・地球観測](space-economy-business-model.md): 宇宙経済とビジネスモデル：衛星コンステレーション・通信・地球観測
+- [衛星コンステレーションとインターネットインフラ：Starlinkによる通信革命](satellite-constellation-internet-infrastructure.md): 衛星コンステレーションとインターネットインフラ：Starlinkによる通信革命
+- [スペースXの防衛インフラ転換：民間衛星インフラの地政学的価値と国家基盤代替](spacex-defense-infrastructure-strategy.md): スペースXの防衛インフラ転換：民間衛星インフラの地政学的価値と国家基盤代替
+- [試行錯誤による適応能力構築：短期KPI外の長期資産化と組織学習能力向上メカニズム](trial-and-error-adaptive-capacity-building-long-term-asset.md): 試行錯誤による適応能力構築：短期KPI外の長期資産化と組織学習能力向上メカニズム
+- [日次習慣ルーチン設計：『心の渋滞』排除による生産性倍増と10年継続の仕組み](daily-habit-routine-design-productivity-multiplication.md): 日々の習慣が生産性向上にどう寄与するか、その設計方法について解説
+- [AIエージェントのCLI自律操作：ログ確認・定期メンテナンスの自動化パターン](ai-agent-cli-automation-pattern.md): AIエージェントがコマンドラインインターフェースを自律的に操作し、システム管理タスクを自動化するパターンについて解説
+- [AIエージェント運用のトークン定量化：キャリア交渉と昇進における説得力構築](ai-agent-token-metrics-career-leverage.md): AIエージェントの運用コストをトークンで定量化し、キャリア形成に活用する方法について解説
+- [個人ナレッジベースのベクトル検索統合：会議・メール・ログの一元化とエージェント参照設計](personal-knowledge-base-vector-search-integration.md): 個人の知識ベースをベクトル検索で統合し、AIエージェントが参照する仕組みについて解説
+- [エージェントハーネス：長期連続運用における誤り蓄積対策と制御・監視基盤](agent-harness-reliability-framework.md): AIエージェントの信頼性を高めるためのハーネス設計と監視フレームワークについて解説
+- [ローカルLLMとクラウドLLMのハイブリッド運用：API費用排除と推論コスト最適化戦略](local-llm-api-cost-elimination-strategy.md): ローカルLLMとクラウドLLMを組み合わせ、APIコストを削減しつつ効率的な運用を実現する方法について解説
+- [PGLiteローカル環境による機密データ管理：製造業における外部依存排除と組織内セキュリティ](local-pglite-sensitive-data-management.md): 機密データをオンプレミスのPGLiteで管理し、外部依存を排除する方法について解説
+- [AIエージェントブームの終焉と人間の本体力：運用負荷とセキュリティ](ai-agent-boom-end-human-core-strength.md): AIエージェントの過熱ブームの先に求められる人間の役割と、運用・セキュリティの課題について解説
+- [フィジカルAIと日本の標準化戦略：米中覇権争いにおける下層インターフェース統一による競争力構築](physical-ai-hardware-standardization-strategy.md): 物理世界に影響を与えるAI（フィジカルAI）と、日本が国際標準化で競争優位を築く戦略について解説
+- [意思決定疲労とSOP標準化：ルーチン化による心理的負荷削減と品質保証](decision-fatigue-sop-standardization-cognitive-load-reduction.md): 意思決定の負荷を減らし、品質を確保するためのSOP活用。
+- [AI時代の個人生存戦略：自己学習とIT新スキル習得による競争力確保](self-directed-learning-ai-era-survival-strategy.md): AI時代を生き抜くための自己学習とスキル習得戦略。
+- [AI時代の労働政策ガバナンス：民主的意思決定と規制キャプチャ防止](ai-labor-policy-governance-framework.md): AIによる労働市場の変化に対応する政策とガバナンス。
+- [AI導入遅延による生産性格差：早期採用と非採用の取り返しがつかない競争劣位化メカニズム](ai-adoption-productivity-gap-competitive-disadvantage.md): 早期採用と非採用の取り返しがつかない競争劣位化メカニズム
 
 ## 更新履歴
 - 2026-05-04: [【中島聡vs未来予測】仕事が消える未来…働かない社会で人間の生きがいは残るのか？【田中渓&ReHacQ】](https://www.youtube.com/watch?v=yzFgatvCJc8)

@@ -161,6 +161,7 @@ Goodpatchの事例から実証された重要な知見として、[組織全体�
 - [AI時代のプロダクトマネジメント](pm-exponential-adaptation.md): 指数関数的進化への適応と市場価値
 - [AIエージェント権限モデル：最小権限原則とエアギャップアーキテクチャ](ai-agent-permission-model-least-privilege.md): システム保護の権限設計
 - [個人ナレッジベースのベクトル検索統合](personal-knowledge-base-vector-search-integration.md): 組織的知識資産化の加速
+- [非エンジニアがAIと共にツールを育てる：実践的アプローチと変化への適応](non-engineer-ai-tool-development.md): 実践的アプローチと変化への適応
 
 ## 更新履歴
 

@@ -239,6 +239,24 @@ Karpathyは、現在のLLMを「幽霊」と呼び、真の汎用エージェン
 - [人型ロボット普及と労働市場の大変革：ブルーカラー自動化とキャリア転換戦略](humanoid-robot-labor-market-disruption.md): 具現化AI普及に伴う産業構造と雇用のシフト
 - [製造業の継続学習と記憶メカニズム：運用ログからの効率的な学習抽出と競争力構築](manufacturing-continuous-learning-memory-mechanism-operational-data.md): 具現化AIに必要な継続学習システムの構築手法
 - [AI能力期待値の現実的校正：10年単位の長期時間軸と段階的導入ロードマップ](ai-capability-expectation-calibration-realistic-timeline.md): テクノロジーの過大評価を防ぎ10年単位で計画を立てる思考法
+- [AGI実現に向けた現在のアーキテクチャ制限：継続的学習・長期推論・記憶能力の課題](agi-architecture-limitation-continuous-learning-long-horizon-reasoning.md): AIの根本的な制限と時間軸の考察
+- [AI導入遅延による生産性格差：早期採用と非採用の取り返しがつかない競争劣位化メカニズム](ai-adoption-productivity-gap-competitive-disadvantage.md): 導入遅延による長期的な競争優位性喪失
+- [製造業のAI即日適用パターン：資料処理と修正要望の自動化](manufacturing-ai-quick-wins.md): フェーズ1で実現可能な短期施策
+- [LLM統合による技術資料自動化：設備仕様書・マニュアルの問題診断とメンテナンス計画自動化](llm-integration-technical-documentation-automation.md): テキスト処理の製造業応用例
+- [エッジAIシステム設計：本番環境のメモリ最適化とハードウェア制約実装スキル](edge-ai-system-design-production-skills.md): フェーズ2のマルチモーダル処理に必要なスキル
+- [製造業のメール自動化導入：現場スタッフの抵抗感排除と既存知識資産の活用](manufacturing-email-automation-adoption-resistance.md): フェーズ1での組織抵抗への対策
+- [スマイルカーブの終焉と『コ』の字型社会：製造業の戦略的転換](smile-curve-strategy.md): 業界全体の構造的変化への対応戦略
+- [AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計](ai-sandboxing-isolation-architecture-manufacturing.md): セキュリティとガバナンス
+- [AIエージェント権限モデル：最小権限原則とエアギャップアーキテクチャによるシステム保護](ai-agent-permission-model-least-privilege.md): 権限管理の実装パターン
+- [ローカルLLMデプロイメント・アーキテクチャ：Ollama・OpenClawによるオンプレミスAI運用](local-llm-deployment-architecture.md): 長期的なコスト管理戦略
+- [データ統合可視化技術の製造業応用：バラバラなデータを統一的マップへ変換](data-integration-visualization-manufacturing-application.md): データ基盤の整備
+- [レガシーハーネスからプラットフォームAPI移行パターン：既存資産活用と段階的最適化](legacy-harness-platform-api-migration-pattern.md): 既存システムとの統合戦略
+- [非エンジニアのスキル開発とClaude Code民主化：営業・事務職による開発参画と創造性解放](non-engineer-skill-development-claude-code-democratization.md): 人材育成の実践パターン
+- [ジュニアエンジニア育成と世代継承：AI効率化時代における長期競争力の維持](junior-engineer-retention-ai-era-succession-planning.md): 長期的な人的基盤構築
+- [地方中小企業のエンジニアリソース制約軽減：AI コーディングによる数十倍スピード化と小規模体制での大規模対応](regional-sme-engineering-constraint-mitigation-ai-coding.md): 限定的なリソースでの実装戦略
+- [AIシステムモニタリング・コスト可視化：Langfuseによる本番運用の予測可能性確保](ai-system-monitoring-cost-visibility-tools.md): 運用コスト管理
+- [AI導入の抵抗感排除：ターミナル心理障壁と成功体験の設計](ai-adoption-resistance-mitigation.md): 組織変化への対応
+- [Skill System：フォルダ単位のClaudeへの命令セット](skill-system.md): 自社ノウハウの資産化
 
 ## 更新履歴
 - 2026-05-04: [Andrej Karpathy — "We're summoning ghosts, not building animals"](https://www.youtube.com/watch?v=lXUZvyajciY)に基づくページ初期作成

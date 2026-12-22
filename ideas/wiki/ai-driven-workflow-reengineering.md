@@ -35,6 +35,24 @@ AIの導入は単なる業務の効率化に留まらず、[AI時代の働き方
 - [ドメイン専門知識とAIの境界設計：人間が設計、AIが実行する分業モデル](domain-expertise-ai-boundary-design.md): 業務プロセスの切り分けと専門性の適用
 - [AI生産性向上のミッシングリンク：個の効率化から組織変革へ](missing-link-ai-productivity-gap.md): 単なるツール導入に留まらない組織変革の重要性
 - [仕事消滅社会での生きがい創出：AIが自動化した先の人間的価値と幸福設計](meaning-creation-post-work-society-ai-era.md): 労働代替後の身体活動・体験の価値再定義
+- [AI導入の抵抗感排除：ターミナル心理障壁と成功体験の設計](ai-adoption-resistance-mitigation.md): 組織におけるAI導入の心理的側面と克服方法
+- [非エンジニアのスキル開発とClaude Code民主化：営業・事務職による開発参画と創造性解放](non-engineer-skill-development-claude-code-democratization.md): プログラミング知識を持たない人材がAIを活用して開発に参加する事例
+- [AI導入前の先制的業務フロー最適化：スムーズな移行設計と運用ナレッジ標準化](preemptive-workflow-optimization-ai-migration.md): AI導入を成功させるための事前の業務見直し
+- [AIガバナンスと人間監視フレームワーク：上場会社におけるAI導入とリスク管理](ai-governance-human-oversight-framework.md): AIの信頼性と安全性を確保するための枠組み
+- [システム管理業務のAI自動化と差別化戦略：物量作戦・クローズドネットワーク・宇宙サイバー脅威対応](ai-automation-system-admin-differentiation-strategy.md): システム管理領域におけるAI活用の具体例と戦略
+- [AIによるビジネス変革加速：広告代理店における少人数・高成長モデル](ai-accelerated-business-transformation-agency.md): AI導入により少人数で年商10億円超を達成した広告代理店の事例
+- [AIソロプレナー時代における製造業の変革と内製化](manufacturing-in-ai-solo-era.md): AI活用による製造業の変革と内製化の可能性
+- [効率配当制度：自動化削減分の労働者還元と週32時間制の実装](automation-efficiency-dividend-work-reduction.md): AIによる効率化で生まれた余剰を労働者還元と労働時間短縮に繋げる制度
+- [マルチモダリティ具現化AI統合ロードマップ：LLM単体から多感覚ロボット統合への移行計画](multimodal-embodied-ai-integration-roadmap-manufacturing.md): AIと実地情報のハイブリッド活用に関するロードマップ
+- [製造業自動化コストの劇的低下：経営判断能力へのシフト](manufacturing-automation-cost-disruption.md): 製造業自動化コストの劇的低下：経営判断能力へのシフト
+- [組織全体のAI導入加速：トップダウン指示と自動追跡仕組みによる習慣変化](organizational-ai-adoption-acceleration-topdown-directive.md): 組織におけるAI導入を加速させるための具体的な手法
+- [ワークフローのSkill化：業務手順の標準化と共有](workflow-skill-definition.md): 業務フローをAIが理解できるSkillとして定義する方法
+- [AIリーダーの価値観と哲学：システム信頼性の基盤構築](ai-leader-values-philosophy-reliability-foundation.md): AIシステム構築におけるリーダーの役割と哲学
+- [仮定の再評価サイクル：ルール削減と継続的改善の運用設計](assumption-reevaluation-cycle-continuous-improvement.md): AIガバナンスにおける継続的改善の重要性
+- [承認フロー簡素化と権限委譲設計：複雑さ排除による組織の自己防御メカニズム](approval-workflow-simplification-competitive-advantage.md): 承認フロー簡素化による組織効率化の利点
+- [意思決定疲労とSOP標準化：ルーチン化による心理的負荷削減と品質保証](decision-fatigue-sop-standardization-cognitive-load-reduction.md): 意思決定負荷を軽減し、品質を維持するためのSOPの重要性
+- [テスラ サイバーキャブ：完全無人自動運転と垂直統合戦略](tesla-cybercab-vertical-integration-strategy.md): テスラの完全無人自動運転車「サイバーキャブ」の垂直統合戦略と設計思想
+- [E2E AIモデルの製造業応用：データ学習による物理現象理解と自動化](e2e-ai-model-manufacturing-application.md): エンドツーエンドAIモデルが物理現象を理解し、自動化を実現する可能性
 
 ## 更新履歴
 - 2026-05-12: [【管理部編】上場会社のバックオフィス20名が、1ヶ月でClaudeを実装した記録](https://note.com/19831112/n/n5be18a115b2b)

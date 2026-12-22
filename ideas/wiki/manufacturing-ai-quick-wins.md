@@ -138,6 +138,7 @@ CloudflareのEmail Serviceなどメールネイティブ対応のAIプラット�
 - **フォーマット変換の精度管理**：ドキュメント形式変換時に図表やレイアウト情報が失われる可能性があるため、変換後のMarkdownの確認ステップを組み込むこと
 - **メール自動化の設定精度**：メールネイティブシステムの導入時は、誤分類・誤アクション防止のため、初期段階では「サジェスション型」（提案のみ）で運用し、精度確認後に自動実行へ段階的に移行すること
 - **エッジとクラウドの役割分担**：工場内のプライバシー・セキュリティ要件が厳しい場合、[AGI実現に向けた現在のアーキテクチャ制限：継続的学習・長期推論・記憶能力の課題](agi-architecture-limitation-continuous-learning-long-horizon-reasoning.md) に示されるエッジでの小型モデル実行とクラウド連携というアーキテクチャは、将来的な導入ロードマップとして検討する価値があります
+- **継続的な改善体制**：運用開始後も定期的にプロンプトやテンプレートを改善し、業務プロセスの変化に対応する
 
 ## 関連ページ
 
@@ -154,6 +155,7 @@ CloudflareのEmail Serviceなどメールネイティブ対応のAIプラット�
 - [製造業のメール自動化導入：現場スタッフの抵抗感排除と既存知識資産の活用](manufacturing-email-automation-adoption-resistance.md): メールベースワークフローのAI化の段階的導入方法
 - [AGI実現に向けた現在のアーキテクチャ制限：継続的学習・長期推論・記憶能力の課題](agi-architecture-limitation-continuous-learning-long-horizon-reasoning.md): 現在のLLMの限界と今後の技術課題の認識
 - [AIの『創造性』『自己内省』限界と人間判断の必須性：問題解決優位性の認識](ai-creativity-self-reflection-limitation-human-judgment-necessity.md): AI時代における人間判断の位置付けと役割
+- [Skill System：フォルダ単位のClaudeへの命令セット](skill-system.md): フォルダ単位のClaudeへの命令セット設計
 
 ## 更新履歴
 

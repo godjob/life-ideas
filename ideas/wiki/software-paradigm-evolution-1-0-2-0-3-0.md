@@ -133,6 +133,22 @@ Software 1.0は高い説明可能性を提供しますが、Software 3.0の LLM 
 - [段階的LLM実行パターン：大規模モデルで計画、軽量ローカルモデルで実装する効率化設計](llm-tiered-execution-pattern.md): 処理コストと実行速度を両立するモデル使い分けパターン
 - [コード職人からAIマネジャーへ：エンジニアキャリア転換期の市場価値設計](ai-manager-role-transition-code-craftsman.md): プログラマーからAIエージェントとアーキテクチャの管理・監督者への役割移行
 - [クラウド非依存AI戦略：オンプレミス実行によるセキュリティ・コスト最適化と現場導入障壁の低減](cloud-independence-ai-cost-security-strategy.md): 特定ベンダーからの脱却と自社運用の設計原則
+- [ローカルLLMデプロイメント・アーキテクチャ：Ollama・OpenClawによるオンプレミスAI運用](local-llm-deployment-architecture.md): オンプレミスやローカル環境でのLLM運用手法
+- [AIエンジニア実践スキルロードマップ：理論より動くものづくり6スキル](ai-engineer-practical-skills-roadmap.md): AI時代に必要なコアスキルの体系的学習設計
+- [プロンプトエンジニアリングのコモディティ化と差別化要因としてのシステムアーキテクチャ設計](commodity-prompt-engineering-vs-architecture-differentiation.md): コモディティ化する単体プロンプトとアーキテクチャ設計による差別化
+- [製造業のAI即日適用パターン：資料処理と修正要望の自動化](manufacturing-ai-quick-wins.md): レガシー環境からの段階的AI適用例
+- [AI評価の月次・週次リフレッシュサイクル：指数関数的進化と主客逆転への継続的対応](ai-tool-evaluation-monthly-refresh-cycle.md): 指数関数的進化への継続的対応
+- [Claude Managed Agents の製造業応用：長時間実行・トレーサビリティ・権限一元管理](claude-managed-agents-manufacturing-compliance.md): 長時間実行・トレーサビリティ・権限一元管理
+- [AIエージェントの運用展開：検品・在庫管理・受発注の自動化](ai-agent-operations.md): 検品・在庫管理・受発注の自動化
+- [承認フロー簡素化と権限委譲設計：複雑さ排除による組織の自己防御メカニズム](approval-workflow-simplification-competitive-advantage.md): 複雑さ排除による組織の自己防御メカニズム
+- [組織全体のAI導入加速：トップダウン指示と自動追跡仕組みによる習慣変化](organizational-ai-adoption-acceleration-topdown-directive.md): トップダウン指示と自動追跡仕組みによる習慣変化
+- [結晶性知能とAI時代：経験価値の再構築と40代からのキャリア戦略](crystallized-intelligence-ai-era-strategy.md): 経験価値の再構築と40代からのキャリア戦略
+- [GitHubで人生を管理する：lifeリポジトリの運用と実践](github-life-management.md): lifeリポジトリの運用と実践
+- [日次習慣ルーチン設計：『心の渋滞』排除による生産性倍増と10年継続の仕組み](daily-habit-routine-design-productivity-multiplication.md): 『心の渋滞』排除による生産性倍増と10年継続の仕組み
+- [Claude Codeによる爆速アプリ開発と副業化：プログラミング知識ゼロからのWebアプリ販売モデル](claude-code-rapid-app-development-side-business.md): プログラミング知識ゼロからのWebアプリ販売モデル
+- [非エンジニア向けAIセキュリティガバナンス：分ける・残す・防ぐ3原則と権限管理の実装](ai-security-non-engineer-governance-framework.md): 分ける・残す・防ぐ3原則と権限管理の実装
+- [システム能力向上による『死に掛けたコード』：古い前提に基づく設計債務と定期的な仮説検証](legacy-code-debt-system-capability-mismatch.md): 古い前提に基づく設計債務と定期的な仮説検証
+- [仮定の再評価サイクル：ルール削減と継続的改善の運用設計](assumption-reevaluation-cycle-continuous-improvement.md): ルール削減と継続的改善の運用設計
 
 ## 更新履歴
 - 2026-05-04: [Andrej Karpathy: Software Is Changing (Again)](https://www.youtube.com/watch?v=LCEmiRjPEtQ)から新規作成

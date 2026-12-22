@@ -22,6 +22,7 @@ AGI（汎用人工知能）到達後の社会においては、従来の「働�
 - **フィジカル領域とAIの融合**：単なるオフィスITの効率化（既存DX）では差別化に限界がある。日本の現場やシステム管理管理者・エンジニアが勝機を見出すには、ハードウェアや製造業などのフィジカル領域とAIを融合させたプロダクト・サービスの構築が不可欠となる。詳細は [AIによる破壊的変化とハードウェア優位性](ai-disruption-hardware-advantage.md) を参照。
 
 - **知能の価値の低下と探索行動への移行**：AIによって知能の価値がゼロに近づき、知能コストが暴落することは [デジタル社会主義とAI経済の崩壊：知能コスト暴落がもたらす構造変化](digital-socialism-ai-economy-transformation.md) の通りである。人間はAIが生成した結果に対する「意味付け」や「ディレクション」、そしてAIでは難しい「価値発見」に注力することで、新しい役割を見出さなければならない。
+- **新しい脅威への対応能力**：製造業のシステム管理では宇宙サイバー電磁波による攻撃リスク（GPS無効化、ドローン遮断、サイバー破壊）に備える必要があり、クローズドネットワークやレーザー防御技術の研究開始は経営戦略として急務である。
 
 ### 人間的価値の転換点と自発的生きがい
 
@@ -207,6 +208,30 @@ AIが進化し、~~知能の価値が低下する~~ → **知能がコモディ�
 - [AIの『創造性』『自己内省』限界と人間判断の必須性：問題解決優位性の認識](ai-creativity-self-reflection-limitation-human-judgment-necessity.md): AIが持ち得ない価値判断と自己内省に基づく人間の指揮権
 - [Agentic Engineeringの監督者モデル：直接実行から検証・調整へのシフト](agentic-engineering-supervisor-model.md): 作業者から指揮者へシフトするための具体的フレームワーク
 - [ウルトラマラソン攻略戦略：フルマラソン逆算ペース・補給計画・アクシデント対処とAI最適化](ultra-marathon-strategy-ai-pacing-nutrition-mental.md): 身体的実感を伴う自己成長プロセスと自己効力感の創出
+- [AIによる破壊的変化とハードウェア優位性](ai-disruption-hardware-advantage.md): フィジカル世界とAIの融合がもたらす優位性と日本の現場の強み。
+- [デジタル社会主義とAI経済の崩壊：知能コスト暴落がもたらす構造変化](digital-socialism-ai-economy-transformation.md): AIによる知能コスト暴落と資本主義・雇用構造への影響。
+- [AI民主化による低コスト創出：コスト削減から創造力解放へのパラダイムシフト](ai-democratization-low-cost-creation.md): コスト削減目的のAI導入から、人間の創造力を解放する社会設計への転換を解説したページ。
+- [AIソロプレナーシップ：個人の能力拡張と起業への影響](ai-solo-entrepreneurship-impact.md): 少数精鋭または個人でAIを活用して大企業に対抗・過渡期を生き抜く起業スタイルを解説したページ。
+- [物理世界へのAI進出と直感獲得：複雑性理解による人間超越の可能性](ai-physical-world-reasoning-intuition-acquisition.md): AIの物理世界理解と直感獲得の可能性について考察。
+- [透明性とコミュニケーション：判断背景の共有による信頼醸成](transparency-communication-trust-foundation.md): 信頼構築におけるコミュニケーションの重要性を解説。
+- [AI時代の個人生存戦略：自己学習とIT新スキル習得による競争力確保](self-directed-learning-ai-era-survival-strategy.md): AI時代に個人が生き残るための学習戦略について説明。
+- [睡眠優先のパフォーマンス管理：脳認知能力と40代以降のキャリア持続可能性](sleep-priority-performance-management.md): 睡眠がウェルネスとパフォーマンスに与える影響について解説。
+- [ドメイン専門知識のデジタル商品化：本業スキルの受動収入転換と自動販売機型ビジネス](domain-expertise-digital-product-monetization.md): 専門知識の収益化と新しい生きがい創出の可能性について説明。
+- [組織機能不全とサボタージュパターン認識：CIAマニュアルに学ぶ自己診断フレームワーク](organizational-dysfunction-sabotage-pattern-recognition.md): 組織の機能不全と、信頼構築の重要性について示唆。
+- [AI導入の抵抗感排除：ターミナル心理障壁と成功体験の設計](ai-adoption-resistance-mitigation.md): AI導入に伴う心理的障壁の克服方法について解説。
+- [タスク委譲と自動化の意思決定：『自分にしかできない業務』の定期検証フレームワーク](task-delegation-automation-decision-framework.md): 人間とAIの役割分担の意思決定フレームワークについて説明。
+- [中年の危機を好機へ：人生のナラティブ再構築と40代からの競争力設計](midlife-crisis-reframing-opportunity.md): 人生のナラティブ再構築とキャリアパスの多様化について解説。
+- [時間資本から人的資本への変換：健康管理を自己投資として正当化するナラティブ](time-capital-health-investment-narrative.md): 時間と健康管理の価値転換について説明。
+- [ジュニアエンジニア育成と世代継承：AI効率化時代における長期競争力の維持](junior-engineer-retention-ai-era-succession-planning.md): 継続的な学習機会提供の重要性について解説。
+- [量的自己記録とAI分析の相乗効果：データ資産化と継続的改善](quantified-self-ai-feedback-loop.md): 自己記録とAI分析による生きがい創出について説明。
+- [日次習慣ルーチン設計：『心の渋滞』排除による生産性倍増と10年継続の仕組み](daily-habit-routine-design-productivity-multiplication.md): 日常習慣設計の重要性について解説。
+- [バックグラウンド自動化設計：運動時間・待機時間の活用による他者差別化戦略](background-automation-design-competitive-advantage.md): 時間配分と活動の多元化について説明。
+- [クリエイター直感駆動設計：内なるワクワク感と外部フィードバックの統合](creator-intuition-driven-design-philosophy.md): ナラティブ再構築と自己認識について解説。
+- [結晶性知能とAI時代：経験価値の再構築と40代からのキャリア戦略](crystallized-intelligence-ai-era-strategy.md): 経験と判断力の価値について説明。
+- [AI時代のプロダクトマネジメント：指数関数的進化への適応](pm-exponential-adaptation.md): 適応能力の重要性について解説。
+- [システム管理業務のAI自動化と差別化戦略：物量作戦・クローズドネットワーク・宇宙サイバー脅威対応](ai-automation-system-admin-differentiation-strategy.md): AIによるシステム管理業務の自動化と、人間による差別化戦略を解説。
+- [労働とお金の切り離し：AI自動化による収益化プロセスの構造化](labor-money-decoupling.md): 仕事から生活費への依存を断つ構造的転換
+- [組織全体のAI導入加速：トップダウン指示と自動追跡仕組みによる習慣変化](organizational-ai-adoption-acceleration-topdown-directive.md): 組織的な生きがい多元化の制度化
 
 ## 更新履歴
 - 2026-05-04: [【中島聡vs未来予測】仕事が消える未来…働かない社会で人間の生きがいは残るのか？【田中渓&ReHacQ】](https://www.youtube.com/watch?v=yzFgatvCJc8)

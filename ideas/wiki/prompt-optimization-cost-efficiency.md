@@ -159,6 +159,22 @@ Cavemanテクニックは、以下の施策と組み合わせることでさら�
 - [AI予算管理とROI最適化](ai-budget-management-roi-optimization.md): コスト可視化と運用効率化による導入対効果の最大化
 - [Claudeスキルテンプレートの再利用と組織展開](claude-skill-template-library-reuse.md): 検証済みプロンプトの組織共有と展開戦略
 - [ai-understanding-resolution-human-value.md](ai-understanding-resolution-human-value.md): AI時代における人間の理解力と評価スキルの再構築
+- [AIエージェント運用のトークン定量化：キャリア交渉と昇進における説得力構築](ai-agent-token-metrics-career-leverage.md): トークン消費の計測と可視化戦略
+- [長期連続稼働AIエージェント設計：1ヶ月以上の自律運用と推論最適化パターン](long-running-ai-agent-design-patterns.md): エージェント運用でのトークン効率化パターン
+- [プロンプト明確性とマネジメント：AIフィードバックループによるスキル向上](prompt-clarity-management-feedback-loop.md): プロンプト品質向上のフィードバックループ
+- [Claude Code設定駆動ワークフロー：CLAUDE.mdの設計規約自動遵守と保守業務の並列化](claude-code-configuration-driven-workflow.md): CLAUDE.mdによるプロンプト標準化
+- [QMS様式のAIプロンプト統治：製造業の手順書運用をClaude Codeに適用](qms-style-ai-prompt-governance.md): プロンプト管理の体系化
+- [指示設計の3要素フレームワーク：背景・目的・期待アウトプット形式](instruction-design-three-elements.md): 効果的な指示設計の原則
+- [Progressive Disclosure パターン：段階的情報開示による効率化](progressive-disclosure-pattern.md): 段階的情報開示による効率化
+- [マルチエージェントのタスク依存関係管理：製造業システム間の自動調整と競合解消](multi-agent-task-dependency-management.md): エージェント間通信の最適化
+- [AI時代の働き方の逆転：長時間労働からの解放と自動化による価値創造](ai-era-work-inversion.md): 自動化による効率化の組織的展開
+- [descriptionフィールドの最適化：トリガー条件と機能説明の書き方](description-field-best-practices.md): 機能説明とトークン効率の両立
+- [Hook設計パターン：SessionEnd・PreCompact・PreToolUseの活用法](hook-design-patterns-ai-workflow.md): SessionEnd等での出力形式の厳密定義
+- [現代AIエンジニアのコア6スキル：LLM API・プロンプト・ツールコール・RAG・デプロイメント](llm-api-rag-deployment-fundamentals.md): 現代AIエンジニアのコア6スキル
+- [ローカルLLMデプロイメント・アーキテクチャ：Ollama・OpenClawによるオンプレミスAI運用](local-llm-deployment-architecture.md): オンプレミスAI運用とコスト最適化
+- [Claude Code Agent Teams：AIエージェントチームの実装と活用](claude-code-agent-teams.md): 複数エージェント連携による業務自動化
+- [SKILL.md仕様：ファイル命名ルールとフォルダ構造](skill-md-specification.md): 自動化ワークフロー設計の基礎
+- [CLAUDE.md統治：AIへの経営判断基準の明文化と日次改善ループ](claude-md-governance.md): AIへの経営判断基準の明文化
 
 ## 更新履歴
 - 2026-04-08: [XユーザーのNoisyさん: 「How I stopped burning 75% of my Claude budget and saved $500/month」](https://x.com/noisyb0y1/status/2041454862425047268) をもとにページ作成

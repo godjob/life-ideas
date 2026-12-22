@@ -103,6 +103,14 @@ AI活用を通じたマネジメント学習を実効化するには、以下の
 - [CLAUDE.md自動育成：Hook機械化と無限ループ対策](claude-md-auto-cultivation-hooks.md): 機械的なHook機構によるAI指示改善プロセスの定着化
 - [AIエージェント組織のガバナンスと人間による選別基準設計](ai-agent-governance-human-criteria.md): 複数エージェントを評価・統治する組織設計と人間の意思決定範囲
 - [承認フロー簡素化と権限委譲設計：複雑さ排除による組織の自己防御メカニズム](approval-workflow-simplification-competitive-advantage.md): 権限委譲と迅速な意思決定のための組織構造設計方針
+- [AI評価の月次・週次リフレッシュサイクル：指数関数的進化と主客逆転への継続的対応](ai-tool-evaluation-monthly-refresh-cycle.md): AI能力の継続的検証と評価基準のアップデート
+- [AI時代のプロダクトマネジメント：指数関数的進化への適応](pm-exponential-adaptation.md): 指数関数的進化への組織的適応メカニズム
+- [結晶性知能とAI時代：経験価値の再構築と40代からのキャリア戦略](crystallized-intelligence-ai-era-strategy.md): AIと人間の意思決定能力の相補関係
+- [透明性とコミュニケーション：判断背景の共有による信頼醸成](transparency-communication-trust-foundation.md): フィードバック可視化とチーム学習
+- [量的自己記録とAI分析の相乗効果：データ資産化と継続的改善](quantified-self-ai-feedback-loop.md): 定量的フィードバックによる学習加速
+- [高速反復学習ループの運用設計：カオス環験での適応能力とゼロ欠陥志向からの脱却](rapid-iteration-learning-loop-operational-design.md): 高速フィードバックループの運用設計
+- [タスク委譲と自動化の意思決定：『自分にしかできない業務』の定期検証フレームワーク](task-delegation-automation-decision-framework.md): 指示設計妥当性の継続的見直し
+- [AIコンテンツ生成パイプラインの差別化戦略](ai-content-pipeline-differentiation.md): AIツールを「どう繋ぐか」が競争優位性となるパイプライン設計の重要性
 
 ## 更新履歴
 - 2026-03-15: AIへの指示出しはマネジメントの筋トレ（逆流効果）

@@ -134,6 +134,8 @@ tags: [ウェルネス, 意思決定, リスク管理, 時間管理]
 * [長期連続稼働AIエージェント設計](long-running-ai-agent-design-patterns.md): リソース制約がある長時間の自律運用において、破綻を防ぐためのアーキテクチャ設計。
 * [アイデンティティ変革による習慣形成](identity-transformation-habit-formation-ai-era.md): 自己のアイデンティティを再定義することで、長期的行動やマインドセットを持続させるアプローチ。
 * [人生OSの運用](personal-os-operating-system.md): プロジェクトマネジメントの手法を個人の人生・キャリア・健康管理に適用するフレームワーク。
+- [段階的LLM実行パターン：大規模モデルで計画、軽量ローカルモデルで実装する効率化設計](llm-tiered-execution-pattern.md): 大規模なタスクを段階的に切り分け、リソースを効率配分して完了させるフレームワーク。
+- [動画コンテンツのメタデータ収集戦略：YouTubeスクラップの効率化とナレッジ管理](video-content-metadata-collection-strategy.md): レースドキュメンタリーや走行分析動画などの一次情報から実践的ノウハウを抽出・蓄積する知見管理手法。
 
 ## 更新履歴
 - 2026-11-15: [【100km完走】ウルトラマラソン攻略クリニック](https://www.youtube.com/watch?v=qfvikiQDc8w)

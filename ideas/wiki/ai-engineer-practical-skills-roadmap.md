@@ -100,6 +100,8 @@ LLMが外部ツールやAPI、データベースと連携するための仕組�
 - **AIへの過度な依存設計**: [「As Little AI As Possible」原則](as-little-ai-as-possible-principle.md)を忘れ、全てをAIに任せようとする設計は失敗を招く。既存ロジック・ルールベースシステムとの適切な使い分けを常に意識する。
 - **クラウド依存への過度な傾斜**: 初期段階ではクラウドAPIで十分だが、ステージ6以降では[クラウド非依存AI戦略：オンプレミス実行によるセキュリティ・コスト最適化と現場導入障壁の低減](cloud-independence-ai-cost-security-strategy.md)への移行を考慮する。
 - **要件定義とコミュニケーションの軽視**: AIによるコーディング自動化が進むほど、エンジニアは「何を作るか」「なぜ作るか」という本質的な問いと、それをユーザーと共有するコミュニケーション能力に注力する必要がある。
+- **独学による過度な試行錯誤**: 同じ問題で複数日停滞するより、コミュニティに頼る、先人の実装を参考にする習慣が重要。
+- **手動運用の継続**: ステージ6までで本番運用を経験すると、人間による手動改善の限界に直面する。ここから[ハーネスエンジニアリング](harness-engineering-autonomous-development.md)への移行を意識し、自動化できる部分をAIに任せる設計パターンを学ぶ必要がある。
 
 ## よくある質問（FAQ）
 
@@ -154,6 +156,19 @@ A: チーム全体で同じプロジェクトに取り組み、ステージご�
 
 加えて、[AI導入前の先制的業務フロー最適化](preemptive-workflow-optimization-ai-migration.md)により、既存プロセスを事前に整理することで、AI導入時の摩擦を最小化し、スムーズな移行を実現できる。
 
+## 成功指標
+このロードマップを実践した時点で、以下が達成できていることが目安である：
+
+- **キャリア価値の再構築**: 従来の「コード書き」スキルから「AIシステムの設計・運用・改善」へのシフトを完了し、[AIマネジャーとしての市場価値](ai-manager-role-transition-code-craftsman.md)を獲得している
+
+### ステージ1～6の修了時点
+1. **LLM APIを使ったアプリケーション**: OpenAI APIを用いた簡単なアプリケーション（チャットボット、テキスト変換等）を1時間で実装できる
+2. **プロンプト最適化スキル**: ユースケースに合わせて、プロンプトを3～5回の反復で目的の出力に調整できる
+3. **ツールコール実装**: 外部API連携を含むエージェントを週末プロジェクトで実装できる
+4. **RAGシステム構築**: 企業内ドキュメントを用いたRAGシステムを2～3日で完成させられる
+5. **本番デプロイ経験**: 作ったアプリケーションを自分のドメイン配下でオンライン公開できる
+6. **ユーザーフィードバック循環**: 作ったアプリケーションに対するフィードバックを収集し、次のバージョンに反映させるプロセスを回せる
+
 ## 関連ページ
 
 - [As Little AI As Possible原則：AIと従来ロジックの適切な使い分け設計](as-little-ai-as-possible-principle.md): AIを万能解とせず、既存ロジックとの使い分けを提唱する原則。
@@ -175,6 +190,11 @@ A: チーム全体で同じプロジェクトに取り組み、ステージご�
 - [Agentic Engineeringの監督者モデル：直接実行から検証・調整へのシフト](agentic-engineering-supervisor-model.md): Agentic Engineeringにおける監督者モデルの実装。
 - [クラウド非依存AI戦略：オンプレミス実行によるセキュリティ・コスト最適化と現場導入障壁の低減](cloud-independence-ai-cost-security-strategy.md): クラウド非依存のAI戦略。
 - [速さが命題：検討より先にプロトタイプを出す姿勢](speed-first-prototyping.md): 完璧よりもスピードを優先する開発哲学。
+- [Claude Code Agent Teams：AIエージェントチームの実装と活用](claude-code-agent-teams.md): 開発効率化ツール
+- [Claude Code設定駆動ワークフロー：CLAUDE.mdの設計規約自動遵守と保守業務の並列化](claude-code-configuration-driven-workflow.md): 設定駆動開発の実装
+- [製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革](manufacturing-ai-opportunities.md): 製造業への応用
+- [製造業のAI即日適用パターン：資料処理と修正要望の自動化](manufacturing-ai-quick-wins.md): 即実装可能な価値
+- [ドメイン専門知識とAIの境界設計：人間が設計、AIが実行する分業モデル](domain-expertise-ai-boundary-design.md): 効率的な分業設計
 
 ## 更新履歴
 - 2026-04-13: [2026年 AIエンジニアロードマップ](https://github.com/daveebbelaar/ai-cookbook/blob/main/roadmaps/ai-engineer-2026.md)より「As Little AI As Possible」原則、AIシステムモニタリング・コスト可視化の重要性、ステージ1へのPython基礎の明示化を反映

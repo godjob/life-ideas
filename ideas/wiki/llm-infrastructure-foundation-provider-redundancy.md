@@ -28,6 +28,7 @@ Andrej Karpathyが指摘するSoftware 3.0時代において、LLMはもはや�
 - **段階的AI能力とローカルLLM活用**：[段階的LLM実行パターン](llm-tiered-execution-pattern.md)や[ローカルLLMデプロイメント・アーキテクチャ](local-llm-deployment-architecture.md)を活用し、クラウド完全障害時にもオンプレミスや軽量モデルで業務を継続できる体制を整える。
 
 - **運用監視と予防的コントロール**：[AIシステムモニタリング・コスト可視化](ai-system-monitoring-cost-visibility-tools.md)によりリアルタイム監視を行い、[CLAUDE.md統治](claude-md-governance.md)に基づいた自動・手動のフェイルオーバー境界を明文化する。
+- **ビジネス継続計画（BCP）とリカバリ設計**：障害発生時の意思決定ロジック、代替プロバイダーへの自動切り替え条件、手動介入のポイントを事前に明文化し、[CLAUDE.md統治](claude-md-governance.md)と同じく組織的に検証可能にすることで、危機対応の心理的負荷を軽減する。
 
 ## 本文
 
@@ -103,6 +104,8 @@ AIを「電動アシスト」として活用することは生産性を劇的に
 
 これらの監視ルールは[CLAUDE.md統治](claude-md-governance.md)として明文化し、日次・週次で検証プロセスを回す。
 
+- **トークン単価の変動**：価格改定の影響をリアルタイムで把握し、コスト最適化のタイミングを判断
+
 ### 製造業における多層防衛実装戦略
 
 [AI導入の抵抗感排除：ターミナル心理障壁と成功体験の設計](ai-adoption-resistance-mitigation.md)や[SREエージェントによるインシデント自動化：製造業への応用](sre-agent-incident-automation-manufacturing.md)の現場では、「AIが止まったら工場が止まる」という懸念が導入の最大の障害となる。そのため、あらかじめ止まることを前提とした多層設計を示す：
@@ -144,6 +147,24 @@ AIを「電動アシスト」として活用することは生産性を劇的に
 
 こうした「止まることを前提とした運用設計」を定着させることで、不確実性の高いAI時代においても揺るがない極めて堅牢な事業基盤が構築される。
 
+### パラダイム使い分けによる堅牢性の構築
+[ソフトウェアパラダイムの進化：Software 1.0→2.0→3.0の段階的移行と使い分け戦略](software-paradigm-evolution-1-0-2-0-3-0.md)に基づき、単純な「LLMへの全面依存」から脱却することが、真の意味での基幹インフラ設計につながる。
+
+- **Software 1.0（従来コード）**：確定的なルール・例外処理・監査ログは従来の制御フロー化。LLM障害時のフォールバック先として機能。
+- **Software 2.0（機械学習）**：スプレッドシートの異常検知・データパターン認識は軽量な統計モデルで実装。プロバイダー依存を減らす。
+- **Software 3.0（LLMプロンプト）**：複雑な自然言語理解・多段階推論が必要なタスクに限定。最高の信頼性が必要な業務にのみ適用。
+
+この3パラダイムの適切な使い分けにより、「LLMだけに頼る脆弱さ」を排除し、多層防御による堅牢なシステム設計が実現する。
+
+### 継続的なパラダイム学習の習慣化
+Andrej Karpathyが強調する「継続的なスキル更新」は、複数プロバイダーの運用管理にも直結する。新しいモデルのリリース、API仕様の変更、価格体系の改定に対応するため、[自己学習とIT新スキル習得による競争力確保](self-directed-learning-ai-era-survival-strategy.md)と同じく、組織全体で**日々のトレーニング習慣**を形成することが不可欠である。
+
+- 月1回のプロバイダー性能比較テスト（各プロバイダーで同一タスクを実行し、結果比較）
+- 新モデルリリース時の事前検証ウィンドウ確保
+- 他社の導入事例・障害事例の定期的な知見吸収
+
+こうした習慣を通じて、組織全体の「LLM基幹インフラ」に対するリテラシーが向上し、真の意味での堅牢で適応的なシステム設計が可能になる。
+
 ## 関連ページ
 
 - [AIシステム停止リスクとオフラインBCP：インフラ依存・稼働率の罠と自力業務能力の維持](ai-system-outage-bcp-physical-risk.md): AIの物理的停止リスク、稼働率の罠、オフラインBCPと人間の基礎筋力維持
@@ -155,6 +176,9 @@ AIを「電動アシスト」として活用することは生産性を劇的に
 - [software-paradigm-evolution-1-0-2-0-3-0.md](software-paradigm-evolution-1-0-2-0-3-0.md): Software 1.0 / 2.0 / 3.0の比較とシステム内使い分け戦略
 - [manufacturing-ai-opportunities.md](manufacturing-ai-opportunities.md): 製造業におけるAI活用領域と業務自動化のアプローチ
 - [self-directed-learning-ai-era-survival-strategy.md](self-directed-learning-ai-era-survival-strategy.md): AI時代の個人生存戦略と自力での能力維持
+- [AIエージェントの運用展開：検品・在庫管理・受発注の自動化](ai-agent-operations.md): 在庫管理・受発注等の自動化パターンとLLM障害時の影響
+- [AI導入の抵抗感排除：ターミナル心理障壁と成功体験の設計](ai-adoption-resistance-mitigation.md): 現場スタッフの信頼獲得とAI導入による業務停止回避の重要性
+- [ローカルLLMとクラウドLLMのハイブリッド運用：API費用排除と推論コスト最適化戦略](local-llm-api-cost-elimination-strategy.md): クラウドとローカルのコスト最適化と冗長化設計
 
 ## 更新履歴
 - 2025-05-04: [Andrej Karpathy: Software Is Changing (Again)](https://www.youtube.com/watch?v=LCEmiRjPEtQ)に基づきページ新規作成

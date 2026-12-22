@@ -141,6 +141,19 @@ AI効率化で人員削減を急ぐ組織は、[ジュニアエンジニア育�
 - [AI疲れと判断負荷：検証基準の明確化と組織設計による軽減戦略](ai-fatigue-judgment-burden-mitigation.md): AI生成結果の妥当性検証に伴う心理的負担の低減手法
 - [ジュニアエンジニア育成と世代継承：AI効率化時代における長期競争力の維持](junior-engineer-retention-ai-era-succession-planning.md): AI時代における若手エンジニアの育成と技術継承の戦略
 - [CLAUDE.md統治：AIへの経営判断基準の明文化と日次改善ループ](claude-md-governance.md): AIとの協調において経営判断や基準を構造化・明文化する設計手法
+- [パーソナルAIアシスタント化：フライデー型自動化エージェントの組織導入と個人生産性向上設計](personal-ai-assistant-automation-design.md): 24時間稼働のAIエージェントと業務自動化パターン
+- [ドメイン専門知識とAIの境界設計：人間が設計、AIが実行する分業モデル](domain-expertise-ai-boundary-design.md): 人間とAIの適切な役割分担
+- [Claude Codeの長期記憶システム設計：CLAUDE.md + auto memoryの実装パターン](claude-long-term-memory-design.md): 自律システムの学習と改善仕組み
+- [AIプロンプト指示設計リーダーシップ：コード書きからAI使いこなし人材への転換戦略](ai-prompt-engineering-leadership-career.md): プロンプトエンジニアリングと指示設計の基礎
+- [指示設計の3要素フレームワーク：背景・目的・期待アウトプット形式](instruction-design-three-elements.md): 効果的なAI指示の3要素
+- [Skill System：フォルダ単位のClaudeへの命令セット](skill-system.md): 再利用可能な自動化パターンの設計
+- [AIエージェント失敗ログと修正ナレッジ](ai-failure-log.md): 失敗事例の組織知識化
+- [AI書籍執筆加速パターン：Claude Codeによる1ヶ月半完成メカニズムと知識資産化戦略](ai-book-authoring-acceleration-pattern.md): 並列実行による短期コンテンツ生成
+- [睡眠優先のパフォーマンス管理：脳認知能力と40代以降のキャリア持続可能性](sleep-priority-performance-management.md): 心身のメンテナンスと持続可能なキャリア
+- [透明性とコミュニケーション：判断背景の共有による信頼醸成](transparency-communication-trust-foundation.md): 組織内の信頼基盤となるコミュニケーション設計
+- [Agentic Engineeringの監督者モデル：直接実行から検証・調整へのシフト](agentic-engineering-supervisor-model.md): 実行から監督への役割転換
+- [AIエンジニア実践スキルロードマップ：理論より動くものづくり6スキル](ai-engineer-practical-skills-roadmap.md)
+- [結晶性知能とAI時代：経験価値の再構築と40代からのキャリア戦略](crystallized-intelligence-ai-era-strategy.md)
 
 ## 更新履歴
 - 2026-04-16: [【最高の上司、最悪の上司】リーダーの評価は「印象」で決まる／何をするかより、どう見えるかが大事／「文脈」を設計せよ／「任せる」も「丸投げ」も同じこと／コンテキスト・リーダーシップ【CAREER】](https://www.youtube.com/watch?v=2NxkBvw3wok) の新情報を統合。AIマネジャーのリーダーシップにおいて、コンテキスト設計（判断背景の透明化）の重要性を追加。テクニカルスキルより関係性設計能力へのシフトを強調。

@@ -73,6 +73,18 @@ AIの価値は、単なる自動化ツールとしてではなく「科学的な
 - [エージェントハーネス：長期連続運用における誤り蓄積対策と制御・監視基盤](agent-harness-reliability-framework.md): AIエージェントの誤り蓄積を防ぎ、科学的検証ループを運用に組み込む基盤構造
 - [AIエージェント時代における品質と深い洞察：人間の役割と専門知識の価値](ai-agent-quality-deep-insight-human-role.md): AI出力を目利きし、妥当性を検証する人間の専門知識の価値
 - [AIリーダーの価値観と哲学：システム信頼性の基盤構築](ai-leader-values-philosophy-reliability-foundation.md): リーダーシップの価値観や倫理観がAIシステムの安全性を決めるメカニズム
+- [Agentic Engineeringの監督者モデル：直接実行から検証・調整へのシフト](agentic-engineering-supervisor-model.md): 人間が実行から検証・調整へ役割転換するモデル
+- [AIエージェント失敗ログと修正ナレッジ](ai-failure-log.md): 失敗を記録し学習する仕組み
+- [AI CEO委任プロトコル：経営方針記述による判断委任とルール資産化](ai-ceo-delegation-protocol.md): AIへの判断委譲と背後の哲学の明文化
+- [CLAUDE.md統治：AIへの経営判断基準の明文化と日次改善ループ](claude-md-governance.md): AIの判断基準を継続的に改善する仕組み
+- [意思決定疲労とSOP標準化：ルーチン化による心理的負荷削減と品質保証](decision-fatigue-sop-standardization-cognitive-load-reduction.md): 検証品質を維持する組織設計
+- [物理世界へのAI進出と直感獲得：複雑性理解による人間超越の可能性](ai-physical-world-reasoning-intuition-acquisition.md): 複雑な物理現象の理解とAI検証
+- [製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革](manufacturing-ai-opportunities.md): 製造業での実践的AI導入
+- [マルチエージェントのタスク依存関係管理：製造業システム間の自動調整と競合解消](multi-agent-task-dependency-management.md): 複数AIエージェントのシステム全体の検証
+- [AIシステムモニタリング・コスト可視化：Langfuseによる本番運用の予測可能性確保](ai-system-monitoring-cost-visibility-tools.md): AIシステムの継続的な監視と可視化
+- [製造業システム脆弱性の先制監査：AIによる未検出バグ発見時代の予防的セキュリティ体系](manufacturing-system-vulnerability-preemptive-audit.md): システムの予期しないリスク検出
+- [AIによる暗黙の前提・未知の課題発見：対話型顕在化プロセス](ai-implicit-assumption-discovery.md): AIとの対話を通じて暗黙の前提やまだ気づいていない課題を顕在化させるプロセス
+- [指示設計の3要素フレームワーク：背景・目的・期待アウトプット形式](instruction-design-three-elements.md): AIへの指示を明確にするためのフレームワーク
 
 ## 更新履歴
 - 2026-07-04: [XユーザーのThariqさん: 「A Field Guide to Fable:](https://x.com/trq212/status/2073100352921215386)

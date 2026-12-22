@@ -135,6 +135,8 @@ AI効率化が進む中で、若手エンジニアの育成は単なる人材補
 
 これらのキャリアパスは、[結晶性知能とAI時代：経験価値の再構築と40代からのキャリア戦略](crystallized-intelligence-ai-era-strategy.md) が示す、40代以降の「経験者の価値」を再定義するものである。
 
+- **経営判断層路線**: インフラ投資・最適化の意思決定を支援するコンサルティング側へ転換
+
 ## 関連ページ
 
 - [2040年問題：AIとロボットによる日本の社会課題解決](2040-problem-japan-ai-robot-solution.md): 高齢化と労働力不足を克服するための社会実装フレームワーク
@@ -149,6 +151,17 @@ AI効率化が進む中で、若手エンジニアの育成は単なる人材補
 - [AI時代の個人生存戦略：自己学習とIT新スキル習得による競争力確保](self-directed-learning-ai-era-survival-strategy.md): 個人が生き残るための継続的自律学習アプローチ
 - [SREエージェントによるインシデント自動化：製造業への応用](sre-agent-incident-automation-manufacturing.md): インフラ・現場システムにおける運用自動化の具体例
 - [物流におけるフィジカルAI実装と費用対効果](physical-ai-logistics-implementation.md): 人手不足を補うロボティクス・フィジカルAIの現場適用
+- [AI時代の働き方の逆転：長時間労働からの解放と自動化による価値創造](ai-era-work-inversion.md): AIと自動化による働き方の変化と価値創造について解説。
+- [AIエージェントのCLI自律操作：ログ確認・定期メンテナンスの自動化パターン](ai-agent-cli-automation-pattern.md): AIエージェントを用いたシステム運用の自動化パターンを紹介。
+- [高速反復学習ループの運用設計：カオス環験での適応能力とゼロ欠陥志向からの脱却](rapid-iteration-learning-loop-operational-design.md): 継続的な改善と適応能力を高める運用設計について。
+- [AIエージェント運用のトークン定量化：キャリア交渉と昇進における説得力構築](ai-agent-token-metrics-career-leverage.md): AI自動化の効果を定量化し、キャリア形成に活かす方法。
+- [GitHubで人生を管理する：lifeリポジトリの運用と実践](github-life-management.md): GitHubを活用した個人の学習・キャリア管理方法。
+- [データ統合可視化技術の製造業応用：バラバラなデータを統一的マップへ変換](data-integration-visualization-manufacturing-application.md): 複数のデータを統合し可視化する技術の応用。
+- [AIエンジニア実践スキルロードマップ：理論より動くものづくり6スキル](ai-engineer-practical-skills-roadmap.md): AIエンジニアに必要な実践的なスキルセット。
+- [結晶性知能とAI時代：経験価値の再構築と40代からのキャリア戦略](crystallized-intelligence-ai-era-strategy.md): 経験豊富な人材がAI時代に価値を発揮するための戦略。
+- [睡眠優先のパフォーマンス管理：脳認知能力と40代以降のキャリア持続可能性](sleep-priority-performance-management.md): 睡眠と健康がパフォーマンスに与える影響。
+- [中年の危機を好機へ：人生のナラティブ再構築と40代からの競争力設計](midlife-crisis-reframing-opportunity.md): キャリアナラティブ再構築
+- [製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革](manufacturing-ai-opportunities.md): 産業全体における自動化の波
 
 ## 更新履歴
 - 2026-08-12: [【日本は先進国から転落するのか？】先進国の新定義／値札が二重に／日本より欧州が危](https://www.youtube.com/watch?v=On7Y8iJBF3c)

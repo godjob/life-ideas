@@ -47,7 +47,7 @@ tags: [LLM運用, コスト最適化, ローカルLLM, 大規模モデル, シ�
 - **テンプレート適用**: 確立されたパターンに基づくアウトプット生成
 - **単純な問題解決**: 明確に定義された範囲内での修正・改善
 
-[ローカルLLMデプロイメント・アーキテクチャ](local-llm-deployment-architecture.md)で詳述されるOllamaやOpenClawを活用することで、これらの処理をオンプレミス環境で実行できる。
+[ローカルLLMデプロイメント・アーキテクチャ](local-llm-deployment-architecture.md)で詳述されるOllamaを活用することで、これらの処理をオンプレミス環境で実行できる。
 
 ## 実装パターンの具体例
 
@@ -196,6 +196,11 @@ AI技術の急速な進化は、段階的実行パターンの最適構成を常
 - [AGI実現に向けたアーキテクチャ制限](agi-architecture-limitation-continuous-learning-long-horizon-reasoning.md): 継続的学習・長期推論・記憶の課題
 - [AIの『創造性』『自己内省』限界と人間判断の必須性](ai-creativity-self-reflection-limitation-human-judgment-necessity.md): 現在のAI技術的制限の認識
 - [AI能力進化への対応設計](ai-capability-evolution-design-flexibility.md): 柔軟なアーキテクチャと過度なカスタマイズ回避
+- [Skillテスト戦略：トリガー・機能・パフォーマンス検証の3段階](skill-testing-strategy.md): トリガー・機能・パフォーマンス検証の3段階
+- [AIマネージドサービス設計：高性能より信頼性・監視・ロールバック機能の優先](ai-managed-service-operational-design.md): 高性能より信頼性・監視・ロールバック機能の優先
+- [製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革](manufacturing-ai-opportunities.md): 電話・FAX・スプレッドシート業界の変革
+- [製造業のAI即日適用パターン：資料処理と修正要望の自動化](manufacturing-ai-quick-wins.md): 資料処理と修正要望の自動化
+- [ローカルLLMとクラウドLLMのハイブリッド運用：API費用排除と推論コスト最適化戦略](local-llm-api-cost-elimination-strategy.md): API費用排除と推論コスト最適化戦略
 
 ## 更新履歴
 

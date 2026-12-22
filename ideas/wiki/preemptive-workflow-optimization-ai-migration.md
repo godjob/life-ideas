@@ -38,6 +38,9 @@ tags: [AI導入, 業務フロー再設計, 組織変革, 業務効率化, 権限
 - **経営層との承認フロー設計と簡素化**
   - [組織機能不全とサボタージュパターン認識](organizational-dysfunction-sabotage-pattern-recognition.md)の観点から、複雑な委員会や過剰なルール厳格適用は意図的なサボタージュと同じ効果をもたらす点を認識し、権限委譲と簡素化を積極的に進めるべきである
   - 事前に承認ガイドラインを明文化し、AIの自動処理領域と人間判断の境界を最適化する
+- **QMS（品質管理体制）の手法の応用**
+  - 製造業における標準作業票や作業標準を[QMS様式のAIプロンプト統治](qms-style-ai-prompt-governance.md)の考え方で、AIに対しても適用すること
+  - ドキュメント化と継続的改善ループが、AIの信頼性向上につながる
 
 ## 実現方法：3段階のアプローチ
 
@@ -69,6 +72,10 @@ tags: [AI導入, 業務フロー再設計, 組織変革, 業務効率化, 権限
 - **承認フロー簡素化と権限委譲設計**
   - [承認フロー簡素化と権限委譲設計](approval-workflow-simplification-competitive-advantage.md)に基づき、複雑な承認プロセスを削減
   - [判定特化型AIモデルの製造業応用](judgment-ai-model-manufacturing-application.md)を活用し、確信度が高ければ自動承認、低い場合は人間が判断する柔軟なフローを構築
+- **標準化ドキュメントの作成**
+  - 業務手順書（PROCEDURE）の作成
+  - 判断基準ガイドラインの明文化
+  - 例外処理フローの明示
 
 ### 3. 試行・調整と運用スタイルの変革（フェーズ3：1〜2週間）
 
@@ -120,6 +127,9 @@ tags: [AI導入, 業務フロー再設計, 組織変革, 業務効率化, 権限
 - **拠点間データ連携と現場判断の高速化**
   - [データ統合可視化技術の製造業応用](data-integration-visualization-manufacturing-application.md)による統一的マップ構築
   - リアルタイム性が求められる品質検査や問い合わせ対応に[判定特化型AIモデルの製造業応用](judgment-ai-model-manufacturing-application.md)を適用
+- **生産効率化における承認フロー最適化**
+  - 複雑な承認プロセス排除による意思決定スピード向上
+  - [組織機能不全とサボタージュパターン認識](organizational-dysfunction-sabotage-pattern-recognition.md)に学び、製造業の競争力低下につながる委員会冗長化やルール厳格過度適用を事前に識別・排除
 
 ## 組織自己防御メカニズムとしてのAI自動化
 
@@ -132,6 +142,9 @@ AIツールやシステム化によるペーパーワーク・承認プロセス
 - ベテラン層の知識を活用した「高度な監督・判断業務」へのシフト
 - 組織内の無駄な複雑さ排除による競争力維持
 
+## まとめ
+AI Coworkの導入を控えた今、現状の業務フロー最適化に投資することは、単なる導入準備ではなく、組織全体の運用成熟度を向上させるチャンスである。明確に定義された標準業務フローは、AIと人間の最適な協働を可能にする基盤となり、長期的な競争力向上につながる。
+
 ## 関連ページ
 
 - [承認フロー簡素化と権限委譲設計](approval-workflow-simplification-competitive-advantage.md): 複雑さ排除による組織の自己防御メカニズム
@@ -143,6 +156,14 @@ AIツールやシステム化によるペーパーワーク・承認プロセス
 - [エージェントハーネス：長期連続運用における誤り蓄積対策](agent-harness-reliability-framework.md): 自律エージェントの制御・監視基盤
 - [AI疲れと判断負荷：検証基準の明確化と組織設計による軽減戦略](ai-fatigue-judgment-burden-mitigation.md): 人間の認知負荷削減と組織最適化
 - [CLAUDE.md統治](claude-md-governance.md): AIへの経営・業務判断基準の明文化と継続的改善
+- [QMS様式のAIプロンプト統治：製造業の手順書運用をClaude Codeに適用](qms-style-ai-prompt-governance.md): 製造業の手順書運用をAIに適用
+- [ドメイン専門知識とAIの境界設計：人間が設計、AIが実行する分業モデル](domain-expertise-ai-boundary-design.md): 人間が設計、AIが実行する分業モデル
+- [AI導入の抵抗感排除：ターミナル心理障壁と成功体験の設計](ai-adoption-resistance-mitigation.md): ターミナル心理障壁と成功体験の設計
+- [AIエージェント失敗ログと修正ナレッジ](ai-failure-log.md): 失敗蓄積と改善サイクル
+- [指示設計の3要素フレームワーク：背景・目的・期待アウトプット形式](instruction-design-three-elements.md): 背景・目的・期待アウトプット形式
+- [AIモデルライセンス・コンプライアンス：法務確認とコスト見積もり複雑化への対策](ai-model-license-compliance-manufacturing.md): 法務確認とコスト見積もり複雑化への対策
+- [データ統合可視化技術の製造業応用：バラバラなデータを統一的マップへ変換](data-integration-visualization-manufacturing-application.md): バラバラなデータを統一的マップへ変換
+- [製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革](manufacturing-ai-opportunities.md): 製造業における自動化の可能性
 
 ## 更新履歴
 - 2026-04-09: [組織の壊し方｜株式会社 帝国データバンク[TDB]](https://www.tdb.co.jp/report/economic/h-5oddsyxoyt/)から、サボタージュ手法とAI自動化による組織防御メカニズムの観点を追加。承認フロー複

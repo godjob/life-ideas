@@ -38,6 +38,7 @@ Capability Overhangとは、AIモデルが持つ実際の能力と、ユーザ�
 - **スケーリング法則依存リスクと質の追及**: 単なる計算資源の大量投下（スケーリング法則への過度な依存）だけでなく、質の高いデータ・プロンプト設計や[As Little AI As Possible原則：AIと従来ロジックの適切な使い分け設計](as-little-ai-as-possible-principle.md)のような質的アプローチと多角的なリスク管理が求められる。
 
 - **民主化による創造力解放がCapability Overhangの真の解決**: コスト削減効率化視点ではなく、**「ユーザーが自社固有のニーズに応じたカスタムツールやコンテンツを自前で創造する力」** へのマインドシフトが不可欠。[強みの活用タスク設計：得意領域への特化による生産性倍増と組織効率化](strengths-leverage-task-design-productivity-multiplication.md)にも示されるように、「得意なことなら1の努力が1万の価値になる」という視点が重要である。
+- **「人類はまだ最先端AIを使いこなせていない」構造的ギャップ**: AIモデルの進化速度に対して、現場の認知スピードや業務プロセスの更新が追いついていない。ベンダー側がどれだけ高度なモデルを提供しても、組織側の段階的な実装設計と受け入れ態勢が整っていなければ、価値の大部分が埋没する。
 
 ## 詳細解説
 
@@ -128,6 +129,7 @@ AI製品のCapability Overhang対策にこの原理を適用すると：
 - **計測可能な習慣トラッキング**: どの機能が実際に使われているか、どの機能が放置されているかを見える化する。
 - **定期的な「使用例」の提示**: メール、Slack通知、社内Wiki等を通じて、継続的に実践的な使用例を共有する。
 - **パイロットグループでの検証**: 組織全体導入前に、先進ユーザーグループの成功事例を測定し、組織へ展開する段階を踏むことで、Capability Overhang発生を予防する。
+- **創造的活用の事例共有**: コスト削減事例だけでなく、「新規事業企画をAIで○○実現した」「カスタム機能を自分たちで開発した」といった創造系事例を積極的に共有。
 
 ### 製造業における実装パターン
 
@@ -165,6 +167,21 @@ Anthropicが記録的な成長を達成できた背景には、単なるモデ�
 - [AI導入の抵抗感排除：ターミナル心理障壁と成功体験の設計](ai-adoption-resistance-mitigation.md): ユーザーの心理的摩擦を解消し活用を促す設計
 - [AI時代の個人生存戦略：自己学習とIT新スキル習得による競争力確保](self-directed-learning-ai-era-survival-strategy.md): 急速なAI技術進化の波に対応するための日々の学習習慣構築戦略
 - [システム開発速度の劇的加速：数週間から1日への実装期間短縮と現場課題解決の民主化](system-development-velocity-acceleration-ai-tools.md): 現場管理者が自力で開発加速を実現するアプローチ
+- [オンボーディング摩擦設計：SaaS成長戦略における『正しい摩擦』の活用](onboarding-friction-design-saas-growth.md): ユーザーに正しく機能を習得させるためのUX摩擦設計。
+- [クリエイター直感駆動設計：内なるワクワク感と外部フィードバックの統合](creator-intuition-driven-design-philosophy.md): 直感的な共感設計とデータ分析を組み合わせたプロダクトUX
+- [LLMを基幹インフラとして設計：複数プロバイダー冗長化とシステム信頼性確保の運用戦略](llm-infrastructure-foundation-provider-redundancy.md): ベンダーロックインを回避しモデル変更に耐えるアーキテクチャ設計
+- [Managed Agentsのモデル更新互換性設計：アプリケーション改修を避ける抽象化レイヤー](managed-agents-model-update-compatibility-design.md): AIモデルの進化速度に対応するための抽象化設計
+- [As Little AI As Possible原則：AIと従来ロジックの適切な使い分け設計](as-little-ai-as-possible-principle.md): AIに依存しすぎない堅牢なシステム設計とコスト制御
+- [強みの活用タスク設計：得意領域への特化による生産性倍増と組織効率化](strengths-leverage-task-design-productivity-multiplication.md): 得意領域への特化と生産性向上
+- [カスタムツール自前開発とAI化：ニッチ市場向けサービス創出の新パターン](custom-tool-development-ai-empowerment.md): AI民主化による内製化時代
+- [Progressive Disclosure パターン：段階的情報開示による効率化](progressive-disclosure-pattern.md): 段階的機能開示の設計パターン
+- [組織全体のAI導入加速：トップダウン指示と自動追跡仕組みによる習慣変化](organizational-ai-adoption-acceleration-topdown-directive.md): 組織規模でのActivation仕組み
+- [非エンジニアのスキル開発とClaude Code民主化：営業・事務職による開発参画と創造性解放](non-engineer-skill-development-claude-code-democratization.md): 技術スキル不要のAI導入実践
+- [製造業のAI即日適用パターン：資料処理と修正要望の自動化](manufacturing-ai-quick-wins.md): 業界別実装パターン
+- [製造業自動化コストの劇的低下：経営判断能力へのシフト](manufacturing-automation-cost-disruption.md): カスタムツール開発の民主化
+- [Skill System：フォルダ単位のClaudeへの命令セット](skill-system.md): Activation標準化の仕組み
+- [AI時代のプロダクトマネジメント：指数関数的進化への適応](pm-exponential-adaptation.md): AI時代のプロダクト進化戦略
+- [長期連続稼働AIエージェント設計：1ヶ月以上の自律運用と推論最適化パターン](long-running-ai-agent-design-patterns.md): 継続的なActivation維持
 
 ## 更新履歴
 - 2026-05-03: [Xユーザーの米村歩@日本一残業の少ないIT企業社長さん: 「AIを使わないのは、もうサボりだと思う」](https://x.com/yonemura2006/status/2049110761822457961)の情報を反映。Claude Code活用による実装速度革新と『使わない=競争劣位化』の市場現実を追記。現場管理者による自律的なAI試行の重要性を強調。

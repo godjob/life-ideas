@@ -211,6 +211,7 @@ descriptionで定義した責務を満たさないケースを全列挙する。
 - [Skillテスト戦略](skill-testing-strategy.md): トリガー・機能・パフォーマンス検証の3段階
 - [指示設計の3要素フレームワーク](instruction-design-three-elements.md): 背景・目的・期待アウトプット形式
 - [Claude Code Agent Teams](claude-code-agent-teams.md): AIエージェントチーム構成とスキル分業
+- [暗号資産税務ガイドラインの整備状況と対策](crypto-asset-tax-guideline.md)
 
 ## 更新履歴
 

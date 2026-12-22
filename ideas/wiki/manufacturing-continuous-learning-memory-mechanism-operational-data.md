@@ -121,6 +121,8 @@ AIエージェントによる行動（自動制御、アラート発報、作業
 
 特に、[Siera AIエージェントの製造業応用：ヘルプデスク・設備トラブル対応・業務完結](siera-ai-agent-manufacturing-application.md) や [AIエージェントのCLI自律操作：ログ確認・定期メンテナンスの自動化パターン](ai-agent-cli-automation-pattern.md) といった具体的なエージェントの応用は、運用ログからの学習と長期推論能力が、そのまま現場の自動化に直結することを示している。また、[AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計](ai-sandboxing-isolation-architecture-manufacturing.md) のようなセキュリティ設計も不可欠である。
 
+- 「月末の納期圧力がある時期は、品質チェック項目の漏れが2倍になる」という社会的パターンを認識
+
 ### 長期推論能力の限界を踏まえた現実的な設計
 
 ただし重要な警告がある：「完全な自動化」への過度な期待は禁物である。ハサビスが指摘する長期推論の限界は、製造業の複雑な問題ではより深刻である。
@@ -179,6 +181,16 @@ AIエージェントによる行動（自動制御、アラート発報、作業
 - [Siera AIエージェントの製造業応用：ヘルプデスク・設備トラブル対応・業務完結](siera-ai-agent-manufacturing-application.md): AIエージェントが製造業のヘルプデスクや設備トラブル対応にどう貢献するか。
 - [AIエージェントのCLI自律操作：ログ確認・定期メンテナンスの自動化パターン](ai-agent-cli-automation-pattern.md): AIエージェントによるログ確認や定期メンテナンスの自動化パターン。
 - [AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計](ai-sandboxing-isolation-architecture-manufacturing.md): 製造業システムにおけるAIのセキュリティ設計と運用プロセス。
+- [データ統合可視化技術の製造業応用：バラバラなデータを統一的マップへ変換](data-integration-visualization-manufacturing-application.md): 製造業におけるデータ統合と可視化の重要性。
+- [As Little AI As Possible原則：AIと従来ロジックの適切な使い分け設計](as-little-ai-as-possible-principle.md): AIと従来ロジック、人間判断の適切な使い分けの原則。
+- [AIエージェントの運用展開：検品・在庫管理・受発注の自動化](ai-agent-operations.md): AIエージェントの実際の運用と位置づけ。
+- [長期連続稼働AIエージェント設計：1ヶ月以上の自律運用と推論最適化パターン](long-running-ai-agent-design-patterns.md): 長期間にわたるAIエージェントの自律運用設計パターン。
+- [マルチエージェントパイプラインのエラーハンドリングとチェックポイント：信頼性高い自動化の実装パターン](multi-agent-pipeline-error-handling-checkpoint.md): 信頼性高い自動化の実装パターン
+- [製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革](manufacturing-ai-opportunities.md): 電話・FAX・スプレッドシート業界の変革
+- [製造業システム脆弱性の先制監査：AIによる未検出バグ発見時代の予防的セキュリティ体系](manufacturing-system-vulnerability-preemptive-audit.md): AIによる未検出バグ発見時代の予防的セキュリティ
+- [LLM統合による技術資料自動化：設備仕様書・マニュアルの問題診断とメンテナンス計画自動化](llm-integration-technical-documentation-automation.md): 設備仕様書・マニュアルの問題診断自動化
+- [Kimi K3とMoonshot AI：AIモデル性能比較と市場影響](kimi-k3-moonshot-ai-model-comparison.md): 最新AIモデルの性能と市場への影響
+- [マルチエージェントのタスク依存関係管理：製造業システム間の自動調整と競合解消](multi-agent-task-dependency-management.md): 複数のAIエージェントが協調してタスクを処理する際の管理方法
 
 ## 更新履歴
 - 2025-05-03: [Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough](https://www.youtube.com/watch?v=JNyuX1zoOgU)より、継続学習・長期推論・記憶メカニズムの課題を製造業の運用ログ管理に適用したページを新規作成

@@ -156,6 +156,15 @@ tags: [YouTube, メタデータ, 情報収集, ナレッジベース, 業務効�
 - [ウルトラマラソン攻略戦略](ultra-marathon-strategy-ai-pacing-nutrition-mental.md): ドキュメンタリーやスポーツ実績動画からのデータ駆動型リスク管理と補給・メンタル戦略の応用
 - [バックグラウンド自動化設計](background-automation-design-competitive-advantage.md): 運動時や移動時のバックグラウンドインプットに向けたサマリーテキスト設計
 - [クリエイター直感駆動設計](creator-intuition-driven-design-philosophy.md): ユーザー実体験に基づく製品選びと現場UI/UXの設計思想
+- [書籍メタデータ補完システム：OpenBD→NDL→Google Booksの3段階フォールバック](book-metadata-completion-system.md): 欠損情報を多層的フォールバックで補完する設計思想。
+- [カリスマ経営者依存リスクと企業ガバナンス：NVIDIA事例にみる組織継続性](key-person-dependence-corporate-governance-risk.md): 動画報道・対談からの経営リスク情報抽出。
+- [AI時代の理解力・解像度と人間が磨くべき価値](ai-understanding-resolution-human-value.md): AI時代のノウハウ価値低下と人間側のメタ視点・解像度の重要性
+- [QMS様式のAIプロンプト統治：製造業の手順書運用をClaude Codeに適用](qms-style-ai-prompt-governance.md): プロセス標準化とプロンプト統治の手法
+- [インターネット・AI時代のビジネス戦略：規制・イノベーション・日米比較](internet-ai-era-business-strategy.md): 規制・イノベーション・日米比較の知見
+- [LLM統合による技術資料自動化：設備仕様書・マニュアルの問題診断とメンテナンス計画自動化](llm-integration-technical-documentation-automation.md): 設備仕様書・マニュアルの問題診断とメンテナンス計画自動化
+- [製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革](manufacturing-ai-opportunities.md): 電話・FAX・スプレッドシート業界の変革
+- [AIエージェントの運用展開：検品・在庫管理・受発注の自動化](ai-agent-operations.md): 検品・在庫管理・受発注の自動化
+- [自動コンテンツ配信：AIによるPR動画生成とSNS投稿の仕組み](automated-content-distribution.md): AIによるPR動画生成とSNS投稿の仕組み
 
 ## 更新履歴
 - 2026-04-17: [youtube](https://www.youtube.com/live/6eBSHbLKuN0)より、URLのみではメタデータ充実が不十分という知見と情報の永続化戦略を抽出。記事本文内容の確認重要性とAIツール情報の時期的価値を反映し、ページ内容を拡充

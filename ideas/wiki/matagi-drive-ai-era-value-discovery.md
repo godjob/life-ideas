@@ -41,6 +41,19 @@ AIや自動化技術の進展は、単なる日常の業務効率化を超えて
 - [AI疲れと判断負荷：検証基準の明確化と組織設計による軽減戦略](ai-fatigue-judgment-burden-mitigation.md): デジタル刺激過多や進化的ミスマッチに伴う疲弊の構造的対策。
 - [AIと人間の共存：過度な依存・セキュリティ・制御リスクと適切な距離感](ai-human-coexistence-risk-management.md): マタギの倫理観に基づく過度な技術依存の回避と持続可能な運用の実現。
 - [仕事消滅社会での生きがい創出：AIが自動化した先の人間的価値と幸福設計](meaning-creation-post-work-society-ai-era.md): 自動化後の世界で人間がどのように価値を見出し幸福を生きるかについての議論。
+- [AI前提の業務フロー再設計：効率化からビジネスモデル変革へのシフト](ai-driven-workflow-reengineering.md): 従来の「問題解決型」の業務フローを解体し、AI環境に適応した組織プロセスへと刷新する実践手法。
+- [AIの『創造性』『自己内省』限界と人間判断の必須性：問題解決優位性の認識](ai-creativity-self-reflection-limitation-human-judgment-necessity.md): AIの技術的限界を理解し、人間が担うべき「価値発見」と「意味付け」の領域を明確化する議論。
+- [AI時代の個人生存戦略：自己学習とIT新スキル習得による競争力確保](self-directed-learning-ai-era-survival-strategy.md): AI時代における自発的学習と競争力維持の戦略
+- [アンラーン能力：既存知識の手放しとAI時代の個人競争力](unlearning-capability-ai-era-competition.md): 過去の成功体験やパラダイムを手放し最新環境に適応するアプローチ
+- [情報処理効率化とAI統合：一次情報重視と大量情報要約術](information-processing-efficiency-ai-integration.md): 難解・大量な情報を段階的に解釈・活用する効率化手法
+- [システム開発速度の劇的加速：数週間から1日への実装期間短縮と現場課題解決の民主化](system-development-velocity-acceleration-ai-tools.md): 即日での自動化・スクリプト構築による開発高速化
+- [製造業のAI即日適用パターン：資料処理と修正要望の自動化](manufacturing-ai-quick-wins.md): 低計算コスト時代における即時適用・業務自動化の実践例
+- [AI時代の働き方の逆転：長時間労働からの解放と自動化による価値創造](ai-era-work-inversion.md): AIによる自動化が進む中で、人間がどのように価値を創造していくべきかという視点で共通する。
+- [AI失業危機とUBI移行戦略：20～50%失業率時代の経済構造転換と個人生存戦略](ai-unemployment-crisis-ubi-transition-strategy.md): AIによる労働市場の変化と、人間の役割の変化について深く関連する。
+- [AIエージェントブームの終焉と人間の本体力：運用負荷とセキュリティ](ai-agent-boom-end-human-core-strength.md): AIエージェントの限界と、人間が持つ本質的な能力の再評価という視点で共通する。
+- [AI時代の理解力・解像度と人間が磨くべき価値](ai-understanding-resolution-human-value.md): AI時代に人間が磨くべき「価値発見」能力の重要性について示唆を与える。
+- [記憶の配当：経験への投資戦略と人生の充実](memory-dividend-experiential-investment-strategy.md): AI時代における価値発見を、記憶の配当として経験への投資と捉える点で関連する。
+- [結晶性知能とAI時代：経験価値の再構築と40代からのキャリア戦略](crystallized-intelligence-ai-era-strategy.md): 経験価値の再構築が、AI時代における人間の知能のあり方と「価値発見」にどう影響するかという点で関連する。
 
 ## 更新履歴
 - 2026-09-21: [【徹底解説：マタギドライヴ（落合陽一）】自然とは何か？／知能はほぼゼロ価値に／能](https://www.youtube.com/watch?v=vargxyYc76c)

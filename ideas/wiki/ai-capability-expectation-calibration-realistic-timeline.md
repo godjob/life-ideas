@@ -23,6 +23,8 @@ Elad Gilらが指摘する「2027年のAI能力指数関数的加速（AI 10X ac
 - **多モダリティ統合と自律運用への段階的検証**: 単なるテキスト処理を超えた自律型エージェントや高度なコード生成、ロボットアーム制御などの統合には時間がかかる。しかし、製造業のシステム運用保守などでは単なる自動化を超えたAI活用を早期から段階的に検証する価値がある。
 
 - **現場への波及効果と長期的コミットメント**: 期待値が現実と乖離すると現場の不信感が増し、[AI導入の抵抗感排除：ターミナル心理障壁と成功体験の設計](ai-adoption-resistance-mitigation.md) が困難になる。個人のキャリアや習慣形成においても、目先の動向に流されず日々のランニングのように着実な自学自習を続け、[専門家としての長期的なキャリア戦略：凡事徹底と継続学習](professional-longevity-expert-development-strategy.md) を貫く姿勢が不可欠である。
+- **多モダリティ統合の長期化**: テキスト処理だけでなく、ビジョン、ロボットアーム制御、継続学習など複数のモダリティを統合したシステムの実現には、現在のLLM単体では不十分。この統合実現までの時間を織り込んだ投資計画が必要となる。
+- **段階的導入による現実的プランニング**: 「今できること」（テキスト処理、簡単な自動化）と「数年後に期待できること」（複雑な意思決定、環境適応）を明確に分離し、段階的なロードマップを策定することで、過度な期待による失望を避けられる。
 
 ## 本文
 
@@ -140,6 +142,17 @@ Karpathyの「10年以上」という見通しと、急速な能力向上予測�
 - [専門家としての長期的なキャリア戦略：凡事徹底と継続学習](professional-longevity-expert-development-strategy.md): 急速な技術変化の中で、外部環境に依存せず長期的な価値を生み出し続ける個人キャリア戦略。
 - [AIエージェントのCLI自律操作：ログ確認・定期メンテナンスの自動化パターン](ai-agent-cli-automation-pattern.md): システム運用保守において自律型エージェントを段階的に検証・導入するための具体パターン。
 - [マルチモダリティ具現化AI統合ロードマップ：LLM単体から多感覚ロボット統合への移行計画](multimodal-embodied-ai-integration-roadmap-manufacturing.md): 物理世界への適応を目指す段階3（10年単位）のマルチモダリティAI統合ロードマップ。
+- [As Little AI As Possible原則：AIと従来ロジックの適切な使い分け設計](as-little-ai-as-possible-principle.md): 段階1の導入においてAIと既存ロジックを最適に組み合わせる設計原則。
+- [Claude Code Agent Teams：AIエージェントチームの実装と活用](claude-code-agent-teams.md): 段階2以降で重要となる複数エージェントによる複合タスク実行の設計。
+- [ドメイン専門知識とAIの境界設計：人間が設計、AIが実行する分業モデル](domain-expertise-ai-boundary-design.md): 人間とAIの役割分担を定義する協働モデル。
+- [製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革](manufacturing-ai-opportunities.md): 製造業現場における具体的な業務の段階的自動化アプローチ。
+- [製造業のAI即日適用パターン：資料処理と修正要望の自動化](manufacturing-ai-quick-wins.md): 段階1の具体例
+- [製造業の継続学習と記憶メカニズム：運用ログからの効率的な学習抽出と競争力構築](manufacturing-continuous-learning-memory-mechanism-operational-data.md): 段階2への移行例
+- [AIオーケストレーター：100倍エンジニアの役割](ai-orchestrator-role.md): 段階的ロードマップの推進役
+- [AIマネージドサービス設計：高性能より信頼性・監視・ロールバック機能の優先](ai-managed-service-operational-design.md): 長期運用の信頼性設計
+- [意思決定疲労とSOP標準化：ルーチン化による心理的負荷削減と品質保証](decision-fatigue-sop-standardization-cognitive-load-reduction.md): 期待値管理による組織負荷軽減
+- [AI能力進化への対応設計：柔軟なアーキテクチャと過度なカスタマイズ回避](ai-capability-evolution-design-flexibility.md): 段階的進化への技術的対応
+- [インターネット・AI時代のビジネス戦略：規制・イノベーション・日米比較](internet-ai-era-business-strategy.md): インターネット黎明期の事例からAI時代のビジネス戦略を考察
 
 ## 更新履歴
 - 2026-05-04: [Andrej Karpathy — "We're summoning ghosts, not building animals"](https://www.youtube.com/watch?v=lXUZvyajciY) をソースに初版作成

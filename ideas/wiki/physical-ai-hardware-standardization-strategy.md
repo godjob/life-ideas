@@ -86,6 +86,7 @@ tags: [フィジカルAI, 標準化戦略, 米中覇権, 製造業DX, 年功序�
 2. **物理空間データの蓄積**: ロボットの触覚、動作失敗ログ、環境認識データを組織の「学習資産」として蓄積。
 3. **AI前提の情報管理再設計**: 研究開発や現場運用において、AIが生成したドキュメントやコードをAIが要約・監視する「情報循環ループ」を社内システムに組み込む。
 4. **国際標準への寄与**: 得られた運用データを基に、下層インターフェースの国際標準化を主導。
+- **標準化への貢献**：パイロットで得た知見を、業界標準化活動にフィードバック
 
 ## グローバル標準化活動への日本企業の関与
 
@@ -94,6 +95,15 @@ tags: [フィジカルAI, 標準化戦略, 米中覇権, 製造業DX, 年功序�
 - 自社技術・物理制御ノウハウの標準への組み込み
 - 標準化ルール策定への影響力確保
 - [独立系コイルセンターの将来戦略](independent-coil-center-strategy.md)と同じく、特定のニッチ・下層制御技術で専門特化し、世界中のシステムに不可欠な存在（不可欠なピース）となる
+
+## 人事評価体系の転換と組織的実装
+年功序列雇用の見直しは、単なる人事制度の問題ではなく、**組織全体がAI導入を受け入れるための前提条件**である。従来の「人員削減=悪い経営判断」という固定観念を、「効率化による価値再配分」に転換する必要がある。
+
+このプロセスは段階的に進める必要がある。[組織全体のAI導入加速：トップダウン指示と自動追跡仕組みによる習慣変化](organizational-ai-adoption-acceleration-topdown-directive.md)と同じく、一気に全社導入するのではなく、パイロット部門での成功体験を通じて、組織文化を変えていく。
+
+- **第1段階**：パイロット部門での人事評価体系見直しと成果実績の可視化
+- **第2段階**：成功事例の周知と全社への段階的展開
+- **第3段階**：新しい評価体系に基づく報酬・昇進制度の整備
 
 ## 関連ページ
 
@@ -106,6 +116,21 @@ tags: [フィジカルAI, 標準化戦略, 米中覇権, 製造業DX, 年功序�
 - [AI支援による数学的証明と最難問への挑戦](ai-assisted-mathematical-proof-riemann-hypothesis.md): 高度AIを活用した極限課題へのアプローチと人間のディレクション能力の重要性
 - [製造業における因果推論](causal-inference-manufacturing-process-improvement.md): 物理現象のデータから真因を特定しストーリー構築へ繋げるアプローチ
 - [人型ロボット普及と労働市場の大変革](humanoid-robot-labor-market-disruption.md): フィジカルAI・ロボティクスがブルーカラー現場にもたらす構造変化
+- [AIエージェントの運用展開：検品・在庫管理・受発注の自動化](ai-agent-operations.md): 複数システム間の自動化パターン
+- [マルチエージェントのタスク依存関係管理：製造業システム間の自動調整と競合解消](multi-agent-task-dependency-management.md): 製造業システム間の自動調整と競合解消
+- [エージェントハーネス：長期連続運用における誤り蓄積対策と制御・監視基盤](agent-harness-reliability-framework.md): 長時間稼働システムの信頼性設計
+- [AIエージェント失敗ログと修正ナレッジ](ai-failure-log.md): 失敗の体系的管理とナレッジアセット化
+- [MCPとSkillの役割分担：ツール連携とワークフロー設計](mcp-skill-architecture.md): 下層インターフェース統一の設計原理
+- [長期連続稼働AIエージェント設計：1ヶ月以上の自律運用と推論最適化パターン](long-running-ai-agent-design-patterns.md): フィジカルAIの長期運用戦略
+- [Managed Agentsのインターフェース分離設計：モデル改善による前提無効化への耐性設計](managed-agents-interface-decoupling-design.md): モデル改善による前提無効化への耐性設計
+- [独立系コイルセンターの将来戦略：専門特化と価値創造の再定義](independent-coil-center-strategy.md): ニッチ領域での専門性確保によるグローバル競争力
+- [組織全体のAI導入加速：トップダウン指示と自動追跡仕組みによる習慣変化](organizational-ai-adoption-acceleration-topdown-directive.md): 組織文化変革の段階的アプローチ
+- [製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革](manufacturing-ai-opportunities.md): 製造業におけるAI導入の具体的活用領域
+- [日本におけるAI・ロボットの社会実装加速：高齢化社会と労働力不足を背景としたチャンス](japan-ai-robot-social-implementation.md): 高齢化と労働力不足に対応する実装加速
+- [AIソロプレナー時代における製造業の変革と内製化](manufacturing-in-ai-solo-era.md): 製造業における小規模・高生産性チームへのシフト
+- [AI時代の個人生存戦略：自己学習とIT新スキル習得による競争力確保](self-directed-learning-ai-era-survival-strategy.md): AIを相棒として活用する個人の自律性構築
+- [試行錯誤による適応能力構築：短期KPI外の長期資産化と組織学習能力向上メカニズム](trial-and-error-adaptive-capacity-building-long-term-asset.md): 失敗ログの資産化と組織適応力
+- [日本の人口減少危機と重要インフラ維持管理：システム管理スキルの戦略的価値向上](japan-demographic-crisis-infrastructure-maintenance-strategy.md): インフラ管理における自動化の重要性
 
 ## 更新履歴
 - 2026-04-21: [JTCはもう終わり？ │米中vs日本 フィジカルAI最前線 中島聡が注目の業界は〇〇【伝説のエンジニア 中島聡 × 松尾研究所 金剛洙】](https://www.youtube.com/watch?v=m9WV8m_moKc) から初期版作成

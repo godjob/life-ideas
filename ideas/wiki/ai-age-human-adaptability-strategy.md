@@ -63,6 +63,22 @@ AIと計算インフラの爆発的増大は、人類の知のあり方や業務
 - [バックグラウンド自動化設計：運動時間・待機時間の活用による他者差別化戦略](background-automation-design-competitive-advantage.md): 身体的活動や非代替的な人間体験を通じた個性の差別化
 - [計画的偶発性理論とAI時代のキャリア戦略](planned-happenstance-theory-career-strategy.md): AI時代のキャリア形成における自発的試行と偶発性の活用
 - [デジタル社会主義とAI経済の崩壊：知能コスト暴落がもたらす構造変化](digital-socialism-ai-economy-transformation.md): 知能コスト暴落による経済モデルの変革と脱成長的シフト
+- [AI時代の就職活動戦略：飽きるまでやり抜く「核」の育成](job-hunting-strategy-ai-era.md): 自分の「核」を育成し差別化を図る就職・キャリア戦略
+- [製造業のAI即日適用パターン：資料処理と修正要望の自動化](manufacturing-ai-quick-wins.md): 現場の課題に対してAIを即日適用し自動化を実現する実践パターン。
+- [日次習慣ルーチン設計：『心の渋滞』排除による生産性倍増と10年継続の仕組み](daily-habit-routine-design-productivity-multiplication.md): 持続的な成長と学びの実践を支える日次のルーチン・習慣化設計。
+- [AI時代の働き方の逆転：長時間労働からの解放と自動化による価値創造](ai-era-work-inversion.md): AI時代の自動化と人間の役割・時間活用に関する考察
+- [AI時代のメタスキル：学び方・情報収集・AI活用能力](meta-skills-ai-era.md): AI時代において変化に適応し学習を継続するためのメタスキル群。
+- [AI導入遅延による生産性格差：早期採用と非採用の取り返しがつかない競争劣位化メカニズム](ai-adoption-productivity-gap-competitive-disadvantage.md): AI活用遅延による個人・組織の生産性格差とその影響。
+- [結晶性知能とAI時代：経験価値の再構築と40代からのキャリア戦略](crystallized-intelligence-ai-era-strategy.md): AI時代における経験値と結晶性知能を活かした中長期的キャリア構築。
+- [仕事消滅社会での生きがい創出：AIが自動化した先の人間的価値と幸福設計](meaning-creation-post-work-society-ai-era.md): 自動化が進む未来において人間が生きがいや存在価値を見出すためのフレームワーク。
+- [AI疲れと判断負荷：検証基準の明確化と組織設計による軽減戦略](ai-fatigue-judgment-burden-mitigation.md): AIがもたらす新たな心理的負担への対策。
+- [AIと人間の共存：過度な依存・セキュリティ・制御リスクと適切な距離感](ai-human-coexistence-risk-management.md): AIとの健全な関係性を築くためのリスク管理。
+- [AI失業危機とUBI移行戦略：20～50%失業率時代の経済構造転換と個人生存戦略](ai-unemployment-crisis-ubi-transition-strategy.md): AIが労働市場に与える影響と、それに備えるための戦略。
+- [システム管理業務のAI自動化と差別化戦略：物量作戦・クローズドネットワーク・宇宙サイバー脅威対応](ai-automation-system-admin-differentiation-strategy.md): システム管理業務におけるAIの具体的な活用方法と差別化戦略。
+- [中年の危機を好機へ：人生のナラティブ再構築と40代からの競争力設計](midlife-crisis-reframing-opportunity.md): 中年期における挑戦と成長の機会。
+- [AIソロプレナーシップ：個人の能力拡張と起業への影響](ai-solo-entrepreneurship-impact.md): AIが個人の能力を拡張し、起業を加速させる可能性について解説。
+- [AI認知戦と情報セキュリティ](ai-cognitive-warfare-information-security.md): AIがもたらす認知戦のリスクと情報セキュリティ対策。
+- [AI時代の個人情報消失とプライバシー](ai-personal-information-loss-privacy.md): AI技術の進化に伴う個人情報保護の課題とプライバシーへの影響。
 
 ## 更新履歴
 - 2026-09-21: [【AI時代を中年はどう生きるか：落合陽一】雑多な行動力／AI適応している人は2割](https://www.youtube.com/watch?v=FGpJ3uqXGcw)

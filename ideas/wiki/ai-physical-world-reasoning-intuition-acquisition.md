@@ -141,6 +141,24 @@ AIが複雑性の直感を獲得する場合、従来の「手順に従ってい
 - [singularity-loop-ai-self-acceleration.md](singularity-loop-ai-self-acceleration.md): AIが自律的に自らの進化を加速させる自己触媒的プロセス
 - [data-driven-ai-development-competition-logistics.md](data-driven-ai-development-competition-logistics.md): 大規模な現場データ蓄積によるAI学習と国際競争力
 - [agentic-engineering-supervisor-model.md](agentic-engineering-supervisor-model.md): AIエージェント時代の人間による監視・検証・調整への役割シフト
+- [製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革](manufacturing-ai-opportunities.md): 物理世界への進出における実装領域の具体例
+- [製造業のAI即日適用パターン：資料処理と修正要望の自動化](manufacturing-ai-quick-wins.md): AIが効率化する現場業務の実例
+- [エージェントハーネス：長期連続運用における誤り蓄積対策と制御・監視基盤](agent-harness-reliability-framework.md): 複雑化するAI管理の技術的基盤
+- [QMS様式のAIプロンプト統治：製造業の手順書運用をClaude Codeに適用](qms-style-ai-prompt-governance.md): AIの判断を組織的に検証するガバナンス体系
+- [製造業システム脆弱性の先制監査：AIによる未検出バグ発見時代の予防的セキュリティ体系](manufacturing-system-vulnerability-preemptive-audit.md): AIが人間の検査を超える検出能力
+- [AI取締役会による意思決定：複数モデルの意見統合と人間判断](ai-board-decision-making.md): 複数AI間の合意検証メカニズムによるリスク軽減
+- [Managed Agentsのモデル更新互換性設計：アプリケーション改修を避ける抽象化レイヤー](managed-agents-model-update-compatibility-design.md): 実装レベルでの互換性確保戦略
+- [AIエンジニア実践スキルロードマップ：理論より動くものづくり6スキル](ai-engineer-practical-skills-roadmap.md): AI時代に必須となるエンジニアスキル
+- [AIオーケストレーター：100倍エンジニアの役割](ai-orchestrator-role.md): AIを統合・管理する新しい専門職
+- [コード職人からAIマネジャーへ：エンジニアキャリア転換期の市場価値設計](ai-manager-role-transition-code-craftsman.md): エンジニアキャリア転換期の市場価値設計
+- [結晶性知能とAI時代：経験価値の再構築と40代からのキャリア戦略](crystallized-intelligence-ai-era-strategy.md): 人生経験の価値再定義と後半キャリア戦略
+- [製造業自動化コストの劇的低下：経営判断能力へのシフト](manufacturing-automation-cost-disruption.md): 自動化拡大に伴う経営層の課題変化
+- [労働とお金の切り離し：AI自動化による収益化プロセスの構造化](labor-money-decoupling.md): AIにより駆動される経済構造の根本的変化
+- [Git Hooksセキュリティ防御：権限スキップ時の多層防御設計](git-hooks-security-defense.md): 多層防御による権限濫用防止の技術設計
+- [AIエージェントの運用展開：検品・在庫管理・受発注の自動化](ai-agent-operations.md): 物理世界でのAIエージェント実装の具体事例
+- [組織全体のAI導入加速：トップダウン指示と自動追跡仕組みによる習慣変化](organizational-ai-adoption-acceleration-topdown-directive.md): 組織レベルでの段階的導入戦略
+- [Claude Managed Agents の製造業応用：長時間実行・トレーサビリティ・権限一元管理](claude-managed-agents-manufacturing-compliance.md): 実装パターンとコンプライアンス設計
+- [AI時代の個人生存戦略：自己学習とIT新スキル習得による競争力確保](self-directed-learning-ai-era-survival-strategy.md): 個人レベルでの継続的適応方法
 
 ## 更新履歴
 - 2026-10-03: [【直撃取材】ヒューマノイドは現場で使えるか／フィジカルAIの実装は物流でどこまで](https://www.youtube.com/watch?v=larKThjEtOE)

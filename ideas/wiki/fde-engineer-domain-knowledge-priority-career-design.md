@@ -82,6 +82,21 @@ FDEエンジニアや現場のシステム管理者が最初に投資すべき�
 - [速さが命題](speed-first-prototyping.md): 検討より先にプロトタイプを提示するスピード第一思考
 - [コード職人からAIマネジャーへ](ai-manager-role-transition-code-craftsman.md): コーダーから価値評価・マネジメント層へのキャリア転換
 - [非エンジニアのスキル開発とClaude Code民主化](non-engineer-skill-development-claude-code-democratization.md): 現場担当者による開発参画と課題解決の推進
+- [AIワークフロー導入における顧客常駐支援型技術者モデル：実装精度と運用安定性の両立メカニズム](ai-workflow-adoption-customer-onsite-support-model.md): 顧客現場に入り込む常駐支援モデルによる実装精度と運用安定性の確保
+- [プログラミング経験なしのAIによるシステム構築](ai-assisted-system-building-non-programmers.md): AIツールを活用した非エンジニア・現場主導のシステム開発
+- [システム開発速度の劇的加速：数週間から1日への実装期間短縮と現場課題解決の民主化](system-development-velocity-acceleration-ai-tools.md): AIを活用した実装期間の短縮と現場課題解決の民主化
+- [AIDLC in 製造業：要件定義フェーズの仕様齟齬防止と実装工数削減](aidlc-manufacturing-requirements-definition.md): ドメイン知識を活用した製造業における要件定義と齟齬防止
+- [Agentic Engineeringの監督者モデル：直接実行から検証・調整へのシフト](agentic-engineering-supervisor-model.md): AIエージェント導入時の検証・調整スキル
+- [AIエンジニア実践スキルロードマップ：理論より動くものづくり6スキル](ai-engineer-practical-skills-roadmap.md): 汎用スキルの習得と業界特化の両立
+- [As Little AI As Possible原則：AIと従来ロジックの適切な使い分け設計](as-little-ai-as-possible-principle.md): 課題解決に最小限必要な技術スタック
+- [ジュニアエンジニア育成と世代継承：AI効率化時代における長期競争力の維持](junior-engineer-retention-ai-era-succession-planning.md): 長期的な人材育成戦略
+- [製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革](manufacturing-ai-opportunities.md): 業界特化による差別化要因
+- [LLM統合による技術資料自動化：設備仕様書・マニュアルの問題診断とメンテナンス計画自動化](llm-integration-technical-documentation-automation.md): 業界特化ソリューションの実例
+- [組織全体のAI導入加速：トップダウン指示と自動追跡仕組みによる習慣変化](organizational-ai-adoption-acceleration-topdown-directive.md): 組織設計による競争力強化
+- [AIによる破壊的変化とハードウェア優位性](ai-disruption-hardware-advantage.md): AI進化が産業構造に与える影響とハードウェア企業の優位性
+- [AI時代の働き方の逆転：長時間労働からの解放と自動化による価値創造](ai-era-work-inversion.md): 長時間労働からの解放と自動化による価値創造
+- [専門家としての長期的なキャリア戦略：凡事徹底と継続学習](professional-longevity-expert-development-strategy.md): 凡事徹底と継続学習
+- [AI時代の就職活動戦略：飽きるまでやり抜く「核」の育成](job-hunting-strategy-ai-era.md): 飽きるまでやり抜く「核」の育成
 
 ## 更新履歴
 - 2026-05-04: [AI企業の新卒エンジニアはどんな仕事してる？コーディングよりドメイン知識？FDE新卒の「一日のスケジュール」を分析／LayerX Ai Workforce](https://www.youtube.com/watch?v=VCadmOazof4)から初期ページ作成

@@ -116,6 +116,10 @@ GPT-6 Astraの未知の環境への適応能力は、多岐にわたる現場の
 - [GPT-X Astraの能力：推論・PC操作・未知環境適応](gpt-x-astra-capabilities.md): GPT-6 Astraの新しい能力とその影響
 - [AIコーチングの個別化とウェアラブル連携](ai-coaching-personalization-wearable-integration.md): AIコーチングの個別化とウェアラブル連携
 - [AI推論の透明性確保とガバナンス](ai-transparent-reasoning-governance.md): AI推論の透明性確保とガバナンスの重要性
+- [AI評価の月次・週次リフレッシュサイクル：指数関数的進化と主客逆転への継続的対応](ai-tool-evaluation-monthly-refresh-cycle.md): AI能力の継続的検証フレームワーク
+- [AIエージェント失敗ログと修正ナレッジ](ai-failure-log.md): AI運用における失敗からの学習とナレッジ蓄積
+- [製造業のAI即日適用パターン：資料処理と修正要望の自動化](manufacturing-ai-quick-wins.md): 即座に導入可能な業務パターン
+- [AIマインドセット：人間は思考、AIは実行の役割分担モデル](ai-mindset-human-thought-ai-execution.md): 人間とAIの適切な役割分担
 
 ## 更新履歴
 - 2026-05-03: [Xユーザーの尾原＠Back to obaraさん: 「AIの進化, AIx事業方向性が凝縮、YコンでのGemini, DeepMind デミス・ハサビス 日本語訳」](https://x.com/kazobara/status/2050389094786863532)より初版作成

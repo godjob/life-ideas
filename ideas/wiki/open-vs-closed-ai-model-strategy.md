@@ -16,6 +16,8 @@ AI技術の急速な進化と普及に伴い、企業はAIモデルの導入に�
 - **中国モデルの選択肢とオープンウェイト化**: Kimi K3をはじめとする高性能な中国製オープンウェイトモデルの台頭（[Kimi K3とMoonshot AI](kimi-k3-moonshot-ai-model-comparison.md)）は、コストを抑えつつ自社環境でカスタマイズしたい企業に強力な選択肢を提供します。これにより、[ローカルLLMとクラウドLLMのハイブリッド運用](local-llm-api-cost-elimination-strategy.md)や[ローカルLLMデプロイメント・アーキテクチャ](local-llm-deployment-architecture.md)の戦略的柔軟性が高まっています。
 - **ハードウェアインフラとコスト最適化**: NVIDIAをはじめとするインフラ提供側がオープンモデルの活用を強力に後押ししており、[NVIDIA一強体制の変化とCPU再評価](nvidia-dominance-shift-cpu-revaluation.md)や[推論時代のGPUインフラ戦略](inference-era-gpu-infrastructure-strategy.md)が進むことで、推論コストの大幅な削減とクラウド非依存（[クラウド非依存AI戦略](cloud-independence-ai-cost-security-strategy.md)）が実現可能となっています。
 - **ポートフォリオ管理とガバナンスの必要性**: 単一のモデルや単一の提供形態に依存するのではなく、用途・コスト・セキュリティ要件に応じたモデルのポートフォリオ管理が不可欠です。導入・開発時には[AIモデルライセンス・コンプライアンス](ai-model-license-compliance-manufacturing.md)を厳守し、[AIガバナンスと人間監視フレームワーク](ai-governance-human-oversight-framework.md)や[AIモデル規制と地政学](ai-model-regulation-geopolitics.md)を踏まえた適切な人間監視・運用基準を構築する必要があります。
+- AIの性能競争が激化する中で、コーディング能力に優れたAIの登場は、開発プロセスの効率化や新たなアプリケーション開発に貢献する可能性が高く、AIを積極的に活用して事業競争力を高めるべきである。このような背景から、[AIエコシステムオーケストレーション戦略](ai-ecosystem-orchestration-strategy.md)も重要になる。
+- 中国AIの急速な進化とオープンモデル戦略は、グローバルサウスでのAI活用を加速させる可能性があり、企業は今後のAI市場の動向と地政学的リスクを注視しながら、技術選定を行う必要がある。これは[日本におけるAI投資規模と国際比較](ai-investment-scale-japan-vs-global.md)の観点からも重要である。
 
 ## 選定基準とポートフォリオ戦略
 
@@ -50,6 +52,8 @@ AI技術の急速な進化と普及に伴い、企業はAIモデルの導入に�
 - [推論時代のGPUインフラ戦略](inference-era-gpu-infrastructure-strategy.md): 推論コスト削減とベンダーロックイン対策のインフラ設計。
 - [Kimi K3とMoonshot AI：AIモデル性能比較と市場影響](kimi-k3-moonshot-ai-model-comparison.md): 中国の主要なAIモデルの性能と市場への影響を比較。
 - [日本のAI投資規模と国際比較：1桁少ない現状と個人・組織の対応](ai-investment-scale-japan-vs-global.md): 日本のAI投資の現状と、国際競争力を確保するための課題について解説。
+- [AIDLC in 製造業：要件定義フェーズの仕様齟齬防止と実装工数削減](aidlc-manufacturing-requirements-definition.md): AIモデルの開発・導入における開発ライフサイクルの考慮事項。
+- [LLMを基幹インフラとして設計：複数プロバイダー冗長化とシステム信頼性確保の運用戦略](llm-infrastructure-foundation-provider-redundancy.md): クローズドモデルを含む複数のAIモデルを組み合わせる際の信頼性設計。
 
 ## 更新履歴
 - 2026-08-02: [【Kimi K3ショックで米国AIが分裂】NVIDIA CEO「オープンモデル禁](https://youtu.be/HyoYUiVOt4k?si=GwAP5FWrAVsyMF1)

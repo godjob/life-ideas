@@ -117,6 +117,19 @@ EvaluatorはGeneratorの出力を検査・評価し、要件充足度、品質�
 - [コード職人からAIマネジャーへ](ai-manager-role-transition-code-craftsman.md): エージェント時代におけるエンジニアの役割変化とキャリア転換
 - [AIオーケストレーター](ai-orchestrator-role.md): 複数AIを組み合わせて大規模システムを構築する設計者の役割
 - [Skill System](skill-system.md): エージェントの役割や専門知識をモジュール化する仕組み
+- [Agentic Engineeringの監督者モデル：直接実行から検証・調整へのシフト](agentic-engineering-supervisor-model.md): 人間が監督者にシフトする開発モデル
+- [AIエージェント失敗ログと修正ナレッジ](ai-failure-log.md): エラーログの蓄積とEvaluatorによる自己修正メカニズム
+- [Claude Codeの長期記憶システム設計：CLAUDE.md + auto memoryの実装パターン](claude-long-term-memory-design.md): セッションを跨ぐ状態維持とコンテキスト保持
+- [CLAUDE.md統治：AIへの経営判断基準の明文化と日次改善ループ](claude-md-governance.md): AIエージェントの行動原理とガバナンス設計
+- [SKILL.md仕様：ファイル命名ルールとフォルダ構造](skill-md-specification.md): スキル定義の具体的仕様と標準フォーマット
+- [指示設計の3要素フレームワーク：背景・目的・期待アウトプット形式](instruction-design-three-elements.md): エージェントに対する明確な指示設計
+- [プロンプト明確性とマネジメント：AIフィードバックループによるスキル向上](prompt-clarity-management-feedback-loop.md): 評価とフィードバック精度の最適化
+- [バックグラウンド自動化設計：運動時間・待機時間の活用による他者差別化戦略](background-automation-design-competitive-advantage.md): 非同期・バックグラウンド実行での生産性向上
+- [製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革](manufacturing-ai-opportunities.md): 現場業務へのハーネス適用と自動化
+- [マルチエージェントのタスク依存関係管理：製造業システム間の自動調整と競合解消](multi-agent-task-dependency-management.md): 複数エージェントの依存制御
+- [ドメイン専門知識とAIの境界設計：人間が設計、AIが実行する分業モデル](domain-expertise-ai-boundary-design.md): 人間とAIの役割分担の境界線
+- [Hook設計パターン：SessionEnd・PreCompact・PreToolUseの活用法](hook-design-patterns-ai-workflow.md): ハーネスに検証ロジックを割り込ませる技術
+- [AIエージェント権限モデル：最小権限原則とエアギャップアーキテクチャによるシステム保護](ai-agent-permission-model-least-privilege.md): 安全な自律走行を実現する権限設計
 
 ## 更新履歴
 - 2026-04-06: [【放置OK】Claude Codeハーネス設計で自律開発するハーネスエンジニアリング入門！](https://www.youtube.com/watch?v=Wfz-gdWcItM)より初期作成

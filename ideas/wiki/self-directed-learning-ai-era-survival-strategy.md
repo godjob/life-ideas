@@ -117,6 +117,10 @@ AI時代において人間に求められるのは、既存の知識や方法論
 2.  **複雑システムの多次元理解**：[地政学とナラティブ分析：5次元思考による複雑システム理解とエリート学習法](geopolitical-narrative-multidimensional-analysis.md)で詳説されるように、地理、歴史、技術、組織、経済の5つの視点からシステムを分析する能力
 3.  **アンラーン能力とメタスキル**：既存の知識や思考様式を手放し、新しい情報や技術に適応するための「学び方」そのものを改善する能力。[アンラーン能力：既存知識の手放しとAI時代の個人競争力](unlearning-capability-ai-era-competition.md)を参照。
 4.  **アイデンティティ変革を通じた習慣形成**：短期的な目標達成に留まらず、望ましい状態の「自分」というアイデンティティを確立することで、持続的な行動変容とスキル習得を促す能力。[アイデンティティ変革による習慣形成：AI時代の自己再定義](identity-transformation-habit-formation-ai-era.md)を参照。
+- **自動化・効率化の思考**：[バックグラウンド自動化設計：運動時間・待機時間の活用による他者差別化戦略](background-automation-design-competitive-advantage.md)のように、常に「これは自動化できないか」と考える習慣
+- **データ統合・可視化技術**：[データ統合可視化技術の製造業応用：バラバラなデータを統一的マップへ変換](data-integration-visualization-manufacturing-application.md)など、散在するデータを価値へ変換する能力
+- **ナラティブ設計と信頼構築**：チームや組織内の物語を意識的に設計し、ビジョンを共有できる能力
+- **継続的学習のための環境構築**：[エンバイロメント・エンジニアリング：AI活動の土台づくり](environment-engineering.md)で述べられるように、学習を習慣化する環境整備
 
 ### キャリア転換と市場価値の再構築
 
@@ -152,6 +156,16 @@ AI時代において人間に求められるのは、既存の知識や方法論
 - [software-paradigm-evolution-1-0-2-0-3-0.md](software-paradigm-evolution-1-0-2-0-3-0.md): ソフトウェアパラダイムの進化：Software 1.0→2.0→3.0の段階的移行と使い分け戦略
 - [identity-transformation-habit-formation-ai-era.md](identity-transformation-habit-formation-ai-era.md): アイデンティティ変革による習慣形成：AI時代の自己再定義
 - [executive-time-arbitrage-asset-building-strategy.md](executive-time-arbitrage-asset-building-strategy.md): エグゼクティブの時間裁定と資産構築：年収から資産価値への転換戦略
+- [Webビジネス・教養メディアの構造分析：ReHacQ・PIVOTとメディアシフト](web-media-structure-rehacq-pivot-analysis.md): ビジネスメディアの構造と自己啓発から生存戦略としての教養へのシフト
+- [AIデータセンターとエネルギー需要：電力消費量増大への対応戦略](ai-data-center-energy-demand-strategy.md): AIデータセンターとエネルギー需要：電力消費量増大への対応戦略
+- [地政学とナラティブ分析：5次元思考による複雑システム理解とエリート学習法](geopolitical-narrative-multidimensional-analysis.md): 地政学とナラティブ分析：5次元思考による複雑システム理解とエリート学習法
+- [AI時代の働き方の逆転：長時間労働からの解放と自動化による価値創造](ai-era-work-inversion.md): 自動化・効率化スキルが市場価値を持つようになるAI時代の働き方について。
+- [情報処理効率化とAI統合：一次情報重視と大量情報要約術](information-processing-efficiency-ai-integration.md): AIを活用した効率的な情報収集と、一次情報にこだわる「凡事徹底」の重要性。
+- [タスク委譲と自動化の意思決定：『自分にしかできない業務』の定期検証フレームワーク](task-delegation-automation-decision-framework.md): 業務の効率化と自己投資時間を生み出すための、タスク委譲と自動化の判断基準。
+- [現代AIエンジニアのコア6スキル：LLM API・プロンプト・ツールコール・RAG・デプロイメント](llm-api-rag-deployment-fundamentals.md): AIエンジニアとして必須となる、LLM API活用やプロンプト設計などの実践スキル。
+- [LLMを基幹インフラとして設計：複数プロバイダー冗長化とシステム信頼性確保の運用戦略](llm-infrastructure-foundation-provider-redundancy.md): LLMを基幹インフラと捉え、システム全体の信頼性を高める設計。
+- [日本の人口減少危機と重要インフラ維持管理：システム管理スキルの戦略的価値向上](japan-demographic-crisis-infrastructure-maintenance-strategy.md): 社会背景とスキル価値の関連性
+- [AIエンジニア実践スキルロードマップ：理論より動くものづくり6スキル](ai-engineer-practical-skills-roadmap.md): 実践的なスキル習得順序
 
 ## 更新履歴
 - 2026-05-04: [Andrej Karpathy: Software Is Changing (Again)](https://www.youtube.com/watch?v=LCEmiRjPEtQ)の分析に基づき、Software 1.0→2.0→3.0パラダイム、LLM基幹インフラ化とプロバイダー冗長化戦略を追加

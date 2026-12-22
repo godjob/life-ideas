@@ -128,6 +128,8 @@ AI導入時のリスク管理を強化するため、以下のような実践的
 - [AIシステムモニタリング・コスト可視化：Langfuseによる本番運用の予測可能性確保](ai-system-monitoring-cost-visibility-tools.md): AIシステムの本番運用における監視とコスト可視化のツールと戦略。
 - [Agentic Engineeringの監督者モデル：直接実行から検証・調整へのシフト](agentic-engineering-supervisor-model.md): AIエージェントの監督者モデルと役割転換について。
 - [QMS様式のAIプロンプト統治：製造業の手順書運用をClaude Codeに適用](qms-style-ai-prompt-governance.md): AIの意思決定基準を品質管理に組み込む方法を解説。
+- [自律兵器と監視社会化：AI軍事転用とシステム監視の民主的ガバナンス枠組み](ai-autonomous-weapons-surveillance-state-governance.md): システム監視の民主的ガバナンス枠組み
+- [ドメイン専門知識とAIの境界設計：人間が設計、AIが実行する分業モデル](domain-expertise-ai-boundary-design.md): 人間が設計、AIが実行する分業モデル
 
 ## 更新履歴
 - 2026-04-14: [Google DeepMind's boss on AI, power, God and what's next | The Economist](https://www.youtube.com/watch?v=aYjXt6iVt70)から記事作成
