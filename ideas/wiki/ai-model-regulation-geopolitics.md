@@ -37,7 +37,7 @@ AI技術の急速な進化は、国家間の競争と企業の戦略に大きな
 - [2040年問題：AIとロボットによる日本の社会課題解決](2040-problem-japan-ai-robot-solution.md): 高齢化・人口減少に直面する日本の社会課題に対するAI・ロボット活用の長期戦略を解説します。
 
 ## 更新履歴
-- 2026-08-02: [【Kimi K3ショックで米国AIが分裂】NVIDIA CEO「オープンモデル禁](https://youtu.be/HyoYUiVO4k?si=GwAP5FWrAVsyMF1)
+- 2026-08-02: [【Kimi K3ショックで米国AIが分裂】NVIDIA CEO「オープンモデル禁](https://youtu.be/HyoYUiVOt4k?si=GwAP5FWrAVsyMF1)
 - 2026-08-02: [【ハイテク株直撃】中国AIショック Kimi K3が変えるAI勢力図／アメリカの](https://youtu.be/JdJpuUDv8dU?si=A-TivYq_KMGXkxc_)
 - 2026-08-12: [【日本は先進国から転落するのか？】先進国の新定義／値札が二重に／日本より欧州が危](https://www.youtube.com/watch?v=On7Y8iJBF3c)
 - 2026-09-21: [【AIで人類滅亡】研究者らが本気で警鐘？でも開発競争の中でブレーキできるの？規制](https://www.youtube.com/watch?v=JJQMWiOvhzI)

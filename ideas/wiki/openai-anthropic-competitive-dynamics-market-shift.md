@@ -320,7 +320,7 @@ Claude Mythosなどの進化で対抗：
 - 2026-05-12: [AI企業が「受託」を始めた日。エンジニア、PM、デザイナーはどうこの先生きのこるか](https://note.com/fladdict/n/nd42977e5443e)
 - 2026-07-27: [【「Claude Fable 5」「GPT‑5.6」に性能で肉薄】「Kimi K](https://www.youtube.com/watch?v=L5LATULmdJo)
 - 2026-08-02: [XユーザーのSatya Nadellaさん: 「Frontier Diffusi](https://x.com/satyanadella/status/2080329851127669104)
-- 2026-08-02: [【Kimi K3ショックで米国AIが分裂】NVIDIA CEO「オープンモデル禁](https://youtu.be/HyoYUiVO4k?si=GwAP5FWrAVsyMF1)
+- 2026-08-02: [【Kimi K3ショックで米国AIが分裂】NVIDIA CEO「オープンモデル禁](https://youtu.be/HyoYUiVOt4k?si=GwAP5FWrAVsyMF1)
 - 2026-10-03: [【「Gemini 4 Argon」まだ“本命”じゃない】「Googleは脱落して](https://www.youtube.com/watch?v=_Ef0j-gpLgs)
 - 2026-11-01: [【「134兆円」国家予算超え“AI投資”の賭け】「人類はまだClaudeを使いこ](https://www.youtube.com/watch?v=y7NAjBZjm9k)
 - 2026-11-17: [【ジェンスン・フアンCEO電撃辞任「もうNVIDIAじゃない」今井翔太】AI界は](https://www.youtube.com/watch?v=-a2I9CPwrS8)

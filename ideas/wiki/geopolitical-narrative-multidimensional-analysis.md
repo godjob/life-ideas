@@ -92,6 +92,6 @@ tags: [地政学, ナラティブ, アンラーン, 5次元分析, エリート�
 ## 更新履歴
 - 2026-05-20: [「日本は情けない！」米中AIスタートアップ最新事情│AI時代の行く末はユートピアか？ディストピアか？【伝説のエンジニア 中島聡 × POSTS代表 梶谷健人】](https://www.youtube.com/watch?v=D_M--6UThDM)
 - 2026-04-13: [【日本人が知らない世界のエリートの学び方】地政学とは／物語（ナラティブ）のパワー／AI時代に好奇心が必要な理由／アンラーンとは／スーパーエリートが集う「問いを立てる会」／田村耕太郎](https://www.youtube.com/watch?v=GjxE7LMUy1c)
-- 2026-08-02: [【Kimi K3ショックで米国AIが分裂】NVIDIA CEO「オープンモデル禁](https://youtu.be/HyoYUiVO4k?si=GwAP5FWrAVsyMF1)
+- 2026-08-02: [【Kimi K3ショックで米国AIが分裂】NVIDIA CEO「オープンモデル禁](https://youtu.be/HyoYUiVOt4k?si=GwAP5FWrAVsyMF1)
 - 2026-12-09: [【中国は倒れない。中国崩壊論への警鐘と日本の戦略】「日本の90年代」との違い／3](https://www.youtube.com/watch?v=KVAo0_XpxmQ)
 - 2026-12-14: [【G20展望。日本に試練の1月】主は米中、他国は「背景」／議題は3つ／招待国はト](https://www.youtube.com/watch?v=TKB4ss8qlZY)

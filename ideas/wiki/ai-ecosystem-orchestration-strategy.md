@@ -29,4 +29,4 @@ AI技術の急速な進化と地政学的な競争を考慮すると、AIモデ�
 
 ## 更新履歴
 - 2026-08-02: [XユーザーのSatya Nadellaさん: 「Frontier Diffusi](https://x.com/satyanadella/status/2080329851127669104)
-- 2026-08-02: [【Kimi K3ショックで米国AIが分裂】NVIDIA CEO「オープンモデル禁](https://youtu.be/HyoYUiVO4k?si=GwAP5FWrAVsyMF1)
+- 2026-08-02: [【Kimi K3ショックで米国AIが分裂】NVIDIA CEO「オープンモデル禁](https://youtu.be/HyoYUiVOt4k?si=GwAP5FWrAVsyMF1)

@@ -52,6 +52,6 @@ AI技術の急速な進化と普及に伴い、企業はAIモデルの導入に�
 - [日本のAI投資規模と国際比較：1桁少ない現状と個人・組織の対応](ai-investment-scale-japan-vs-global.md): 日本のAI投資の現状と、国際競争力を確保するための課題について解説。
 
 ## 更新履歴
-- 2026-08-02: [【Kimi K3ショックで米国AIが分裂】NVIDIA CEO「オープンモデル禁](https://youtu.be/HyoYUiVO4k?si=GwAP5FWrAVsyMF1)
+- 2026-08-02: [【Kimi K3ショックで米国AIが分裂】NVIDIA CEO「オープンモデル禁](https://youtu.be/HyoYUiVOt4k?si=GwAP5FWrAVsyMF1)
 - 2026-08-02: [【ハイテク株直撃】中国AIショック Kimi K3が変えるAI勢力図／アメリカの](https://youtu.be/JdJpuUDv8dU?si=A-TivYq_KMGXkxc_)
 - 2026-10-22: [【情報漏洩は「まだ序の口」】「AI対AI」の迎撃体制に移行せよ／企業がすべきAI](https://www.youtube.com/watch?v=kx7eZDf2UNU)
