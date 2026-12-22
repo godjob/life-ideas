@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T21:32:11+09:00",
+  "generatedAt": "2026-12-22T22:03:47+09:00",
   "weekly": {
-    "commitCount": 32,
+    "commitCount": 33,
     "byDay": [
       {
         "date": "2026-12-16",
@@ -29,19 +29,23 @@
       },
       {
         "date": "2026-12-22",
-        "count": 6
+        "count": 7
       }
     ]
   },
   "byDirectory": {
-    "scrap": 8,
+    "scrap": 9,
     "ideas": 0,
     "health": 8,
     "books": 2,
     "portfolio": 0,
-    "other": 35
+    "other": 34
   },
   "recentCommits": [
+    {
+      "date": "2026-12-22",
+      "message": "scrap: 保存済みの英語記事29件を全文訳"
+    },
     {
       "date": "2026-12-22",
       "message": "pre-commit: 英語のままの記事をコミットさせない"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-22",
       "message": "news: 2026-12-22 記事まとめを自動生成"
-    },
-    {
-      "date": "2026-12-22",
-      "message": "CLAUDE.md・rules: 実装とずれた記述を修正（prompt-audit）"
     }
   ]
 }
