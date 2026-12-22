@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T19:20:20+09:00",
+  "generatedAt": "2026-12-22T20:25:25+09:00",
   "weekly": {
-    "commitCount": 28,
+    "commitCount": 29,
     "byDay": [
       {
         "date": "2026-12-16",
@@ -29,19 +29,23 @@
       },
       {
         "date": "2026-12-22",
-        "count": 2
+        "count": 3
       }
     ]
   },
   "byDirectory": {
     "scrap": 8,
     "ideas": 0,
-    "health": 9,
+    "health": 8,
     "books": 2,
     "portfolio": 0,
-    "other": 33
+    "other": 32
   },
   "recentCommits": [
+    {
+      "date": "2026-12-22",
+      "message": "news: 2026-12-22 記事まとめを自動生成"
+    },
     {
       "date": "2026-12-22",
       "message": "CLAUDE.md・rules: 実装とずれた記述を修正（prompt-audit）"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-21",
       "message": "scrap: 2026-12-21 【物理学が激変!?】天才・野村泰紀が明かす研究最前"
-    },
-    {
-      "date": "2026-12-21",
-      "message": "news: 2026-12-21 記事まとめを自動生成"
     }
   ]
 }
