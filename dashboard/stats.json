@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T23:17:20+09:00",
+  "generatedAt": "2026-12-22T23:17:32+09:00",
   "weekly": {
-    "commitCount": 40,
+    "commitCount": 41,
     "byDay": [
       {
         "date": "2026-12-16",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-22",
-        "count": 14
+        "count": 15
       }
     ]
   },
@@ -39,9 +39,13 @@
     "health": 8,
     "books": 2,
     "portfolio": 0,
-    "other": 39
+    "other": 40
   },
   "recentCommits": [
+    {
+      "date": "2026-12-22",
+      "message": "clips: Gemma 4 ガイドの要約本文に残っていたライセンスの誤りを修正"
+    },
     {
       "date": "2026-12-22",
       "message": "wiki/clips: Gemma 4 のライセンスと OpenClaw の説明の誤りを修正"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-22",
       "message": "wiki: 今井翔太氏の動画の取り込みで落ちた知見を復元し、記述を修正"
-    },
-    {
-      "date": "2026-12-22",
-      "message": "scrap: 2026-12-22 【最強はアンソロピック、でもGoogleが最も有利"
     }
   ]
 }
