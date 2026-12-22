@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T22:03:47+09:00",
+  "generatedAt": "2026-12-22T22:21:09+09:00",
   "weekly": {
-    "commitCount": 33,
+    "commitCount": 34,
     "byDay": [
       {
         "date": "2026-12-16",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-22",
-        "count": 7
+        "count": 8
       }
     ]
   },
@@ -42,6 +42,10 @@
     "other": 34
   },
   "recentCommits": [
+    {
+      "date": "2026-12-22",
+      "message": "clips: 重複2件を整理し、Kimi K3 動画の URL を修正"
+    },
     {
       "date": "2026-12-22",
       "message": "scrap: 保存済みの英語記事29件を全文訳"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-22",
       "message": "rules/scrap: 英語記事は git scrap の前に全文訳すると明記"
-    },
-    {
-      "date": "2026-12-22",
-      "message": "news: 2026-12-22 記事まとめを自動生成"
     }
   ]
 }
