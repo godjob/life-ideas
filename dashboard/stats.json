@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T07:19:02+09:00",
+  "generatedAt": "2026-12-22T19:20:20+09:00",
   "weekly": {
-    "commitCount": 26,
+    "commitCount": 28,
     "byDay": [
       {
         "date": "2026-12-16",
@@ -29,19 +29,27 @@
       },
       {
         "date": "2026-12-22",
-        "count": 0
+        "count": 2
       }
     ]
   },
   "byDirectory": {
     "scrap": 8,
     "ideas": 0,
-    "health": 11,
+    "health": 9,
     "books": 2,
     "portfolio": 0,
     "other": 33
   },
   "recentCommits": [
+    {
+      "date": "2026-12-22",
+      "message": "CLAUDE.md・rules: 実装とずれた記述を修正（prompt-audit）"
+    },
+    {
+      "date": "2026-12-22",
+      "message": "朝刊: 2026-12-22 Morning Edition生成"
+    },
     {
       "date": "2026-12-21",
       "message": "dashboard v1.80: Clips に「📝 メモ」だけを並べる表示を追加"
@@ -53,14 +61,6 @@
     {
       "date": "2026-12-21",
       "message": "news: 2026-12-21 記事まとめを自動生成"
-    },
-    {
-      "date": "2026-12-21",
-      "message": "clips: Elad Gil の記事から考えた「AIの1%側」に入る行動をメモ・CLAUDE.md: 本の問いの確認を毎回の実行後に"
-    },
-    {
-      "date": "2026-12-21",
-      "message": "scrap: 2026-12-21 【AIの最大のリスクは、AIが止まることだ】AIな"
     }
   ]
 }
