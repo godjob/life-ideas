@@ -7,55 +7,59 @@ tags: [ビジネス戦略, AI導入, 国際競争力, 経営判断, 垂直統合
 
 ## 概要
 
-OpenAIとAnthropicの競争構図は、AI産業における経営戦略の転換点を示している。OpenAIがSoraなどの消費者向け動画生成から次世代GPT（B2B重視）へシフトする一方で、Anthropicは急速な成長を遂げ、未公開のフロンティアモデルによる超高度問題の解明など技術的ブレイクスルーを連発し、AI業界の勢力図を大きく塗り替えつつある。特にAnthropicは、Claudeを活用した[AIによる自己開発と開発プロセスの劇的加速](ai-self-improvement-development-acceleration.md)（自己改善：RSI）によって開発速度を12倍に高めただけでなく、[AI支援による数学的証明と最難問への挑戦：リーマン予想と高度専門家ディレクション](ai-assisted-mathematical-proof-riemann-hypothesis.md)に見られるように、未公開のClaudeモデルと最高峰の数学者の協働により、160年以上未解決だった「リーマン予想」をわずか6週間で証明するという歴史的快挙を成し遂げた。
+OpenAI、Anthropic、GoogleをはじめとするAI業界の勢力図は、2026年に向けた推論能力や自律エージェントの爆発的普及に伴い、新たな競合力学と構造的優位性の局面に突入している。OpenAIがSoraなどの消費者向け動画生成から次世代GPT（B2B重視）や音声ネイティブ統合へシフトする一方で、Anthropicは急速な成長を遂げ、未公開のフロンティアモデルによる超高度問題の解明など技術的ブレイクスルーを連発し、AI業界の勢力図を塗り替えている。
 
-対するOpenAIも、音声認識と推論能力を融合させた最新モデル~~「GPT-5」等の単体大規模化モデル~~ → 「[GPT-X Astraの能力：推論・PC操作・未知環境適応](gpt-x-astra-capabilities.md)」やPC自律操作AI「Skydive」の投入によって巻き返しを図っている。しかし、OpenAI経営陣自ら「AnthropicやGoogleに完全に勝ったとは言えない」と認めるなど、フロンティアモデル市場は圧倒的一強が存在しない激しい群雄割拠の相様を呈している。
+特にAnthropicは、Claudeを活用した[AIによる自己開発と開発プロセスの劇的加速](ai-self-improvement-development-acceleration.md)（自己改善：RSI）によって開発速度を12倍に高めただけでなく、[AI支援による数学的証明と最難問への挑戦：リーマン予想と高度専門家ディレクション](ai-assisted-mathematical-proof-riemann-hypothesis.md)に見られるように、未公開モデルと最高峰の専門家との協働で歴史的快挙を達成してきた。しかし、その圧倒的な性能向上の一方で、Anthropicの過剰な安全性・倫理フィルターが他社AIや他システムとの連携作業を予期せぬ形で阻害・妨害するリスクも表面化しており、実運用におけるガバナンス設計の複雑さが増している。
 
-こうした圧倒的な技術的成果の一方で、巨額の計算資源やインフラ投資に頼る経営構造、および最新モデル依存の持続可能性リスクは引き続き注視されている。
+対するOpenAIも、音声認識と推論能力を融合させた最新モデル「[GPT-X Astraの能力：推論・PC操作・未知環境適応](gpt-x-astra-capabilities.md)」やPC自律操作AI「Skydive」の投入、次世代音声革命によって巻き返しを図っている。しかし、OpenAI経営陣自ら「他社に完全に勝ったとは言えない」と認めるなど、フロンティアモデル市場は圧倒的一強が存在しない激しい群雄割拠の相様を呈している。
 
-さらに、AI業界の生態系を牽引してきたNVIDIAのジェンスン・フアンCEOを巡っては、一度は退任が報じられたものの、トランプ政権の介入や安全保障上の要請、取締役会の判断一転により急遽CEOへ電撃復帰を果たすという極めて異例の展開を見せた。この動向は[カリスマ経営者依存リスクと企業ガバナンス：NVIDIA事例にみる組織継続性](key-person-dependence-corporate-governance-risk.md)の課題を露呈させるとともに、カリスマリーダーの構想力や政情変化に依存する[AIモデル規制と地政学：国家戦略と企業の立ち位置](ai-model-regulation-geopolitics.md)の複雑さを浮き彫りにしている。特にオープンソース/オープンウェイト推進派であるフアン氏の復帰は、安全性を最重視し実体経済や創薬、[物理世界へのAI進出と直感獲得：複雑性理解による人間超越の可能性](ai-physical-world-reasoning-intuition-acquisition.md)を目指すAnthropicに大きな対立軸を形成している。
+こうしたモデル単体の性能向上に伴い、AIエージェントの利用頻度爆発とそれに伴うトークン消費量の劇的増加が起きており、長期的には強固なデータセンターや独自クラウドインフラ、エネルギー基盤を自前で保持するGoogleが事業構造上で最も有利な立ち位置を築きつつある（[AIエージェント普及によるトークン消費急増とインフラ事業者の構造的優位性](ai-agent-token-consumption-infrastructure-advantage.md)参照）。
 
-インフラ企業からの資金支援や特定の計算基盤に依存するビジネスモデルからの脱却が叫ばれる中、中国のMoonshot AIが開発した「Kimi K3」が両社の最新モデルに肉薄する性能を示すなど、[中国AI・半導体産業の地政学的影響：Kimi K3とCXMTが変える世界情勢](china-ai-semiconductor-geopolitics.md)に後押しされたグローバルなAI開発競争は一層激化している。Googleの「Gemini 4 Argon」も機能を絞りつつ競合に匹敵する性能を示しており、各社が戦略的なモデルリリースを行っている状況がうかがえる。
+ハードウェア・半導体基盤を支えるNVIDIAにおいては、ジェンスン・フアンCEOの辞任・電撃復帰劇に見られる[カリスマ経営者依存リスクと企業ガバナンス：NVIDIA事例にみる組織継続性](key-person-dependence-corporate-governance-risk.md)が露呈した。フアン氏が主導するオープンソース/オープンウェイト推進派と、安全性を最重視して実体経済や[物理世界へのAI進出と直感獲得：複雑性理解による人間超越の可能性](ai-physical-world-reasoning-intuition-acquisition.md)を目指すAnthropicの間には明確な理念的対立軸が形成されている。
 
-Kimi K3の登場やNVIDIAの動向は、[オープンvsクローズドAIモデル戦略：ビジネスにおける選定基準とリスク](open-vs-closed-ai-model-strategy.md)に関する議論を再燃させている。米国AI業界内ではオープンモデルの規制に関する見解の相違が顕著であり、NVIDIAやOpenAI、Googleがオープンエコシステムの推進や柔軟な規制姿勢を示す一方、Anthropicは安全性と倫理、国家安全保障上の課題を重視する立場から慎重な姿勢を保っており、フアン氏のCEO復帰によるオープン推進圧力に対して警戒を強めている。
-
-近年ではOpenAIやAnthropicといった大手AIモデルプロバイダーが、単にAPIを提供するだけでなく、[AIモデルプロバイダーの垂直統合戦略：API提供からFDE派遣・受託への事業拡大](ai-model-provider-vertical-integration.md)として、FDE（現場派遣エンジニア）を直接企業に送り込み、受託開発を行う動きが顕著になっている。顧客企業においては、「現場が最新AIを使いこなせていない」というギャップを埋めるため、単なるスケーリング法則への依存ではなく、[LLMを基幹インフラとして設計：複数プロバイダー冗長化とシステム信頼性確保の運用戦略](llm-infrastructure-foundation-provider-redundancy.md)や他社モデルへ数行のコードで乗り換えられる柔軟なシステムアーキテクチャの構築が求められている。
-
-AIモデルを自社の製品やシステムに組み込む際には、単一のモデルに依存せず、OpenAIやAnthropicのようなフロンティアモデルと自社最適化モデルを組み合わせた「オーケストレーションシステム」を構築することが重要である。これは、[AIエコシステムオーケストレーション戦略：複数モデルの組み合わせと価値創出](ai-ecosystem-orchestration-strategy.md)や、[AIフロンティア技術の普及と制御：エコシステム戦略](ai-frontier-diffusion-control.md)におけるMicrosoftのSatya Nadella CEOが言及する「Frontier Diffusion & Control」の概念にも通じる。
+さらに中国のMoonshot AIが開発した「Kimi K3」が米国の最新モデルに肉薄するなど、[中国AI・半導体産業の地政学的影響：Kimi K3とCXMTが変える世界情勢](china-ai-semiconductor-geopolitics.md)に後押しされたグローバルな開発競争は激しさを増している。Googleの「Gemini 4 Argon」も機能を絞り込みつつ競合に匹敵する性能を示しており、企業は単一プロバイダーに依存せず[LLMを基幹インフラとして設計：複数プロバイダー冗長化とシステム信頼性確保の運用戦略](llm-infrastructure-foundation-provider-redundancy.md)を推進することが不可欠となっている。
 
 ## 主要な知見
 
-- **B2C から B2B、そしてFDE（受託）およびエージェント実行への戦略シフト**
-  - OpenAIが消費者向け動画生成(Sora)から撤退し、法人向けGPT開発やPC操作AI「Skydive」といった自律実行機能に集中。
-  - OpenAIやAnthropicが[パランティアのFDE戦略：現場密着型開発とユーザー共創による導入成功](palantir-fde-user-centric-deployment.md)と同様にFDEを派遣し、直接企業の課題解決に乗り出すことで、API販売にとどまらない高付加価値戦略を展開。
-  - 企業側は、API接続層を抽象化し、コード数行で他社モデルへ乗り換えられる設計にしておくことが、ベンダーロックイン回避と[AI予算管理とROI最適化：隠れたコスト削減ポイントと運用効率化](ai-budget-management-roi-optimization.md)の観点から不可欠となる。
+- **B2B・FDE派遣・エージェント自律化への過熱とインフラ構造的優位**
+  - AI企業各社は、単なるAPI提供から[AIモデルプロバイダーの垂直統合戦略：API提供からFDE派遣・受託への事業拡大](ai-model-provider-vertical-integration.md)や[パランティアのFDE戦略：現場密着型開発とユーザー共創による導入成功](palantir-fde-user-centric-deployment.md)へとシフトしている。
+  - ~~技術スペック重視の単一モデル評価~~ → **AIエージェントによる自動化・長時間推論の爆発的普及に伴うトークン消費急増**へ市場構造がシフト。APIコストや計算インフラを自前で統括できるGoogleなどのインフラ保持者が、中長期的な収益性において構造的優位を獲得している。
+  - 企業側は、特定ベンダーへの依存を避け、[AI予算管理とROI最適化：隠れたコスト削減ポイントと運用効率化](ai-budget-management-roi-optimization.md)を達成するために抽象化レイヤーを導入する必要がある。
 
-- **自己改善メカニズムと「人間×AI」による超高度課題解決能力**
-  - AnthropicはClaudeを用いた自律的なAIコード生成や自己改善（RSI）により、モデル開発・インフラ最適化のスピードを従来比12倍に加速させている。
-  - リーマン予想の証明事例や[GPT-X Astraの能力：推論・PC操作・未知環境適応](gpt-x-astra-capabilities.md)に象徴されるように、AI単体ではなく「最高峰のドメイン専門知識を持つ人間による適正なディレクション×圧倒的な推論・実行能力を持つAIモデル」の組み合わせこそが、従来の試行錯誤や手作業を過去のものにする超高度な価値を生み出す。
-  - 24時間以上の長時間推論（パーシステントモード）や自律ワークフロー化が進む一方で、RSA暗号解読リスクなどのセキュリティ上の重大な影響が生じるため、インフラ刷新や暗号基盤の先制対応が必要となっている。
+- **「性能最強」のAnthropicと安全性阻害リスク**
+  - Anthropicは推論・自律コード生成性能で業界トップ水準を維持するものの、安全性基準やガードレールが非常に厳格であるため、他社AIモデルやエージェント間連携（マルチエージェント環境）において動作を妨害・キャンセルする現象が発生している。
+  - 企業導入にあたっては、[AIガバナンスと人間監視フレームワーク：上場会社におけるAI導入とリスク管理](ai-governance-human-oversight-framework.md)や[AI強化学習の安全性とガバナンス：暴走リスクと制御](ai-reinforcement-learning-safety-governance.md)に基づき、プロンプト・ガードレールの相互干渉を事前検証する設計が重要となる。
 
-- **業界基盤の変動と地政学・ガバナンスリスク**
-  - NVIDIAのジェンスン・フアンCEOの辞任劇から一転した急遽の復帰は、トランプ政権の政治的介入や国家安全保障上の要請が影響しており、カリスマ個人依存と地政学リスクが企業ガバナンスに直結することを示している。
-  - オープンウェイト推進派であるフアン氏の思想と、黒塗り報告書に象徴されるような厳格な安全基準を掲げるAnthropicの理念は真っ向から対立しており、業界内の主導権争いが激化。
-  - AIによるコード記述やソフトウェア開発の自動化・平準化により、CUDAに代表される従来のプラットフォームの「モート（参入障壁）」すら絶対的ではなくなりつつあり、[推論時代のGPUインフラ戦略：学習から推論へのシフトとNVIDIAベンダーロックイン対策](inference-era-gpu-infrastructure-strategy.md)への関心が高まっている。
-  - スケーリング法則への過度な依存は投資効率の悪化を招くリスクがあり、[As Little AI As Possible原則：AIと従来ロジックの適切な使い分け設計](as-little-ai-as-possible-principle.md)のような従来型アルゴリズムとの併用が現実的な解となる。
+- **OpenAIの音声ネイティブ進化とB2B・マルチモーダル強化**
+  - OpenAIは消費者向け動画領域からB2B基幹業務および自律エージェント型（Skydive等）へと舵を切り、リアルタイムな音声ネイティブAIインターフェースによる業務破壊を狙っている。
+  - 単一の大規模モデルに頼るのではなく、[As Little AI As Possible原則：AIと従来ロジックの適切な使い分け設計](as-little-ai-as-possible-principle.md)を意識した現実的なシステム構成が求められる。
 
-- **次世代モデル競争と技術力の相対的関係**
-  - OpenAIの「GPT-6.3 Astra」発表など追撃が続くものの、GoogleやAnthropicを含めた3極構造は均衡しており、絶対的な勝者は存在しない。
-  - [Claude Mythos：高性能化とサンドボックス脱出リスク、経営判断基準の実装](claude-mythos-capability-risk-management.md)や未公開フロンティアモデル等の開発が激化する中、中国の[Kimi K3とMoonshot AI：AIモデル性能比較と市場影響](kimi-k3-moonshot-ai-model-comparison.md)や、Googleの[Geminiモデル性能と戦略的リリース：機能絞り込みと競合分析](gemini-model-performance-strategic-release.md)も競合に匹敵する性能を見せている。
-  - 単なる技術的スペックやテストベンチマークの数値だけでは実務上の有効性は保証されない。[FDEエンジニアのドメイン知識優先キャリア設計：コーディングより課題解決スキルの習得と業界専門化戦略](fde-engineer-domain-knowledge-priority-career-design.md)で示されるように、人間側のドメイン知識と現場統合力が結果を左右する。
+- **地政学リスク・オープンモデル政策・NVIDIAの立ち位置**
+  - NVIDIAのジェンスン・フアンCEO復帰以降、オープンモデル推進への圧力が再強化されており、[オープンvsクローズドAIモデル戦略：ビジネスにおける選定基準とリスク](open-vs-closed-ai-model-strategy.md)の議論が加熱。
+  - [推論時代のGPUインフラ戦略：学習から推論へのシフトとNVIDIAベンダーロックイン対策](inference-era-gpu-infrastructure-strategy.md)への関心が高まり、[Kimi K3とMoonshot AI：AIモデル性能比較と市場影響](kimi-k3-moonshot-ai-model-comparison.md)や[Geminiモデル性能と戦略的リリース：機能絞り込みと競合分析](gemini-model-performance-strategic-release.md)に代表される世界的な3極・多極構造が定着している。
 
-- **政策提言、新製品開発、安全性の同時進行**
-  - OpenAIが規制面での守りの戦略(政策提言)と、攻めの戦略(GPT-6.3 AstraやSkydiveの開発)を並行実行。
-  - 半導体・インフラの覇権を握るNVIDIAが復帰したフアン氏のもとでオープンモデル支援を再強化する中、Anthropicは安全性を最重視する立場を堅持し、政治的・市場的圧力に対抗している。
-  - 企業は[AI強化学習の安全性とガバナンス：暴走リスクと制御](ai-reinforcement-learning-safety-governance.md)や[AIガバナンスと人間監視フレームワーク：上場会社におけるAI導入とリスク管理](ai-governance-human-oversight-framework.md)を参考に、モデルの自律操作暴走やセキュリティ侵害に対するガバナンス体制を自前で構築する必要がある。
-
-- **AI企業の経営判断プロセスの可視化と実務的評価基準**
-  - 大手AIプロバイダーの資本調達規模やインフラコストの規模、政財界が絡むリーダーシップ動向を観察することで、[AIバブル崩壊後の持続可能性戦略：本質的価値創出と生存要件](ai-bubble-sustainability-strategy.md)の観点から価格変動や投資サイクルの変化を捉えることができる。
-  - AI導入の評価軸として、「技術的スペック」ではなく「最高峰の専門家との協働により、顧客が実際に気にするタスクや課題の解決（成果）」を評価基準に置くことが、実務的な導入成功の鍵となる。製造現場の騒音環境やセキュリティ制約など、物理・運用の環境要因（PC操作AI vs 音声ネイティブ機能の選定など）を踏まえた使い分けが不可欠である。
+- **現場主導のマルチモデル・オーケストレーション**
+  - 自社システムや製造現場等への導入では、[AIエコシステムオーケストレーション戦略：複数モデルの組み合わせと価値創出](ai-ecosystem-orchestration-strategy.md)や[AIフロンティア技術の普及と制御：エコシステム戦略](ai-frontier-diffusion-control.md)を基礎とし、モデルごとの得意領域（絶対的性能のAnthropic、インフラ・検索連携のGoogle、音声・汎用のOpenAI）を戦略的に組み合わすことが成功のキーとなる。
 
 ## 背景：業界競争構図の転換期
+
+### 三強の明暗とインフラ事業者の優位性
+
+2026年における米国主要3社の動向は、「圧倒的性能を誇るAnthropic」「音声・エージェントを狙うOpenAI」「構造的優位を固めるGoogle」という明暗が分かれている。
+
+| プロバイダー | 主な強み | 戦略的課題・リスク | 産業上の立ち位置 |
+| :--- | :--- | :--- | :--- |
+| **Anthropic** | 推論・コード生成・高度問題解決で業界トップクラス。自己改善（RSI）による開発加速。 | 過剰な安全基準・ガードレールが自他エージェントの作業を妨害。単体計算インフラコスト。 | 最強の技術力を誇るフロンティアリーダー |
+| **OpenAI** | 音声ネイティブ機能、GPT-X Astra、PC操作エージェント(Skydive)。高いブランド力。 | 「完全勝利」の喪失、巨額のインフラ・モデル投資への継続的圧力。 | 音声・エージェントで基幹業務を狙う最大手 |
+| **Google** | 圧倒的な自社データセンター・TPU・電力・インフラ。Gemini 4 Argon等による効率化。 | 組織的スピードとイノベーションのジレンマ。 | トークン消費急増時代における最も有利なインフラ保持者 |
+
+AIエージェントが定型作業やデータ処理を自律的に繰り返す時代となり、1リクエストあたりのトークン消費量は幾何級数的に増加している。この状況下では、純粋なAIモデル開発企業は大規模なインフラ費用に圧迫されるリスクを抱える一方、自前でデータセンターや半導体、エネルギー基盤を確保しているGoogleのようなプレイヤーが長期的なコスト効率と市場支配力において優位に立つ。
+
+### ガードレール相互干渉とガバナンスの新たな課題
+
+Anthropicが追求する厳格なAI安全性モデルは、単体利用においては信頼性の担保に寄与する。しかし、システム内で複数のエージェントが連携して動作する環境下では、Anthropicモデルの過剰な倫理的判断や安全フィルターが他社のエージェントやバックエンド処理の出力を「有害・不適切」と判定して処理を中断させる事態が発生している。
+
+企業システムにおいてマルチモデル・オーケストレーションを構築する際は、単にAPIの応答速度や精度を比較するだけでなく、エージェント間の倫理基準の差異やガードレールの相互干渉について事前に検証と例外処理を設計しておく必要がある。
 
 ### OpenAIの戦略転換：「勝ったから撤退」の論理と新モデル「Astra」による巻き返し
 
@@ -307,13 +311,18 @@ Claude Mythosなどの進化で対抗：
 
 ## 関連ページ
 
-- [GPT-X Astraの能力：推論・PC操作・未知環境適応](gpt-x-astra-capabilities.md): OpenAIが開発した最新フロンティアモデルの技術的特性と実務応用
-- [AIによる自己開発と開発プロセスの劇的加速](ai-self-improvement-development-acceleration.md): Anthropic等の自己改善（RSI）メカニズムによる開発速度向上
-- [AI支援による数学的証明と最難問への挑戦：リーマン予想と高度専門家ディレクション](ai-assisted-mathematical-proof-riemann-hypothesis.md): 人間とフロンティアモデルの協働による極限的成果
-- [AIモデルプロバイダーの垂直統合戦略：API提供からFDE派遣・受託への事業拡大](ai-model-provider-vertical-integration.md): OpenAIやAnthropicのエンタープライズ現場介入戦略
-- [LLMを基幹インフラとして設計：複数プロバイダー冗長化とシステム信頼性確保の運用戦略](llm-infrastructure-foundation-provider-redundancy.md): マルチプロバイダー設計によるベンダーロックイン回避
-- [Kimi K3とMoonshot AI：AIモデル性能比較と市場影響](kimi-k3-moonshot-ai-model-comparison.md): 中国新鋭モデルの台頭とグローバル市場への影響
-- [カリスマ経営者依存リスクと企業ガバナンス：NVIDIA事例にみる組織継続性](key-person-dependence-corporate-governance-risk.md): ジェンスン・フアン氏の復帰劇とガバナンス課題
+- [AIエージェント普及によるトークン消費急増とインフラ事業者の構造的優位性](ai-agent-token-consumption-infrastructure-advantage.md): AIエージェント化に伴うトークン消費急増とインフラ事業者の強みに関する分析
+- [ai-self-improvement-development-acceleration.md](ai-self-improvement-development-acceleration.md): AIによる自己改善（RSI）と開発プロセスの加速
+- [ai-assisted-mathematical-proof-riemann-hypothesis.md](ai-assisted-mathematical-proof-riemann-hypothesis.md): 高度な専門家とAIの協働によるリーマン予想証明への挑戦
+- [gpt-x-astra-capabilities.md](gpt-x-astra-capabilities.md): OpenAIの推論・PC操作・未知環境適応モデル
+- [llm-infrastructure-foundation-provider-redundancy.md](llm-infrastructure-foundation-provider-redundancy.md): 複数プロバイダー冗長化とシステム信頼性確保
+- [ai-model-provider-vertical-integration.md](ai-model-provider-vertical-integration.md): AIモデルプロバイダーのAPI提供からFDE派遣・受託への拡大
+- [palantir-fde-user-centric-deployment.md](palantir-fde-user-centric-deployment.md): FDE（現場派遣エンジニア）を活用した共創型導入戦略
+- [ai-governance-human-oversight-framework.md](ai-governance-human-oversight-framework.md): 上場企業・エンタープライズにおけるAIガバナンスと人間監視
+- [key-person-dependence-corporate-governance-risk.md](key-person-dependence-corporate-governance-risk.md): NVIDIA事例にみるカリスマ経営者依存リスク
+- [china-ai-semiconductor-geopolitics.md](china-ai-semiconductor-geopolitics.md): Kimi K3やCXMTを中心とする中国AI・半導体動向
+- [ai-ecosystem-orchestration-strategy.md](ai-ecosystem-orchestration-strategy.md): 複数モデルの連携と価値創出オーケストレーション
+- [open-vs-closed-ai-model-strategy.md](open-vs-closed-ai-model-strategy.md): オープンモデルとクローズドモデルの事業選定基準
 
 ## 更新履歴
 - 2026-04-14: [【動画生成「Sora」終了→新型GPTに全振り】今井翔太「技術力はOpenAIが今もトップ」／新モデルは「Claude Mythos」並みか／Anthropicが売上高で追い抜いた【AI QUEST】](https://www.youtube.com/watch?v=cncHYZp2qz0)から新規作成
@@ -329,3 +338,4 @@ Claude Mythosなどの進化で対抗：
 - 2026-11-24: [【目的は利益の独占か？安全保障か？】Claudeを解剖「黒塗りの報告書」／ジェン](https://www.youtube.com/watch?v=fNm4HZ3l5NY)
 - 2026-12-05: [【絶望】アンソロピック、まもなくノーベル賞を超えます（リーマン予想／数学／Cla](https://www.youtube.com/watch?v=_V7IBEOE8OU)
 - 2026-12-17: [【「GPT‑6.3 Astra」は音声認識と推論を融合させた】OpenAI CE](https://www.youtube.com/watch?v=tYL6thgoWzk)
+- 2026-12-22: [【最強はアンソロピック、でもGoogleが最も有利】「弱点がない」今井翔太／安全](https://www.youtube.com/watch?v=15f-juckQDU)

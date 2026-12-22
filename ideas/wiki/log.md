@@ -1,5 +1,9 @@
 # Wiki 更新ログ
 
+## [2026-12-22] ingest | 【最強はアンソロピック、でもGoogleが最も有利】「弱点がない」今井翔太／安全性のClaudeがG
+- 更新ページ: [OpenAI vs Anthropic：競争力学とB2B戦略シフト、次世代モデル競争の経営戦略](openai-anthropic-competitive-dynamics-market-shift.md), [マルチエージェントパイプラインのエラーハンドリングとチェックポイント：信頼性高い自動化の実装パターン](multi-agent-pipeline-error-handling-checkpoint.md), [推論時代のGPUインフラ戦略：学習から推論へのシフトとNVIDIAベンダーロックイン対策](inference-era-gpu-infrastructure-strategy.md), [AIエージェント普及によるトークン消費急増とインフラ事業者の構造的優位性](ai-agent-token-consumption-infrastructure-advantage.md)
+- 出典: [【最強はアンソロピック、でもGoogleが最も有利】「弱点がない」今井翔太／安全](https://www.youtube.com/watch?v=15f-juckQDU)
+
 ## [2026-12-21] ingest | 【物理学が激変!?】天才・野村泰紀が明かす研究最前線／「リーマン予想」を解くAIの衝撃／2029年フ
 - 更新ページ: [AI支援による数学的証明と最難問への挑戦：リーマン予想と高度専門家ディレクション](ai-assisted-mathematical-proof-riemann-hypothesis.md), [フィジカルAIと日本の標準化戦略：米中覇権争いにおける下層インターフェース統一による競争力構築](physical-ai-hardware-standardization-strategy.md)
 - 出典: [【物理学が激変!?】天才・野村泰紀が明かす研究最前線／「リーマン予想」を解くAI](https://www.youtube.com/watch?v=T8hyfm3wodQ)
