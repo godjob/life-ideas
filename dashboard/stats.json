@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T22:21:09+09:00",
+  "generatedAt": "2026-12-22T22:40:42+09:00",
   "weekly": {
-    "commitCount": 34,
+    "commitCount": 35,
     "byDay": [
       {
         "date": "2026-12-16",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-22",
-        "count": 8
+        "count": 9
       }
     ]
   },
@@ -39,9 +39,13 @@
     "health": 8,
     "books": 2,
     "portfolio": 0,
-    "other": 34
+    "other": 35
   },
   "recentCommits": [
+    {
+      "date": "2026-12-22",
+      "message": "clips/wiki: 架空の要約（ホリエモン）を削除し、Wiki の根拠のない記述を修正"
+    },
     {
       "date": "2026-12-22",
       "message": "clips: 重複2件を整理し、Kimi K3 動画の URL を修正"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-22",
       "message": "git_scrap: 全文訳していない英語記事があれば何も変更せずに中止する"
-    },
-    {
-      "date": "2026-12-22",
-      "message": "rules/scrap: 英語記事は git scrap の前に全文訳すると明記"
     }
   ]
 }
