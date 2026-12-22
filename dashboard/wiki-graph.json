@@ -393,7 +393,7 @@
       "id": "ai-bubble-sustainability-strategy",
       "label": "AIバブル崩壊後の持続可能性戦略：本質的価値創出と生存要件",
       "group": "AI戦略・社会",
-      "value": 8,
+      "value": 9,
       "tags": [
         "AIバブル",
         "本質的価値",
@@ -522,7 +522,7 @@
       "id": "ai-content-pipeline-differentiation",
       "label": "AIコンテンツ生成パイプラインの差別化戦略",
       "group": "AIエージェント設計",
-      "value": 3,
+      "value": 4,
       "tags": [
         "コンテンツ生成",
         "差別化戦略",
@@ -16760,6 +16760,10 @@
     },
     {
       "from": "multi-agent-pipeline-error-handling-checkpoint",
+      "to": "ai-content-pipeline-differentiation"
+    },
+    {
+      "from": "multi-agent-pipeline-error-handling-checkpoint",
       "to": "claude-managed-agents-cloud-deployment"
     },
     {
@@ -17405,6 +17409,10 @@
     {
       "from": "openai-anthropic-competitive-dynamics-market-shift",
       "to": "ai-assisted-mathematical-proof-riemann-hypothesis"
+    },
+    {
+      "from": "openai-anthropic-competitive-dynamics-market-shift",
+      "to": "ai-bubble-sustainability-strategy"
     },
     {
       "from": "openai-anthropic-competitive-dynamics-market-shift",

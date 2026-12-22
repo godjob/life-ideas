@@ -40,7 +40,7 @@ tags: [自動化, 信頼性確保, 運用自動化, マルチエージェント,
 1. コマンド実行の終了コード確認
 2. 標準出力・標準エラー出力の解析
 3. タイムアウト・リソース枯渇の検出
-4. 安全フィルタ・倫理チェックによる誤停止の検知と迂回ロジック
+4. 安全フィルタ・倫理チェックによる誤停止の検知と、人への確認依頼（フィルタを自動で回避しない）
 5. 結果の妥当性チェック（例：件数が極端に少ない場合）
 ```
 
@@ -235,6 +235,7 @@ CREATE TABLE checkpoints (
 - [Skillのメモリアーキテクチャ：SQLite/JSONによる状態管理と自己参照型ワークフロー自動化](skill-memory-architecture-stateful-workflow.md): チェックポイントを維持・管理するための状態管理技術
 - [マルチエージェントのタスク依存関係管理：製造業システム間の自動調整と競合解消](multi-agent-task-dependency-management.md): タスク依存グラフと競合解消の原則
 - [AI予算管理とROI最適化：隠れたコスト削減ポイントと運用効率化](ai-budget-management-roi-optimization.md): リトライコストやトークン消費の最適化戦略
+- [AIコンテンツ生成パイプラインの差別化戦略](ai-content-pipeline-differentiation.md): コンテンツ生成におけるパイプライン設計の重要性について。
 
 ## 更新履歴
 - 2026-05-31: [AIはAIに管理させる？天才のAIエージェント活用法│自動で選別＆動画作成│エー](https://www.youtube.com/watch?v=H0JfyY-MYFA)
