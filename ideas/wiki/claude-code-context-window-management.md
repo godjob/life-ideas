@@ -21,7 +21,7 @@ Claude Codeの100万トークンコンテキストウィンドウは、大規模
 
 ## コンテキストウィンドウのパラダイムシフト
 
-従来のLLMアーキテクチャでは、コンテキストサイズは制約要因でしたが、Claude 3.5 Sonnetの100万トークン対応により、新しい設計パターンが出現しています。これにより、[Claude Code Agent Teams](claude-code-agent-teams.md)の実装が現実的になり、複数エージェントの並列運用が可能になりました。
+従来のLLMアーキテクチャでは、コンテキストサイズは制約要因でしたが、Claude の多くのモデルが[100万トークンに対応した](https://platform.claude.com/docs/en/build-with-claude/context-windows)ことにより、新しい設計パターンが出現しています。これにより、[Claude Code Agent Teams](claude-code-agent-teams.md)の実装が現実的になり、複数エージェントの並列運用が可能になりました。
 
 ## セッション分割の実装パターン
 
