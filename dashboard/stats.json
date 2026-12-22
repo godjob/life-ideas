@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T23:18:41+09:00",
+  "generatedAt": "2026-12-22T23:26:47+09:00",
   "weekly": {
-    "commitCount": 42,
+    "commitCount": 44,
     "byDay": [
       {
         "date": "2026-12-16",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-22",
-        "count": 16
+        "count": 18
       }
     ]
   },
@@ -39,9 +39,17 @@
     "health": 8,
     "books": 2,
     "portfolio": 0,
-    "other": 41
+    "other": 43
   },
   "recentCommits": [
+    {
+      "date": "2026-12-22",
+      "message": "wiki: AI の料金の計算違いと出典の無い効果の数字を修正"
+    },
+    {
+      "date": "2026-12-22",
+      "message": "git_scrap: 元の見出しが無い短い項目を Wiki に自動で戻さない"
+    },
     {
       "date": "2026-12-22",
       "message": "wiki/clips: Gemma 4 に「RTX 4090 が必須」とする誤りを修正"
@@ -53,14 +61,6 @@
     {
       "date": "2026-12-22",
       "message": "wiki/clips: Gemma 4 のライセンスと OpenClaw の説明の誤りを修正"
-    },
-    {
-      "date": "2026-12-22",
-      "message": "wiki: 過去の書き直しで消えた知見と関連ページを105ページに復元"
-    },
-    {
-      "date": "2026-12-22",
-      "message": "git_scrap: Wiki の更新で黙って消えた知見・関連ページを自動で戻す"
     }
   ]
 }
