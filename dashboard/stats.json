@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T05:38:02+09:00",
+  "generatedAt": "2026-12-23T20:23:08+09:00",
   "weekly": {
-    "commitCount": 39,
+    "commitCount": 41,
     "byDay": [
       {
         "date": "2026-12-17",
@@ -29,19 +29,27 @@
       },
       {
         "date": "2026-12-23",
-        "count": 0
+        "count": 2
       }
     ]
   },
   "byDirectory": {
-    "scrap": 10,
+    "scrap": 8,
     "ideas": 0,
-    "health": 8,
+    "health": 2,
     "books": 2,
     "portfolio": 0,
-    "other": 42
+    "other": 36
   },
   "recentCommits": [
+    {
+      "date": "2026-12-23",
+      "message": "news: 2026-12-23 記事まとめを自動生成"
+    },
+    {
+      "date": "2026-12-23",
+      "message": "朝刊: 2026-12-23 Morning Edition生成"
+    },
     {
       "date": "2026-12-22",
       "message": "wiki: AI の料金の計算違いと出典の無い効果の数字を修正"
@@ -53,14 +61,6 @@
     {
       "date": "2026-12-22",
       "message": "wiki/clips: Gemma 4 に「RTX 4090 が必須」とする誤りを修正"
-    },
-    {
-      "date": "2026-12-22",
-      "message": "clips: Gemma 4 ガイドの要約本文に残っていたライセンスの誤りを修正"
-    },
-    {
-      "date": "2026-12-22",
-      "message": "wiki/clips: Gemma 4 のライセンスと OpenClaw の説明の誤りを修正"
     }
   ]
 }
