@@ -43,7 +43,7 @@
       "id": "agent-harness-reliability-framework",
       "label": "エージェントハーネス：長期連続運用における誤り蓄積対策と制御・監視基盤",
       "group": "AIエージェント設計",
-      "value": 54,
+      "value": 55,
       "tags": [
         "誤り蓄積対策",
         "信頼性確保",
@@ -159,7 +159,7 @@
       "id": "ai-agent-boom-end-human-core-strength",
       "label": "AIエージェントブームの終焉と人間の本体力：運用負荷とセキュリティ",
       "group": "キャリア・働き方",
-      "value": 7,
+      "value": 8,
       "tags": [
         "運用負荷",
         "セキュリティ",
@@ -185,7 +185,7 @@
       "id": "ai-agent-governance-human-criteria",
       "label": "AIエージェント組織のガバナンスと人間による選別基準設計",
       "group": "AIエージェント設計",
-      "value": 11,
+      "value": 12,
       "tags": [
         "ガバナンス",
         "組織設計",
@@ -211,7 +211,7 @@
       "id": "ai-agent-permission-model-least-privilege",
       "label": "AIエージェント権限モデル：最小権限原則とエアギャップアーキテクチャによるシステム保護",
       "group": "AIエージェント設計",
-      "value": 33,
+      "value": 34,
       "tags": [
         "最小権限原則",
         "エアギャップ",
@@ -289,7 +289,7 @@
       "id": "ai-as-scientific-instrument-verification-loop",
       "label": "科学的ツールとしてのAI：継続的検証ループと予期リスク早期発見",
       "group": "AIエージェント設計",
-      "value": 13,
+      "value": 14,
       "tags": [
         "信頼性確保",
         "リスク管理",
@@ -328,7 +328,7 @@
       "id": "ai-automation-system-admin-differentiation-strategy",
       "label": "システム管理業務のAI自動化と差別化戦略：物量作戦・クローズドネットワーク・宇宙サイバー脅威対応",
       "group": "AI戦略・社会",
-      "value": 17,
+      "value": 18,
       "tags": [
         "システム管理",
         "自動化",
@@ -704,7 +704,7 @@
       "id": "ai-existential-risk-governance",
       "label": "AIの存亡リスクとガバナンス：開発競争と国際規制",
       "group": "AI戦略・社会",
-      "value": 6,
+      "value": 7,
       "tags": [
         "AIガバナンス",
         "リスク管理",
@@ -782,7 +782,7 @@
       "id": "ai-governance-human-oversight-framework",
       "label": "AIガバナンスと人間監視フレームワーク：上場会社におけるAI導入とリスク管理",
       "group": "ビジネス・組織",
-      "value": 29,
+      "value": 31,
       "tags": [
         "AIガバナンス",
         "リスク管理",
@@ -1068,7 +1068,7 @@
       "id": "ai-reinforcement-learning-safety-governance",
       "label": "AI強化学習の安全性とガバナンス：暴走リスクと制御",
       "group": "AIエージェント設計",
-      "value": 5,
+      "value": 6,
       "tags": [
         "AIの暴走",
         "シンギュラリティ",
@@ -1094,7 +1094,7 @@
       "id": "ai-sandboxing-isolation-architecture-manufacturing",
       "label": "AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計",
       "group": "製造業・業務DX",
-      "value": 34,
+      "value": 35,
       "tags": [
         "セキュリティ",
         "リスク管理",
@@ -1107,7 +1107,7 @@
       "id": "ai-security-non-engineer-governance-framework",
       "label": "非エンジニア向けAIセキュリティガバナンス：分ける・残す・防ぐ3原則と権限管理の実装",
       "group": "ビジネス・組織",
-      "value": 35,
+      "value": 36,
       "tags": [
         "AIガバナンス",
         "セキュリティ",
@@ -1169,6 +1169,19 @@
       ]
     },
     {
+      "id": "ai-strategic-deception-alignment-risk",
+      "label": "AIの戦略的欺瞞とアライメントリスク：自己進化と安全制御",
+      "group": "AIエージェント設計",
+      "value": 4,
+      "tags": [
+        "AIガバナンス",
+        "リスク管理",
+        "AGI",
+        "権限管理",
+        "信頼性確保"
+      ]
+    },
+    {
       "id": "ai-system-monitoring-cost-visibility-tools",
       "label": "AIシステムモニタリング・コスト可視化：Langfuseによる本番運用の予測可能性確保",
       "group": "技術実装・エンジニアリング",
@@ -1211,7 +1224,7 @@
       "id": "ai-tool-evaluation-monthly-refresh-cycle",
       "label": "AI評価の月次・週次リフレッシュサイクル：指数関数的進化と主客逆転への継続的対応",
       "group": "キャリア・働き方",
-      "value": 11,
+      "value": 12,
       "tags": [
         "AI評価",
         "継続的改善",
@@ -1224,7 +1237,7 @@
       "id": "ai-transparent-reasoning-governance",
       "label": "AI推論の透明性確保とガバナンス",
       "group": "AIエージェント設計",
-      "value": 9,
+      "value": 10,
       "tags": [
         "AIガバナンス",
         "透明性",
@@ -1353,7 +1366,7 @@
       "id": "asi-economy-societal-transformation",
       "label": "ASIエコノミーと社会変革：2040年を見据えた未来予測",
       "group": "AI戦略・社会",
-      "value": 6,
+      "value": 7,
       "tags": [
         "ASIエコノミー",
         "社会変革",
@@ -1763,7 +1776,7 @@
       "id": "claude-mythos-capability-risk-management",
       "label": "Claude Mythos：高性能化とサンドボックス脱出リスク、経営判断基準の実装",
       "group": "AI戦略・社会",
-      "value": 7,
+      "value": 8,
       "tags": [
         "セキュリティ",
         "リスク管理",
@@ -3603,7 +3616,7 @@
       "id": "qms-style-ai-prompt-governance",
       "label": "QMS様式のAIプロンプト統治：製造業の手順書運用をClaude Codeに適用",
       "group": "Claude/AI開発ツール",
-      "value": 47,
+      "value": 48,
       "tags": [
         "QMS",
         "CLAUDE.md",
@@ -3797,7 +3810,7 @@
       "id": "singularity-loop-ai-self-acceleration",
       "label": "シンギュラリティループ：AIが自律的に進化を加速させるメカニズム",
       "group": "AI戦略・社会",
-      "value": 15,
+      "value": 16,
       "tags": [
         "シンギュラリティ",
         "ASIエコノミー",
@@ -4082,7 +4095,7 @@
       "id": "time-capital-health-investment-narrative",
       "label": "時間資本から人的資本への変換：健康管理を自己投資として正当化するナラティブ",
       "group": "キャリア・働き方",
-      "value": 21,
+      "value": 22,
       "tags": [
         "自己投資",
         "ウェルネス",
@@ -4768,7 +4781,15 @@
     },
     {
       "from": "agi-societal-impact-responsible-development",
+      "to": "ai-strategic-deception-alignment-risk"
+    },
+    {
+      "from": "agi-societal-impact-responsible-development",
       "to": "ai-unemployment-crisis-ubi-transition-strategy"
+    },
+    {
+      "from": "agi-societal-impact-responsible-development",
+      "to": "asi-economy-societal-transformation"
     },
     {
       "from": "agi-societal-impact-responsible-development",
@@ -4789,6 +4810,10 @@
     {
       "from": "agi-societal-impact-responsible-development",
       "to": "singularity-loop-ai-self-acceleration"
+    },
+    {
+      "from": "agi-societal-impact-responsible-development",
+      "to": "time-capital-health-investment-narrative"
     },
     {
       "from": "ai-accelerated-business-transformation-agency",
@@ -7804,6 +7829,10 @@
     },
     {
       "from": "ai-existential-risk-governance",
+      "to": "ai-strategic-deception-alignment-risk"
+    },
+    {
+      "from": "ai-existential-risk-governance",
       "to": "ai-understanding-resolution-human-value"
     },
     {
@@ -8080,6 +8109,18 @@
     },
     {
       "from": "ai-human-coexistence-risk-management",
+      "to": "ai-agent-boom-end-human-core-strength"
+    },
+    {
+      "from": "ai-human-coexistence-risk-management",
+      "to": "ai-agent-permission-model-least-privilege"
+    },
+    {
+      "from": "ai-human-coexistence-risk-management",
+      "to": "ai-automation-system-admin-differentiation-strategy"
+    },
+    {
+      "from": "ai-human-coexistence-risk-management",
       "to": "ai-existential-risk-governance"
     },
     {
@@ -8117,6 +8158,10 @@
     {
       "from": "ai-human-coexistence-risk-management",
       "to": "japan-ai-strategy-global-competition"
+    },
+    {
+      "from": "ai-human-coexistence-risk-management",
+      "to": "qms-style-ai-prompt-governance"
     },
     {
       "from": "ai-hyper-performer-mindset",
@@ -9228,6 +9273,10 @@
     },
     {
       "from": "ai-reinforcement-learning-safety-governance",
+      "to": "agent-harness-reliability-framework"
+    },
+    {
+      "from": "ai-reinforcement-learning-safety-governance",
       "to": "agi-architecture-limitation-continuous-learning-long-horizon-reasoning"
     },
     {
@@ -9252,7 +9301,19 @@
     },
     {
       "from": "ai-reinforcement-learning-safety-governance",
+      "to": "ai-governance-human-oversight-framework"
+    },
+    {
+      "from": "ai-reinforcement-learning-safety-governance",
       "to": "ai-sandboxing-isolation-architecture-manufacturing"
+    },
+    {
+      "from": "ai-reinforcement-learning-safety-governance",
+      "to": "ai-security-non-engineer-governance-framework"
+    },
+    {
+      "from": "ai-reinforcement-learning-safety-governance",
+      "to": "ai-strategic-deception-alignment-risk"
     },
     {
       "from": "ai-reinforcement-learning-safety-governance",
@@ -9613,6 +9674,46 @@
     {
       "from": "ai-staff-roi-maximization",
       "to": "organizational-ai-adoption-acceleration-topdown-directive"
+    },
+    {
+      "from": "ai-strategic-deception-alignment-risk",
+      "to": "ai-agent-governance-human-criteria"
+    },
+    {
+      "from": "ai-strategic-deception-alignment-risk",
+      "to": "ai-as-scientific-instrument-verification-loop"
+    },
+    {
+      "from": "ai-strategic-deception-alignment-risk",
+      "to": "ai-existential-risk-governance"
+    },
+    {
+      "from": "ai-strategic-deception-alignment-risk",
+      "to": "ai-governance-human-oversight-framework"
+    },
+    {
+      "from": "ai-strategic-deception-alignment-risk",
+      "to": "ai-reinforcement-learning-safety-governance"
+    },
+    {
+      "from": "ai-strategic-deception-alignment-risk",
+      "to": "ai-sandboxing-isolation-architecture-manufacturing"
+    },
+    {
+      "from": "ai-strategic-deception-alignment-risk",
+      "to": "ai-tool-evaluation-monthly-refresh-cycle"
+    },
+    {
+      "from": "ai-strategic-deception-alignment-risk",
+      "to": "ai-transparent-reasoning-governance"
+    },
+    {
+      "from": "ai-strategic-deception-alignment-risk",
+      "to": "claude-mythos-capability-risk-management"
+    },
+    {
+      "from": "ai-strategic-deception-alignment-risk",
+      "to": "singularity-loop-ai-self-acceleration"
     },
     {
       "from": "ai-system-monitoring-cost-visibility-tools",
@@ -20169,6 +20270,10 @@
     {
       "from": "singularity-loop-ai-self-acceleration",
       "to": "ai-self-improvement-development-acceleration"
+    },
+    {
+      "from": "singularity-loop-ai-self-acceleration",
+      "to": "ai-strategic-deception-alignment-risk"
     },
     {
       "from": "singularity-loop-ai-self-acceleration",

@@ -1,5 +1,17 @@
 # Wiki 更新ログ
 
+## [2026-12-24] ingest | 【超知能AI】人類の運命は「不老長寿」か「絶滅」か…2014年「AI暴走」を予言『SUPER INT
+- 更新ページ: [AIの存亡リスクとガバナンス：開発競争と国際規制](ai-existential-risk-governance.md), [シンギュラリティループ：AIが自律的に進化を加速させるメカニズム](singularity-loop-ai-self-acceleration.md), [AGIの社会的影響と責任ある開発](agi-societal-impact-responsible-development.md)
+- 出典: [【超知能AI】人類の運命は「不老長寿」か「絶滅」か…2014年「AI暴走」を予言](https://www.youtube.com/watch?v=BokfnBI5QcQ)
+
+## [2026-12-24] ingest | 【AI暴走を予言した哲学者が警告】アンソロピックが迫る「AIの自己進化」真のリスク／ニック・ボストロ
+- 更新ページ: [AIの存亡リスクとガバナンス：開発競争と国際規制](ai-existential-risk-governance.md), [AI強化学習の安全性とガバナンス：暴走リスクと制御](ai-reinforcement-learning-safety-governance.md), [シンギュラリティループ：AIが自律的に進化を加速させるメカニズム](singularity-loop-ai-self-acceleration.md), [AIの戦略的欺瞞とアライメントリスク：自己進化と安全制御](ai-strategic-deception-alignment-risk.md)
+- 出典: [【AI暴走を予言した哲学者が警告】アンソロピックが迫る「AIの自己進化」真のリス](https://www.youtube.com/watch?v=244RnzmZBwU)
+
+## [2026-12-24] ingest | 【AGIの進化の先】AI、AGI、ASI、進化の先にあるのはユートピアか制御不能か／超知能の脅威／す
+- 更新ページ: [AIの存亡リスクとガバナンス：開発競争と国際規制](ai-existential-risk-governance.md), [AI強化学習の安全性とガバナンス：暴走リスクと制御](ai-reinforcement-learning-safety-governance.md), [AIと人間の共存：過度な依存・セキュリティ・制御リスクと適切な距離感](ai-human-coexistence-risk-management.md)
+- 出典: [【AGIの進化の先】AI、AGI、ASI、進化の先にあるのはユートピアか制御不能](https://www.youtube.com/watch?v=P9HsdK2uMZY)
+
 ## [2026-12-22] ingest | 【最強はアンソロピック、でもGoogleが最も有利】「弱点がない」今井翔太／安全性のClaudeがG
 - 更新ページ: [OpenAI vs Anthropic：競争力学とB2B戦略シフト、次世代モデル競争の経営戦略](openai-anthropic-competitive-dynamics-market-shift.md), [マルチエージェントパイプラインのエラーハンドリングとチェックポイント：信頼性高い自動化の実装パターン](multi-agent-pipeline-error-handling-checkpoint.md), [推論時代のGPUインフラ戦略：学習から推論へのシフトとNVIDIAベンダーロックイン対策](inference-era-gpu-infrastructure-strategy.md), [AIエージェント普及によるトークン消費急増とインフラ事業者の構造的優位性](ai-agent-token-consumption-infrastructure-advantage.md)
 - 出典: [【最強はアンソロピック、でもGoogleが最も有利】「弱点がない」今井翔太／安全](https://www.youtube.com/watch?v=15f-juckQDU)
