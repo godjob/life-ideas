@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T22:41:58+09:00",
+  "generatedAt": "2026-12-24T22:47:22+09:00",
   "weekly": {
-    "commitCount": 39,
+    "commitCount": 40,
     "byDay": [
       {
         "date": "2026-12-18",
@@ -29,12 +29,12 @@
       },
       {
         "date": "2026-12-24",
-        "count": 3
+        "count": 4
       }
     ]
   },
   "byDirectory": {
-    "scrap": 8,
+    "scrap": 9,
     "ideas": 0,
     "health": 2,
     "books": 3,
@@ -42,6 +42,10 @@
     "other": 36
   },
   "recentCommits": [
+    {
+      "date": "2026-12-24",
+      "message": "scrap: 2026-12-24 【AGIの進化の先】AI、AGI、ASI、進化の先・【AI暴走を予言した哲学者が警告】アンソロピックが・【超知能AI】人類の運命は「不老長寿」か「絶滅」か"
+    },
     {
       "date": "2026-12-24",
       "message": "読書記録: 1件追加・更新"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-23",
       "message": "news: 2026-12-23 記事まとめを自動生成"
-    },
-    {
-      "date": "2026-12-23",
-      "message": "朝刊: 2026-12-23 Morning Edition生成"
     }
   ]
 }
