@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T20:23:09+09:00",
+  "generatedAt": "2026-12-24T22:41:58+09:00",
   "weekly": {
-    "commitCount": 38,
+    "commitCount": 39,
     "byDay": [
       {
         "date": "2026-12-18",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-24",
-        "count": 2
+        "count": 3
       }
     ]
   },
@@ -37,11 +37,15 @@
     "scrap": 8,
     "ideas": 0,
     "health": 2,
-    "books": 2,
+    "books": 3,
     "portfolio": 0,
     "other": 36
   },
   "recentCommits": [
+    {
+      "date": "2026-12-24",
+      "message": "読書記録: 1件追加・更新"
+    },
     {
       "date": "2026-12-24",
       "message": "news: 2026-12-24 記事まとめを自動生成"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-23",
       "message": "朝刊: 2026-12-23 Morning Edition生成"
-    },
-    {
-      "date": "2026-12-22",
-      "message": "wiki: AI の料金の計算違いと出典の無い効果の数字を修正"
     }
   ]
 }
