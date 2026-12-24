@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T05:21:02+09:00",
+  "generatedAt": "2026-12-24T20:23:09+09:00",
   "weekly": {
-    "commitCount": 36,
+    "commitCount": 38,
     "byDay": [
       {
         "date": "2026-12-18",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-24",
-        "count": 0
+        "count": 2
       }
     ]
   },
@@ -39,9 +39,17 @@
     "health": 2,
     "books": 2,
     "portfolio": 0,
-    "other": 35
+    "other": 36
   },
   "recentCommits": [
+    {
+      "date": "2026-12-24",
+      "message": "news: 2026-12-24 記事まとめを自動生成"
+    },
+    {
+      "date": "2026-12-24",
+      "message": "朝刊: 2026-12-24 Morning Edition生成"
+    },
     {
       "date": "2026-12-23",
       "message": "news: 2026-12-23 記事まとめを自動生成"
@@ -53,14 +61,6 @@
     {
       "date": "2026-12-22",
       "message": "wiki: AI の料金の計算違いと出典の無い効果の数字を修正"
-    },
-    {
-      "date": "2026-12-22",
-      "message": "git_scrap: 元の見出しが無い短い項目を Wiki に自動で戻さない"
-    },
-    {
-      "date": "2026-12-22",
-      "message": "wiki/clips: Gemma 4 に「RTX 4090 が必須」とする誤りを修正"
     }
   ]
 }
