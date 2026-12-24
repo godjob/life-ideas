@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T22:47:22+09:00",
+  "generatedAt": "2026-12-24T22:48:32+09:00",
   "weekly": {
-    "commitCount": 40,
+    "commitCount": 41,
     "byDay": [
       {
         "date": "2026-12-18",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-24",
-        "count": 4
+        "count": 5
       }
     ]
   },
@@ -39,9 +39,13 @@
     "health": 2,
     "books": 3,
     "portfolio": 0,
-    "other": 36
+    "other": 37
   },
   "recentCommits": [
+    {
+      "date": "2026-12-24",
+      "message": "clips/wiki: 超知能の動画3件の要約の誤り（絶滅リスク20%の根拠・AGIの時期・発言に無い論点）を修正"
+    },
     {
       "date": "2026-12-24",
       "message": "scrap: 2026-12-24 【AGIの進化の先】AI、AGI、ASI、進化の先・【AI暴走を予言した哲学者が警告】アンソロピックが・【超知能AI】人類の運命は「不老長寿」か「絶滅」か"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-24",
       "message": "朝刊: 2026-12-24 Morning Edition生成"
-    },
-    {
-      "date": "2026-12-23",
-      "message": "news: 2026-12-23 記事まとめを自動生成"
     }
   ]
 }
