@@ -274,6 +274,9 @@
       border-left: 6px solid #e94560; border-radius: 4px;
       padding: 10px 14px; margin: 40px 0 16px;
     }
+    /* PC 幅では列の多い表（Vitals の年別トレンド等）が本文からはみ出さないよう、見出しだけ折り返す。
+       スマホ幅は表が横スクロールするので折り返さない（1文字ずつ折れて読みにくい） */
+    @media (min-width: 769px) { .markdown-body.report-page th[align="right"] { white-space: normal; } }
     .markdown-body.report-page h3 {
       font-size: 1.05rem; color: #1a1a2e; margin: 20px 0 10px;
       padding: 0 0 6px 10px; border-left: 4px solid #1a1a2e; border-bottom: 1px solid #e2e2e8;
@@ -848,7 +851,7 @@
 <script>
   const REPO = 'godjob/life-ideas';
   const BRANCH = 'main';
-  const VERSION = 'v1.81';
+  const VERSION = 'v1.82';
   let currentTab = 'clips';
   let allFiles = [];
   let currentFileIndex = -1;
