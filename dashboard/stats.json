@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T19:27:01+09:00",
+  "generatedAt": "2026-12-25T19:37:47+09:00",
   "weekly": {
-    "commitCount": 51,
+    "commitCount": 53,
     "byDay": [
       {
         "date": "2026-12-19",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-25",
-        "count": 6
+        "count": 8
       }
     ]
   },
@@ -39,9 +39,17 @@
     "health": 2,
     "books": 5,
     "portfolio": 0,
-    "other": 43
+    "other": 45
   },
   "recentCommits": [
+    {
+      "date": "2026-12-25",
+      "message": "verify スキルを追加（公開側の全件照合と、全タブの画面確認）"
+    },
+    {
+      "date": "2026-12-25",
+      "message": "過去の週次まとめ14件を削除（Weekly 廃止に伴う整理）"
+    },
     {
       "date": "2026-12-25",
       "message": "テスト: 保存タブの確認に Weekly の廃止を反映"
@@ -53,14 +61,6 @@
     {
       "date": "2026-12-25",
       "message": "Weekly タブと週次まとめの自動生成を廃止（過去分は scrap/archive/weekly/ へ移動・v1.81）"
-    },
-    {
-      "date": "2026-12-25",
-      "message": "同期: HTTP のエラーページを公開しないよう、git のチェックアウトからコピーする方式に変更"
-    },
-    {
-      "date": "2026-12-25",
-      "message": "scrap: 2026-12-25 News from Google: 2026年に最・知識と知性の分離 賢さはもう頭打ちかもしれない"
     }
   ]
 }
