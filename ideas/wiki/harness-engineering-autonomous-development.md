@@ -1,17 +1,137 @@
+---
+category: AIエージェント設計
+tags: [ハーネスエンジニアリング, 自動改善ループ, Planner, Generator, Evaluator]
+---
 
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200147-BUR 1798165095 2247058419</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+# ハーネスエンジニアリング：Planner-Generator-Evaluator自律開発パターン
+
+## 概要
+
+ハーネスエンジニアリングは、[Claude Code Agent Teams](claude-code-agent-teams.md)などのサブエージェント機能を活用して、Planner（計画）・Generator（生成）・Evaluator（評価）の3つの役割を担うAIエージェントを連携させることで、人間の介入なしに自律的にアプリケーション開発を完結させる次世代開発パラダイムです。
+
+単に高精度なAIモデルを単独で導入するのではなく、AIモデルを信頼できる自律型ワーカーに変えるための外部ソフトウェア環境「ハーネス（Harness）」を適切に設計・構築することが自動化の成否を分ける鍵となります。このパターンでは、役割分担、明確なアクセス権限、および評価・フィードバックループの設計が開発成功の差別化要因となります。
+
+最新のモデル特性である[Claude Fable 5.2におけるプロンプトエンジニアリングと自律制御](claude-fable-5-2-prompt-engineering.md)を導入することで、エージェントが自律的にタスクを完結させ、無用な人間への確認作業で停止する問題を回避し、真の「放置可能性」を高めることが可能になっています。
+
+## 主要な知見
+
+- **外部環境（ハーネス）による自律性の実現**：AIエージェントが途切れることなく自律走行し、目標を達成するためには、適切なハーネスという枠組み（明確なコンテキスト、ルール定義、検証基盤）が不可欠です。[エージェントハーネス：長期連続運用における誤り蓄積対策と制御・監視基盤](agent-harness-reliability-framework.md)に基づき、AIに継続稼働を支える構造的環境を提供します。
+
+- **役割分担と明確な完了定義（テスト）**：製造業の多段階検査プロセスや標準マニュアル作成と同じ発想で、AIエージェントも計画・実行・評価の3段階に分離し、ハーネス側に明確な「完了定義（テスト）」を組み込むことで品質が飛躍的に向上します。
+
+- **自動改善ループと「放置可能性」**：AIシステムは「目標→実行→評価→調整」の改善ループが自動で回ることで初めて高い成果が得られます。~~単にモデルの推論能力に任せる~~ → エフォート調整プロンプトや明確な完了指示をハーネスに組み込み、途中で勝手に作業を停止させない「放置可能性」を持った仕組みを設計できるかが競争優位を決定します。
+
+- **既存コードの所有権明示と効率化**：コード生成・修正時、既存コードの所有権を明示的に認識させるプロンプト設計を行うことで、既存コードの不必要な重複生成や予期せぬ破壊を防ぎ、APIトークンコストの削減と処理時間短縮を実現します。
+
+- **キャリア転換期における市場価値**：エンジニアのキャリアが[コード職人からAIマネジャーへ](ai-manager-role-transition-code-craftsman.md)移行する過渡期の今、ハーネス設計の理解度が市場価値を大きく左右します。既存のコーディングスキルを[AIオーケストレーター](ai-orchestrator-role.md)としてのシステム設計能力へ再構築することが急務です。
+
+## コア概念とハーネスの6つの設計判断
+
+AIモデルを単なる対話相手から「放置可能な自律ワーカー」へと昇華させるには、Planner・Generator・Evaluatorの役割定義に加え、ハーネス構築における重要な設計判断（権限、指示ファイル、完了条件など）を整理する必要があります。
+
+```
+[ Planner ] ──(計画・指示)──> [ Generator ] ──(コード・成果物)──> [ Evaluator ]
+     ▲                                                                │
+     └──────────────────────(フィードバック)──────────────────────────┘
+```
+
+### Planner エージェント
+
+Plannerは全体的な開発戦略を立案する責任を持ちます。要件分析、アーキテクチャ設計、タスク分解、優先順位付けなどを実行し、開発の羅針盤となります。[指示設計の3要素フレームワーク](instruction-design-three-elements.md)に従い、背景・目的・期待アウトプット形式を明確にすることが重要です。
+
+### Generator エージェント
+
+GeneratorはPlannerの計画に基づいて、実際のコード生成、リソース作成、機能実装を行います。[Claude Code Agent Teams](claude-code-agent-teams.md)を活用し、生成スピードと反復性を重視します。生成の際は[Claude Code設定駆動ワークフロー](claude-code-configuration-driven-workflow.md)に従い、CLAUDE.mdの設計規約を自動遵守します。また、既存コードの重複修正を防ぐため「コード所有権」を明示して作業させることが不可欠です。
+
+### Evaluator エージェント
+
+EvaluatorはGeneratorの出力を検査・評価し、要件充足度、品質基準、パフォーマンス、セキュリティ等を多角的に検証します。フィードバックループを通じて改善指示を出し、目標達成まで反復させます。[エージェントハーネス：長期連続運用における誤り蓄積対策と制御・監視基盤](agent-harness-reliability-framework.md)における誤り蓄積対策と同じ思想で、継続的な監視と修正ナレッジの蓄積が重要です。
+
+### ハーネス側の重要な決定要素
+
+毎回同じ指示を入力する手間を省き、AIの暴走や途中で作業を投げ出す挙動を防ぐためには、ハーネス側で以下の要素を標準化・自動化する必要があります：
+
+1. **アクセス権限と安全性の制御**：[AIエージェント権限モデル](ai-agent-permission-model-least-privilege.md)に基づく最小権限原則とエアギャップ環境の確保。
+2. **指示ファイルによるルール定義**：[Claude Fable 5.2におけるプロンプトエンジニアリングと自律制御](claude-fable-5-2-prompt-engineering.md)を適用し、サブエージェントの不要な起動抑制やエフォート（思考深度）調整、タスク完遂指示を明記。
+3. **明確な完了定義（テスト）**：成果物が要件を満たしたかを判定する客観的な自動テスト基盤と、途中でユーザー判断を仰ぎに停止しない「自律完遂プロンプト」の適用。
+
+## 実装設計のポイント
+
+### 評価ループの自動化とエフォート調整
+
+ハーネスエンジニアリングの成功は、Evaluatorが継続的に動作し、改善指示を自動でGeneratorに返す仕組みにかかっています。[プロンプト明確性とマネジメント](prompt-clarity-management-feedback-loop.md)を高めることで、AIフィードバックループの精度が向上します。また、[Hook設計パターン](hook-design-patterns-ai-workflow.md)を組み込むことで、セッション終了時やツール実行前の評価・検証をシステム的に強制できます。
+
+コストと精度の最適化のため、簡易な修正にはエフォート（思考コスト）を低く設定し、難度の高い検証・設計には高エフォートを割り当てる動的制御をハーネスに組み込みます。
+
+### 記憶システムの構築
+
+長期にわたる開発プロジェクトでは、[Claude Codeの長期記憶システム設計](claude-long-term-memory-design.md)が必須です。CLAUDE.md + auto memoryの実装パターンにより、プロジェクト進行状況、変更履歴、学習内容を累積させることで、迷走を防ぎ、効率的な自動化を実現できます。
+
+### Skillシステムの活用
+
+複雑な開発タスクは、[Skill System](skill-system.md)を活用してモジュール化します。[SKILL.md仕様](skill-md-specification.md)に従い、フォルダ単位でClaudeへの命令セットを整理することで、Planner・Generator・Evaluatorが明確に役割を実行できるようになります。
+
+### 統治とガバナンス
+
+[CLAUDE.md統治](claude-md-governance.md)の概念を応用し、AIエージェントチームへの経営判断基準を明文化します。日次改善ループにより、ハーネス自体の品質を継続的に向上させることができます。
+
+## 製造業・実務での応用
+
+ハーネスエンジニアリングの発想は[製造業のAI活用機会](manufacturing-ai-opportunities.md)や現場の業務自動化にも直接応用可能です。
+
+製造業の現場システム開発や社内レガシーシステム改修において、AIが勝手に途中で作業を中断したり確認を求めて止まったりする挙動は大きな障害となります。ハーネス側のプロンプト制御によって完遂力を高めることで、安定した自動化が可能になります。
+
+- **既存コード資産の防衛**：API連携やレガシー改修時、エージェントに「既存コードの所有権」を明確に提示することで、既存の動作しているプログラムを壊さずに差分のみを正しく修正させることができます。
+- **指示ファイルのルール化**：毎回同じ指示を手入力する無駄を省くためのルール定義（[SKILL.md仕様](skill-md-specification.md)やマニュアル化）は、現場の業務手順標準化そのものであり、管理者にとっても即座に取り組める改善ポイントです。
+- **誤り蓄積の防止**：[マルチエージェントのタスク依存関係管理](multi-agent-task-dependency-management.md)により、品質管理プロセスやシステム間連携において、計画→実行→評価の複数段階を組み込むことで、エラーの連鎖を防ぎ、信頼性の高い自動化が実現します。
+
+## 人間の役割の変化
+
+ハーネスエンジニアリングが浸透することで、エンジニアや管理者の役割は大きく転換します。従来の「コードを書く職人」から、[ドメイン専門知識とAIの境界設計](domain-expertise-ai-boundary-design.md)を行う[コード職人からAIマネジャーへ](ai-manager-role-transition-code-craftsman.md)のシフトや[AIオーケストレーター](ai-orchestrator-role.md)へのシフトが避けられません。
+
+具体的には以下の能力が求められるようになります：
+
+- ハーネス（AI3役エージェント＋外部安全基盤＋制御プロンプト）の設計・構築能力
+- エージェントの過剰確認を抑制し、最後までタスクをやり遂げさせるための完了条件定義
+- AIエージェント間の協働フローとアクセス権限の設計
+- 継続的改善ループの運用と標準手順（SOP）の更新
+
+これは従来のソフトウェア開発や業務管理スキルの再構築を意味し、早期適応者が市場で圧倒的優位を得る機会です。
+
+## 「放置可能性」の重要性
+
+このパターンの最大の特徴は、適切な枠組み（ハーネス）を設計した後、人間が直接手を下さずにシステムが自動で改善し続ける点です。[バックグラウンド自動化設計](background-automation-design-competitive-advantage.md)の考え方と同様に、待機時間や別業務を行っている時間を活用して、開発プロセス全体の自律走行を可能にします。
+
+正しくハーネスを設計し、[Claude Fable 5.2におけるプロンプトエンジニアリングと自律制御](claude-fable-5-2-prompt-engineering.md)の手法でAIの自律的完遂能力を高めれば、人間は：
+- 初期要件と目的の定義
+- ハーネス（権限・評価基準・指示ファイル・エフォート制御）の監視・改善
+
+に専念でき、日々のコード生成・テスト・修正は完全にAIに委ねられます。これこそが、AIモデルを単なるチャットツールから「信頼して放置できる自律ワーカー」へと変革させる鍵です。
+
+## 関連ページ
+
+- [Claude Code Agent Teams](claude-code-agent-teams.md): サブエージェントを活用したマルチエージェント開発体制の実装
+- [Claude Fable 5.2におけるプロンプトエンジニアリングと自律制御](claude-fable-5-2-prompt-engineering.md): タスク完遂率向上やコード所有権明示、エフォート調整の実践手法
+- [エージェントハーネス：長期連続運用における誤り蓄積対策と制御・監視基盤](agent-harness-reliability-framework.md): 長期自律運用における信頼性確保と誤り制御のアーキテクチャ
+- [Claude Code設定駆動ワークフロー](claude-code-configuration-driven-workflow.md): CLAUDE.mdを用いた品質規約の自動適用
+- [コード職人からAIマネジャーへ](ai-manager-role-transition-code-craftsman.md): エージェント時代におけるエンジニアの役割変化とキャリア転換
+- [AIオーケストレーター](ai-orchestrator-role.md): 複数AIを組み合わせて大規模システムを構築する設計者の役割
+- [Skill System](skill-system.md): エージェントの役割や専門知識をモジュール化する仕組み
+- [Agentic Engineeringの監督者モデル：直接実行から検証・調整へのシフト](agentic-engineering-supervisor-model.md): 人間が監督者にシフトする開発モデル
+- [AIエージェント失敗ログと修正ナレッジ](ai-failure-log.md): エラーログの蓄積とEvaluatorによる自己修正メカニズム
+- [Claude Codeの長期記憶システム設計：CLAUDE.md + auto memoryの実装パターン](claude-long-term-memory-design.md): セッションを跨ぐ状態維持とコンテキスト保持
+- [CLAUDE.md統治：AIへの経営判断基準の明文化と日次改善ループ](claude-md-governance.md): AIエージェントの行動原理とガバナンス設計
+- [SKILL.md仕様：ファイル命名ルールとフォルダ構造](skill-md-specification.md): スキル定義の具体的仕様と標準フォーマット
+- [指示設計の3要素フレームワーク：背景・目的・期待アウトプット形式](instruction-design-three-elements.md): エージェントに対する明確な指示設計
+- [プロンプト明確性とマネジメント：AIフィードバックループによるスキル向上](prompt-clarity-management-feedback-loop.md): 評価とフィードバック精度の最適化
+- [バックグラウンド自動化設計：運動時間・待機時間の活用による他者差別化戦略](background-automation-design-competitive-advantage.md): 非同期・バックグラウンド実行での生産性向上
+- [製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革](manufacturing-ai-opportunities.md): 現場業務へのハーネス適用と自動化
+- [マルチエージェントのタスク依存関係管理：製造業システム間の自動調整と競合解消](multi-agent-task-dependency-management.md): 複数エージェントの依存制御
+- [ドメイン専門知識とAIの境界設計：人間が設計、AIが実行する分業モデル](domain-expertise-ai-boundary-design.md): 人間とAIの役割分担の境界線
+- [Hook設計パターン：SessionEnd・PreCompact・PreToolUseの活用法](hook-design-patterns-ai-workflow.md): ハーネスに検証ロジックを割り込ませる技術
+- [AIエージェント権限モデル：最小権限原則とエアギャップアーキテクチャによるシステム保護](ai-agent-permission-model-least-privilege.md): 安全な自律走行を実現する権限設計
+
+## 更新履歴
+- 2026-04-06: [【放置OK】Claude Codeハーネス設計で自律開発するハーネスエンジニアリング入門！](https://www.youtube.com/watch?v=Wfz-gdWcItM)より初期作成
+- 2026-10-06: [XユーザーのYarchiさん: 「How to Design an Agent ](https://x.com/undefinedKi/status/2088611136027361368)
+- 2026-11-11: [Claude Fable 5.2へのプロンプト - Claude Platfor](https://platform.claude.com/docs/ja/build-with-claude/prompt-engineering/prompting-claude-fable-5-2)

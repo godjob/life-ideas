@@ -1,17 +1,57 @@
+[← レース一覧](#events)
 
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200126-BUR 1798164844 1756260947</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+# 飛鳥ハーフマラソン2026
+
+2026年3月8日（日）・ハーフ・**飛鳥ハーフ2026 1:50:00**
+
+<div class="race-embed" data-run="2026-03-08_0901" data-part="result"></div>
+
+<div class="race-embed" data-run="2026-03-08_0901" data-part="chart"></div>
+
+<div class="race-embed" data-run="2026-03-08_0901" data-part="compare"></div>
+
+## 当日の天気（推定）
+
+最低 **0.8℃**・最高 **8.2℃**・走っている間の降水 0mm
+
+| 時刻 | 天気 | 気温 | 湿度 | 風 | 自分の位置（目安） |
+|---|---|---|---|---|---|
+| 09:00 | ☁️ 曇り | 4.6℃ | 56% | 5.3m/s | スタート前 |
+| 10:00 | ☁️ 曇り | 4.9℃ | 54% | 4.7m/s | 11.5km 付近 |
+| 11:00 | ☁️ 曇り | 5.5℃ | 52% | 4.7m/s | ゴール後 |
+
+> Open-Meteo の過去気象（再解析の格子の推定値。観測所の実測ではない）。会場付近の1時間ごとの値
+
+## この大会の自分の記録
+
+| 年 | タイム | 前回との差 | 平坦換算 |
+|---|---|---|---|
+| [2024](#event=asuka-2024) | 1:53:11 | — | 1:45〜1:48 |
+| [2025](#event=asuka-2025) | 1:56:57 | +03:46 | 1:49〜1:52 |
+| 2026 | 1:50:00 | −06:57 | 1:42〜1:45 |
+
+<div class="race-embed" data-run="2026-03-08_0901" data-part="details"></div>
+
+<details>
+<summary>大会の概要</summary>
+
+| 項目 | 内容 |
+|---|---|
+| 日付 | 2026年3月8日（日） |
+| 種目 | ハーフマラソン（21.0975km） |
+| スタート | 09:00 |
+| 会場 | キトラ古墳・四神の館前（明日香村）発着 |
+| 定員 | 未確認 |
+| 制限時間 | 未確認 |
+| ゲスト | 未確認 |
+| 優勝 | 未確認 |
+| 公式サイト | [https://asuka-marathon.jp/](https://asuka-marathon.jp/) |
+
+</details>
+
+<details>
+<summary>メモ</summary>
+
+- 自分は **1:50:00 でハーフの自己ベスト**（3年連続の出場で最速）
+
+</details>

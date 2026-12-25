@@ -9,7 +9,9 @@ tags: [AGI, 継続学習, 長期推論, 記憶能力, AIアーキテクチャ]
 
 Google DeepMind CEOデミス・ハサビス氏がYコンビネータで指摘した通り、現在のLLMベースのAIアーキテクチャは**継続的学習（Continuous Learning）**、**長期推論（Long-Horizon Reasoning）**、**記憶能力（Memory）**という3つの根本的な制限に直面しており、これらの克服がAGI（汎用人工知能）実現に向けた技術的課題となっている。この制限は、AIを製造業やエンタープライズシステムに導入する際の現実的な戦略にも直結し、段階的なタスク限定と検証ループの重要性を示唆している。
 
-Andrej Karpathyは「現在のAIモデルは『動物』ではなく『幽霊』である」と指摘し、~~真の汎用エージェント実現には数年単位の進化で対応可能~~ **真の汎用エージェント実現には10年以上の期間が必要**だと主張していた。しかし、Demis Hassabis氏が2024年5月に「[AGIの社会的影響と責任ある開発](agi-societal-impact-responsible-development.md)」について言及し、**汎用人工知能（AGI）が数年以内に到来し、人類に新たな時代をもたらす**と指摘している。さらに、OpenAIが発表した「GPT-6 Astra」は、[GPT-X Astraの能力：推論・PC操作・未知環境適応](gpt-x-astra-capabilities.md)として評価されるように、未知の環境への適応能力を示すベンチマークで99.9%を達成し、数学的推論能力も飛躍的に向上、PC操作エージェント機能も強化されるなど、この早期到来の見通しを一層現実のものとしている。これらの加速する進化に対応するため、ベンダーの短期的な能力向上約束に惑わされず、技術的な根本課題の解決に必要な時間軸を冷静に評価しつつ、組織としてどう対応していくべきかを問い直すものとなっている。
+Andrej Karpathyは「現在のAIモデルは『動物』ではなく『幽霊』である」と指摘し、~~真の汎用エージェント実現には10年以上の期間が必要~~ **真の汎用エージェント実現には10年以上の期間が必要だと主張していたが、モデルの軽量化や外部ツール連携の進展により知性の運用構造は変化しつつある**。しかし、Demis Hassabis氏が2024年5月に「[AGIの社会的影響と責任ある開発](agi-societal-impact-responsible-development.md)」について言及し、**汎用人工知能（AGI）が数年以内に到来し、人類に新たな時代をもたらす**と指摘している。さらに、OpenAIが発表した「GPT-6 Astra」は、[GPT-X Astraの能力：推論・PC操作・未知環境適応](gpt-x-astra-capabilities.md)として評価されるように、未知の環境への適応能力を示すベンチマークで99.9%を達成し、数学的推論能力も飛躍的に向上、PC操作エージェント機能も強化されるなど、この早期到来の見通しを一層現実のものとしている。
+
+また、最新のLLM研究では[LLMにおける知識と知性の分離：モデル軽量化と外部データ連携による推論最適化](decoupling-knowledge-and-intelligence-in-llm.md)が進んでおり、**「知識」と「知性」の分離によってモデルから記憶（知識の暗記）を削ぎ落としても推論能力（思考力・判断力）が維持される**ことが明らかになりつつある。この技術トレンドは、従来のアーキテクチャ制限に対する新たな解決のアプローチを提供し、組織の投資計画や技術選定における時間軸の再評価を促している。これらの加速する進化に対応するため、ベンダーの短期的な能力向上約束に惑わされず、技術的な根本課題の解決に必要な時間軸を冷静に評価しつつ、組織としてどう対応していくべきかを問い直すものとなっている。
 
 ## 主要な知見
 
@@ -17,15 +19,16 @@ Andrej Karpathyは「現在のAIモデルは『動物』ではなく『幽霊』
 
 - **継続的学習の欠落**：現在のLLMは訓練時点でのデータに基づき、実行時の経験から自律的に学習・更新される設計になっていない。このため、同じ間違いを繰り返す傾向がある。ハサビスが指摘する通り、製造業の[製造業の継続学習と記憶メカニズム：運用ログからの効率的な学習抽出と競争力構築](manufacturing-continuous-learning-memory-mechanism-operational-data.md)が課題であり、システムが時間とともに蓄積される膨大な運用データから関連情報を自動抽出できる仕組みが今後の企業システムの競争力を左右する。GPT-6 Astraのようなモデルが未知の環境への適応能力を持つことで、この継続的学習の課題が画期的に解決され、AGI到来が数年以内という見通しの中で、より現実的かつ喫緊の課題として捉える必要がある。
 
-- **長期推論能力の限界**：複数ステップの推論や因果関係の深い追跡が苦手であり、数十ステップ以上の複雑な問題解決に弱い。特に数カ月単位の**運用パターン分析や予防保全、生産計画の自動化**では、現在のAIには根本的な限界があることを認識して活用設計すべきであった。しかし、GPT-6 Astraのようなモデルは、人間には解決困難な数学問題をも解けるような飛躍的な推論能力の向上を見せており、複雑な最適化問題や予知保全など、製造プロセスにおける高度な分析・意思決定支援への応用が期待される。Karpathyの見解に基づけば、継続学習や柔軟な環境対応を必要とするシステム（例：工場の異なるラインでの自動化）では、現在のLLMだけでなく、多モダリティ入力やロボットアーム制御などの統合が必須となるが、AGIの早期到来が示唆される現在、この統合が想定よりも早く実現する可能性も考慮し、継続的な技術動向の監視と迅速なPoCが求められる。
+- **長期推論能力の限界と「思考力の軽量化」**：複数ステップの推論や因果関係の深い追跡が苦手であり、数十ステップ以上の複雑な問題解決に弱い。特に数カ月単位の**運用パターン分析や予防保全、生産計画の自動化**では、現在のAIには根本的な限界があることを認識して活用設計すべきであった。しかし、GPT-6 Astraのようなモデルは、人間には解決困難な数学問題をも解けるような飛躍的な推論能力の向上を見せており、複雑な最適化問題や予知保全など、製造プロセスにおける高度な分析・意思決定支援への応用が期待される。Karpathyの見解に基づけば、継続学習や柔軟な環境対応を必要とするシステム（例：工場の異なるラインでの自動化）では、現在のLLMだけでなく、多モダリティ入力やロボットアーム制御などの統合が必須となるが、AGIの早期到来が示唆される現在、この統合が想定よりも早く実現する可能性も考慮し、継続的な技術動向の監視と迅速なPoCが求められる。
+  さらに、最新研究が示す「知識と知性の分離」により、モデル自体を巨大化させて知識を蓄えるのではなく、外部データベースやツールと連携させることで「思考力を軽量化」したモデルでも高度な推論（判断）が行えるようになっている。
 
-- **記憶能力の制約**：インコンテキスト学習（プロンプト内での一時的な情報）には優れるが、セッション間での知識の永続化・蓄積メカニズムが組み込まれていない。大規模コンテキストウィンドウへの単純な依存は本質的な解決ではなく、スマートな検索・抽出・統合の仕組みを含む[コンテキストウィンドウスケーリングの限界と賢い抽出・統合アーキテクチャ](context-window-scaling-limitation-smart-extraction-architecture.md)の実装が必須。
+- **記憶能力の制約と「知識の外付け」**：インコンテキスト学習（プロンプト内での一時的な情報）には優れるが、セッション間での知識の永続化・蓄積メカニズムが組み込まれていない。~~大規模コンテキストウィンドウへの単純な依存は本質的な解決ではなく、スマートな検索・抽出・統合の仕組みを含むコンテキストウィンドウスケーリングの限界と賢い抽出・統合アーキテクチャの実装が必須~~ **モデル自体に膨大な知識を暗記・学習させるアプローチから、外部データベースやツール連携による『知識の外付け』と『思考力の軽量化』へという技術トレンドへのシフトが重要**となっている。[コンテキストウィンドウスケーリングの限界と賢い抽出・統合アーキテクチャ](context-window-scaling-limitation-smart-extraction-architecture.md)で求められる検索・抽出・統合の仕組みは、知識を外付けし軽量な知性で推論を行う設計パターンとしてより現実的な意味を持つ。
 
 ### AI技術期待値の現実的校正と時間軸設定の再考
 
-[AI能力期待値の現実的校正：10年単位の長期時間軸と段階的導入ロードマップ](ai-capability-expectation-calibration-realistic-timeline.md)で詳述されるように、Karpathyの「10年以上の時間が必要」という見通しは、組織の投資計画とロードマップ策定に直結する重要な指標であった。しかし、Hassabis氏の**AGI数年内到来**という見解に加え、GPT-6 Astraのような画期的なモデルの登場は、この時間軸を大幅に前倒しする可能性を示唆しており、組織はよりアグレッシブな戦略を検討する必要がある：
+[AI能力期待値の現実的校正：10年単位の長期時間軸と段階的導入ロードマップ](ai-capability-expectation-calibration-realistic-timeline.md)で詳述されるように、Karpathyの「10年以上の時間が必要」という見通しは、組織の投資計画とロードマップ策定に直結する重要な指標であった。しかし、Hassabis氏の**AGI数年内到来**という見解に加え、GPT-6 Astraのような画期的なモデルの登場、さらにはモデルのメモリ（知識）を削ぎ落としても推論が維持できるという最新知見は、この時間軸を大幅に前倒しし、AI選定基準を変革する可能性を示唆しており、組織はよりアグレッシブな戦略を検討する必要がある：
 
-- **短期（1-2年）**：テキスト処理や単一タスク自動化が主流。複雑な判断を要する業務への直接適用は時期尚早という見方もあったが、GPT-6 AstraのPC操作エージェント機能強化により、既存のレガシーシステムとの連携や、RPAだけでは難しかった柔軟な自動化が可能になる。AGIの萌芽が早期に現れる可能性を踏まえ、[AIコーチングの個別化とウェアラブル連携](ai-coaching-personalization-wearable-integration.md)やデータ分析によるパフォーマンス向上など、個人の業務効率化を加速する具体的なAI活用シナリオを模索すべき時期でもある。
+- **短期（1-2年）**：テキスト処理や単一タスク自動化が主流。複雑な判断を要する業務への直接適用は時期尚早という見方もあったが、GPT-6 AstraのPC操作エージェント機能強化や、知識を外付けした軽量推論モデルの活用により、既存のレガシーシステムとの連携や、RPAだけでは難しかった柔軟な自動化が可能になる。AGIの萌芽が早期に現れる可能性を踏まえ、[AIコーチングの個別化とウェアラブル連携](ai-coaching-personalization-wearable-integration.md)やデータ分析によるパフォーマンス向上など、個人の業務効率化を加速する具体的なAI活用シナリオを模索すべき時期でもある。人間の能力開発においても、丸暗記より思考プロセスを鍛え、適切なツールから必要な知識を引き出すスキル設計が重要視される。
 - **中期（3-5年）**：複数タスク間の連携やパターン認識の精度向上。継続学習メカニズムの部分的実装。AGIの到来がこの期間に重なる可能性も考慮し、より複雑な業務プロセスへのAI統合や、多モダリティ入力・ロボット制御のPoCを積極的に進める必要がある。特に、未知の環境への適応能力を持つGPT-6 AstraのようなAIは、多岐にわたる現場の課題解決や新しい業務プロセスの自動化に非常に有用であり、これまで明確な手順が確立されていなかった状況下でのAIによる自律的な問題解決が期待できる。
 - **長期（10年以上）**：マルチモダリティ統合やロボット制御など、真の汎用エージェント実現。この期間の見通しは、AGIが数年で到来した場合、現在の予測をはるかに超える能力を持つAIシステムが実用化される可能性を意味する。
 
@@ -33,7 +36,7 @@ Andrej Karpathyは「現在のAIモデルは『動物』ではなく『幽霊』
 
 ### 製造業導入における現実的戦略の再定義
 
-[AIエージェントの運用展開：検品・在庫管理・受発注の自動化](ai-agent-operations.md)が示す通り、従来のAIテクノロジーは明確に区切られたタスク（検品、在庫管理、受発注）に限定して導入することが現実的であった。しかし、AGIの早期到来は、この段階的アプローチを加速させ、より複雑な業務への適用を前倒しで検討する必要があることを示唆する：
+[AIエージェントの運用展開：検品・在庫管理・受発注の自動化](ai-agent-operations.md)が示す通り、従来のAIテクノロジーは明確に区切られたタスク（検品、在庫管理、受発注）に限定して導入することが現実的であった。しかし、AGIの早期到来や「知識の外付け」によるモデル軽量化は、この段階的アプローチを加速させ、より複雑な業務への適用を前倒しで検討する必要があることを示唆する：
 
 1. **第1段階**：単一タスク・短期推論の自動化（例：データ入力、定型チェック）
 2. **第2段階**：複数タスク間の連携検証（例：発注→納期確認→在庫反映）。この段階での[製造業の継続学習と記憶メカニズム：運用ログからの効率的な学習抽出と競争力構築](manufacturing-continuous-learning-memory-mechanism-operational-data.md)の構築は、AGIがより高度な判断を下すための基盤となる。GPT-6 AstraのようなPC操作エージェント機能の強化により、この連携検証の範囲を大幅に拡大できる可能性がある。
@@ -43,11 +46,13 @@ Andrej Karpathyは「現在のAIモデルは『動物』ではなく『幽霊』
 
 ### エッジとクラウドのハイブリッド戦略の加速
 
-[クラウド非依存AI戦略：オンプレミス実行によるセキュリティ・コスト最適化と現場導入障壁の低減](cloud-independence-ai-cost-security-strategy.md)および[ローカルLLMデプロイメント・アーキテクチャ：Ollama・OpenClawによるオンプレミスAI運用](local-llm-deployment-architecture.md)が指摘する通り、ハサビス氏の「エッジでの小型モデル実行とクラウド連携」という将来構想は、製造業の**プライバシー・セキュリティ要件**が厳しい環境での導入ロードマップを示唆している。AGIの能力向上が急速に進むことを踏まえると、このハイブリッド戦略は、より多くの処理をエッジ側で行い、クラウドとの連携を最小限に抑える方向へと加速する可能性がある：
+[クラウド非依存AI戦略：オンプレミス実行によるセキュリティ・コスト最適化と現場導入障壁の低減](cloud-independence-ai-cost-security-strategy.md)および[ローカルLLMデプロイメント・アーキテクチャ：Ollama・OpenClawによるオンプレミスAI運用](local-llm-deployment-architecture.md)が指摘する通り、ハサビス氏の「エッジでの小型モデル実行とクラウド連携」という将来構想は、製造業の**プライバシー・セキュリティ要件**が厳しい環境での導入ロードマップを示唆している。
 
-- **ローカルエッジ**：軽量な小型モデルで日常的な推論と意思決定を実行。AGIが提供する高度な推論能力をエッジ側で活用することで、リアルタイム性を高め、データプライバシーを保護する。
-- **クラウド連携**：複雑な分析や学習更新が必要な場合のみクラウドリソースを活用。AGIが提供する学習機能や大規模データ分析能力を、必要な時に限定的に利用する。
-- **セキュリティ効果**：機密データがローカルに留まり、外部流出リスクが大幅低減。
+さらに、記憶を削ぎ落としても高い推論能力を保てる「知識と知性の分離」という技術的潮流により、**現場の製造ラインやエッジデバイス上でクラウドに依存せずセキュリティを保ったまま高度な推論（判断）を行うAI活用に現実味が出てきている**。これにより、ハイブリッド戦略はよりローカル完結型に近い形で加速する：
+
+- **ローカルエッジ**：知識部分を外部データベースに外付けし、軽量化された高度な推論モデルを自前運用することで、日常的な意思決定をリアルタイムかつ高セキュリティで実行する。
+- **クラウド連携**：基盤モデルの再構築や超大規模な学習・分析が必要な場合のみ利用を限定。
+- **セキュリティ効果**：機密データや現場知識が外部に送信されずローカルに留まるため、セキュリティリスクが大幅低減。
 
 このアーキテクチャにより、[AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計](ai-sandboxing-isolation-architecture-manufacturing.md)で述べられる「自力脱出防止」と運用プロセス設計の両立が可能になる。ただし、GPT-6 AstraのようにAIの推論能力が飛躍的に向上し、PC操作が可能になることで、AIの内部推論が不可視化される問題が生じる可能性がある。これは運用における透明性と説明責任の確保が重要であり、導入前に十分な検証とガイドライン策定が必要となる。
 
@@ -55,7 +60,7 @@ Andrej Karpathyは「現在のAIモデルは『動物』ではなく『幽霊』
 
 現在のAIアーキテクチャの重要な特性として、**『問題解決』には優れているが『創造性』や『自己内省』はまだ発展段階である**ことを認識する必要がある。[AIの『創造性』『自己内省』限界と人間判断の必須性：問題解決優位性の認識](ai-creativity-self-reflection-limitation-human-judgment-necessity.md)で詳述されるように、この限界を理解することは、AIへの過度な期待を避け、現実的な導入プランを策定する上で極めて重要である。
 
-しかし、AGIが数年以内に到来するという見通しは、この「創造性」や「自己内省」の限界が、予想よりも早く克服される可能性を示唆している。AGIは、人間が担当していた抜本的な業務革新や新規ビジネスモデル設計においても、より深い洞察と提案をもたらす可能性がある。この変化に対応するため、企業はAIの能力進化を継続的に評価し、人間とAIの役割分担を柔軟に見直す準備が必要となる。
+しかし、AGIが数年以内に到来するという見通しや、思考プロセスと外付け知識を組み合わせた柔軟な解決能力の向上は、この「創造性」や「自己内省」の限界が予想よりも早く克服される可能性を示唆している。AGIは、人間が担当していた抜本的な業務革新や新規ビジネスモデル設計においても、より深い洞察と提案をもたらす可能性がある。この変化に対応するため、単なる暗記や知識量に頼らない人間独自の思考プロセスを磨きつつ、AIシステムとの役割分担を柔軟に見直す準備が必要となる。
 
 ### 長期推論・記憶の技術的アプローチと限界
 
@@ -99,22 +104,23 @@ GPT-6 Astraの未知の環境への適応能力は、多岐にわたる現場の
 
 ## 関連ページ
 
-- [AGIの社会的影響と責任ある開発](agi-societal-impact-responsible-development.md): AGIの社会的影響と責任ある開発に関する議論
-- [AI能力期待値の現実的校正：10年単位の長期時間軸と段階的導入ロードマップ](ai-capability-expectation-calibration-realistic-timeline.md): AI技術への期待値と現実的な導入ロードマップの再考
-- [製造業の継続学習と記憶メカニズム：運用ログからの効率的な学習抽出と競争力構築](manufacturing-continuous-learning-memory-mechanism-operational-data.md): 製造業における継続学習と記憶メカニズムの重要性
-- [コンテキストウィンドウスケーリングの限界と賢い抽出・統合アーキテクチャ](context-window-scaling-limitation-smart-extraction-architecture.md): コンテキストウィンドウの限界と記憶能力の本質的な解決策
-- [AIエージェントの運用展開：検品・在庫管理・受発注の自動化](ai-agent-operations.md): AIエージェントの具体的な運用展開例
-- [AIDLC in 製造業：要件定義フェーズの仕様齟齬防止と実装工数削減](aidlc-manufacturing-requirements-definition.md): 製造業におけるAI開発ライフサイクルにおける要件定義の重要性
-- [クラウド非依存AI戦略：オンプレミス実行によるセキュリティ・コスト最適化と現場導入障壁の低減](cloud-independence-ai-cost-security-strategy.md): クラウド非依存AI戦略とセキュリティ・コスト最適化
-- [ローカルLLMデプロイメント・アーキテクチャ：Ollama・OpenClawによるオンプレミスAI運用](local-llm-deployment-architecture.md): ローカルLLMデプロイメントのアーキテクチャとオンプレミス運用
-- [AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計](ai-sandboxing-isolation-architecture-manufacturing.md): AIサンドボックス隔離アーキテクチャによるセキュリティ確保
-- [AIの『創造性』『自己内省』限界と人間判断の必須性：問題解決優位性の認識](ai-creativity-self-reflection-limitation-human-judgment-necessity.md): AIの創造性・自己内省の限界と人間判断の必要性
+- [agi-societal-impact-responsible-development.md](agi-societal-impact-responsible-development.md): AGIの社会的影響と責任ある開発
+- [gpt-x-astra-capabilities.md](gpt-x-astra-capabilities.md): GPT-X Astraの能力：推論・PC操作・未知環境適応
+- [decoupling-knowledge-and-intelligence-in-llm.md](decoupling-knowledge-and-intelligence-in-llm.md): LLMにおける知識と知性の分離：モデル軽量化と外部データ連携による推論最適化
+- [ai-capability-expectation-calibration-realistic-timeline.md](ai-capability-expectation-calibration-realistic-timeline.md): AI能力期待値の現実的校正：10年単位の長期時間軸と段階的導入ロードマップ
+- [context-window-scaling-limitation-smart-extraction-architecture.md](context-window-scaling-limitation-smart-extraction-architecture.md): コンテキストウィンドウスケーリングの限界と賢い抽出・統合アーキテクチャ
+- [manufacturing-continuous-learning-memory-mechanism-operational-data.md](manufacturing-continuous-learning-memory-mechanism-operational-data.md): 製造業の継続学習と記憶メカニズム：運用ログからの効率的な学習抽出と競争力構築
+- [ai-agent-operations.md](ai-agent-operations.md): AIエージェントの運用展開：検品・在庫管理・受発注の自動化
+- [multimodal-embodied-ai-integration-roadmap-manufacturing.md](multimodal-embodied-ai-integration-roadmap-manufacturing.md): マルチモダリティ具現化AI統合ロードマップ：LLM単体から多感覚ロボット統合への移行計画
+- [cloud-independence-ai-cost-security-strategy.md](cloud-independence-ai-cost-security-strategy.md): クラウド非依存AI戦略：オンプレミス実行によるセキュリティ・コスト最適化と現場導入障壁の低減
+- [local-llm-deployment-architecture.md](local-llm-deployment-architecture.md): ローカルLLMデプロイメント・アーキテクチャ：Ollama・OpenClawによるオンプレミスAI運用
+- [ai-sandboxing-isolation-architecture-manufacturing.md](ai-sandboxing-isolation-architecture-manufacturing.md): AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計
+- [ai-creativity-self-reflection-limitation-human-judgment-necessity.md](ai-creativity-self-reflection-limitation-human-judgment-necessity.md): AIの『創造性』『自己内省』限界と人間判断の必須性：問題解決優位性の認識
+- [ai-coaching-personalization-wearable-integration.md](ai-coaching-personalization-wearable-integration.md): AIコーチングの個別化とウェアラブル連携
+- [aidlc-manufacturing-requirements-definition.md](aidlc-manufacturing-requirements-definition.md): AIDLC in 製造業：要件定義フェーズの仕様齟齬防止と実装工数削減
 - [Claude Codeの長期記憶システム設計：CLAUDE.md + auto memoryの実装パターン](claude-long-term-memory-design.md): Claude Codeにおける長期記憶システム設計パターン
 - [Skillのメモリアーキテクチャ：SQLite/JSONによる状態管理と自己参照型ワークフロー自動化](skill-memory-architecture-stateful-workflow.md): Skillにおけるメモリアーキテクチャとワークフロー自動化
 - [長期連続稼働AIエージェント設計：1ヶ月以上の自律運用と推論最適化パターン](long-running-ai-agent-design-patterns.md): 長期連続稼働AIエージェントの設計パターン
-- [マルチモダリティ具現化AI統合ロードマップ：LLM単体から多感覚ロボット統合への移行計画](multimodal-embodied-ai-integration-roadmap-manufacturing.md): マルチモダリティ具現化AI統合のロードマップ
-- [GPT-X Astraの能力：推論・PC操作・未知環境適応](gpt-x-astra-capabilities.md): GPT-6 Astraの新しい能力とその影響
-- [AIコーチングの個別化とウェアラブル連携](ai-coaching-personalization-wearable-integration.md): AIコーチングの個別化とウェアラブル連携
 - [AI推論の透明性確保とガバナンス](ai-transparent-reasoning-governance.md): AI推論の透明性確保とガバナンスの重要性
 - [AI評価の月次・週次リフレッシュサイクル：指数関数的進化と主客逆転への継続的対応](ai-tool-evaluation-monthly-refresh-cycle.md): AI能力の継続的検証フレームワーク
 - [AIエージェント失敗ログと修正ナレッジ](ai-failure-log.md): AI運用における失敗からの学習とナレッジ蓄積
@@ -127,3 +133,4 @@ GPT-6 Astraの未知の環境への適応能力は、多岐にわたる現場の
 - 2026-05-04: [Andrej Karpathy — "We're summoning ghosts, not building animals"](https://www.youtube.com/watch?v=lXUZvyajciY)から10年以上の長期時間軸、マルチモダリティ統合の必要性、AI技術期待値の現実的校正についての知見を追加
 - 2026-07-23: [XユーザーのDemis Hassabisさん: 「A Framework for](https://x.com/demishassabis/status/2076957440109625718)
 - 2026-09-05: [【「GPT‑6 Astra」は「4」以来の大転換】Claude Fable圧倒の](https://www.youtube.com/watch?v=vykuO5N2Ez4)
+- 2026-12-25: [知識と知性の分離 "賢さ"はもう頭打ちかもしれない｜shi3z](https://note.com/shi3zblog/n/n039a2ef8f430?sub_rt=share_pb)

@@ -1,5 +1,13 @@
 # Wiki 更新ログ
 
+## [2026-12-25] ingest | 知識と知性の分離 "賢さ"はもう頭打ちかもしれない｜shi3z
+- 更新ページ: [AGI実現に向けた現在のアーキテクチャ制限：継続的学習・長期推論・記憶能力の課題](agi-architecture-limitation-continuous-learning-long-horizon-reasoning.md), [クラウド非依存AI戦略：オンプレミス実行によるセキュリティ・コスト最適化と現場導入障壁の低減](cloud-independence-ai-cost-security-strategy.md), [段階的LLM実行パターン：大規模モデルで計画、軽量ローカルモデルで実装する効率化設計](llm-tiered-execution-pattern.md), [LLMにおける知識と知性の分離：モデル軽量化と外部データ連携による推論最適化](decoupling-knowledge-and-intelligence-in-llm.md)
+- 出典: [知識と知性の分離 "賢さ"はもう頭打ちかもしれない｜shi3z](https://note.com/shi3zblog/n/n039a2ef8f430?sub_rt=share_pb)
+
+## [2026-12-25] ingest | News from Google: 2026年に最も役立ったヒントとプロンプト70選
+- 更新ページ: [Capability Overhang：AIモデル能力とユーザー活用ギャップの埋め方](capability-overhang-user-activation-gap.md), [製造業のAI即日適用パターン：資料処理と修正要望の自動化](manufacturing-ai-quick-wins.md), [日次習慣ルーチン設計：『心の渋滞』排除による生産性倍増と10年継続の仕組み](daily-habit-routine-design-productivity-multiplication.md)
+- 出典: [News from Google: 2026年に最も役立ったヒントとプロンプト7](https://x.com/NewsFromGoogle/status/2135763894199050439?s=12)
+
 ## [2026-12-24] ingest | 【超知能AI】人類の運命は「不老長寿」か「絶滅」か…2014年「AI暴走」を予言『SUPER INT
 - 更新ページ: [AIの存亡リスクとガバナンス：開発競争と国際規制](ai-existential-risk-governance.md), [シンギュラリティループ：AIが自律的に進化を加速させるメカニズム](singularity-loop-ai-self-acceleration.md), [AGIの社会的影響と責任ある開発](agi-societal-impact-responsible-development.md)
 - 出典: [【超知能AI】人類の運命は「不老長寿」か「絶滅」か…2014年「AI暴走」を予言](https://www.youtube.com/watch?v=BokfnBI5QcQ)

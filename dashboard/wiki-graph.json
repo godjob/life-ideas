@@ -1815,7 +1815,7 @@
       "id": "cloud-independence-ai-cost-security-strategy",
       "label": "クラウド非依存AI戦略：オンプレミス実行によるセキュリティ・コスト最適化と現場導入障壁の低減",
       "group": "技術実装・エンジニアリング",
-      "value": 28,
+      "value": 29,
       "tags": [
         "オンプレミスAI",
         "コスト最適化",
@@ -1841,7 +1841,7 @@
       "id": "commodity-prompt-engineering-vs-architecture-differentiation",
       "label": "プロンプトエンジニアリングのコモディティ化と差別化要因としてのシステムアーキテクチャ設計",
       "group": "キャリア・働き方",
-      "value": 10,
+      "value": 11,
       "tags": [
         "システムアーキテクチャ",
         "エッジAI",
@@ -2032,6 +2032,19 @@
       ]
     },
     {
+      "id": "decoupling-knowledge-and-intelligence-in-llm",
+      "label": "LLMにおける知識と知性の分離：モデル軽量化と外部データ連携による推論最適化",
+      "group": "技術実装・エンジニアリング",
+      "value": 3,
+      "tags": [
+        "AIアーキテクチャ",
+        "ローカルLLM",
+        "エッジAI",
+        "オンプレミスAI",
+        "コスト最適化"
+      ]
+    },
+    {
       "id": "description-field-best-practices",
       "label": "descriptionフィールドの最適化：トリガー条件と機能説明の書き方",
       "group": "Claude/AI開発ツール",
@@ -2165,7 +2178,7 @@
       "id": "edge-ai-system-design-production-skills",
       "label": "エッジAIシステム設計：本番環境のメモリ最適化とハードウェア制約実装スキル",
       "group": "技術実装・エンジニアリング",
-      "value": 15,
+      "value": 16,
       "tags": [
         "エッジAI",
         "メモリ最適化",
@@ -2294,7 +2307,7 @@
       "id": "gemma-llm-model-selection-manufacturing",
       "label": "Gemma LLMモデル選択：製造業における段階導入戦略と軽量・重量モデルの使い分け",
       "group": "製造業・業務DX",
-      "value": 13,
+      "value": 14,
       "tags": [
         "Gemma",
         "LLM導入",
@@ -2827,7 +2840,7 @@
       "id": "llm-tiered-execution-pattern",
       "label": "段階的LLM実行パターン：大規模モデルで計画、軽量ローカルモデルで実装する効率化設計",
       "group": "技術実装・エンジニアリング",
-      "value": 16,
+      "value": 17,
       "tags": [
         "LLM運用",
         "コスト最適化",
@@ -2853,7 +2866,7 @@
       "id": "local-llm-api-cost-elimination-strategy",
       "label": "ローカルLLMとクラウドLLMのハイブリッド運用：API費用排除と推論コスト最適化戦略",
       "group": "技術実装・エンジニアリング",
-      "value": 15,
+      "value": 16,
       "tags": [
         "ハイブリッドLLM",
         "ローカルLLM",
@@ -2879,7 +2892,7 @@
       "id": "local-pglite-sensitive-data-management",
       "label": "PGLiteローカル環境による機密データ管理：製造業における外部依存排除と組織内セキュリティ",
       "group": "技術実装・エンジニアリング",
-      "value": 11,
+      "value": 13,
       "tags": [
         "PGLite",
         "ローカルDB",
@@ -3034,7 +3047,7 @@
       "id": "manufacturing-on-premise-ai-adoption",
       "label": "製造業におけるオンプレミスAI導入：オープンウェイトモデルと情報漏洩リスク対策",
       "group": "製造業・業務DX",
-      "value": 13,
+      "value": 14,
       "tags": [
         "オンプレミスAI",
         "情報漏洩対策",
@@ -3112,7 +3125,7 @@
       "id": "meta-skills-ai-era",
       "label": "AI時代のメタスキル：学び方・情報収集・AI活用能力",
       "group": "キャリア・働き方",
-      "value": 30,
+      "value": 31,
       "tags": [
         "メタスキル",
         "学び方",
@@ -4134,7 +4147,7 @@
       "id": "two-frontiers-of-intelligence-economic-utility",
       "label": "知能の2つのフロンティア：技術的進化と経済的ユーティリティの実装戦略",
       "group": "AI戦略・社会",
-      "value": 3,
+      "value": 4,
       "tags": [
         "AI導入",
         "ビジネス戦略",
@@ -4714,6 +4727,10 @@
     {
       "from": "agi-architecture-limitation-continuous-learning-long-horizon-reasoning",
       "to": "context-window-scaling-limitation-smart-extraction-architecture"
+    },
+    {
+      "from": "agi-architecture-limitation-continuous-learning-long-horizon-reasoning",
+      "to": "decoupling-knowledge-and-intelligence-in-llm"
     },
     {
       "from": "agi-architecture-limitation-continuous-learning-long-horizon-reasoning",
@@ -12153,6 +12170,10 @@
     },
     {
       "from": "cloud-independence-ai-cost-security-strategy",
+      "to": "decoupling-knowledge-and-intelligence-in-llm"
+    },
+    {
+      "from": "cloud-independence-ai-cost-security-strategy",
       "to": "gemma-llm-model-selection-manufacturing"
     },
     {
@@ -12982,6 +13003,42 @@
     {
       "from": "decision-fatigue-sop-standardization-cognitive-load-reduction",
       "to": "sleep-priority-performance-management"
+    },
+    {
+      "from": "decoupling-knowledge-and-intelligence-in-llm",
+      "to": "commodity-prompt-engineering-vs-architecture-differentiation"
+    },
+    {
+      "from": "decoupling-knowledge-and-intelligence-in-llm",
+      "to": "edge-ai-system-design-production-skills"
+    },
+    {
+      "from": "decoupling-knowledge-and-intelligence-in-llm",
+      "to": "gemma-llm-model-selection-manufacturing"
+    },
+    {
+      "from": "decoupling-knowledge-and-intelligence-in-llm",
+      "to": "llm-tiered-execution-pattern"
+    },
+    {
+      "from": "decoupling-knowledge-and-intelligence-in-llm",
+      "to": "local-llm-api-cost-elimination-strategy"
+    },
+    {
+      "from": "decoupling-knowledge-and-intelligence-in-llm",
+      "to": "local-pglite-sensitive-data-management"
+    },
+    {
+      "from": "decoupling-knowledge-and-intelligence-in-llm",
+      "to": "manufacturing-on-premise-ai-adoption"
+    },
+    {
+      "from": "decoupling-knowledge-and-intelligence-in-llm",
+      "to": "meta-skills-ai-era"
+    },
+    {
+      "from": "decoupling-knowledge-and-intelligence-in-llm",
+      "to": "two-frontiers-of-intelligence-economic-utility"
     },
     {
       "from": "description-field-best-practices",
@@ -15821,6 +15878,14 @@
     },
     {
       "from": "llm-tiered-execution-pattern",
+      "to": "cloud-independence-ai-cost-security-strategy"
+    },
+    {
+      "from": "llm-tiered-execution-pattern",
+      "to": "decoupling-knowledge-and-intelligence-in-llm"
+    },
+    {
+      "from": "llm-tiered-execution-pattern",
       "to": "edge-ai-system-design-production-skills"
     },
     {
@@ -15834,6 +15899,10 @@
     {
       "from": "llm-tiered-execution-pattern",
       "to": "local-llm-deployment-architecture"
+    },
+    {
+      "from": "llm-tiered-execution-pattern",
+      "to": "local-pglite-sensitive-data-management"
     },
     {
       "from": "llm-tiered-execution-pattern",
