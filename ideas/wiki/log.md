@@ -1,5 +1,9 @@
 # Wiki 更新ログ
 
+## [2026-12-25] ingest | 松尾豊 × 藤井聡太 - AI時代に人類は何を探求するのか？
+- 更新ページ: [AI時代の理解力・解像度と人間が磨くべき価値](ai-understanding-resolution-human-value.md), [AIマインドセット：人間は思考、AIは実行の役割分担モデル](ai-mindset-human-thought-ai-execution.md), [結晶性知能とAI時代：経験価値の再構築と40代からのキャリア戦略](crystallized-intelligence-ai-era-strategy.md), [脳のチャンク化メカニズムとAI時代における熟練者の直感・探求力](chunking-mechanism-ai-era-expertise.md)
+- 出典: [松尾豊 × 藤井聡太 - AI時代に人類は何を探求するのか？](https://www.youtube.com/watch?v=jBNw6ojz_Ps)
+
 ## [2026-12-25] ingest | 【AI・セキュリティ超予測：サイバー攻撃から個人を守る３原則】セキュリティ格差の拡大／日本のシステム
 - 更新ページ: [非エンジニア向けAIセキュリティガバナンス：分ける・残す・防ぐ3原則と権限管理の実装](ai-security-non-engineer-governance-framework.md), [AIによるサイバー攻撃・防御の非対称性とリアルタイムセキュリティシフト](ai-cybersecurity-asymmetry-defense-shift.md), [認証情報保護とシフトレフトセキュリティ戦略：AI時代のアイデンティティガバナンス](identity-based-security-shift-left-strategy.md)
 - 出典: [【AI・セキュリティ超予測：サイバー攻撃から個人を守る３原則】セキュリティ格差の](https://www.youtube.com/watch?v=n6-dOKDGAvw)

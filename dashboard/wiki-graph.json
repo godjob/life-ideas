@@ -289,7 +289,7 @@
       "id": "ai-as-scientific-instrument-verification-loop",
       "label": "科学的ツールとしてのAI：継続的検証ループと予期リスク早期発見",
       "group": "AIエージェント設計",
-      "value": 14,
+      "value": 15,
       "tags": [
         "信頼性確保",
         "リスク管理",
@@ -1544,6 +1544,18 @@
       ]
     },
     {
+      "id": "chunking-mechanism-ai-era-expertise",
+      "label": "脳のチャンク化メカニズムとAI時代における熟練者の直感・探求力",
+      "group": "キャリア・働き方",
+      "value": 3,
+      "tags": [
+        "継続学習",
+        "ドメイン知識",
+        "メタスキル",
+        "意思決定"
+      ]
+    },
+    {
       "id": "citizen-development-ai-manufacturing",
       "label": "市民開発：製造業におけるAIツール活用と生産性向上",
       "group": "製造業・業務DX",
@@ -1957,7 +1969,7 @@
       "id": "custom-tool-development-ai-empowerment",
       "label": "カスタムツール自前開発とAI化：ニッチ市場向けサービス創出の新パターン",
       "group": "ビジネス・組織",
-      "value": 12,
+      "value": 13,
       "tags": [
         "ニッチ市場",
         "カスタムツール",
@@ -2022,7 +2034,7 @@
       "id": "decision-fatigue-sop-standardization-cognitive-load-reduction",
       "label": "意思決定疲労とSOP標準化：ルーチン化による心理的負荷削減と品質保証",
       "group": "ビジネス・組織",
-      "value": 34,
+      "value": 35,
       "tags": [
         "意思決定疲労",
         "SOP標準化",
@@ -3293,7 +3305,7 @@
       "id": "non-engineer-ai-tool-development",
       "label": "非エンジニアがAIと共にツールを育てる：実践的アプローチと変化への適応",
       "group": "プロンプト・AI活用",
-      "value": 26,
+      "value": 27,
       "tags": [
         "非エンジニア",
         "ツール開発",
@@ -3539,7 +3551,7 @@
       "id": "professional-longevity-expert-development-strategy",
       "label": "専門家としての長期的なキャリア戦略：凡事徹底と継続学習",
       "group": "キャリア・働き方",
-      "value": 8,
+      "value": 9,
       "tags": [
         "継続学習",
         "凡事徹底",
@@ -4017,7 +4029,7 @@
       "id": "sre-agent-incident-automation-manufacturing",
       "label": "SREエージェントによるインシデント自動化：製造業への応用",
       "group": "製造業・業務DX",
-      "value": 13,
+      "value": 14,
       "tags": [
         "SRE",
         "インシデント自動化",
@@ -4160,7 +4172,7 @@
       "id": "ultra-marathon-strategy-ai-pacing-nutrition-mental",
       "label": "ウルトラマラソン攻略戦略：フルマラソン逆算ペース・補給計画・アクシデント対処とAI最適化",
       "group": "健康・習慣",
-      "value": 18,
+      "value": 19,
       "tags": [
         "ウェルネス",
         "意思決定",
@@ -8750,6 +8762,10 @@
     },
     {
       "from": "ai-mindset-human-thought-ai-execution",
+      "to": "chunking-mechanism-ai-era-expertise"
+    },
+    {
+      "from": "ai-mindset-human-thought-ai-execution",
       "to": "claude-code-agent-teams"
     },
     {
@@ -10098,6 +10114,10 @@
     },
     {
       "from": "ai-understanding-resolution-human-value",
+      "to": "chunking-mechanism-ai-era-expertise"
+    },
+    {
+      "from": "ai-understanding-resolution-human-value",
       "to": "controlled-language-llm-output-optimization"
     },
     {
@@ -11107,6 +11127,34 @@
     {
       "from": "china-ai-semiconductor-geopolitics",
       "to": "sovereign-ai-national-security-strategy"
+    },
+    {
+      "from": "chunking-mechanism-ai-era-expertise",
+      "to": "ai-as-scientific-instrument-verification-loop"
+    },
+    {
+      "from": "chunking-mechanism-ai-era-expertise",
+      "to": "custom-tool-development-ai-empowerment"
+    },
+    {
+      "from": "chunking-mechanism-ai-era-expertise",
+      "to": "decision-fatigue-sop-standardization-cognitive-load-reduction"
+    },
+    {
+      "from": "chunking-mechanism-ai-era-expertise",
+      "to": "non-engineer-ai-tool-development"
+    },
+    {
+      "from": "chunking-mechanism-ai-era-expertise",
+      "to": "professional-longevity-expert-development-strategy"
+    },
+    {
+      "from": "chunking-mechanism-ai-era-expertise",
+      "to": "sre-agent-incident-automation-manufacturing"
+    },
+    {
+      "from": "chunking-mechanism-ai-era-expertise",
+      "to": "ultra-marathon-strategy-ai-pacing-nutrition-mental"
     },
     {
       "from": "citizen-development-ai-manufacturing",
@@ -12623,6 +12671,10 @@
     {
       "from": "crystallized-intelligence-ai-era-strategy",
       "to": "ai-unemployment-crisis-ubi-transition-strategy"
+    },
+    {
+      "from": "crystallized-intelligence-ai-era-strategy",
+      "to": "chunking-mechanism-ai-era-expertise"
     },
     {
       "from": "crystallized-intelligence-ai-era-strategy",
