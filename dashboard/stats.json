@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T19:22:36+09:00",
+  "generatedAt": "2026-12-25T19:23:44+09:00",
   "weekly": {
-    "commitCount": 47,
+    "commitCount": 49,
     "byDay": [
       {
         "date": "2026-12-19",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-25",
-        "count": 2
+        "count": 4
       }
     ]
   },
@@ -39,9 +39,17 @@
     "health": 2,
     "books": 5,
     "portfolio": 0,
-    "other": 39
+    "other": 41
   },
   "recentCommits": [
+    {
+      "date": "2026-12-25",
+      "message": "Weekly タブと週次まとめの自動生成を廃止（過去分は scrap/archive/weekly/ へ移動・v1.81）"
+    },
+    {
+      "date": "2026-12-25",
+      "message": "同期: HTTP のエラーページを公開しないよう、git のチェックアウトからコピーする方式に変更"
+    },
     {
       "date": "2026-12-25",
       "message": "scrap: 2026-12-25 News from Google: 2026年に最・知識と知性の分離 賢さはもう頭打ちかもしれない"
@@ -53,14 +61,6 @@
     {
       "date": "2026-12-24",
       "message": "git_scrap: YouTube の字幕が取れないときは何も変更せずに中止する"
-    },
-    {
-      "date": "2026-12-24",
-      "message": "clips: 字幕の切り捨てで抜けていた後半の要約を過去の動画19件に追加"
-    },
-    {
-      "date": "2026-12-24",
-      "message": "clips: ボストロム氏の動画2件に、抜けていた後半の要約を追加"
     }
   ]
 }
