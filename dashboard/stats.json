@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T20:34:20+09:00",
+  "generatedAt": "2026-12-25T21:43:28+09:00",
   "weekly": {
-    "commitCount": 57,
+    "commitCount": 59,
     "byDay": [
       {
         "date": "2026-12-19",
@@ -29,19 +29,27 @@
       },
       {
         "date": "2026-12-25",
-        "count": 12
+        "count": 14
       }
     ]
   },
   "byDirectory": {
-    "scrap": 10,
+    "scrap": 11,
     "ideas": 0,
     "health": 2,
     "books": 5,
     "portfolio": 0,
-    "other": 49
+    "other": 50
   },
   "recentCommits": [
+    {
+      "date": "2026-12-25",
+      "message": "scrap: 2026-12-25 2026年、AI経営のリアルな実態を公開｜2027・【AI・セキュリティ超予測：サイバー攻撃から個人を"
+    },
+    {
+      "date": "2026-12-25",
+      "message": "git scrap: クリップに貼った YouTube の文字起こしを字幕として使う"
+    },
     {
       "date": "2026-12-25",
       "message": "verify: 公開ページの切り替わりを待ち、NG は1回開き直して判定する"
@@ -53,14 +61,6 @@
     {
       "date": "2026-12-25",
       "message": "CLAUDE.md: 変更は push と verify での確認まで行ってから報告する"
-    },
-    {
-      "date": "2026-12-25",
-      "message": "ダッシュボード: Vitals の年別トレンドが PC 幅で横にはみ出す不具合を修正（v1.82）"
-    },
-    {
-      "date": "2026-12-25",
-      "message": "verify スキルを追加（公開側の全件照合と、全タブの画面確認）"
     }
   ]
 }
