@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T05:24:16+09:00",
+  "generatedAt": "2026-12-25T19:22:36+09:00",
   "weekly": {
-    "commitCount": 45,
+    "commitCount": 47,
     "byDay": [
       {
         "date": "2026-12-19",
@@ -29,19 +29,27 @@
       },
       {
         "date": "2026-12-25",
-        "count": 0
+        "count": 2
       }
     ]
   },
   "byDirectory": {
-    "scrap": 9,
+    "scrap": 10,
     "ideas": 0,
     "health": 2,
     "books": 5,
     "portfolio": 0,
-    "other": 40
+    "other": 39
   },
   "recentCommits": [
+    {
+      "date": "2026-12-25",
+      "message": "scrap: 2026-12-25 News from Google: 2026年に最・知識と知性の分離 賢さはもう頭打ちかもしれない"
+    },
+    {
+      "date": "2026-12-25",
+      "message": "朝刊: 2026-12-25 Morning Edition生成"
+    },
     {
       "date": "2026-12-24",
       "message": "git_scrap: YouTube の字幕が取れないときは何も変更せずに中止する"
@@ -53,14 +61,6 @@
     {
       "date": "2026-12-24",
       "message": "clips: ボストロム氏の動画2件に、抜けていた後半の要約を追加"
-    },
-    {
-      "date": "2026-12-24",
-      "message": "読書記録: 考察を本人の言葉どおりに直す — 超知能ＡＩをつくれば人類は絶滅する"
-    },
-    {
-      "date": "2026-12-24",
-      "message": "git_scrap: 長い字幕の後半が要約から抜ける不具合と、短い考察への書き足しを修正"
     }
   ]
 }
