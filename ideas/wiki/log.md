@@ -1,5 +1,13 @@
 # Wiki 更新ログ
 
+## [2026-12-25] ingest | 【AI・セキュリティ超予測：サイバー攻撃から個人を守る３原則】セキュリティ格差の拡大／日本のシステム
+- 更新ページ: [非エンジニア向けAIセキュリティガバナンス：分ける・残す・防ぐ3原則と権限管理の実装](ai-security-non-engineer-governance-framework.md), [AIによるサイバー攻撃・防御の非対称性とリアルタイムセキュリティシフト](ai-cybersecurity-asymmetry-defense-shift.md), [認証情報保護とシフトレフトセキュリティ戦略：AI時代のアイデンティティガバナンス](identity-based-security-shift-left-strategy.md)
+- 出典: [【AI・セキュリティ超予測：サイバー攻撃から個人を守る３原則】セキュリティ格差の](https://www.youtube.com/watch?v=n6-dOKDGAvw)
+
+## [2026-12-25] ingest | 2026年、AI経営のリアルな実態を公開｜2027年に向けて経営者・社員・管理職が備えるべきことも解
+- 更新ページ: [AI能力期待値の現実的校正：10年単位の長期時間軸と段階的導入ロードマップ](ai-capability-expectation-calibration-realistic-timeline.md), [組織全体のAI導入加速：トップダウン指示と自動追跡仕組みによる習慣変化](organizational-ai-adoption-acceleration-topdown-directive.md), [AIエージェント権限モデル：最小権限原則とエアギャップアーキテクチャによるシステム保護](ai-agent-permission-model-least-privilege.md)
+- 出典: [2026年、AI経営のリアルな実態を公開｜2027年に向けて経営者・社員・管理職](https://www.youtube.com/watch?v=IFKr7hhJC3w)
+
 ## [2026-12-25] ingest | 知識と知性の分離 "賢さ"はもう頭打ちかもしれない｜shi3z
 - 更新ページ: [AGI実現に向けた現在のアーキテクチャ制限：継続的学習・長期推論・記憶能力の課題](agi-architecture-limitation-continuous-learning-long-horizon-reasoning.md), [クラウド非依存AI戦略：オンプレミス実行によるセキュリティ・コスト最適化と現場導入障壁の低減](cloud-independence-ai-cost-security-strategy.md), [段階的LLM実行パターン：大規模モデルで計画、軽量ローカルモデルで実装する効率化設計](llm-tiered-execution-pattern.md), [LLMにおける知識と知性の分離：モデル軽量化と外部データ連携による推論最適化](decoupling-knowledge-and-intelligence-in-llm.md)
 - 出典: [知識と知性の分離 "賢さ"はもう頭打ちかもしれない｜shi3z](https://note.com/shi3zblog/n/n039a2ef8f430?sub_rt=share_pb)

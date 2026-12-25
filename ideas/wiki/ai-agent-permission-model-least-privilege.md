@@ -11,6 +11,8 @@ AI開発ツールやエージェントの普及に伴い、セキュリティリ
 
 経営者・システム管理者が実装すべき重要な防御戦略は、エージェントに必要最小限の権限のみを付与する「最小権限原則」と、本番環境と開発環境を完全に分離する「エアギャップアーキテクチャ」である。これらの設計により、データロス、踏み台化、サイバー攻撃による全社規模侵害を防ぐことができる。
 
+2026年後半から2027年に向けたAIエージェント時代においては、単なる全自動化の幻想を排除し、データアクセス権限（権限の壁）を適切に設計した上で「人とAIの明確な役割分担」を確立することが求められる。一部のAI推進室だけに依存せず、現場の一定比率（2割以上）をAI活用人材に変える組織的ガバナンスと、日々の継続的な運用を通じてエージェントを従える基盤づくりが、システム保護と企業競争力の双方に不可欠である。
+
 ## 主要な知見
 
 - **最小権限原則（Principle of Least Privilege）の実装と段階的育成**
@@ -32,6 +34,11 @@ AI開発ツールやエージェントの普及に伴い、セキュリティリ
   - 業務効率化の魅力に惹かれて導入すると、権限管理を後付けするハメになる
   - 監査ログ・緊急復旧手段（ロールバック機能、バージョニング）を先に整備してから本導入を進める判断が経営的に重要
   - [Claude Managed Agents の製造業応用：長時間実行・トレーサビリティ・権限一元管理](claude-managed-agents-manufacturing-compliance.md)のように、権限一元管理とログ追跡を備えた基盤を導入段階から組み込む
+
+- **全自動化幻想の払拭と「人とAIの役割分担」・全社的体制構築**
+  - ~~完全自動化による業務一律の自動代行~~ → 完全自動化の幻想を打ち消し、権限設計や現場の運用に合わせた「人とAIの役割分担」を明確化することが先決である
+  - 一部のAI推進室だけに頼る運用では限界があり、[組織全体のAI導入加速：トップダウン指示と自動追跡仕組みによる習慣変化](organizational-ai-adoption-acceleration-topdown-directive.md)で示されるように、組織改革を進めるには現場の一定比率（2割以上）をAI活用人材に変える「多数決の原理」を適用することが不可欠である
+  - 日々のトレーニング計画のように、経営者や現場が直接ツールに触れて「AIエージェントを従える基盤」を着実に構築する運用姿勢が重要となる
 
 ## エージェント権限設計の実装パターン
 
@@ -116,6 +123,10 @@ AIエージェントの権限モデルは、[非エンジニア向けAIセキュ
    - 社内で稼働を許可するAIエージェントには、用途・権限スコープ・所有者を明記したデジタル証明書（免許証）を割り当てる
    - 未登録のエージェントからの社内リクエストはゲートウェイレベルで遮断する
 
+3. **「2割の推進層」を軸とした組織改革と権限壁の克服**
+   - AI推進室などの単一部署に限定せず、現場の2割以上のメンバーをAI活用人材へと育成する体制を組む
+   - 現場の運用ルールやアクセス権限の壁をクリアしながら、人とAIの分業モデルを実務レベルで定着させる
+
 ## 非エンジニア向けの権限管理チェックリスト
 
 経営者・非エンジニアの管理職が、AIエージェント導入時に確認すべき項目：
@@ -135,9 +146,10 @@ AIエージェントの権限モデルは、[非エンジニア向けAIセキュ
    - [ ] 問題発生時に直前の正常状態へロールバックできるバリアが整備されているか
    - [ ] 復旧に要する時間と手順がドキュメント化されているか
 
-4. **定期的なセキュリティ監査の計画**
+4. **定期的なセキュリティ監査と組織運用の確認**
    - [ ] 月次で権限使用状況を見直し、未使用権限を削除しているか
    - [ ] [承認フロー簡素化と権限委譲設計：複雑さ排除による組織の自己防御メカニズム](approval-workflow-simplification-competitive-advantage.md)の考え方に基づき、権限構造をシンプルかつ透明に保っているか
+   - [ ] 全自動化を前提とせず、人間とAIの明確な役割分担のもとで現場の2割以上の人員がAI活用に取り組んでいるか
 
 ## AI時代の組織的なセキュリティ対応
 
@@ -158,20 +170,21 @@ AIエージェントの権限モデルは、[非エンジニア向けAIセキュ
 
 ## 関連ページ
 
-- [ai-security-non-engineer-governance-framework](ai-security-non-engineer-governance-framework.md): 非エンジニア向けAIセキュリティガバナンス：分ける・残す・防ぐ3原則と権限管理の実装
+- [AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計](ai-sandboxing-isolation-architecture-manufacturing.md): AIエージェントの自力脱出防止と制御権分離設計
+- [非エンジニア向けAIセキュリティガバナンス：分ける・残す・防ぐ3原則と権限管理の実装](ai-security-non-engineer-governance-framework.md): 権限分離・監査ログ・多層防御のガバナンス設計
+- [Claude Managed Agents の製造業応用：長時間実行・トレーサビリティ・権限一元管理](claude-managed-agents-manufacturing-compliance.md): クラウドホスト環境でのアクセス権限とログ一元管理
+- [組織全体のAI導入加速：トップダウン指示と自動追跡仕組みによる習慣変化](organizational-ai-adoption-acceleration-topdown-directive.md): 現場の2割をAI人材に変える組織改革と定着化
+- [AI CEO委任プロトコル：経営方針記述による判断委任とルール資産化](ai-ceo-delegation-protocol.md): エージェントへの権限委任ルール明文化と経営ガバナンス
+- [AIエージェント失敗ログと修正ナレッジ](ai-failure-log.md): 権限設定やAI判断ミスからのナレッジ蓄積とプロンプト改善
+- [承認フロー簡素化と権限委譲設計：複雑さ排除による組織の自己防御メカニズム](approval-workflow-simplification-competitive-advantage.md): 複雑な承認フローを排除し透明な権限構造を維持する設計手法
 - [ai-managed-service-operational-design](ai-managed-service-operational-design.md): AIマネージドサービス設計：高性能より信頼性・監視・ロールバック機能の優先
-- [ai-ceo-delegation-protocol](ai-ceo-delegation-protocol.md): AI CEO委任プロトコル：経営方針記述による判断委任とルール資産化
-- [ai-failure-log](ai-failure-log.md): AIエージェント失敗ログと修正ナレッジ
-- [claude-managed-agents-manufacturing-compliance](claude-managed-agents-manufacturing-compliance.md): Claude Managed Agents の製造業応用：長時間実行・トレーサビリティ・権限一元管理
 - [manufacturing-system-vulnerability-preemptive-audit](manufacturing-system-vulnerability-preemptive-audit.md): 製造業システム脆弱性の先制監査：AIによる未検出バグ発見時代の予防的セキュリティ体系
 - [local-pglite-sensitive-data-management](local-pglite-sensitive-data-management.md): PGLiteローカル環境による機密データ管理：製造業における外部依存排除と組織内セキュリティ
 - [cms-plugin-sandbox-security-architecture](cms-plugin-sandbox-security-architecture.md): CMS プラグインサンドボックス化：権限明示と脆弱性96%問題への構造的対策
 - [git-hooks-security-defense](git-hooks-security-defense.md): Git Hooksセキュリティ防御：権限スキップ時の多層防御設計
-- [organizational-ai-adoption-acceleration-topdown-directive](organizational-ai-adoption-acceleration-topdown-directive.md): 組織全体のAI導入加速：トップダウン指示と自動追跡仕組みによる習慣変化
-- [approval-workflow-simplification-competitive-advantage](approval-workflow-simplification-competitive-advantage.md): 承認フロー簡素化と権限委譲設計：複雑さ排除による組織の自己防御メカニズム
 - [ai-orchestrator-role](ai-orchestrator-role.md): AIオーケストレーター：100倍エンジニアの役割
-- [ai-sandboxing-isolation-architecture-manufacturing](ai-sandboxing-isolation-architecture-manufacturing.md): AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計
 
 ## 更新履歴
 - 2026-04-14: [【経営者、気をつけろ！】非エンジニアでも必須のセキュリティ常識 / バイブコーディングのセキュリティリスク / OpencrawやCowork何が怖い？/ セキュリティを超えて持つべき倫理](https://www.youtube.com/watch?v=b7ZR1LIdIgM)
 - 2026-12-08: [【AIエージェントは“育成”しないと暴走する】「Museはあなたが雇ったバイト」](https://www.youtube.com/watch?v=5aA6m7Nngtw)
+- 2026-12-25: [2026年、AI経営のリアルな実態を公開｜2027年に向けて経営者・社員・管理職](https://www.youtube.com/watch?v=IFKr7hhJC3w)

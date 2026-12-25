@@ -159,7 +159,7 @@
       "id": "ai-agent-boom-end-human-core-strength",
       "label": "AIエージェントブームの終焉と人間の本体力：運用負荷とセキュリティ",
       "group": "キャリア・働き方",
-      "value": 8,
+      "value": 9,
       "tags": [
         "運用負荷",
         "セキュリティ",
@@ -211,7 +211,7 @@
       "id": "ai-agent-permission-model-least-privilege",
       "label": "AIエージェント権限モデル：最小権限原則とエアギャップアーキテクチャによるシステム保護",
       "group": "AIエージェント設計",
-      "value": 34,
+      "value": 36,
       "tags": [
         "最小権限原則",
         "エアギャップ",
@@ -224,7 +224,7 @@
       "id": "ai-agent-quality-deep-insight-human-role",
       "label": "AIエージェント時代における品質と深い洞察：人間の役割と専門知識の価値",
       "group": "キャリア・働き方",
-      "value": 6,
+      "value": 7,
       "tags": [
         "ドメイン知識",
         "価値創造",
@@ -561,7 +561,7 @@
       "id": "ai-cybersecurity-asymmetry-defense-shift",
       "label": "AIによるサイバー攻撃・防御の非対称性とリアルタイムセキュリティシフト",
       "group": "AI戦略・社会",
-      "value": 3,
+      "value": 4,
       "tags": [
         "セキュリティ",
         "AIガバナンス",
@@ -1107,7 +1107,7 @@
       "id": "ai-security-non-engineer-governance-framework",
       "label": "非エンジニア向けAIセキュリティガバナンス：分ける・残す・防ぐ3原則と権限管理の実装",
       "group": "ビジネス・組織",
-      "value": 36,
+      "value": 37,
       "tags": [
         "AIガバナンス",
         "セキュリティ",
@@ -1379,7 +1379,7 @@
       "id": "assumption-reevaluation-cycle-continuous-improvement",
       "label": "仮定の再評価サイクル：ルール削減と継続的改善の運用設計",
       "group": "ビジネス・組織",
-      "value": 23,
+      "value": 24,
       "tags": [
         "継続的改善",
         "組織変革",
@@ -2243,7 +2243,7 @@
       "id": "executive-ai-hands-on-learning-organizational-transformation",
       "label": "経営者のAIハンズオン学習と組織全体の変革加速：社長自作→全社強制導入の実装パターン",
       "group": "ビジネス・組織",
-      "value": 5,
+      "value": 6,
       "tags": [
         "組織変革",
         "リーダーシップ",
@@ -6566,6 +6566,10 @@
     },
     {
       "from": "ai-capability-expectation-calibration-realistic-timeline",
+      "to": "ai-agent-permission-model-least-privilege"
+    },
+    {
+      "from": "ai-capability-expectation-calibration-realistic-timeline",
       "to": "ai-bubble-sustainability-strategy"
     },
     {
@@ -6586,6 +6590,10 @@
     },
     {
       "from": "ai-capability-expectation-calibration-realistic-timeline",
+      "to": "ai-security-non-engineer-governance-framework"
+    },
+    {
+      "from": "ai-capability-expectation-calibration-realistic-timeline",
       "to": "as-little-ai-as-possible-principle"
     },
     {
@@ -6599,6 +6607,10 @@
     {
       "from": "ai-capability-expectation-calibration-realistic-timeline",
       "to": "domain-expertise-ai-boundary-design"
+    },
+    {
+      "from": "ai-capability-expectation-calibration-realistic-timeline",
+      "to": "executive-ai-hands-on-learning-organizational-transformation"
     },
     {
       "from": "ai-capability-expectation-calibration-realistic-timeline",
@@ -7083,6 +7095,10 @@
     {
       "from": "ai-creativity-self-reflection-limitation-human-judgment-necessity",
       "to": "tiered-ai-model-planning-verification-execution"
+    },
+    {
+      "from": "ai-cybersecurity-asymmetry-defense-shift",
+      "to": "ai-agent-boom-end-human-core-strength"
     },
     {
       "from": "ai-cybersecurity-asymmetry-defense-shift",
@@ -14426,7 +14442,15 @@
     },
     {
       "from": "identity-based-security-shift-left-strategy",
+      "to": "ai-cybersecurity-asymmetry-defense-shift"
+    },
+    {
+      "from": "identity-based-security-shift-left-strategy",
       "to": "ai-security-non-engineer-governance-framework"
+    },
+    {
+      "from": "identity-based-security-shift-left-strategy",
+      "to": "assumption-reevaluation-cycle-continuous-improvement"
     },
     {
       "from": "identity-based-security-shift-left-strategy",
@@ -18519,6 +18543,14 @@
     {
       "from": "organizational-ai-adoption-acceleration-topdown-directive",
       "to": "ai-adoption-resistance-mitigation"
+    },
+    {
+      "from": "organizational-ai-adoption-acceleration-topdown-directive",
+      "to": "ai-agent-permission-model-least-privilege"
+    },
+    {
+      "from": "organizational-ai-adoption-acceleration-topdown-directive",
+      "to": "ai-agent-quality-deep-insight-human-role"
     },
     {
       "from": "organizational-ai-adoption-acceleration-topdown-directive",
