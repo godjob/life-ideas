@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T20:20:51+09:00",
+  "generatedAt": "2026-12-25T20:27:45+09:00",
   "weekly": {
-    "commitCount": 55,
+    "commitCount": 56,
     "byDay": [
       {
         "date": "2026-12-19",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-25",
-        "count": 10
+        "count": 11
       }
     ]
   },
@@ -39,9 +39,13 @@
     "health": 2,
     "books": 5,
     "portfolio": 0,
-    "other": 47
+    "other": 48
   },
   "recentCommits": [
+    {
+      "date": "2026-12-25",
+      "message": "news: 2026-12-25 記事まとめを自動生成"
+    },
     {
       "date": "2026-12-25",
       "message": "CLAUDE.md: 変更は push と verify での確認まで行ってから報告する"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-25",
       "message": "過去の週次まとめ14件を削除（Weekly 廃止に伴う整理）"
-    },
-    {
-      "date": "2026-12-25",
-      "message": "テスト: 保存タブの確認に Weekly の廃止を反映"
     }
   ]
 }
