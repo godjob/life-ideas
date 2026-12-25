@@ -6,14 +6,13 @@
 
 **→ https://godjob.github.io/life-ideas/**
 
-Clips（読んだ記事・動画の長い要約と気づき）/ Weekly などのタブでコンテンツを閲覧できます。
+Clips（読んだ記事・動画の長い要約と気づき）などのタブでコンテンツを閲覧できます。
 
 ## 構成
 
 ```
 ideas/
-├── clips/      # 読んだ記事・動画の長い要約と気づき（YYYY-MM.md + index.json）
-└── weekly/     # 週次まとめ（YYYY-WXX.md）
+└── clips/      # 読んだ記事・動画の長い要約と気づき（YYYY-MM.md + index.json）
 index.html      # ビューア本体
 ```
 

@@ -795,7 +795,6 @@
 
 <div class="tabs">
   <button class="tab-btn" onclick="switchTab('clips', this)">Clips</button>
-  <button class="tab-btn" onclick="switchTab('weekly', this)">Weekly</button>
   <button class="tab-btn" onclick="switchTab('news', this)">記事</button>
   <button class="tab-btn" onclick="switchTab('health', this)">Health</button>
   <button class="tab-btn" onclick="switchTab('vitals', this)">📊 Vitals</button>
@@ -849,7 +848,7 @@
 <script>
   const REPO = 'godjob/life-ideas';
   const BRANCH = 'main';
-  const VERSION = 'v1.80';
+  const VERSION = 'v1.81';
   let currentTab = 'clips';
   let allFiles = [];
   let currentFileIndex = -1;
@@ -865,7 +864,7 @@
   // 見出し階層・エントリカード・上部固定チップナビを付けるタブ（applyReportPageLayout）
   const REPORT_PAGE_TABS = ['running', 'vitals', 'health'];
   let reportTocObserver = null;  // report-toc の現在位置ハイライト用（ページ切替で disconnect）
-  const SEARCH_TABS = ['weekly', 'news', 'books', 'action', 'wiki'];
+  const SEARCH_TABS = ['news', 'books', 'action', 'wiki'];
   const DATE_FILTER_TABS = ['news'];
 
   // Wiki タイトルマップ（slug.md → 日本語タイトル）
@@ -4297,8 +4296,8 @@
   let savedTab = wikiSlugFromHash() ? 'wiki'
     : (runIdFromHash() || eventIdFromHash()) ? 'running'
     : (localStorage.getItem('lastTab') || 'clips');
-  // v1.73 で Daily・URLs を Clips に統合した。前回それらを開いていたら Clips を開く
-  if (['daily', 'urls'].includes(savedTab)) savedTab = 'clips';
+  // Daily・URLs は v1.73 で Clips に統合、Weekly は v1.81 で廃止。前回それらを開いていたら Clips を開く
+  if (['daily', 'urls', 'weekly'].includes(savedTab)) savedTab = 'clips';
   const tabBtn = document.querySelector(`.tab-btn[onclick*="'${savedTab}'"]`);
   switchTab(savedTab, tabBtn);
 </script>
