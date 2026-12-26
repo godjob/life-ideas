@@ -435,6 +435,58 @@
     .run-split-track span { display: block; height: 100%; border-radius: 0 4px 4px 0; }
     .run-split-cell b { color: #1a1a2e; min-width: 2.6em; text-align: right; }
     .run-split-cell small { color: #888; font-size: 0.7rem; }
+    /* 🎽 箱根2027（観戦ガイド。.hk 配下に限定） */
+    .hk { line-height: 1.6; font-size: 0.92rem; }
+    .hk p { margin: 6px 0; }
+    .hk h2 { font-size: 1.15rem; color: #1a1a2e; margin: 30px 0 8px; padding-bottom: 4px; border-bottom: 2px solid #1a1a2e; scroll-margin-top: 8px; }
+    .hk h3 { font-size: 0.98rem; color: #1a1a2e; margin: 18px 0 6px; }
+    .hk h4 { font-size: 0.85rem; color: #666; margin: 12px 0 4px; }
+    .hk small { color: #777; font-size: 0.75rem; }
+    .hk ul, .hk ol { padding-left: 1.3em; margin: 6px 0; }
+    .hk li { margin: 4px 0; }
+    .hk a { color: #2563eb; }
+    .hk-hero { background: #1a1a2e; color: #fff; border-radius: 10px; padding: 16px; }
+    .hk-title { font-size: 1.25rem; font-weight: 700; }
+    .hk-count { font-size: 1.05rem; margin: 4px 0; }
+    .hk-count b { font-size: 1.6rem; color: #ffd166; }
+    .hk-links { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 8px; font-size: 0.85rem; }
+    .hk-links a { color: #a9c7ff; }
+    .hk-cast { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px; margin: 10px 0; }
+    .hk-cast > div { border: 1px solid #e2e2e8; border-radius: 8px; padding: 8px 10px; background: #fff; }
+    .hk-cast span, .hk-cast small, .hk-cast b { display: block; }
+    .hk-cast span { font-size: 0.75rem; color: #777; }
+    .hk-nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+    .hk-nav button { background: #fff; border: 1px solid #d6d9e8; border-radius: 14px; padding: 5px 11px; font-size: 0.8rem; color: #1a1a2e; cursor: pointer; }
+    .hk-feat { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin: 10px 0; }
+    .hk-feat section { border: 1px solid #e2e2e8; border-top: 5px solid #1a1a2e; border-radius: 8px; padding: 4px 14px 10px; background: #fff; }
+    .hk-feat .hk-f-aogaku { border-top-color: #00a968; }
+    .hk-feat .hk-f-waseda { border-top-color: #8e1728; }
+    .hk-table tbody tr { cursor: default; }
+    @media (max-width: 768px) { .hk-table th, .hk-table td { padding-left: 5px; padding-right: 5px; } }
+    .hk-table tbody tr:hover { background: transparent; }
+    .hk-table tbody th { background: #f3f4f8; color: #1a1a2e; }
+    .hk-table.hk-wrap td { white-space: normal; min-width: 8em; }
+    .hk-table .hk-sum td { font-weight: 700; background: #f3f4f8; }
+    .hk-tip { background: #fff8e6; border-left: 3px solid #f0b429; border-radius: 4px; padding: 6px 10px; }
+    .hk-team { border: 1px solid #e2e2e8; border-radius: 8px; background: #fff; margin: 6px 0; padding: 0 12px; }
+    .hk-team[open] { padding-bottom: 12px; }
+    .hk-team summary { cursor: pointer; padding: 10px 0; }
+    .hk-team summary > b { display: inline-block; min-width: 5em; color: #1a1a2e; }
+    .hk-team summary > span { color: #666; font-size: 0.8rem; }
+    .hk-team .hk-now { color: #c0392b; }
+    .hk-dl { display: grid; grid-template-columns: max-content 1fr; gap: 3px 12px; margin: 8px 0; font-size: 0.86rem; }
+    .hk-dl dt { color: #777; }
+    .hk-dl dd { margin: 0; }
+    .hk-lineup { list-style: none; columns: 2; }
+    .hk .hk-lineup { padding-left: 0; }
+    .hk-leg, .hk-guess { border: 1px solid #e2e2e8; border-radius: 8px; background: #fff; padding: 10px 12px; margin: 8px 0; }
+    .hk-leg-h { color: #1a1a2e; font-weight: 700; }
+    .hk-leg-h b { color: #e94560; font-size: 1.1rem; margin-right: 4px; }
+    .hk-watch { margin-top: 6px; }
+    .hk-watch span, .hk-top span { display: inline-block; background: #f0f1f7; border-radius: 10px; padding: 1px 9px; margin: 2px 4px 2px 0; font-size: 0.8rem; }
+    .hk-top .hk-first { background: #1a1a2e; color: #fff; }
+    .hk-time { display: grid; grid-template-columns: 5.6em 1fr; gap: 8px; padding: 8px 0; border-bottom: 1px solid #eee; }
+    .hk-time > b { color: #e94560; font-variant-numeric: tabular-nums; }
     .run-zonebar { display: flex; height: 18px; border-radius: 4px; overflow: hidden; background: #f3f4f8; }
     .run-zone-seg { height: 100%; box-shadow: inset -2px 0 #fff; }
     .run-zone-seg:last-child { box-shadow: none; }
@@ -851,7 +903,7 @@
 <script>
   const REPO = 'godjob/life-ideas';
   const BRANCH = 'main';
-  const VERSION = 'v1.82';
+  const VERSION = 'v1.83';
   let currentTab = 'clips';
   let allFiles = [];
   let currentFileIndex = -1;
@@ -1802,7 +1854,7 @@
     if (dir !== 'wiki') {
       wikiHistoryIdx = 0; wikiHistoryMax = 0; wikiScrollByIdx = {}; wikiCurrentPath = null;
       // Running の詳細（#run=<id>）は Running タブを開くときだけ残す
-      if (location.hash && !(dir === 'running' && (runIdFromHash() || eventIdFromHash()))) {
+      if (location.hash && !(dir === 'running' && (runIdFromHash() || eventIdFromHash() || location.hash === '#hakone'))) {
         try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { /* noop */ }
       }
     }
@@ -1864,13 +1916,15 @@
     if (dir === 'running') {
       // 2つ目はトレーニング計画、3つ目は大会ごとの概要（レース一覧）、4つ目はレース別の走行計画、5つ目は奈良ウルトラ
       // （スマホでは file-list が隠れるので上部の切替からも開ける）
-      listEl.innerHTML = '<div class="file-item active">ランニング記録</div><div class="file-item">📅 計画</div><div class="file-item">🏅 レース一覧</div><div class="file-item">🏁 レース計画</div><div class="file-item">🏔 奈良ウルトラ2027</div><div class="file-item">📖 ランニング記録手法</div>';
+      listEl.innerHTML = '<div class="file-item active">ランニング記録</div><div class="file-item">📅 計画</div><div class="file-item">🏅 レース一覧</div><div class="file-item">🏁 レース計画</div><div class="file-item">🏔 奈良ウルトラ2027</div><div class="file-item">📖 ランニング記録手法</div><div class="file-item">🎽 箱根駅伝2027</div>';
       listEl.children[0].onclick = () => (runView === 'list' ? showRunList() : showRunReport());
       listEl.children[1].onclick = () => showRunPlan();
       listEl.children[2].onclick = () => showRunEvents();
       listEl.children[3].onclick = () => showRunRaces();
       listEl.children[4].onclick = () => showRunUltra();
       listEl.children[5].onclick = () => showRunMethod();
+      listEl.children[6].onclick = () => showHakone();
+      if (location.hash === '#hakone') { await showHakone(); return; }
       const runId = runIdFromHash();
       if (runId) { await openRunDetail(runId); return; }
       const eventId = eventIdFromHash();
@@ -1881,6 +1935,7 @@
       if (runView === 'races') { await showRunRaces(); return; }
       if (runView === 'ultra') { await showRunUltra(); return; }
       if (runView === 'method') { await showRunMethod(); return; }
+      if (runView === 'hakone') { await showHakone(); return; }
       await showRunReport();
       return;
     }
@@ -3407,7 +3462,7 @@
   // グラフは CDN ライブラリを使わず手書き SVG（marked の 404 で全タブ停止した前例があるため）
   const RUNS_DIR = 'ideas/running/runs';
   const RUN_VIEW_KEY = 'running-view';
-  let runView = (() => { try { const v = localStorage.getItem(RUN_VIEW_KEY); return ['list', 'plan', 'events', 'races', 'ultra', 'method'].includes(v) ? v : 'report'; } catch (e) { return 'report'; } })();
+  let runView = (() => { try { const v = localStorage.getItem(RUN_VIEW_KEY); return ['list', 'plan', 'events', 'races', 'ultra', 'method', 'hakone'].includes(v) ? v : 'report'; } catch (e) { return 'report'; } })();
   const PLAN_MD = 'ideas/running/plan/index.md';     // build_training_plan.py の生成物
   const RACES_MD = 'ideas/running/races/index.md';   // build_race_plans.py の生成物（レース別の区間ペース）
   const ULTRA_MD = 'ideas/running/ultra/index.md';   // build_ultra_plan.py の生成物
@@ -3475,6 +3530,7 @@
       <button type="button" class="${active === 'list' ? 'active' : ''}" onclick="showRunList()">🗂 走行一覧</button>
       <button type="button" class="${active === 'ultra' ? 'active' : ''}" onclick="showRunUltra()">🏔 奈良ウルトラ</button>
       <button type="button" class="${active === 'method' ? 'active' : ''}" onclick="showRunMethod()">📖 記録手法</button>
+      <button type="button" class="${active === 'hakone' ? 'active' : ''}" onclick="showHakone()">🎽 箱根2027</button>
     </div>`;
   }
   function runPrepareContent(active) {
@@ -3498,7 +3554,7 @@
     if (!contentEl.querySelector('.run-switch')) contentEl.insertAdjacentHTML('afterbegin', runSwitchHtml('report'));
   }
 
-  // サイドバーの「ランニング記録」(0) /「計画」(1) /「レース一覧」(2) /「レース計画」(3) /「奈良ウルトラ」(4) /「ランニング記録手法」(5) の選択表示
+  // サイドバーの「ランニング記録」(0) /「計画」(1) /「レース一覧」(2) /「レース計画」(3) /「奈良ウルトラ」(4) /「ランニング記録手法」(5) /「箱根駅伝2027」(6) の選択表示
   function runSetListActive(i) {
     const items = document.querySelectorAll('#file-list .file-item');
     items.forEach((el, j) => el.classList.toggle('active', j === i));
@@ -3671,6 +3727,132 @@
   async function showRunMethod() {
     const listEl = document.getElementById('file-list');
     await showRunDoc('method', METHOD_MD, listEl.children[5] || null);
+  }
+
+  // 🎽 箱根2027: 観戦ガイド。データは ideas/running/hakone/2027.json（手で更新。手順は .claude/rules/health.md）
+  const HAKONE_JSON = 'ideas/running/hakone/2027.json';
+  // 下の目印の間は test_index_hakone.js が切り出して実行する。DOM に触らない関数だけを置く
+  // <hakone>
+  const hkSec = t => String(t).split(':').reduce((a, x) => a * 60 + Number(x), 0);
+  function hkCountdown(days, now) {
+    const today = new Date(now.getTime() + 9 * 3600e3).toISOString().slice(0, 10);  // 日本時間の日付
+    if (today === days.out) return '<b>今日は往路！</b> 8:00 スタート';
+    if (today === days.back) return '<b>今日は復路！</b> 8:00 スタート';
+    if (today > days.back) return '大会は終了しました';
+    return `往路まで あと <b>${Math.round((Date.parse(days.out) - Date.parse(today)) / 864e5)}</b> 日`;
+  }
+  // 同じペースで各区間を走ったときのタイムと、区間記録の選手がゴールした瞬間に自分がいる地点
+  function hkPaceRows(sections, pace) {
+    return sections.map(x => {
+      const mine = Math.round(x.km * pace), record = hkSec(x.record.time);
+      return { no: x.no, km: x.km, mine, record, diff: mine - record, at: record / pace, recordPace: record / x.km };
+    });
+  }
+  function hkPaceTable(sections, pace) {
+    const rows = hkPaceRows(sections, pace);
+    const sum = k => rows.reduce((a, r) => a + r[k], 0);
+    return `<div class="run-table-wrap"><table class="run-table hk-table"><thead><tr><th>区間</th><th class="num">自分</th><th class="num">自分の位置*</th><th class="num">区間記録</th><th class="num">差</th></tr></thead><tbody>${
+      rows.map(r => `<tr><td>${r.no}区 <small>${r.km.toFixed(1)}km</small></td><td class="num">${runFmtDur(r.mine)}</td><td class="num"><b>${r.at.toFixed(1)}km</b></td><td class="num">${runFmtDur(r.record)} <small>${runFmtPace(r.recordPace)}/km</small></td><td class="num">+${runFmtDur(r.diff)}</td></tr>`).join('')
+    }<tr class="hk-sum"><td>合計 <small>217.1km</small></td><td class="num">${runFmtDur(sum('mine'))}</td><td></td><td class="num">${runFmtDur(sum('record'))}</td><td class="num">+${runFmtDur(sum('diff'))}</td></tr></tbody></table></div>`;
+  }
+  function hkPrevText(p) { return p ? `前回${p[0]}区 ${p[1] ? p[1] + '位' : '参考'} ${p[2]}` : ''; }
+  function hkRank(x) { return x ? `${x.rank}位` : '—'; }
+  function hkTeamHtml(t) {
+    const by = {};
+    t.roster.forEach(r => { by[r.n] = r; });
+    const chips = [t.result && `<b class="hk-now">今回 ${t.result.rank ? t.result.rank + '位' : '参考'}</b>`,
+      t.prev ? `前回${t.prev.rank}位` : t.route === 'open' ? 'オープン参加' : '前回は不出場',
+      t.izumo && `出雲${t.izumo.rank}位`, t.zen && `全日本${t.zen.rank}位`, t.yosen && `予選会${t.yosen.rank}位`].filter(Boolean);
+    const lineup = t.lineup && Object.keys(t.lineup).length
+      ? `<h4>区間エントリー</h4><ol class="hk-lineup">${Object.keys(t.lineup).sort((a, b) => a - b).map(k => `<li><b>${runEsc(k)}区</b> ${runEsc(t.lineup[k])}</li>`).join('')}</ol>` : '';
+    return `<details class="hk-team" id="hk-t-${runEsc(t.id)}"><summary><b>${runEsc(t.short)}</b><span>${chips.map(c => c.startsWith('<') ? c : runEsc(c)).join('・')}</span></summary>
+      <p>${runEsc(t.note)}</p>
+      <dl class="hk-dl"><dt>監督</dt><dd>${runEsc(t.coach)}</dd><dt>目標・焦点</dt><dd>${runEsc(t.goal)}</dd>
+      ${t.route === 'open' ? '' : `<dt>優勝</dt><dd>${t.wins ? `${t.wins}回（最後は${t.lastWin}年）` : 'まだ無い'}</dd>`}
+      ${t.prev ? `<dt>前回</dt><dd>${t.prev.rank}位 ${t.prev.time}（往路 ${t.prev.out}・復路 ${t.prev.back}）</dd>` : ''}
+      ${t.result && t.result.time ? `<dt>今回</dt><dd>${t.result.rank ? t.result.rank + '位' : '参考'} ${runEsc(t.result.time)}</dd>` : ''}</dl>
+      ${lineup}
+      <h4>注目選手</h4><ul class="hk-key">${t.key.map(k => `<li><b>${runEsc(k.n)}</b>（${by[k.n].y}年） ${runEsc(k.note)}</li>`).join('')}</ul>
+      <h4>登録16人と自己ベスト</h4>
+      <div class="run-table-wrap"><table class="run-table hk-table"><thead><tr><th>選手</th><th>学年</th><th class="num">10000m</th><th class="num">ハーフ</th><th>前回の箱根</th><th>${t.route === 'open' ? '所属 / 出身校' : '出身校'}</th></tr></thead><tbody>${
+        t.roster.map(r => `<tr><td title="${runEsc(r.k)}">${runEsc(r.n)}${r.c ? ' <small>主将</small>' : ''}</td><td>${r.y}</td><td class="num">${runEsc(r.t || '—')}</td><td class="num">${runEsc(r.h || '—')}</td><td>${hkPrevText(r.p).replace(/^前回/, '') || '—'}</td><td>${runEsc(r.s)}</td></tr>`).join('')
+      }</tbody></table></div></details>`;
+  }
+  function hkPageHtml(d, paces, now) {
+    const team = {};
+    d.teams.forEach(t => { team[t.id] = t; });
+    const eta = t => { const m = /^leg(\d+)$/.exec(t); return m ? d.sections[m[1] - 1].eta + 'ごろ' : t; };
+    const nav = [['versus', '青学と早稲田'], ['results', '戦績'], ['teams', '出場21チーム'], ['legs', '10区間'], ['guess', '予想くらべ'], ['day', '当日の早見表'], ['pace', '自分のペースと比べる']];
+    const group = (r, label) => `<h3>${label}</h3>${d.teams.filter(t => t.route === r).map(hkTeamHtml).join('')}`;
+    const by = d.teams.filter(t => t.route !== 'open');
+    let day = '';
+    return `<div class="hk">
+      <div class="hk-hero"><div class="hk-title">第${d.edition}回 箱根駅伝</div><div class="hk-count">${hkCountdown(d.days, now)}</div>
+        <p>${runEsc(d.status)}</p><div class="hk-links">${d.links.map(l => `<a href="${runEsc(l.u)}" target="_blank" rel="noopener">${runEsc(l.t)}</a>`).join('')}</div></div>
+      <div class="hk-cast">${d.broadcast.map(b => `<div><span>${runEsc(b.k)}</span><b>${runEsc(b.v)}</b><small>${runEsc(b.s)}</small></div>`).join('')}</div>
+      <div class="hk-nav">${nav.map(([id, label]) => `<button type="button" data-hk="${id}">${label}</button>`).join('')}</div>
+      <h2>3分でわかる見どころ</h2>
+      <ol class="hk-heads">${d.headlines.map(h => `<li><b>${runEsc(h.t)}</b><br>${runEsc(h.b)}</li>`).join('')}</ol>
+      <h2 id="hk-versus">${runEsc(d.versus.title)}</h2>
+      <div class="hk-feat">${d.featured.map(id => { const t = team[id]; return `<section class="hk-f-${runEsc(id)}"><h3>${runEsc(t.name)}</h3><p>${runEsc(t.note)}</p><ul class="hk-key">${t.key.map(k => `<li><b>${runEsc(k.n)}</b> ${runEsc(k.note)}</li>`).join('')}</ul></section>`; }).join('')}</div>
+      <div class="run-table-wrap"><table class="run-table hk-table hk-wrap"><thead><tr><th></th>${d.featured.map(id => `<th>${runEsc(team[id].short)}</th>`).join('')}</tr></thead><tbody>${d.versus.rows.map(r => `<tr>${r.map((c, i) => i ? `<td>${runEsc(c)}</td>` : `<th scope="row">${runEsc(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>
+      <p class="hk-tip">${runEsc(d.versus.note)}</p>
+      <h2 id="hk-results">これまでの戦績</h2>
+      <div class="run-table-wrap"><table class="run-table hk-table"><thead><tr><th>大学</th><th class="num">前回箱根</th><th class="num">出雲</th><th class="num">全日本</th><th class="num">予選会</th><th class="num">優勝回数</th></tr></thead><tbody>${
+        by.map(t => `<tr><td>${runEsc(t.short)}</td><td class="num">${hkRank(t.prev)}</td><td class="num">${hkRank(t.izumo)}</td><td class="num">${hkRank(t.zen)}</td><td class="num">${t.yosen ? t.yosen.rank + '位' : 'シード'}</td><td class="num">${t.wins}回</td></tr>`).join('')}</tbody></table></div>
+      <p class="run-muted">前回は2026年1月、出雲は10/12、全日本は11/1、予選会は10/17。「—」は不出場。</p>
+      <h3>最近10年の優勝校</h3>
+      <div class="run-table-wrap"><table class="run-table hk-table"><thead><tr><th>大会</th><th>優勝</th><th class="num">タイム</th></tr></thead><tbody>${d.history.map(h => `<tr><td>${h.year}年 <small>第${h.no}回</small></td><td>${runEsc(h.team)}</td><td class="num">${h.time}</td></tr>`).join('')}</tbody></table></div>
+      <h2 id="hk-teams">出場21チーム</h2><p class="run-muted">大学名をタップすると、注目選手と登録16人が開く。</p>
+      ${group('seed', 'シード校（前回10位以内）')}${group('qualifier', '予選会を通過した10校')}${group('open', 'オープン参加')}
+      <h2 id="hk-legs">10区間の見どころ</h2>
+      ${d.sections.map(x => {
+        const runners = d.teams.filter(t => t.lineup && t.lineup[x.no]);
+        return `${x.no === 1 ? '<h3>往路 1/2（土） 107.5km</h3>' : x.no === 6 ? '<h3>復路 1/3（日） 109.6km</h3>' : ''}<div class="hk-leg"><div class="hk-leg-h"><b>${x.no}区</b> ${runEsc(x.title)}</div>
+        <div class="run-muted">${runEsc(x.from)} → ${runEsc(x.to)}・${x.km.toFixed(1)}km・先頭の到着は${x.eta}ごろ</div><p>${runEsc(x.note)}</p>
+        <div><small>区間記録</small> <b>${x.record.time}</b> ${runEsc(x.record.name)}（${runEsc(x.record.team)}・${x.record.year}年）</div>
+        <div><small>前回の1位</small> <b>${x.last.time}</b> ${runEsc(x.last.name)}（${runEsc(x.last.team)}）</div>
+        ${runners.length ? `<details><summary>${x.no}区を走る選手</summary><ul>${runners.map(t => `<li>${runEsc(t.short)}　${runEsc(t.lineup[x.no])}</li>`).join('')}</ul></details>`
+          : `<div class="hk-watch"><small>候補（予想）</small> ${x.watch.map(w => `<span>${runEsc(w)}</span>`).join('')}</div>`}</div>`;
+      }).join('')}
+      <p class="run-muted">到着の目安は、前回の先頭のタイムから計算した。候補は記事と解説者の予想で、発表された配置ではない。</p>
+      <h2 id="hk-guess">予想くらべ</h2>
+      ${d.predictions.map(p => `<div class="hk-guess"><div><b>${runEsc(p.who)}</b> <small>${runEsc(p.date)}</small></div>
+        ${p.top.length ? `<div class="hk-top">${p.top.map((id, i) => `<span class="${i ? '' : 'hk-first'}">${i + 1} ${runEsc(team[id].short)}</span>`).join('')}</div>` : ''}
+        <p>${runEsc(p.why)}</p><a href="${runEsc(p.u)}" target="_blank" rel="noopener">${runEsc(p.src)}</a></div>`).join('')}
+      <h2 id="hk-day">当日の早見表</h2>
+      ${d.timeline.map(x => { const h = x.d === day ? '' : `<h3>${runEsc(x.d)}</h3>`; day = x.d; return `${h}<div class="hk-time"><b>${runEsc(eta(x.t))}</b><div><b>${runEsc(x.e)}</b><br>${runEsc(x.w)}</div></div>`; }).join('')}
+      <h2 id="hk-pace">自分のペースと比べる</h2>
+      <p>自分が各区間を同じペースで走ったら何分かかり、区間記録の選手がゴールしたときにどこを走っているか。</p>
+      <div class="run-controls"><label>ペース <select id="hk-pace-sel">${paces.map(x => `<option value="${x.pace}">${runEsc(x.label)}</option>`).join('')}</select></label></div>
+      <div id="hk-pace-out">${paces.length ? hkPaceTable(d.sections, paces[0].pace) : ''}</div>
+      <p class="run-muted">* 区間記録の選手がゴールした瞬間に、自分が走っている地点。坂や気温は入れていない。5区の山上りと6区の山下りは、実際には大きくずれる。</p>
+      <h2>出典</h2><p class="run-muted">${runEsc(d.updated)} 時点の情報。記録と名簿は大会公式の資料、選手や各校の話題は下の記事と動画による。</p>
+      <ul class="hk-src">${d.sources.map(x => `<li><a href="${runEsc(x[1])}" target="_blank" rel="noopener">${runEsc(x[0])}</a></li>`).join('')}</ul></div>`;
+  }
+  // </hakone>
+  async function showHakone() {
+    setRunView('hakone');
+    setRunHash(null, false);
+    runCurrentDetail = null;
+    const seq = ++runRenderSeq;
+    const view = runPrepareContent('hakone');
+    runSetListActive(6);
+    let d, runs = [];
+    try { d = JSON.parse(await fetchContent(HAKONE_JSON)); }
+    catch (e) {
+      if (currentTab === 'running' && seq === runRenderSeq) view.innerHTML = `<p class="run-error">箱根駅伝のデータを読み込めませんでした（${runEsc(e.message)}）</p>`;
+      return;
+    }
+    try { runs = await loadRunsIndex(); } catch (e) { /* 自分の走行が読めなくても、固定のペースで比べられる */ }
+    if (currentTab !== 'running' || seq !== runRenderSeq) return;
+    // 自分のペース: 直近のレース3本と、キリのよいペース
+    const paces = runs.filter(r => r.race && r.pace_s).slice(0, 3).map(r => ({ pace: r.pace_s, label: `${r.race} ${runFmtPace(r.pace_s)}/km` }))
+      .concat([240, 270, 300, 330, 360].map(p => ({ pace: p, label: `${runFmtPace(p)}/km` })));
+    view.innerHTML = hkPageHtml(d, paces, new Date());
+    view.querySelectorAll('[data-hk]').forEach(b => { b.onclick = () => view.querySelector('#hk-' + b.dataset.hk).scrollIntoView({ behavior: 'smooth' }); });
+    view.querySelector('#hk-pace-sel').onchange = e => { view.querySelector('#hk-pace-out').innerHTML = hkPaceTable(d.sections, Number(e.target.value)); };
+    document.getElementById('content-area').scrollTop = 0;
   }
 
   // 📅 計画: シーズン全体のトレーニング計画（特定の大会に限らない）
@@ -4297,7 +4479,7 @@
   // 初期表示（最後のタブを復元。URL が #wiki/<slug> なら保存タブに関係なく Wiki を開く）
   // #run=<id> なら Running タブの走行詳細を開く
   let savedTab = wikiSlugFromHash() ? 'wiki'
-    : (runIdFromHash() || eventIdFromHash()) ? 'running'
+    : (runIdFromHash() || eventIdFromHash() || location.hash === '#hakone') ? 'running'
     : (localStorage.getItem('lastTab') || 'clips');
   // Daily・URLs は v1.73 で Clips に統合、Weekly は v1.81 で廃止。前回それらを開いていたら Clips を開く
   if (['daily', 'urls', 'weekly'].includes(savedTab)) savedTab = 'clips';
