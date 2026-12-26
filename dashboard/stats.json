@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T19:53:01+09:00",
+  "generatedAt": "2026-12-26T19:54:10+09:00",
   "weekly": {
-    "commitCount": 64,
+    "commitCount": 65,
     "byDay": [
       {
         "date": "2026-12-20",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-26",
-        "count": 6
+        "count": 7
       }
     ]
   },
@@ -39,9 +39,13 @@
     "health": 2,
     "books": 5,
     "portfolio": 0,
-    "other": 54
+    "other": 55
   },
   "recentCommits": [
+    {
+      "date": "2026-12-26",
+      "message": "CLAUDE.md: git scrap を照合・公開確認・/reflect・報告までの1つの作業と定義"
+    },
     {
       "date": "2026-12-26",
       "message": "git_scrap: 主題の合うページが無いときは Wiki を更新しない"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-26",
       "message": "Clips・Wiki: 12/26 の動画2件の誤りを字幕と照合して修正"
-    },
-    {
-      "date": "2026-12-26",
-      "message": "scrap: 2026-12-26 【AI開発を止めなければ人類が終わる】2030年ま・【日本人必見】2026年は、「歴史に刻まれる年」だ"
     }
   ]
 }
