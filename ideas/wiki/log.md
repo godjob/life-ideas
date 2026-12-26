@@ -1,11 +1,11 @@
 # Wiki 更新ログ
 
 ## [2026-12-26] ingest | 【箱根駅伝徹底予想】三代目「山の神」神野大地が語る「注目選手」と青山学院大学優勝の“条件”「原晋監督
-- 更新ページ: [AIコーチングの個別化とウェアラブル連携](ai-coaching-personalization-wearable-integration.md), [ウルトラマラソン攻略戦略：フルマラソン逆算ペース・補給計画・アクシデント対処とAI最適化](ultra-marathon-strategy-ai-pacing-nutrition-mental.md), [強みの活用タスク設計：得意領域への特化による生産性倍増と組織効率化](strengths-leverage-task-design-productivity-multiplication.md)
+- 更新ページ: なし（箱根駅伝の話題で、該当するページが無いため取り消し）
 - 出典: [【箱根駅伝徹底予想】三代目「山の神」神野大地が語る「注目選手」と青山学院大学優勝](https://www.youtube.com/watch?v=frZU8_ypeiU)
 
 ## [2026-12-26] ingest | 【箱根駅伝2027優勝予測】ついに青学の連覇に赤信号？｜國學院大學に注目する理由｜原晋監督退任の影響
-- 更新ページ: [ウルトラマラソン攻略戦略：フルマラソン逆算ペース・補給計画・アクシデント対処とAI最適化](ultra-marathon-strategy-ai-pacing-nutrition-mental.md), [動画コンテンツのメタデータ収集戦略：YouTubeスクラップの効率化とナレッジ管理](video-content-metadata-collection-strategy.md)
+- 更新ページ: なし（箱根駅伝の話題で、該当するページが無いため取り消し）
 - 出典: [【箱根駅伝2027優勝予測】ついに青学の連覇に赤信号？｜國學院大學に注目する理由](https://www.youtube.com/watch?v=nh7h96W93yU)
 
 ## [2026-12-26] ingest | 【日本人必見】2026年は、「歴史に刻まれる年」だった（Claudecode／アンソロピック／ダリオ

@@ -94,7 +94,7 @@
       "id": "ai-accelerated-business-transformation-agency",
       "label": "AIによるビジネス変革加速：広告代理店における少人数・高成長モデル",
       "group": "ビジネス・組織",
-      "value": 9,
+      "value": 8,
       "tags": [
         "AI導入",
         "組織変革",
@@ -120,7 +120,7 @@
       "id": "ai-adoption-productivity-gap-competitive-disadvantage",
       "label": "AI導入遅延による生産性格差：早期採用と非採用の取り返しがつかない競争劣位化メカニズム",
       "group": "AI戦略・社会",
-      "value": 28,
+      "value": 27,
       "tags": [
         "AI導入遅延",
         "生産性格差",
@@ -808,7 +808,7 @@
       "id": "ai-hyper-performer-mindset",
       "label": "AIハイパフォーマーの思考法とマインドセット",
       "group": "キャリア・働き方",
-      "value": 8,
+      "value": 7,
       "tags": [
         "AIハイパフォーマー",
         "メタスキル",
@@ -1521,7 +1521,7 @@
       "id": "ceo-technical-background-operational-excellence",
       "label": "CEO技術背景と組織実行力：エンジニア出身リーダーが実現する品質・改善文化",
       "group": "ビジネス・組織",
-      "value": 8,
+      "value": 7,
       "tags": [
         "経営判断",
         "リーダーシップ",
@@ -1892,7 +1892,7 @@
       "id": "context-design-leadership-impression-management",
       "label": "コンテキスト設計によるリーダーシップ：行動の文脈が評価を決める",
       "group": "ビジネス・組織",
-      "value": 10,
+      "value": 9,
       "tags": [
         "リーダーシップ",
         "印象管理",
@@ -3150,7 +3150,7 @@
       "id": "meta-skills-ai-era",
       "label": "AI時代のメタスキル：学び方・情報収集・AI活用能力",
       "group": "キャリア・働き方",
-      "value": 32,
+      "value": 31,
       "tags": [
         "メタスキル",
         "学び方",
@@ -3796,7 +3796,7 @@
       "id": "self-directed-learning-ai-era-survival-strategy",
       "label": "AI時代の個人生存戦略：自己学習とIT新スキル習得による競争力確保",
       "group": "キャリア・働き方",
-      "value": 52,
+      "value": 50,
       "tags": [
         "自己学習",
         "継続学習",
@@ -4094,7 +4094,7 @@
       "id": "task-delegation-automation-decision-framework",
       "label": "タスク委譲と自動化の意思決定：『自分にしかできない業務』の定期検証フレームワーク",
       "group": "キャリア・働き方",
-      "value": 16,
+      "value": 15,
       "tags": [
         "自己投資",
         "時間管理",
@@ -4185,7 +4185,7 @@
       "id": "ultra-marathon-strategy-ai-pacing-nutrition-mental",
       "label": "ウルトラマラソン攻略戦略：フルマラソン逆算ペース・補給計画・アクシデント対処とAI最適化",
       "group": "健康・習慣",
-      "value": 20,
+      "value": 19,
       "tags": [
         "ウェルネス",
         "意思決定",
@@ -6827,10 +6827,6 @@
     },
     {
       "from": "ai-coaching-personalization-wearable-integration",
-      "to": "ai-adoption-productivity-gap-competitive-disadvantage"
-    },
-    {
-      "from": "ai-coaching-personalization-wearable-integration",
       "to": "ai-automation-system-admin-differentiation-strategy"
     },
     {
@@ -6847,10 +6843,6 @@
     },
     {
       "from": "ai-coaching-personalization-wearable-integration",
-      "to": "ceo-technical-background-operational-excellence"
-    },
-    {
-      "from": "ai-coaching-personalization-wearable-integration",
       "to": "daily-habit-routine-design-productivity-multiplication"
     },
     {
@@ -6864,10 +6856,6 @@
     {
       "from": "ai-coaching-personalization-wearable-integration",
       "to": "quantified-self-ai-feedback-loop"
-    },
-    {
-      "from": "ai-coaching-personalization-wearable-integration",
-      "to": "self-directed-learning-ai-era-survival-strategy"
     },
     {
       "from": "ai-coaching-personalization-wearable-integration",
@@ -21267,19 +21255,7 @@
     },
     {
       "from": "strengths-leverage-task-design-productivity-multiplication",
-      "to": "ai-accelerated-business-transformation-agency"
-    },
-    {
-      "from": "strengths-leverage-task-design-productivity-multiplication",
       "to": "ai-democratization-low-cost-creation"
-    },
-    {
-      "from": "strengths-leverage-task-design-productivity-multiplication",
-      "to": "ai-hyper-performer-mindset"
-    },
-    {
-      "from": "strengths-leverage-task-design-productivity-multiplication",
-      "to": "context-design-leadership-impression-management"
     },
     {
       "from": "strengths-leverage-task-design-productivity-multiplication",
@@ -21316,10 +21292,6 @@
     {
       "from": "strengths-leverage-task-design-productivity-multiplication",
       "to": "task-delegation-automation-decision-framework"
-    },
-    {
-      "from": "strengths-leverage-task-design-productivity-multiplication",
-      "to": "ultra-marathon-strategy-ai-pacing-nutrition-mental"
     },
     {
       "from": "system-development-velocity-acceleration-ai-tools",
@@ -21831,23 +21803,11 @@
     },
     {
       "from": "ultra-marathon-strategy-ai-pacing-nutrition-mental",
-      "to": "meta-skills-ai-era"
-    },
-    {
-      "from": "ultra-marathon-strategy-ai-pacing-nutrition-mental",
       "to": "personal-os-operating-system"
     },
     {
       "from": "ultra-marathon-strategy-ai-pacing-nutrition-mental",
       "to": "quantified-self-ai-feedback-loop"
-    },
-    {
-      "from": "ultra-marathon-strategy-ai-pacing-nutrition-mental",
-      "to": "self-directed-learning-ai-era-survival-strategy"
-    },
-    {
-      "from": "ultra-marathon-strategy-ai-pacing-nutrition-mental",
-      "to": "task-delegation-automation-decision-framework"
     },
     {
       "from": "ultra-marathon-strategy-ai-pacing-nutrition-mental",
