@@ -1,9 +1,9 @@
 {
   "model": "Opus 5.6",
-  "fiveHourPercent": 3,
+  "fiveHourPercent": 4,
   "fiveHourResetAt": "2026-12-27T00:10:00+09:00",
   "sevenDayPercent": 1,
   "sevenDayResetAt": "2027-01-02T10:00:00+09:00",
   "usagePercent": 1,
-  "updatedAt": "2026-12-26T19:42:03+09:00"
+  "updatedAt": "2026-12-26T19:46:59+09:00"
 }
