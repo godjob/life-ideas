@@ -1,7 +1,7 @@
 # Wiki 更新ログ
 
 ## [2026-12-26] ingest | 【日本人必見】2026年は、「歴史に刻まれる年」だった（Claudecode／アンソロピック／ダリオ
-- 更新ページ: [AI台頭によるSaaS終焉予測とポストSaaS時代のシステム戦略](saas-decline-ai-replacement-strategy.md), [FDEエンジニアのドメイン知識優先キャリア設計：コーディングより課題解決スキルの習得と業界専門化戦略](fde-engineer-domain-knowledge-priority-career-design.md), [Claude Codeの登場と2026年問題：SaaS崩壊と手動コーディング終焉のパラダイムシフト](claude-code-saas-disruption-2026-paradigm-shift.md)
+- 更新ページ: [AI台頭によるSaaS終焉予測とポストSaaS時代のシステム戦略](saas-decline-ai-replacement-strategy.md), [FDEエンジニアのドメイン知識優先キャリア設計：コーディングより課題解決スキルの習得と業界専門化戦略](fde-engineer-domain-knowledge-priority-career-design.md), [Claude Codeの登場と2026年の転換：SaaS株の急落と手書きコーディングの減少](claude-code-saas-disruption-2026-paradigm-shift.md)
 - 出典: [【日本人必見】2026年は、「歴史に刻まれる年」だった（Claudecode／ア](https://www.youtube.com/watch?v=nKixVt8zijI)
 
 ## [2026-12-26] ingest | 【AI開発を止めなければ人類が終わる】2030年までに超知能誕生→最短2週間で人類絶滅も／AIの自己

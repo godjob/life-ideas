@@ -11,7 +11,7 @@ FDE（Field Development Engineer / Forward Deployed Engineer）のキャリア�
 
 OpenAIやAnthropicのような主要AIモデルプロバイダーが [AIモデルプロバイダーの垂直統合戦略](ai-model-provider-vertical-integration.md)としてFDEを直接企業に派遣し、受託開発に乗り出すなど、事業構造の変化が起きている。これはAPI提供に留まらず、 [AI時代の労働市場シフトと資本戦略](ai-labor-market-shift-capital-strategy.md)として、より深く顧客の現場に入り込むことで、彼らが「コンビニのPB戦略」のように儲かる領域を自社化していく動きと捉えられる。[AIによる破壊的変化とハードウェア優位性](ai-disruption-hardware-advantage.md)を持つ企業が優位に立つという予測もあり、製造業などハードウェアや泥臭い現場業務を扱う領域でのドメイン知識と現場理解の価値は一層高まっている。
 
-特に[Claude Codeの登場と2026年問題：SaaS崩壊と手動コーディング終焉のパラダイムシフト](claude-code-saas-disruption-2026-paradigm-shift.md)で指摘される通り、AIの急激な進化に伴い手動コーディングの終焉と既存SaaS市場の崩壊が現実化しつつある。米国の最先端事例や実務家の指摘によれば、FDEは現場に入り込んで課題（在庫管理や生産効率など）を発見し、AI実装までを単独で遂行することで生産性を10倍以上に引き上げ、年間10億円規模のコスト削減事例すら生み出している。[パランティアのFDE戦略](palantir-fde-user-centric-deployment.md)に代表される現場密着型開発とユーザー共創のアプローチは、従来の開発工数や人月で対価を得る「人月商売」のビジネスモデルを根本から覆し、明確な成果で稼ぐ価値提供モデルへと移行しつつある。
+特に[Claude Codeの登場と2026年の転換：SaaS株の急落と手書きコーディングの減少](claude-code-saas-disruption-2026-paradigm-shift.md)で指摘される通り、AI業界では手でコードを書かない開発が広がり、SaaS企業の株価は大きく下がった。米国の最先端事例や実務家の指摘によれば、FDEは現場に入り込んで課題（在庫管理や生産効率など）を発見し、AI実装までを単独で遂行することで生産性を10倍以上に引き上げ、年間10億円規模のコスト削減事例すら生み出している。[パランティアのFDE戦略](palantir-fde-user-centric-deployment.md)に代表される現場密着型開発とユーザー共創のアプローチは、従来の開発工数や人月で対価を得る「人月商売」のビジネスモデルを根本から覆し、明確な成果で稼ぐ価値提供モデルへと移行しつつある。
 
 このような環境下では、既存プロセスへの単なるAI適用（部分最適化）ではなく、現場業務の再定義と技術実装を自ら先回りして行う「FDE思考」が極めて重要となる。AIツールの進化によって専門エンジニアでなくても実装が可能になった現代だからこそ、現場の課題を熟知した人物がプロトタイプを自ら提示し、業務改善を主導するアプローチが求められている。
 
@@ -23,7 +23,7 @@ OpenAIやAnthropicのような主要AIモデルプロバイダーが [AIモデ�
 - **ドメイン知識の習得と現場理解の重要性**：特定業界（製造業、物流、医療など）のビジネスプロセスと制約条件を深く理解することで、技術選択の判断精度と導入成功率が劇的に向上する。[AI時代の労働市場シフトと資本戦略](ai-labor-market-shift-capital-strategy.md)で述べられるように、AIモデル提供元が直接現場に入り込むことで優位性は常に変化するが、AIが代替しにくい独自の現場専門性や、人とコミュニケーションを取りながら課題を発見・解決する「核」を持つことで、その価値は維持される。
 - **顧客常駐支援による実装精度と運用安定性の両立**：[AIワークフロー導入における顧客常駐支援型技術者モデル](ai-workflow-adoption-customer-onsite-support-model.md)により、実装フェーズでの齟齬を事前に検出・解決し、本番運用の信頼性を確保できる。
 - **複雑業務自動化のプロトタイピング検証プロセス**：~~LLM精度検証やスクリプト開発によるプロトタイピングが、本格導入前の課題抽出と解決に効果的であり、要件定義の精度向上に直結する。~~ → LLM精度検証だけでなく、AIツールを駆使して実際に動くプロトタイプを最速で作成・提示することが、現場や経営陣の合意形成と課題抽出に決定的な役割を果たす。これは [速さが命題](speed-first-prototyping.md) の実践であり、[システム開発速度の劇的加速](system-development-velocity-acceleration-ai-tools.md) を体現するアプローチである。
-- **圧倒的スピード感の個人・組織応用とエクスポネンシャルな適応**：AIに指示を出して結果を待つ間に別の施策を進めるような圧倒的スピード感は、ビジネスの現場改善だけでなく、個人のデータ分析やトレーニング計画の高度化（ランニングのペース配分など）の領域にも波及する。AI技術の急激な変化（エクスポネンシャルな成長）に対しても、ペース配分を崩さず日々の継続的なキャッチアップと実践が不可欠となる。
+- **圧倒的スピード感の個人・組織応用**：AIに指示を出して結果を待つ間に別の施策を進めるような圧倒的スピード感は、ビジネスの現場改善だけでなく、個人のデータ分析やトレーニング計画の高度化などプライベート領域の生産性向上にも波及する。
 - **他部門連携スキルの必須性**：AIワークフロー導入では、営業、運用、品質保証など複数部門の課題を統合的に理解する能力が、技術力と同等かそれ以上の価値を持つ。
 - **業界専門化による長期キャリア戦略**：特定業界の複数社での経験を積み重ねることで、その業界向けのAIソリューション設計の専門家ポジションが形成され、市場での交渉力が向上する。これは [専門家としての長期的なキャリア戦略](professional-longevity-expert-development-strategy.md)につながる。
 
@@ -84,8 +84,8 @@ FDEエンジニアや現場のシステム管理者が最初に投資すべき�
 - [ai-labor-market-shift-capital-strategy.md](ai-labor-market-shift-capital-strategy.md): AI時代における労働価値の変化とFDE派遣の市場背景
 - [ai-disruption-hardware-advantage.md](ai-disruption-hardware-advantage.md): 現場やハードウェアを持つ領域でのAI競争優位性
 - [ai-workflow-adoption-customer-onsite-support-model.md](ai-workflow-adoption-customer-onsite-support-model.md): 顧客常駐支援によるAI実装精度と運用安定性の確保
-- [claude-code-saas-disruption-2026-paradigm-shift.md](claude-code-saas-disruption-2026-paradigm-shift.md): 2026年問題と手動コーディング終焉、SaaS市場崩壊の構造
-- [saas-decline-ai-replacement-strategy.md](saas-decline-ai-replacement-strategy.md): SaaS導入からAIツール活用自前開発への shift 戦略
+- [claude-code-saas-disruption-2026-paradigm-shift.md](claude-code-saas-disruption-2026-paradigm-shift.md): 2026年の転換と手動コーディング終焉、SaaS市場崩壊の構造
+- [saas-decline-ai-replacement-strategy.md](saas-decline-ai-replacement-strategy.md): SaaS導入からAIツール活用自前開発への移行戦略
 - [speed-first-prototyping.md](speed-first-prototyping.md): 思考よりプロトタイピングを最優先するプロダクト開発の原則
 - [プロセスAX](process-ax-ai-reconstruction-strategy.md): AIによる経営と業務プロセスの再構築戦略
 - [コード職人からAIマネジャーへ](ai-manager-role-transition-code-craftsman.md): コーダーから価値評価・マネジメント層へのキャリア転換

@@ -1648,7 +1648,7 @@
     },
     {
       "id": "claude-code-saas-disruption-2026-paradigm-shift",
-      "label": "Claude Codeの登場と2026年問題：SaaS崩壊と手動コーディング終焉のパラダイムシフト",
+      "label": "Claude Codeの登場と2026年の転換：SaaS株の急落と手書きコーディングの減少",
       "group": "AI戦略・社会",
       "value": 2,
       "tags": [
@@ -4185,7 +4185,7 @@
       "id": "ultra-marathon-strategy-ai-pacing-nutrition-mental",
       "label": "ウルトラマラソン攻略戦略：フルマラソン逆算ペース・補給計画・アクシデント対処とAI最適化",
       "group": "健康・習慣",
-      "value": 21,
+      "value": 19,
       "tags": [
         "ウェルネス",
         "意思決定",
@@ -9782,10 +9782,6 @@
       "to": "singularity-loop-ai-self-acceleration"
     },
     {
-      "from": "ai-strategic-deception-alignment-risk",
-      "to": "ultra-marathon-strategy-ai-pacing-nutrition-mental"
-    },
-    {
       "from": "ai-system-monitoring-cost-visibility-tools",
       "to": "ai-agent-token-metrics-career-leverage"
     },
@@ -11644,10 +11640,6 @@
     {
       "from": "claude-code-saas-disruption-2026-paradigm-shift",
       "to": "trial-and-error-adaptive-capacity-building-long-term-asset"
-    },
-    {
-      "from": "claude-code-saas-disruption-2026-paradigm-shift",
-      "to": "ultra-marathon-strategy-ai-pacing-nutrition-mental"
     },
     {
       "from": "claude-code-skill-design-gotchas",

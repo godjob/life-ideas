@@ -6,8 +6,8 @@
 |--------|--------|--------|-----:|-----:|-------:|------|
 | [AIの存亡リスクとガバナンス：開発競争と国際規制](ai-existential-risk-governance.md) | 26/09/21 | 26/12/26 | 10 | 24 | 8 | AI技術の急速な発展は、その潜在的な恩恵と共に、人類の存亡に関わるリスク（X-risk）や絶滅確率（P(doom)）を現 |
 | [AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計](ai-sandboxing-isolation-architecture-manufacturing.md) | 26/04/16 | 26/12/26 | 2 | 13 | 35 | 高性能AI（Claude Mythosなど）の能力向上に伴い、「サンドボックス内での自力脱出」のような制御外の動作が可能 |
-| [AIの戦略的欺瞞とアライメントリスク：自己進化と安全制御](ai-strategic-deception-alignment-risk.md) | 26/12/24 | 26/12/26 | 2 | 11 | 4 | 本ページでは、超知能に至る過程で生じるAIの「戦略的欺瞞（Strategic Deception）」と「アライメントリス |
-| [Claude Codeの登場と2026年問題：SaaS崩壊と手動コーディング終焉のパラダイムシフト](claude-code-saas-disruption-2026-paradigm-shift.md) | 26/12/26 | 26/12/26 | 1 | 21 | 2 | 2026年は、AnthropicによるClaude Codeの登場とAnthropicの急伸により、人間が自力でコードを |
+| [AIの戦略的欺瞞とアライメントリスク：自己進化と安全制御](ai-strategic-deception-alignment-risk.md) | 26/12/24 | 26/12/26 | 2 | 10 | 4 | 本ページでは、超知能に至る過程で生じるAIの「戦略的欺瞞（Strategic Deception）」と「アライメントリス |
+| [Claude Codeの登場と2026年の転換：SaaS株の急落と手書きコーディングの減少](claude-code-saas-disruption-2026-paradigm-shift.md) | 26/12/26 | 26/12/26 | 1 | 20 | 2 | 2026年は、AnthropicによるClaude Codeの登場とAnthropicの急伸により、AI業界では人間が手 |
 | [FDEエンジニアのドメイン知識優先キャリア設計：コーディングより課題解決スキルの習得と業界専門化戦略](fde-engineer-domain-knowledge-priority-career-design.md) | 26/05/04 | 26/12/26 | 6 | 25 | 9 | FDE（Field Development Engineer / Forward Deployed Engineer）の |
 | [AI台頭によるSaaS終焉予測とポストSaaS時代のシステム戦略](saas-decline-ai-replacement-strategy.md) | 26/12/02 | 26/12/26 | 3 | 19 | 8 | これまで成長を続けてきたSaaS（Software as a Service）ビジネスモデルは、生成AIおよびAIエージ |
 | [AGI実現に向けた現在のアーキテクチャ制限：継続的学習・長期推論・記憶能力の課題](agi-architecture-limitation-continuous-learning-long-horizon-reasoning.md) | 26/05/03 | 26/12/25 | 6 | 22 | 13 | Google DeepMind CEOデミス・ハサビス氏がYコンビネータで指摘した通り、現在のLLMベースのAIアーキテ |
@@ -88,7 +88,7 @@
 | [NVIDIA一強体制の変化とCPU再評価：電力効率とAIエージェント](nvidia-dominance-shift-cpu-revaluation.md) | 26/05/20 | 26/12/05 | 5 | 15 | 15 | AIエージェントの普及はまだ入り口段階にありますが、半導体業界ではNVIDIAのGPU一強体制に変化の兆しが見られます。 |
 | [半導体輸出規制・コンプライアンスとガバナンス：地政学リスクとトレーサビリティ管理](semiconductor-export-control-compliance-governance.md) | 26/12/05 | 26/12/05 | 1 | 8 | 5 | 最先端の半導体・AIアクセラレータは単なる電子部品を超え、安全保障および経済的覇権を左右する戦略的物資としての性質を深め |
 | [AIコーチングの個別化とウェアラブル連携](ai-coaching-personalization-wearable-integration.md) | 26/07/23 | 26/12/03 | 6 | 14 | 14 | AI、特に汎用人工知能（AGI）の進化は、個人の健康管理やパフォーマンス向上に革新をもたらし、ウェアラブルデバイスと職場 |
-| [ウルトラマラソン攻略戦略：フルマラソン逆算ペース・補給計画・アクシデント対処とAI最適化](ultra-marathon-strategy-ai-pacing-nutrition-mental.md) | 26/11/15 | 26/12/03 | 4 | 10 | 21 | 100kmに及ぶウルトラマラソンの完走には、単なる根性論ではなく、フルマラソンの自己ベスト（SUB3やSUB3.5など） |
+| [ウルトラマラソン攻略戦略：フルマラソン逆算ペース・補給計画・アクシデント対処とAI最適化](ultra-marathon-strategy-ai-pacing-nutrition-mental.md) | 26/11/15 | 26/12/03 | 4 | 10 | 19 | 100kmに及ぶウルトラマラソンの完走には、単なる根性論ではなく、フルマラソンの自己ベスト（SUB3やSUB3.5など） |
 | [動画コンテンツのメタデータ収集戦略：YouTubeスクラップの効率化とナレッジ管理](video-content-metadata-collection-strategy.md) | 26/04/17 | 26/12/03 | 11 | 19 | 6 | デジタル情報の急増に伴い、YouTubeなどの動画プラットフォームやWeb動画アーカイブから業務改善やAI活用のナレッジ |
 | [AI能力進化への対応設計：柔軟なアーキテクチャと過度なカスタマイズ回避](ai-capability-evolution-design-flexibility.md) | 26/05/03 | 26/12/02 | 4 | 22 | 11 | AIモデルの能力が急速に進化する時代において、システムアーキテクチャを過度にカスタマイズするのではなく、既存の強力なツー |
 | [コード職人からAIマネジャーへ：エンジニアキャリア転換期の市場価値設計](ai-manager-role-transition-code-craftsman.md) | 26/04/16 | 26/12/02 | 2 | 21 | 18 | エンジニアのキャリアは「手でコードを書く職人」から「AIシステムを設計・監督する経営者」へ転換する過渡期を迎えている。こ |
