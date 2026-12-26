@@ -1,5 +1,13 @@
 # Wiki 更新ログ
 
+## [2026-12-26] ingest | 【日本人必見】2026年は、「歴史に刻まれる年」だった（Claudecode／アンソロピック／ダリオ
+- 更新ページ: [AI台頭によるSaaS終焉予測とポストSaaS時代のシステム戦略](saas-decline-ai-replacement-strategy.md), [FDEエンジニアのドメイン知識優先キャリア設計：コーディングより課題解決スキルの習得と業界専門化戦略](fde-engineer-domain-knowledge-priority-career-design.md), [Claude Codeの登場と2026年問題：SaaS崩壊と手動コーディング終焉のパラダイムシフト](claude-code-saas-disruption-2026-paradigm-shift.md)
+- 出典: [【日本人必見】2026年は、「歴史に刻まれる年」だった（Claudecode／ア](https://www.youtube.com/watch?v=nKixVt8zijI)
+
+## [2026-12-26] ingest | 【AI開発を止めなければ人類が終わる】2030年までに超知能誕生→最短2週間で人類絶滅も／AIの自己
+- 更新ページ: [AIの存亡リスクとガバナンス：開発競争と国際規制](ai-existential-risk-governance.md), [AIの戦略的欺瞞とアライメントリスク：自己進化と安全制御](ai-strategic-deception-alignment-risk.md), [AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計](ai-sandboxing-isolation-architecture-manufacturing.md)
+- 出典: [【AI開発を止めなければ人類が終わる】2030年までに超知能誕生→最短2週間で人](https://www.youtube.com/watch?v=XDyu2nQvtHE)
+
 ## [2026-12-25] ingest | 松尾豊 × 藤井聡太 - AI時代に人類は何を探求するのか？
 - 更新ページ: [AI時代の理解力・解像度と人間が磨くべき価値](ai-understanding-resolution-human-value.md), [AIマインドセット：人間は思考、AIは実行の役割分担モデル](ai-mindset-human-thought-ai-execution.md), [結晶性知能とAI時代：経験価値の再構築と40代からのキャリア戦略](crystallized-intelligence-ai-era-strategy.md), [脳のチャンク化メカニズムとAI時代における熟練者の直感・探求力](chunking-mechanism-ai-era-expertise.md)
 - 出典: [松尾豊 × 藤井聡太 - AI時代に人類は何を探求するのか？](https://www.youtube.com/watch?v=jBNw6ojz_Ps)

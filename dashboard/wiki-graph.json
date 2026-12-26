@@ -211,7 +211,7 @@
       "id": "ai-agent-permission-model-least-privilege",
       "label": "AIエージェント権限モデル：最小権限原則とエアギャップアーキテクチャによるシステム保護",
       "group": "AIエージェント設計",
-      "value": 36,
+      "value": 37,
       "tags": [
         "最小権限原則",
         "エアギャップ",
@@ -315,7 +315,7 @@
       "id": "ai-assisted-system-building-non-programmers",
       "label": "プログラミング経験なしのAIによるシステム構築",
       "group": "プロンプト・AI活用",
-      "value": 17,
+      "value": 18,
       "tags": [
         "非エンジニア",
         "システム開発",
@@ -328,7 +328,7 @@
       "id": "ai-automation-system-admin-differentiation-strategy",
       "label": "システム管理業務のAI自動化と差別化戦略：物量作戦・クローズドネットワーク・宇宙サイバー脅威対応",
       "group": "AI戦略・社会",
-      "value": 18,
+      "value": 19,
       "tags": [
         "システム管理",
         "自動化",
@@ -626,7 +626,7 @@
       "id": "ai-driven-workflow-reengineering",
       "label": "AI前提の業務フロー再設計：効率化からビジネスモデル変革へのシフト",
       "group": "ビジネス・組織",
-      "value": 40,
+      "value": 41,
       "tags": [
         "業務フロー再設計",
         "組織変革",
@@ -704,7 +704,7 @@
       "id": "ai-existential-risk-governance",
       "label": "AIの存亡リスクとガバナンス：開発競争と国際規制",
       "group": "AI戦略・社会",
-      "value": 7,
+      "value": 8,
       "tags": [
         "AIガバナンス",
         "リスク管理",
@@ -899,7 +899,7 @@
       "id": "ai-manager-role-transition-code-craftsman",
       "label": "コード職人からAIマネジャーへ：エンジニアキャリア転換期の市場価値設計",
       "group": "キャリア・働き方",
-      "value": 17,
+      "value": 18,
       "tags": [
         "AIマネジャー",
         "キャリア転換",
@@ -1107,7 +1107,7 @@
       "id": "ai-security-non-engineer-governance-framework",
       "label": "非エンジニア向けAIセキュリティガバナンス：分ける・残す・防ぐ3原則と権限管理の実装",
       "group": "ビジネス・組織",
-      "value": 37,
+      "value": 38,
       "tags": [
         "AIガバナンス",
         "セキュリティ",
@@ -1647,6 +1647,19 @@
       ]
     },
     {
+      "id": "claude-code-saas-disruption-2026-paradigm-shift",
+      "label": "Claude Codeの登場と2026年問題：SaaS崩壊と手動コーディング終焉のパラダイムシフト",
+      "group": "AI戦略・社会",
+      "value": 2,
+      "tags": [
+        "SaaS",
+        "Software 3.0",
+        "AI駆動開発",
+        "AIガバナンス",
+        "FDE"
+      ]
+    },
+    {
       "id": "claude-code-skill-design-gotchas",
       "label": "Claude Code Skill設計の落とし穴：Gotchasセクションの重要性と失敗から学ぶ設計知見",
       "group": "Claude/AI開発ツール",
@@ -2125,7 +2138,7 @@
       "id": "disposable-app-ephemeral-software-ai-era",
       "label": "AI時代の使い捨てアプリとエフェメラルソフトウェア",
       "group": "AI戦略・社会",
-      "value": 3,
+      "value": 4,
       "tags": [
         "ハーネスエンジニアリング",
         "システム設計",
@@ -2345,7 +2358,7 @@
       "id": "git-hooks-security-defense",
       "label": "Git Hooksセキュリティ防御：権限スキップ時の多層防御設計",
       "group": "技術実装・エンジニアリング",
-      "value": 10,
+      "value": 11,
       "tags": [
         "Git Hooks",
         "セキュリティ防御",
@@ -2488,7 +2501,7 @@
       "id": "identity-based-security-shift-left-strategy",
       "label": "認証情報保護とシフトレフトセキュリティ戦略：AI時代のアイデンティティガバナンス",
       "group": "AI戦略・社会",
-      "value": 5,
+      "value": 6,
       "tags": [
         "セキュリティ",
         "権限管理",
@@ -2722,7 +2735,7 @@
       "id": "junior-engineer-retention-ai-era-succession-planning",
       "label": "ジュニアエンジニア育成と世代継承：AI効率化時代における長期競争力の維持",
       "group": "ビジネス・組織",
-      "value": 17,
+      "value": 18,
       "tags": [
         "世代継承",
         "若手育成",
@@ -3046,7 +3059,7 @@
       "id": "manufacturing-in-ai-solo-era",
       "label": "AIソロプレナー時代における製造業の変革と内製化",
       "group": "製造業・業務DX",
-      "value": 8,
+      "value": 9,
       "tags": [
         "AIソロプレナー",
         "内製化",
@@ -3344,7 +3357,7 @@
       "id": "onboarding-friction-design-saas-growth",
       "label": "オンボーディング摩擦設計：SaaS成長戦略における『正しい摩擦』の活用",
       "group": "ビジネス・組織",
-      "value": 6,
+      "value": 7,
       "tags": [
         "オンボーディング",
         "ユーザー体験",
@@ -3370,7 +3383,7 @@
       "id": "openai-anthropic-competitive-dynamics-market-shift",
       "label": "OpenAI vs Anthropic：競争力学とB2B戦略シフト、次世代モデル競争の経営戦略",
       "group": "ビジネス・組織",
-      "value": 15,
+      "value": 16,
       "tags": [
         "ビジネス戦略",
         "AI導入",
@@ -3422,7 +3435,7 @@
       "id": "palantir-fde-user-centric-deployment",
       "label": "パランティアのFDE戦略：現場密着型開発とユーザー共創による導入成功",
       "group": "ビジネス・組織",
-      "value": 13,
+      "value": 14,
       "tags": [
         "FDE戦略",
         "ユーザー共創",
@@ -3538,7 +3551,7 @@
       "id": "process-ax-ai-reconstruction-strategy",
       "label": "プロセスAX：AIによる経営再構築戦略",
       "group": "ビジネス・組織",
-      "value": 13,
+      "value": 14,
       "tags": [
         "組織変革",
         "AI導入",
@@ -3758,7 +3771,7 @@
       "id": "saas-decline-ai-replacement-strategy",
       "label": "AI台頭によるSaaS終焉予測とポストSaaS時代のシステム戦略",
       "group": "AI戦略・社会",
-      "value": 6,
+      "value": 8,
       "tags": [
         "ビジネス戦略",
         "システム設計",
@@ -3835,7 +3848,7 @@
       "id": "singularity-loop-ai-self-acceleration",
       "label": "シンギュラリティループ：AIが自律的に進化を加速させるメカニズム",
       "group": "AI戦略・社会",
-      "value": 16,
+      "value": 17,
       "tags": [
         "シンギュラリティ",
         "ASIエコノミー",
@@ -3860,7 +3873,7 @@
       "id": "skill-md-specification",
       "label": "SKILL.md仕様：ファイル命名ルールとフォルダ構造",
       "group": "Claude/AI開発ツール",
-      "value": 18,
+      "value": 19,
       "tags": [
         "スキル定義",
         "ファイル構造",
@@ -3951,7 +3964,7 @@
       "id": "software-paradigm-evolution-1-0-2-0-3-0",
       "label": "ソフトウェアパラダイムの進化：Software 1.0→2.0→3.0の段階的移行と使い分け戦略",
       "group": "技術実装・エンジニアリング",
-      "value": 6,
+      "value": 7,
       "tags": [
         "ソフトウェアパラダイム",
         "LLM基盤",
@@ -4146,7 +4159,7 @@
       "id": "trial-and-error-adaptive-capacity-building-long-term-asset",
       "label": "試行錯誤による適応能力構築：短期KPI外の長期資産化と組織学習能力向上メカニズム",
       "group": "ビジネス・組織",
-      "value": 23,
+      "value": 24,
       "tags": [
         "組織変革",
         "AI導入",
@@ -4172,7 +4185,7 @@
       "id": "ultra-marathon-strategy-ai-pacing-nutrition-mental",
       "label": "ウルトラマラソン攻略戦略：フルマラソン逆算ペース・補給計画・アクシデント対処とAI最適化",
       "group": "健康・習慣",
-      "value": 19,
+      "value": 21,
       "tags": [
         "ウェルネス",
         "意思決定",
@@ -9414,6 +9427,10 @@
     },
     {
       "from": "ai-sandboxing-isolation-architecture-manufacturing",
+      "to": "ai-existential-risk-governance"
+    },
+    {
+      "from": "ai-sandboxing-isolation-architecture-manufacturing",
       "to": "ai-security-non-engineer-governance-framework"
     },
     {
@@ -9763,6 +9780,10 @@
     {
       "from": "ai-strategic-deception-alignment-risk",
       "to": "singularity-loop-ai-self-acceleration"
+    },
+    {
+      "from": "ai-strategic-deception-alignment-risk",
+      "to": "ultra-marathon-strategy-ai-pacing-nutrition-mental"
     },
     {
       "from": "ai-system-monitoring-cost-visibility-tools",
@@ -11543,6 +11564,90 @@
     {
       "from": "claude-code-rapid-app-development-side-business",
       "to": "trial-and-error-adaptive-capacity-building-long-term-asset"
+    },
+    {
+      "from": "claude-code-saas-disruption-2026-paradigm-shift",
+      "to": "ai-agent-permission-model-least-privilege"
+    },
+    {
+      "from": "claude-code-saas-disruption-2026-paradigm-shift",
+      "to": "ai-assisted-system-building-non-programmers"
+    },
+    {
+      "from": "claude-code-saas-disruption-2026-paradigm-shift",
+      "to": "ai-automation-system-admin-differentiation-strategy"
+    },
+    {
+      "from": "claude-code-saas-disruption-2026-paradigm-shift",
+      "to": "ai-driven-workflow-reengineering"
+    },
+    {
+      "from": "claude-code-saas-disruption-2026-paradigm-shift",
+      "to": "ai-manager-role-transition-code-craftsman"
+    },
+    {
+      "from": "claude-code-saas-disruption-2026-paradigm-shift",
+      "to": "ai-security-non-engineer-governance-framework"
+    },
+    {
+      "from": "claude-code-saas-disruption-2026-paradigm-shift",
+      "to": "disposable-app-ephemeral-software-ai-era"
+    },
+    {
+      "from": "claude-code-saas-disruption-2026-paradigm-shift",
+      "to": "git-hooks-security-defense"
+    },
+    {
+      "from": "claude-code-saas-disruption-2026-paradigm-shift",
+      "to": "identity-based-security-shift-left-strategy"
+    },
+    {
+      "from": "claude-code-saas-disruption-2026-paradigm-shift",
+      "to": "junior-engineer-retention-ai-era-succession-planning"
+    },
+    {
+      "from": "claude-code-saas-disruption-2026-paradigm-shift",
+      "to": "manufacturing-in-ai-solo-era"
+    },
+    {
+      "from": "claude-code-saas-disruption-2026-paradigm-shift",
+      "to": "onboarding-friction-design-saas-growth"
+    },
+    {
+      "from": "claude-code-saas-disruption-2026-paradigm-shift",
+      "to": "openai-anthropic-competitive-dynamics-market-shift"
+    },
+    {
+      "from": "claude-code-saas-disruption-2026-paradigm-shift",
+      "to": "palantir-fde-user-centric-deployment"
+    },
+    {
+      "from": "claude-code-saas-disruption-2026-paradigm-shift",
+      "to": "process-ax-ai-reconstruction-strategy"
+    },
+    {
+      "from": "claude-code-saas-disruption-2026-paradigm-shift",
+      "to": "saas-decline-ai-replacement-strategy"
+    },
+    {
+      "from": "claude-code-saas-disruption-2026-paradigm-shift",
+      "to": "singularity-loop-ai-self-acceleration"
+    },
+    {
+      "from": "claude-code-saas-disruption-2026-paradigm-shift",
+      "to": "skill-md-specification"
+    },
+    {
+      "from": "claude-code-saas-disruption-2026-paradigm-shift",
+      "to": "software-paradigm-evolution-1-0-2-0-3-0"
+    },
+    {
+      "from": "claude-code-saas-disruption-2026-paradigm-shift",
+      "to": "trial-and-error-adaptive-capacity-building-long-term-asset"
+    },
+    {
+      "from": "claude-code-saas-disruption-2026-paradigm-shift",
+      "to": "ultra-marathon-strategy-ai-pacing-nutrition-mental"
     },
     {
       "from": "claude-code-skill-design-gotchas",
@@ -13878,6 +13983,10 @@
     },
     {
       "from": "fde-engineer-domain-knowledge-priority-career-design",
+      "to": "claude-code-saas-disruption-2026-paradigm-shift"
+    },
+    {
+      "from": "fde-engineer-domain-knowledge-priority-career-design",
       "to": "job-hunting-strategy-ai-era"
     },
     {
@@ -13911,6 +14020,10 @@
     {
       "from": "fde-engineer-domain-knowledge-priority-career-design",
       "to": "professional-longevity-expert-development-strategy"
+    },
+    {
+      "from": "fde-engineer-domain-knowledge-priority-career-design",
+      "to": "saas-decline-ai-replacement-strategy"
     },
     {
       "from": "fde-engineer-domain-knowledge-priority-career-design",
@@ -20087,6 +20200,10 @@
     {
       "from": "saas-decline-ai-replacement-strategy",
       "to": "claude-code-rapid-app-development-side-business"
+    },
+    {
+      "from": "saas-decline-ai-replacement-strategy",
+      "to": "claude-code-saas-disruption-2026-paradigm-shift"
     },
     {
       "from": "saas-decline-ai-replacement-strategy",
