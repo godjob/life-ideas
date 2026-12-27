@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T16:07:46+09:00",
+  "generatedAt": "2026-12-27T16:14:43+09:00",
   "weekly": {
-    "commitCount": 69,
+    "commitCount": 72,
     "byDay": [
       {
         "date": "2026-12-21",
@@ -29,19 +29,31 @@
       },
       {
         "date": "2026-12-27",
-        "count": 4
+        "count": 7
       }
     ]
   },
   "byDirectory": {
     "scrap": 13,
     "ideas": 0,
-    "health": 4,
+    "health": 6,
     "books": 4,
     "portfolio": 0,
-    "other": 56
+    "other": 57
   },
   "recentCommits": [
+    {
+      "date": "2026-12-27",
+      "message": "Running: 左メニューと上部の切替を同じ定義から作り項目を統一、Clips 読み込み中のタブ切替で左メニューが上書きされる不具合を修正（v1.84）"
+    },
+    {
+      "date": "2026-12-27",
+      "message": "ランニング分析: 2026-12-24・12-27（10km 4:45/km）を追記、公開版を再生成"
+    },
+    {
+      "date": "2026-12-27",
+      "message": "scrap 修正: 関西電力の対談のゲスト名・発言・タイトルを字幕と説明欄に合わせて訂正"
+    },
     {
       "date": "2026-12-27",
       "message": "scrap: 2026-12-27 【AI時代の経営者論】関西電力・飯田誠二郎 執行役"
@@ -49,18 +61,6 @@
     {
       "date": "2026-12-27",
       "message": "ランニング記録更新: import_running.py実行"
-    },
-    {
-      "date": "2026-12-27",
-      "message": "朝刊: 2026-12-27 Morning Edition生成"
-    },
-    {
-      "date": "2026-12-27",
-      "message": "verify スキル: 画面のテストを test_index_*.js すべて実行する形に変更"
-    },
-    {
-      "date": "2026-12-26",
-      "message": "Running: 箱根駅伝2027の観戦ガイドを追加（v1.83）"
     }
   ]
 }
