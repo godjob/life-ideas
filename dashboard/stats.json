@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T09:23:31+09:00",
+  "generatedAt": "2026-12-27T16:07:46+09:00",
   "weekly": {
-    "commitCount": 66,
+    "commitCount": 69,
     "byDay": [
       {
         "date": "2026-12-21",
@@ -29,14 +29,14 @@
       },
       {
         "date": "2026-12-27",
-        "count": 1
+        "count": 4
       }
     ]
   },
   "byDirectory": {
-    "scrap": 12,
+    "scrap": 13,
     "ideas": 0,
-    "health": 3,
+    "health": 4,
     "books": 4,
     "portfolio": 0,
     "other": 56
@@ -44,23 +44,23 @@
   "recentCommits": [
     {
       "date": "2026-12-27",
+      "message": "scrap: 2026-12-27 【AI時代の経営者論】関西電力・飯田誠二郎 執行役"
+    },
+    {
+      "date": "2026-12-27",
+      "message": "ランニング記録更新: import_running.py実行"
+    },
+    {
+      "date": "2026-12-27",
+      "message": "朝刊: 2026-12-27 Morning Edition生成"
+    },
+    {
+      "date": "2026-12-27",
       "message": "verify スキル: 画面のテストを test_index_*.js すべて実行する形に変更"
     },
     {
       "date": "2026-12-26",
       "message": "Running: 箱根駅伝2027の観戦ガイドを追加（v1.83）"
-    },
-    {
-      "date": "2026-12-26",
-      "message": "news: 2026-12-26 記事まとめを自動生成"
-    },
-    {
-      "date": "2026-12-26",
-      "message": "CLAUDE.md: git scrap を照合・公開確認・/reflect・報告までの1つの作業と定義"
-    },
-    {
-      "date": "2026-12-26",
-      "message": "git_scrap: 主題の合うページが無いときは Wiki を更新しない"
     }
   ]
 }
