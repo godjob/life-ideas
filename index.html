@@ -903,7 +903,7 @@
 <script>
   const REPO = 'godjob/life-ideas';
   const BRANCH = 'main';
-  const VERSION = 'v1.83';
+  const VERSION = 'v1.84';
   let currentTab = 'clips';
   let allFiles = [];
   let currentFileIndex = -1;
@@ -1914,16 +1914,8 @@
     // Runningタブ: レポート（build_running_public.py が生成する単一md）と
     // 走行一覧／走行詳細（analyze_runs.py が生成する runs/*.json）を上部の切替で行き来する
     if (dir === 'running') {
-      // 2つ目はトレーニング計画、3つ目は大会ごとの概要（レース一覧）、4つ目はレース別の走行計画、5つ目は奈良ウルトラ
-      // （スマホでは file-list が隠れるので上部の切替からも開ける）
-      listEl.innerHTML = '<div class="file-item active">ランニング記録</div><div class="file-item">📅 計画</div><div class="file-item">🏅 レース一覧</div><div class="file-item">🏁 レース計画</div><div class="file-item">🏔 奈良ウルトラ2027</div><div class="file-item">📖 ランニング記録手法</div><div class="file-item">🎽 箱根駅伝2027</div>';
-      listEl.children[0].onclick = () => (runView === 'list' ? showRunList() : showRunReport());
-      listEl.children[1].onclick = () => showRunPlan();
-      listEl.children[2].onclick = () => showRunEvents();
-      listEl.children[3].onclick = () => showRunRaces();
-      listEl.children[4].onclick = () => showRunUltra();
-      listEl.children[5].onclick = () => showRunMethod();
-      listEl.children[6].onclick = () => showHakone();
+      // 左メニューと上部の切替は同じ RUN_NAV から作る（スマホでは file-list が隠れるので上部からも開ける）
+      listEl.innerHTML = runSideHtml(runView);
       if (location.hash === '#hakone') { await showHakone(); return; }
       const runId = runIdFromHash();
       if (runId) { await openRunDetail(runId); return; }
@@ -2495,9 +2487,11 @@
     try {
       await loadClipsIndex();
     } catch (e) {
+      if (currentTab !== 'clips') return;
       contentEl.innerHTML = `<div class="placeholder"><p style="color:#e94560;">読み込みエラー<br><small>${escapeHtml(e.message)}</small></p></div>`;
       return;
     }
+    if (currentTab !== 'clips') return;  // 読み込み中に別のタブへ移ったら、そのタブの左メニューと本文を上書きしない
     if (!clipsIndex.length) {
       contentEl.innerHTML = '<div class="placeholder"><p>データがありません</p></div>';
       return;
@@ -3521,22 +3515,30 @@
     return runsIndex;
   }
 
+  // 項目を増やすときは RUN_NAV だけに足す（左メニューと上部の切替の両方に出る）
+  // <run-nav>
+  const RUN_NAV = [
+    { view: 'report', label: '📝 レポート', fn: 'showRunReport' },
+    { view: 'plan', label: '📅 計画', fn: 'showRunPlan' },
+    { view: 'events', label: '🏅 レース一覧', fn: 'showRunEvents' },
+    { view: 'races', label: '🏁 レース計画', fn: 'showRunRaces' },
+    { view: 'list', label: '🗂 走行一覧', fn: 'showRunList' },
+    { view: 'ultra', label: '🏔 奈良ウルトラ', fn: 'showRunUltra' },
+    { view: 'method', label: '📖 記録手法', fn: 'showRunMethod' },
+    { view: 'hakone', label: '🎽 箱根2027', fn: 'showHakone' },
+  ];
+  function runNavIndex(view) { return RUN_NAV.findIndex(x => x.view === view); }
   function runSwitchHtml(active) {
-    return `<div class="run-switch">
-      <button type="button" class="${active === 'report' ? 'active' : ''}" onclick="showRunReport()">📝 レポート</button>
-      <button type="button" class="${active === 'plan' ? 'active' : ''}" onclick="showRunPlan()">📅 計画</button>
-      <button type="button" class="${active === 'events' ? 'active' : ''}" onclick="showRunEvents()">🏅 レース一覧</button>
-      <button type="button" class="${active === 'races' ? 'active' : ''}" onclick="showRunRaces()">🏁 レース計画</button>
-      <button type="button" class="${active === 'list' ? 'active' : ''}" onclick="showRunList()">🗂 走行一覧</button>
-      <button type="button" class="${active === 'ultra' ? 'active' : ''}" onclick="showRunUltra()">🏔 奈良ウルトラ</button>
-      <button type="button" class="${active === 'method' ? 'active' : ''}" onclick="showRunMethod()">📖 記録手法</button>
-      <button type="button" class="${active === 'hakone' ? 'active' : ''}" onclick="showHakone()">🎽 箱根2027</button>
-    </div>`;
+    return `<div class="run-switch">${RUN_NAV.map(x => `<button type="button" class="${x.view === active ? 'active' : ''}" onclick="${x.fn}()">${x.label}</button>`).join('')}</div>`;
   }
+  function runSideHtml(active) {
+    return RUN_NAV.map(x => `<div class="file-item${x.view === active ? ' active' : ''}" onclick="${x.fn}()">${x.label}</div>`).join('');
+  }
+  // </run-nav>
   function runPrepareContent(active) {
     const contentEl = document.getElementById('content-area');
     if (reportTocObserver) { reportTocObserver.disconnect(); reportTocObserver = null; }
-    runSetListActive(0);
+    runSetListActive(active);
     contentEl.innerHTML = runSwitchHtml(active) + '<div class="run-view"><p class="run-muted">読み込み中...</p></div>';
     return contentEl.querySelector('.run-view');
   }
@@ -3547,26 +3549,27 @@
     setRunHash(null, false);
     runCurrentDetail = null;
     const seq = ++runRenderSeq;
-    const listEl = document.getElementById('file-list');
-    await openFile('ideas/running/index.md', listEl.firstChild);
+    await openFile('ideas/running/index.md', runNavItem('report'));
     if (currentTab !== 'running' || seq !== runRenderSeq) return;
     const contentEl = document.getElementById('content-area');
     if (!contentEl.querySelector('.run-switch')) contentEl.insertAdjacentHTML('afterbegin', runSwitchHtml('report'));
   }
 
-  // サイドバーの「ランニング記録」(0) /「計画」(1) /「レース一覧」(2) /「レース計画」(3) /「奈良ウルトラ」(4) /「ランニング記録手法」(5) /「箱根駅伝2027」(6) の選択表示
-  function runSetListActive(i) {
-    const items = document.querySelectorAll('#file-list .file-item');
-    items.forEach((el, j) => el.classList.toggle('active', j === i));
+  // 左メニューの項目（view は RUN_NAV の view）と、その選択表示
+  function runNavItem(view) {
+    return document.querySelectorAll('#file-list .file-item')[runNavIndex(view)] || null;
+  }
+  function runSetListActive(view) {
+    document.querySelectorAll('#file-list .file-item').forEach((el, j) => el.classList.toggle('active', j === runNavIndex(view)));
   }
 
   // 幅の広い表を持つ単一 md（計画・奈良ウルトラ）の表示。描画の追い越しがあれば null を返す
-  async function showRunDoc(view, path, itemEl, opts) {
+  async function showRunDoc(view, path, opts) {
     setRunView(view);
     if (!(opts && opts.keepHash)) setRunHash(null, false);
     runCurrentDetail = null;
     const seq = ++runRenderSeq;
-    await openFile(path, itemEl);
+    await openFile(path, runNavItem(view));
     if (currentTab !== 'running' || seq !== runRenderSeq) return null;
     const contentEl = document.getElementById('content-area');
     if (!contentEl.querySelector('.run-switch')) contentEl.insertAdjacentHTML('afterbegin', runSwitchHtml(view));
@@ -3612,8 +3615,7 @@
     return m ? m[1] : null;
   }
   async function showRunEvents() {
-    const listEl = document.getElementById('file-list');
-    await showRunDoc('events', `${EVENTS_DIR}/index.md`, listEl.children[2] || null);
+    await showRunDoc('events', `${EVENTS_DIR}/index.md`);
   }
   async function openRunEvent(id, opts) {
     opts = opts || {};
@@ -3625,8 +3627,7 @@
         if (opts.push) history.pushState({ event: id }, '', url); else history.replaceState({ event: id }, '', url);
       } catch (e) { /* noop */ }
     }
-    const listEl = document.getElementById('file-list');
-    const r = await showRunDoc('events', `${EVENTS_DIR}/${id}.md`, listEl.children[2] || null, { keepHash: true });
+    const r = await showRunDoc('events', `${EVENTS_DIR}/${id}.md`, { keepHash: true });
     if (r) r.contentEl.scrollTop = 0;
     if (r) await fillRaceEmbeds(r.contentEl, r.seq);
   }
@@ -3725,8 +3726,7 @@
 
   // 📖 ランニング記録手法: 記録の取り方と、GPX を取れるアプリの比較（手書きの単一 md）
   async function showRunMethod() {
-    const listEl = document.getElementById('file-list');
-    await showRunDoc('method', METHOD_MD, listEl.children[5] || null);
+    await showRunDoc('method', METHOD_MD);
   }
 
   // 🎽 箱根2027: 観戦ガイド。データは ideas/running/hakone/2027.json（手で更新。手順は .claude/rules/health.md）
@@ -3837,7 +3837,6 @@
     runCurrentDetail = null;
     const seq = ++runRenderSeq;
     const view = runPrepareContent('hakone');
-    runSetListActive(6);
     let d, runs = [];
     try { d = JSON.parse(await fetchContent(HAKONE_JSON)); }
     catch (e) {
@@ -3857,20 +3856,17 @@
 
   // 📅 計画: シーズン全体のトレーニング計画（特定の大会に限らない）
   async function showRunPlan() {
-    const listEl = document.getElementById('file-list');
-    await showRunDoc('plan', PLAN_MD, listEl.children[1] || null);
+    await showRunDoc('plan', PLAN_MD);
   }
 
   // 🏁 レース計画: 大会ごとの区間ペース・通過タイム（h2 が大会ごとなので上部チップで大会へ飛べる）
   async function showRunRaces() {
-    const listEl = document.getElementById('file-list');
-    await showRunDoc('races', RACES_MD, listEl.children[3] || null);
+    await showRunDoc('races', RACES_MD);
   }
 
   // 🏔 奈良ウルトラ: 大会ページ（標高図などの SVG は相対パスで同じフォルダ）
   async function showRunUltra() {
-    const listEl = document.getElementById('file-list');
-    const r = await showRunDoc('ultra', ULTRA_MD, listEl.children[4] || null);
+    const r = await showRunDoc('ultra', ULTRA_MD);
     if (r) await ultraEnhanceProfile(r.contentEl, r.seq);
   }
 
