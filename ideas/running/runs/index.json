@@ -1,7 +1,82 @@
 {
  "version": 1,
- "generated": "2026-12-19",
+ "generated": "2026-12-27",
  "runs": [
+  {
+   "id": "2026-12-27_1134",
+   "date": "2026-12-27",
+   "weekday": "日",
+   "dist_km": 7.83,
+   "duration_s": 2859,
+   "pace_s": 365,
+   "moving_pace_s": 342,
+   "stop_s": 292,
+   "climb_m": 58,
+   "hr_avg": 154,
+   "hr_max": 166,
+   "drift_bpm": 4,
+   "zone_pct": [
+    0,
+    1,
+    26,
+    73,
+    0
+   ],
+   "headline": "信号や踏切による292秒の停止を経てイーブンペースで完走",
+   "memo": "10kmダッシュ後の流し。信号、踏切で停まる。風強くて寒い",
+   "race": null,
+   "file": "2026/2026-12-27_1134.json"
+  },
+  {
+   "id": "2026-12-27_1042",
+   "date": "2026-12-27",
+   "weekday": "日",
+   "dist_km": 10.04,
+   "duration_s": 2865,
+   "pace_s": 285,
+   "moving_pace_s": 283,
+   "stop_s": 29,
+   "climb_m": 82,
+   "hr_avg": 170,
+   "hr_max": 181,
+   "drift_bpm": 8,
+   "zone_pct": [
+    0,
+    0,
+    2,
+    54,
+    44
+   ],
+   "headline": "ネガティブスプリットで後半に4:33/kmへ加速した10.04km走",
+   "memo": "10kmダッシュ。風強くて寒い。",
+   "race": null,
+   "file": "2026/2026-12-27_1042.json"
+  },
+  {
+   "id": "2026-12-24_0449",
+   "date": "2026-12-24",
+   "weekday": "木",
+   "dist_km": 5.03,
+   "duration_s": 1492,
+   "pace_s": 297,
+   "moving_pace_s": 297,
+   "stop_s": 0,
+   "climb_m": 43,
+   "hr_avg": 155,
+   "hr_max": 177,
+   "drift_bpm": 7,
+   "zone_pct": [
+    0,
+    1,
+    29,
+    62,
+    8
+   ],
+   "headline": "前半5:16/kmから後半4:44/kmへ上げたネガティブスプリット",
+   "memo": "速めラン。調子は戻ってる",
+   "race": null,
+   "file": "2026/2026-12-24_0449.json"
+  },
   {
    "id": "2026-12-19_1020",
    "date": "2026-12-19",

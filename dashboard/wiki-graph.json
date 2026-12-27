@@ -626,7 +626,7 @@
       "id": "ai-driven-workflow-reengineering",
       "label": "AI前提の業務フロー再設計：効率化からビジネスモデル変革へのシフト",
       "group": "ビジネス・組織",
-      "value": 41,
+      "value": 42,
       "tags": [
         "業務フロー再設計",
         "組織変革",
@@ -782,7 +782,7 @@
       "id": "ai-governance-human-oversight-framework",
       "label": "AIガバナンスと人間監視フレームワーク：上場会社におけるAI導入とリスク管理",
       "group": "ビジネス・組織",
-      "value": 31,
+      "value": 32,
       "tags": [
         "AIガバナンス",
         "リスク管理",
@@ -6159,7 +6159,15 @@
     },
     {
       "from": "ai-board-decision-making",
+      "to": "ai-driven-workflow-reengineering"
+    },
+    {
+      "from": "ai-board-decision-making",
       "to": "ai-expert-ensemble-prompting"
+    },
+    {
+      "from": "ai-board-decision-making",
+      "to": "ai-governance-human-oversight-framework"
     },
     {
       "from": "ai-board-decision-making",
