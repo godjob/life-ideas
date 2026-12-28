@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T21:07:18+09:00",
+  "generatedAt": "2026-12-28T21:28:39+09:00",
   "weekly": {
-    "commitCount": 79,
+    "commitCount": 80,
     "byDay": [
       {
         "date": "2026-12-22",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-28",
-        "count": 12
+        "count": 13
       }
     ]
   },
@@ -39,9 +39,13 @@
     "health": 4,
     "books": 4,
     "portfolio": 0,
-    "other": 64
+    "other": 65
   },
   "recentCommits": [
+    {
+      "date": "2026-12-28",
+      "message": "Clips: トップをタイトルとひとことだけの新着一覧にし、詳細は1件ずつ開く（v1.88）"
+    },
     {
       "date": "2026-12-28",
       "message": "index.html: Dashboardの灰色の文字を明るくし、検索ボタンの赤を濃くする（v1.87）"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-28",
       "message": "git scrap 照合: デザインシステムの投稿のWikiを投稿の内容と公式資料の数値に沿って書き直し"
-    },
-    {
-      "date": "2026-12-28",
-      "message": "scrap: 2026-12-28 XユーザーのMaxさん: 「AIに『高級感のある見"
     }
   ]
 }
