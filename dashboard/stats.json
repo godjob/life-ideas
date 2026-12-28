@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T19:23:10+09:00",
+  "generatedAt": "2026-12-28T19:23:42+09:00",
   "weekly": {
-    "commitCount": 73,
+    "commitCount": 74,
     "byDay": [
       {
         "date": "2026-12-22",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-28",
-        "count": 6
+        "count": 7
       }
     ]
   },
@@ -39,9 +39,13 @@
     "health": 6,
     "books": 4,
     "portfolio": 0,
-    "other": 59
+    "other": 60
   },
   "recentCommits": [
+    {
+      "date": "2026-12-28",
+      "message": "git scrap 照合: ゆる転職の投稿日と年収の倍率、Wikiのたとえ・断定・見出し番号を訂正"
+    },
     {
       "date": "2026-12-28",
       "message": "scrap: 2026-12-28 【年収1000万の目指し方】年収1000万を叶える"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-28",
       "message": "git scrap 照合: 箱根2動画の人名、フェイフェイ・リの数字、Wikiの出典に無い記述などを訂正"
-    },
-    {
-      "date": "2026-12-28",
-      "message": "scrap: 2026-12-28 Self-evolving Company - 企・XユーザーのOneBiz（スモビジ研究）by Le・XユーザーのSatya Nadellaさん: 「Aほか3件"
     }
   ]
 }
