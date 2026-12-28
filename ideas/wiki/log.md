@@ -1,5 +1,9 @@
 # Wiki 更新ログ
 
+## [2026-12-28] ingest | XユーザーのStudioYebisuさん: 「MacでClaude CodeやCodexを並列で回し
+- 更新ページ: [MacにおけるAIエージェント並列実行のハードウェア・OS干渉リスク](mac-ai-agent-parallel-execution-hardware-impact.md)
+- 出典: [XユーザーのStudioYebisuさん: 「MacでClaude CodeやC](https://x.com/studio_yebisu/status/2137205964571095294?s=12)
+
 ## [2026-12-28] ingest | 【最終的に4D世界の創造も】ChatGPT･Claudeの次「世界モデル」／AIにも“生きる世界”を
 - 更新ページ: [物理世界へのAI進出と直感獲得：複雑性理解による人間超越の可能性](ai-physical-world-reasoning-intuition-acquisition.md), [マルチモダリティ具現化AI統合ロードマップ：LLM単体から多感覚ロボット統合への移行計画](multimodal-embodied-ai-integration-roadmap-manufacturing.md)
 - 出典: [【最終的に4D世界の創造も】ChatGPT･Claudeの次「世界モデル」／AI](https://www.youtube.com/watch?v=7W3NZf-qTZM)

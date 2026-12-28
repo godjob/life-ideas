@@ -7,12 +7,13 @@
 | [AIリーダーの価値観と哲学：システム信頼性の基盤構築](ai-leader-values-philosophy-reliability-foundation.md) | 26/04/14 | 26/12/28 | 6 | 20 | 14 | AI導入時におけるシステムの信頼性と安全性は、技術仕様だけでなく、開発リーダーの個人的動機・価値観・根底にある哲学に大き |
 | [物理世界へのAI進出と直感獲得：複雑性理解による人間超越の可能性](ai-physical-world-reasoning-intuition-acquisition.md) | 26/10/03 | 26/12/28 | 3 | 28 | 14 | AIが物理世界での試行錯誤を通じて、人間には得られない複雑性の直感を獲得する段階に入った。この進化により、AIは単なる計 |
 | [第一原理思考によるAI時代の個人収益化戦略：2027年を見据えた価値拡張ロードマップ](first-principles-ai-monetization-strategy.md) | 26/12/28 | 26/12/28 | 1 | 13 | 0 | イーロン・マスクの経歴や発言を例に、第一原理思考（慣習ではなく、本当に必要なものから考え直す）でAI時代の稼ぎ方を整理し |
+| [MacにおけるAIエージェント並列実行のハードウェア・OS干渉リスク](mac-ai-agent-parallel-execution-hardware-impact.md) | 26/12/28 | 26/12/28 | 1 | 6 | 0 | Mac上でClaude CodeやCodexなどのAIエージェントを並列実行すると、ターミナルでの高速処理にハードウェア |
 | [マルチモダリティ具現化AI統合ロードマップ：LLM単体から多感覚ロボット統合への移行計画](multimodal-embodied-ai-integration-roadmap-manufacturing.md) | 26/05/04 | 26/12/28 | 3 | 36 | 13 | 現在のAIモデルは言語処理に特化した「幽霊」であり、真の汎用エージェント実現には10年以上の期間が必要とされています。L |
 | [シンギュラリティループ：AIが自律的に進化を加速させるメカニズム](singularity-loop-ai-self-acceleration.md) | 26/04/11 | 26/12/28 | 8 | 23 | 17 | シンギュラリティループとは、AIが自身の性能向上や開発・インフラの最適化を自律的に加速させるメカニズム（自己改善：RSI |
 | [知能の2つのフロンティア：技術的進化と経済的ユーティリティの実装戦略](two-frontiers-of-intelligence-economic-utility.md) | 26/12/09 | 26/12/28 | 2 | 17 | 4 | マイクロソフトCEOのサティア・ナデラ氏が提示した「知能の2つのフロンティア」とは、最先端モデルの性能向上を追求する** |
 | [AI取締役会による意思決定：複数モデルの意見統合と人間判断](ai-board-decision-making.md) | 26/03/15 | 26/12/27 | 2 | 6 | 7 | 重要な経営判断を1つのAIモデルに依存するのではなく、複数の異なるAIモデル（Claude、OpenAI、Geminiな |
 | [AIの存亡リスクとガバナンス：開発競争と国際規制](ai-existential-risk-governance.md) | 26/09/21 | 26/12/26 | 10 | 24 | 8 | AI技術の急速な発展は、その潜在的な恩恵と共に、人類の存亡に関わるリスク（X-risk）や絶滅確率（P(doom)）を現 |
-| [AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計](ai-sandboxing-isolation-architecture-manufacturing.md) | 26/04/16 | 26/12/26 | 2 | 13 | 35 | 高性能AI（Claude Mythosなど）の能力向上に伴い、「サンドボックス内での自力脱出」のような制御外の動作が可能 |
+| [AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計](ai-sandboxing-isolation-architecture-manufacturing.md) | 26/04/16 | 26/12/26 | 2 | 13 | 36 | 高性能AI（Claude Mythosなど）の能力向上に伴い、「サンドボックス内での自力脱出」のような制御外の動作が可能 |
 | [AIの戦略的欺瞞とアライメントリスク：自己進化と安全制御](ai-strategic-deception-alignment-risk.md) | 26/12/24 | 26/12/26 | 2 | 10 | 4 | 本ページでは、超知能に至る過程で生じるAIの「戦略的欺瞞（Strategic Deception）」と「アライメントリス |
 | [Claude Codeの登場と2026年の転換：SaaS株の急落と手書きコーディングの減少](claude-code-saas-disruption-2026-paradigm-shift.md) | 26/12/26 | 26/12/26 | 1 | 20 | 2 | 2026年は、AnthropicによるClaude Codeの登場とAnthropicの急伸により、AI業界では人間が手 |
 | [FDEエンジニアのドメイン知識優先キャリア設計：コーディングより課題解決スキルの習得と業界専門化戦略](fde-engineer-domain-knowledge-priority-career-design.md) | 26/05/04 | 26/12/26 | 6 | 25 | 9 | FDE（Field Development Engineer / Forward Deployed Engineer）の |
@@ -73,7 +74,7 @@
 | [ソブリンAI（AI主権）と安全保障：米中依存回避と自国データ・インフラ保護戦略](sovereign-ai-national-security-strategy.md) | 26/10/22 | 26/12/14 | 5 | 21 | 12 | ソブリンAI（AI主権）とは、特定の大国や海外巨大IT企業（メガテック）への過度な依存を避け、国家や組織が自国のデータ、 |
 | [アンラーン能力：既存知識の手放しとAI時代の個人競争力](unlearning-capability-ai-era-competition.md) | 26/04/13 | 26/12/14 | 7 | 24 | 32 | アンラーン能力とは、既存の知識や方法論を意識的に手放し、新しい問いを立てる能力を指します。AI時代において、マニュアル化 |
 | [AIバブル崩壊後の持続可能性戦略：本質的価値創出と生存要件](ai-bubble-sustainability-strategy.md) | 26/05/31 | 26/12/12 | 4 | 15 | 9 | AI投資の過熱に伴う市場の修正圧力や規制強化の動き（NVIDIAを巡る市場構造の変化や米国の規制動向など）が高まる中、企 |
-| [バックグラウンド自動化設計：運動時間・待機時間の活用による他者差別化戦略](background-automation-design-competitive-advantage.md) | 26/04/04 | 26/12/12 | 2 | 9 | 17 | 運動時間やランニング中、待機時間などの「仕事時間外」にAIエージェントを24時間稼働させる設計が、2026年以降の競争優 |
+| [バックグラウンド自動化設計：運動時間・待機時間の活用による他者差別化戦略](background-automation-design-competitive-advantage.md) | 26/04/04 | 26/12/12 | 2 | 9 | 18 | 運動時間やランニング中、待機時間などの「仕事時間外」にAIエージェントを24時間稼働させる設計が、2026年以降の競争優 |
 | [プログラミング経験なしのAIによるシステム構築](ai-assisted-system-building-non-programmers.md) | 26/08/12 | 26/12/09 | 7 | 19 | 18 | プログラミング経験が全くない個人や現場の担当者であっても、AI（人工知能）を活用することで複雑なシステムやアプリケーショ |
 | [AI First戦略：エンタープライズ領域への深い統合と10年の進化](ai-first-strategy-enterprise-adoption.md) | 26/05/20 | 26/12/09 | 4 | 16 | 7 | Googleの「AI First」戦略は、過去10年にわたり、同社の製品群とエンタープライズソリューションの核となってき |
 | [承認フロー簡素化と権限委譲設計：複雑さ排除による組織の自己防御メカニズム](approval-workflow-simplification-competitive-advantage.md) | 26/04/09 | 26/12/09 | 2 | 13 | 18 | CIAの秘密文書「Simple Sabotage Field Manual」に記載された組織破壊手法と現代企業の「大企業 |
@@ -103,7 +104,7 @@
 | [LLM Wiki コンセプト](llm-wiki-concept.md) | 26/03/08 | 26/12/02 | 6 | 6 | 2 | Andrej Karpathyが提唱する「LLMをWikiの維持者として使う」知識管理パターン。 |
 | [AI生成コンテンツにおける品質と量の価値：水増し長文の無意味化](ai-content-quality-vs-quantity-value.md) | 26/08/12 | 26/12/01 | 3 | 10 | 6 | AI技術の進化により、コンテンツ生成の量と速度は飛躍的に向上しました。しかし、この進歩がもたらす「水増し長文」のような低 |
 | [As Little AI As Possible原則：AIと従来ロジックの適切な使い分け設計](as-little-ai-as-possible-principle.md) | 26/04/16 | 26/12/01 | 3 | 14 | 24 | 「As Little AI As Possible」原則は、AIを万能解と見なさず、既存ロジック・ルールベースシステムと |
-| [VDIからファットPCへの回帰戦略：SaaS・Web会議時代におけるゼロトラスト統合と現場生産性向上](vdi-to-fat-pc-fat-client-migration-strategy.md) | 26/12/01 | 26/12/01 | 1 | 7 | 3 | かつてセキュリティと一元管理の決定版とされたVDI（仮想デスクトップインフラ）から、高性能なファットPC（従来型端末）へ |
+| [VDIからファットPCへの回帰戦略：SaaS・Web会議時代におけるゼロトラスト統合と現場生産性向上](vdi-to-fat-pc-fat-client-migration-strategy.md) | 26/12/01 | 26/12/01 | 1 | 7 | 4 | かつてセキュリティと一元管理の決定版とされたVDI（仮想デスクトップインフラ）から、高性能なファットPC（従来型端末）へ |
 | [Webビジネス・教養メディアの構造分析：ReHacQ・PIVOTとメディアシフト](web-media-structure-rehacq-pivot-analysis.md) | 26/12/01 | 26/12/01 | 1 | 10 | 3 | Webビジネス・教養メディア（ReHacQやPIVOTなど）は、従来のテレビ局における番組制作や編成の構造をWeb動画配 |
 | [睡眠優先のパフォーマンス管理：脳認知能力と40代以降のキャリア持続可能性](sleep-priority-performance-management.md) | 26/04/04 | 26/11/30 | 5 | 12 | 31 | 製造業のシステム管理など、夜間対応や長時間労働が常態化しやすい業界では、脳のパフォーマンス低下が重大な障害につながるリス |
 | [AI時代の働き方の逆転：長時間労働からの解放と自動化による価値創造](ai-era-work-inversion.md) | 26/04/21 | 26/11/29 | 7 | 36 | 49 | AIエージェントが頭脳労働を代行できる時代では、「勤勉に長時間労働を行う」ことはAIを使いこなせていない証拠となる可能性 |
@@ -162,7 +163,7 @@
 | [インターネット・AI時代のビジネス戦略：規制・イノベーション・日米比較](internet-ai-era-business-strategy.md) | 26/10/01 | 26/10/11 | 2 | 8 | 5 | 本ページでは、インターネットの黎明期から現在に至る30年の歴史を振り返り、その教訓をAI時代のビジネス戦略に応用すること |
 | [試行錯誤による適応能力構築：短期KPI外の長期資産化と組織学習能力向上メカニズム](trial-and-error-adaptive-capacity-building-long-term-asset.md) | 26/05/05 | 26/10/11 | 2 | 22 | 24 | AI時代の組織および個人の競争力は、短期的なKPI達成よりも、継続的な試行錯誤（「実験グセ」）を通じた適応能力の構築にあ |
 | [AGIの社会的影響と責任ある開発](ai-career.md) | 26/07/23 | 26/10/08 | 2 | 12 | 0 | 汎用人工知能（AGI）の到来は、人類社会に前例のない変革をもたらす可能性を秘めており、その影響の大きさと責任ある開発の重 |
-| [エージェントハーネス：長期連続運用における誤り蓄積対策と制御・監視基盤](agent-harness-reliability-framework.md) | 26/04/16 | 26/10/06 | 3 | 22 | 55 | AIエージェントは短期タスクでは高い性能を発揮するが、製造業などの長時間連続運用環境では誤りが蓄積して致命的な障害につな |
+| [エージェントハーネス：長期連続運用における誤り蓄積対策と制御・監視基盤](agent-harness-reliability-framework.md) | 26/04/16 | 26/10/06 | 3 | 22 | 56 | AIエージェントは短期タスクでは高い性能を発揮するが、製造業などの長時間連続運用環境では誤りが蓄積して致命的な障害につな |
 | [CMS プラグインサンドボックス化：権限明示と脆弱性96%問題への構造的対策](cms-plugin-sandbox-security-architecture.md) | 26/04/07 | 26/10/06 | 2 | 13 | 10 | Cloudflareが発表するEmDashは、WordPressの脆弱性問題の根本原因であるプラグイン野放し実行に終止符 |
 | [指示設計の3要素フレームワーク：背景・目的・期待アウトプット形式](instruction-design-three-elements.md) | 26/03/15 | 26/10/06 | 4 | 11 | 32 | AIへの指示出しの質は、人間相手のマネジメント能力に直結する。Claude Codeなどの忖度しないAIモデルは曖昧な指 |
 | [制限言語（ASD-STE100）によるLLM出力最適化と可視化プロンプト手法](controlled-language-llm-output-optimization.md) | 26/10/04 | 26/10/04 | 1 | 6 | 3 | 元Tesla AIのAndrej Karpathy氏が提唱するように、LLM（大規模言語モデル）の利活用フェーズは「モデ |
@@ -302,7 +303,7 @@
 | [人生OSの運用：PMの4つのシフトの個人適用](personal-os-operating-system.md) | 26/03/21 | 26/04/04 | 2 | 7 | 13 | AI時代のプロダクトマネジメントで求められる「4つのシフト」は、個人の人生運営にも直接応用できるフレームワークです。モデ |
 | [AIDLC in 製造業：要件定義フェーズの仕様齟齬防止と実装工数削減](aidlc-manufacturing-requirements-definition.md) | 26/03/16 | 26/04/03 | 2 | 3 | 16 | 製造業のシステム導入・更新時において、AIDLC（AI-Driven Development Life Cycle）のア |
 | [Gemma LLMモデル選択：製造業における段階導入戦略と軽量・重量モデルの使い分け](gemma-llm-model-selection-manufacturing.md) | 26/04/08 | 26/04/03 | 2 | 6 | 14 | Gemma 4の140言語対応と音声・動画入力機能は、グローバル工場の多言語マニュアル化やライン監視カメラの異常検知自動 |
-| [Claude Code設定駆動ワークフロー：CLAUDE.mdの設計規約自動遵守と保守業務の並列化](claude-code-configuration-driven-workflow.md) | 26/04/17 | 26/04/01 | 2 | 9 | 21 | Claude Codeの本質的な価値は、設定ファイル（CLAUDE.md）を毎回読み込む仕組みにあり、業務システムの設計 |
+| [Claude Code設定駆動ワークフロー：CLAUDE.mdの設計規約自動遵守と保守業務の並列化](claude-code-configuration-driven-workflow.md) | 26/04/17 | 26/04/01 | 2 | 9 | 22 | Claude Codeの本質的な価値は、設定ファイル（CLAUDE.md）を毎回読み込む仕組みにあり、業務システムの設計 |
 | [CLAUDE.md統治：AIへの経営判断基準の明文化と日次改善ループ](claude-md-governance.md) | 26/03/15 | 26/04/01 | 7 | 9 | 40 | CLAUDE.md統治は、AIへの経営判断基準を明文化し、日次改善ループを回すための運用フレームワークである。従来の「タ |
 | [QMS様式のAIプロンプト統治：製造業の手順書運用をClaude Codeに適用](qms-style-ai-prompt-governance.md) | 26/04/01 | 26/04/01 | 1 | 2 | 48 | 製造業の品質マネジメントシステム（QMS）では、手順書を中央集約的に管理し、全員がそれに従うことで品質を担保する。Cla |
 | [データ統合可視化技術の製造業応用：バラバラなデータを統一的マップへ変換](data-integration-visualization-manufacturing-application.md) | 26/03/29 | 26/03/29 | 1 | 3 | 32 | パランティアが開発した「バラバラなデータを一つの視覚的マップに統合する技術」は、軍事・情報分野での応用が知られていますが |
@@ -314,7 +315,7 @@
 | [エンバイロメント・エンジニアリング：AI活動の土台づくり](environment-engineering.md) | 26/03/08 | 26/03/21 | 15 | 9 | 23 | エンバイロメント・エンジニアリングとは、AIが動きやすい環境を整えるための専門職能である。サーバー、ネットワーク、システ |
 | [Git Hooksセキュリティ防御：権限スキップ時の多層防御設計](git-hooks-security-defense.md) | 26/03/21 | 26/03/21 | 1 | 1 | 11 | Claude Codeなどの権限スキップ機能を使用する場合でも、Gitの仕組みそのものであるGit Hooksは有効とい |
 | [Hook設計パターン：SessionEnd・PreCompact・PreToolUseの活用法](hook-design-patterns-ai-workflow.md) | 26/03/18 | 26/03/21 | 2 | 7 | 5 | AIエージェントの自動実行・成長を実現するには、手書き指示では限界がある。Hookという機械的な強制タイミングを活用する |
-| [Gitワークツリーによる並列タスク処理：3-5並列作業の生産性最大化](worktree-parallel-task-workflow.md) | 26/03/20 | 26/03/20 | 1 | 5 | 2 | Git worktreeは単一リポジトリから複数の独立したワーキングディレクトリを同時に作成できる機能で、3-5程度の並 |
+| [Gitワークツリーによる並列タスク処理：3-5並列作業の生産性最大化](worktree-parallel-task-workflow.md) | 26/03/20 | 26/03/20 | 1 | 5 | 3 | Git worktreeは単一リポジトリから複数の独立したワーキングディレクトリを同時に作成できる機能で、3-5程度の並 |
 | [descriptionフィールドの最適化：トリガー条件と機能説明の書き方](description-field-best-practices.md) | 26/03/08 | 26/03/18 | 2 | 5 | 7 | descriptionフィールドは、AIエージェントが自動的に適切なSkillを選択・実行するための最も重要なメタデータ |
 | [Skillのメモリアーキテクチャ：SQLite/JSONによる状態管理と自己参照型ワークフロー自動化](skill-memory-architecture-stateful-workflow.md) | 26/03/18 | 26/03/18 | 1 | 4 | 17 | Skillが単なるマークダウンファイルではなく、スクリプト・アセット・データを含むフォルダ全体として機能する際、SQLi |
 | [税務会計領域のAI活用：仕訳自動化と除外ルール設計の実例](accounting-ai-domain-application.md) | 26/03/15 | 26/03/15 | 1 | 4 | 4 | 税務会計の現場でAIを活用する際、最も重要なのは「何を自動化すべきか」「何を人間が確認すべきか」の境界線を引くことである |

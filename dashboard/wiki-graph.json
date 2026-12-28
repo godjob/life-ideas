@@ -43,7 +43,7 @@
       "id": "agent-harness-reliability-framework",
       "label": "エージェントハーネス：長期連続運用における誤り蓄積対策と制御・監視基盤",
       "group": "AIエージェント設計",
-      "value": 55,
+      "value": 56,
       "tags": [
         "誤り蓄積対策",
         "信頼性確保",
@@ -1094,7 +1094,7 @@
       "id": "ai-sandboxing-isolation-architecture-manufacturing",
       "label": "AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計",
       "group": "製造業・業務DX",
-      "value": 35,
+      "value": 36,
       "tags": [
         "セキュリティ",
         "リスク管理",
@@ -1418,7 +1418,7 @@
       "id": "background-automation-design-competitive-advantage",
       "label": "バックグラウンド自動化設計：運動時間・待機時間の活用による他者差別化戦略",
       "group": "キャリア・働き方",
-      "value": 17,
+      "value": 18,
       "tags": [
         "自動化設計",
         "生産性向上",
@@ -1611,7 +1611,7 @@
       "id": "claude-code-configuration-driven-workflow",
       "label": "Claude Code設定駆動ワークフロー：CLAUDE.mdの設計規約自動遵守と保守業務の並列化",
       "group": "Claude/AI開発ツール",
-      "value": 21,
+      "value": 22,
       "tags": [
         "CLAUDE.md",
         "自動化",
@@ -2953,6 +2953,19 @@
       ]
     },
     {
+      "id": "mac-ai-agent-parallel-execution-hardware-impact",
+      "label": "MacにおけるAIエージェント並列実行のハードウェア・OS干渉リスク",
+      "group": "技術実装・エンジニアリング",
+      "value": 1,
+      "tags": [
+        "システム管理",
+        "コスト最適化",
+        "リスク管理",
+        "AI駆動開発",
+        "ハードウェア"
+      ]
+    },
+    {
       "id": "managed-agents-cost-optimization-gtm-strategy",
       "label": "Managed Agentsのコスト最適化とGTM戦略：運用負荷削減と段階的スケーリングの設計",
       "group": "AIエージェント設計",
@@ -4223,7 +4236,7 @@
       "id": "vdi-to-fat-pc-fat-client-migration-strategy",
       "label": "VDIからファットPCへの回帰戦略：SaaS・Web会議時代におけるゼロトラスト統合と現場生産性向上",
       "group": "ビジネス・組織",
-      "value": 3,
+      "value": 4,
       "tags": [
         "セキュリティ",
         "生産性向上",
@@ -4314,7 +4327,7 @@
       "id": "worktree-parallel-task-workflow",
       "label": "Gitワークツリーによる並列タスク処理：3-5並列作業の生産性最大化",
       "group": "Claude/AI開発ツール",
-      "value": 2,
+      "value": 3,
       "tags": [
         "Git worktree",
         "並列タスク",
@@ -16541,6 +16554,30 @@
     {
       "from": "long-running-ai-agent-design-patterns",
       "to": "skill-memory-architecture-stateful-workflow"
+    },
+    {
+      "from": "mac-ai-agent-parallel-execution-hardware-impact",
+      "to": "agent-harness-reliability-framework"
+    },
+    {
+      "from": "mac-ai-agent-parallel-execution-hardware-impact",
+      "to": "ai-sandboxing-isolation-architecture-manufacturing"
+    },
+    {
+      "from": "mac-ai-agent-parallel-execution-hardware-impact",
+      "to": "background-automation-design-competitive-advantage"
+    },
+    {
+      "from": "mac-ai-agent-parallel-execution-hardware-impact",
+      "to": "claude-code-configuration-driven-workflow"
+    },
+    {
+      "from": "mac-ai-agent-parallel-execution-hardware-impact",
+      "to": "vdi-to-fat-pc-fat-client-migration-strategy"
+    },
+    {
+      "from": "mac-ai-agent-parallel-execution-hardware-impact",
+      "to": "worktree-parallel-task-workflow"
     },
     {
       "from": "managed-agents-cost-optimization-gtm-strategy",
