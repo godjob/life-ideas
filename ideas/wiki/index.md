@@ -6,6 +6,7 @@
 |--------|--------|--------|-----:|-----:|-------:|------|
 | [AIリーダーの価値観と哲学：システム信頼性の基盤構築](ai-leader-values-philosophy-reliability-foundation.md) | 26/04/14 | 26/12/28 | 6 | 20 | 14 | AI導入時におけるシステムの信頼性と安全性は、技術仕様だけでなく、開発リーダーの個人的動機・価値観・根底にある哲学に大き |
 | [物理世界へのAI進出と直感獲得：複雑性理解による人間超越の可能性](ai-physical-world-reasoning-intuition-acquisition.md) | 26/10/03 | 26/12/28 | 3 | 28 | 14 | AIが物理世界での試行錯誤を通じて、人間には得られない複雑性の直感を獲得する段階に入った。この進化により、AIは単なる計 |
+| [AIを用いたUI生成におけるデザインシステム活用と指示設計](ai-ui-design-system-prompting.md) | 26/12/28 | 26/12/28 | 1 | 7 | 0 | AIを活用した画面開発やUIデザイン生成において、「高級感のある見た目にして」や「見やすくして」といった主観的かつ曖昧な |
 | [第一原理思考によるAI時代の個人収益化戦略：2027年を見据えた価値拡張ロードマップ](first-principles-ai-monetization-strategy.md) | 26/12/28 | 26/12/28 | 1 | 13 | 1 | イーロン・マスクの経歴や発言を例に、第一原理思考（慣習ではなく、本当に必要なものから考え直す）でAI時代の稼ぎ方を整理し |
 | [MacにおけるAIエージェント並列実行のハードウェア・OS干渉リスク](mac-ai-agent-parallel-execution-hardware-impact.md) | 26/12/28 | 26/12/28 | 1 | 5 | 0 | macOSの初期設定は、人が1つのアプリを順番に使う前提で作られている。Claude CodeやCodexを何本も並列で |
 | [マルチモダリティ具現化AI統合ロードマップ：LLM単体から多感覚ロボット統合への移行計画](multimodal-embodied-ai-integration-roadmap-manufacturing.md) | 26/05/04 | 26/12/28 | 3 | 36 | 13 | 現在のAIモデルは言語処理に特化した「幽霊」であり、真の汎用エージェント実現には10年以上の期間が必要とされています。L |
@@ -129,7 +130,7 @@
 | [マタギドライヴ：AI時代の価値発見と人間性](matagi-drive-ai-era-value-discovery.md) | 26/09/21 | 26/11/27 | 12 | 29 | 5 | 「マタギドライヴ」は、落合陽一氏が提唱し、宇野常寛氏らとともに論じられている、AIとデジタル技術・計算インフラが爆発的に |
 | [AI時代の『推される人』戦略：プロダクト均質化と差別化](pushed-person-strategy-ai-era.md) | 26/07/23 | 26/11/27 | 2 | 8 | 9 | AI技術の進化により、ビジネスにおけるプロダクトやアウトプットの品質が均質化し、機能や効率性だけでは差別化が難しくなる時 |
 | [AIブームの地政学的影響とエネルギー制約](ai-boom-geopolitical-implications-energy-constraint.md) | 26/09/24 | 26/11/26 | 3 | 12 | 5 | 現在のAIブームは、単なる技術革新に留まらず、世界の地政学的なバランス、特に米国と中国の覇権争いや各国の財政・外交関係に |
-| [AI時代のWeb制作フロー：コーディング先行による設計→実装→デザイン体制](ai-powered-web-production-flow.md) | 26/03/12 | 26/11/26 | 2 | 8 | 11 | 従来の「設計→デザイン→コーディング」というWeb制作フローが逆転する新しい時代が到来している。AIの活用により、設計後 |
+| [AI時代のWeb制作フロー：コーディング先行による設計→実装→デザイン体制](ai-powered-web-production-flow.md) | 26/03/12 | 26/11/26 | 2 | 8 | 12 | 従来の「設計→デザイン→コーディング」というWeb制作フローが逆転する新しい時代が到来している。AIの活用により、設計後 |
 | [カスタムツール自前開発とAI化：ニッチ市場向けサービス創出の新パターン](custom-tool-development-ai-empowerment.md) | 26/04/14 | 26/11/26 | 2 | 15 | 14 | 生成AIの真の価値は**コスト削減ではなく、誰もが低コストでカスタムツールやサービスを自前開発できる「民主化」**にある |
 | [非エンジニアがAIと共にツールを育てる：実践的アプローチと変化への適応](non-engineer-ai-tool-development.md) | 26/04/08 | 26/11/26 | 5 | 16 | 27 | エンジニアリングスキルやプログラミング経験がない非エンジニアであっても、AIとの協働によってツール開発を実現し、継続的に |
 | [AIによる自己開発と開発プロセスの劇的加速](ai-self-improvement-development-acceleration.md) | 26/07/04 | 26/11/24 | 2 | 13 | 9 | AI、特にAnthropicの最新モデル「Claude Fable 5」や次世代AI技術は、自律的に思考・設計し、開発プ |
@@ -165,8 +166,8 @@
 | [AGIの社会的影響と責任ある開発](ai-career.md) | 26/07/23 | 26/10/08 | 2 | 12 | 0 | 汎用人工知能（AGI）の到来は、人類社会に前例のない変革をもたらす可能性を秘めており、その影響の大きさと責任ある開発の重 |
 | [エージェントハーネス：長期連続運用における誤り蓄積対策と制御・監視基盤](agent-harness-reliability-framework.md) | 26/04/16 | 26/10/06 | 3 | 22 | 56 | AIエージェントは短期タスクでは高い性能を発揮するが、製造業などの長時間連続運用環境では誤りが蓄積して致命的な障害につな |
 | [CMS プラグインサンドボックス化：権限明示と脆弱性96%問題への構造的対策](cms-plugin-sandbox-security-architecture.md) | 26/04/07 | 26/10/06 | 2 | 13 | 10 | Cloudflareが発表するEmDashは、WordPressの脆弱性問題の根本原因であるプラグイン野放し実行に終止符 |
-| [指示設計の3要素フレームワーク：背景・目的・期待アウトプット形式](instruction-design-three-elements.md) | 26/03/15 | 26/10/06 | 4 | 11 | 32 | AIへの指示出しの質は、人間相手のマネジメント能力に直結する。Claude Codeなどの忖度しないAIモデルは曖昧な指 |
-| [制限言語（ASD-STE100）によるLLM出力最適化と可視化プロンプト手法](controlled-language-llm-output-optimization.md) | 26/10/04 | 26/10/04 | 1 | 6 | 3 | 元Tesla AIのAndrej Karpathy氏が提唱するように、LLM（大規模言語モデル）の利活用フェーズは「モデ |
+| [指示設計の3要素フレームワーク：背景・目的・期待アウトプット形式](instruction-design-three-elements.md) | 26/03/15 | 26/10/06 | 4 | 11 | 33 | AIへの指示出しの質は、人間相手のマネジメント能力に直結する。Claude Codeなどの忖度しないAIモデルは曖昧な指 |
+| [制限言語（ASD-STE100）によるLLM出力最適化と可視化プロンプト手法](controlled-language-llm-output-optimization.md) | 26/10/04 | 26/10/04 | 1 | 6 | 4 | 元Tesla AIのAndrej Karpathy氏が提唱するように、LLM（大規模言語モデル）の利活用フェーズは「モデ |
 | [プロンプト最適化によるコスト効率化：Cavemanテクニックとトークン削減戦略](prompt-optimization-cost-efficiency.md) | 26/04/08 | 26/10/04 | 4 | 24 | 15 | Claude等のLLM API利用時、不必要な詳細説明や自問自答を排除する「Caveman」プロンプトテクニックにより、 |
 | [AI能力閾値の公開判断：性能向上に伴う段階的リリース戦略と安全性検証フレームワーク](ai-capability-threshold-disclosure-strategy.md) | 26/04/16 | 26/10/03 | 2 | 21 | 7 | AI技術の急速な性能向上に伴い、一定の能力水準に達したモデルの公開可否を判断するフレームワークが必要となっている。Ant |
 | [AIロボットハンドと精密制御：製造業における新たな機会創出](ai-robot-hand-precision-control-manufacturing.md) | 26/10/03 | 26/10/03 | 1 | 5 | 7 | AIの進化、特にVLM（Visual Language Model）やAIエージェントの登場により、ロボットはかつてない |
@@ -252,7 +253,7 @@
 | [AIワークフロー導入における顧客常駐支援型技術者モデル：実装精度と運用安定性の両立メカニズム](ai-workflow-adoption-customer-onsite-support-model.md) | 26/05/04 | 26/05/04 | 1 | 12 | 11 | AIワークフロー導入時に、顧客現場に常駐する支援型技術者（FDE：Field Development Engineer） |
 | [Claudeスキルテンプレートの再利用と組織展開：検証済みプロンプトの標準化と採用加速](claude-skill-template-library-reuse.md) | 26/04/16 | 26/05/04 | 2 | 18 | 7 | AI Edgeが5時間かけて開発・検証したClaudeの9つのスキルテンプレート、さらにはMr. Buzzoniが整理し |
 | [LLM統合による技術資料自動化：設備仕様書・マニュアルの問題診断とメンテナンス計画自動化](llm-integration-technical-documentation-automation.md) | 26/04/09 | 26/05/04 | 2 | 15 | 17 | 製造業の技術資料（設備仕様書、操作マニュアル、メンテナンスガイド）は複数の形式（PDF、Word、Excel、画像など） |
-| [SKILL.md仕様：ファイル命名ルールとフォルダ構造](skill-md-specification.md) | 26/03/08 | 26/05/04 | 6 | 10 | 19 | SKILL.md は Skill System の中核をなすドキュメントであり、フォルダ単位での Claudeへの命令セ |
+| [SKILL.md仕様：ファイル命名ルールとフォルダ構造](skill-md-specification.md) | 26/03/08 | 26/05/04 | 6 | 10 | 20 | SKILL.md は Skill System の中核をなすドキュメントであり、フォルダ単位での Claudeへの命令セ |
 | [再利用可能プロセス定義によるSKILL.md：製造業の保守手順・トラブルシューティングの標準化と新人育成効率化](skill-reusable-process-definition-manufacturing-knowledge-management.md) | 26/05/04 | 26/05/04 | 1 | 15 | 7 | 製造業のシステム管理や保守業務において、定期的なメンテナンス手順やトラブルシューティングプロセスをSKILL.mdで再利 |
 | [Skill System：フォルダ単位のClaudeへの命令セット](skill-system.md) | 26/03/08 | 26/05/04 | 11 | 12 | 42 | Skill System は、フォルダ単位で Claude に対する命令セットを体系的に整理し、再利用可能にするフレーム |
 | [Apple「世紀の逆張り」戦略：AI過剰投資回避とハードウェア重視の経営判断](apple-hardware-first-strategy-ai-inverse-bet.md) | 26/05/03 | 26/05/03 | 1 | 10 | 5 | Appleが新CEOジョン・ターナスを迎える中、AI設備投資を抑制し自社の強み（ハードウェア・製品開発）に経営資源を集中 |
@@ -282,12 +283,12 @@
 | [自律兵器と監視社会化：AI軍事転用とシステム監視の民主的ガバナンス枠組み](ai-autonomous-weapons-surveillance-state-governance.md) | 26/04/14 | 26/04/14 | 1 | 11 | 7 | AI技術の軍事転用と監視社会化は、21世紀最大の地政学的リスクとして急速に現実化しつつある。自律兵器システムの展開、大規 |
 | [AIシステムモニタリング・コスト可視化：Langfuseによる本番運用の予測可能性確保](ai-system-monitoring-cost-visibility-tools.md) | 26/04/13 | 26/04/13 | 1 | 14 | 18 | AIシステムの本番運用では、LLMの推論コスト、レイテンシ、エラー率といった指標の可視化が不可欠です。Langfuseな |
 | [Claude Managed Agents：クラウドホスト型エージェント統合APIと本番環境デプロイメント](claude-managed-agents-cloud-deployment.md) | 26/04/09 | 26/04/13 | 2 | 28 | 16 | Claude Managed Agentsは、Anthropicが提供するクラウドホスト型エージェント構築・デプロイメン |
-| [プロンプトエンジニアリングのコモディティ化と差別化要因としてのシステムアーキテクチャ設計](commodity-prompt-engineering-vs-architecture-differentiation.md) | 26/04/13 | 26/04/13 | 1 | 12 | 11 | 2026年以降のAIエンジニアに求められるスキルの中心は、プロンプトエンジニアリングから**システムアーキテクチャ設計* |
+| [プロンプトエンジニアリングのコモディティ化と差別化要因としてのシステムアーキテクチャ設計](commodity-prompt-engineering-vs-architecture-differentiation.md) | 26/04/13 | 26/04/13 | 1 | 12 | 12 | 2026年以降のAIエンジニアに求められるスキルの中心は、プロンプトエンジニアリングから**システムアーキテクチャ設計* |
 | [エッジAIシステム設計：本番環境のメモリ最適化とハードウェア制約実装スキル](edge-ai-system-design-production-skills.md) | 26/04/13 | 26/04/13 | 1 | 11 | 16 | 2026年のAIエンジニアに求められるコアスキルは、プロンプトエンジニアリングではなく、エッジデバイス上でのAI推論シス |
 | [レガシーハーネスからプラットフォームAPI移行パターン：既存資産活用と段階的最適化](legacy-harness-platform-api-migration-pattern.md) | 26/04/13 | 26/04/13 | 1 | 15 | 5 | 複雑な自作ハーネスをプラットフォーム型APIに統一することで、セキュリティ・オブザーバビリティ・運用負荷の大幅な簡素化が |
 | [現代AIエンジニアのコア6スキル：LLM API・プロンプト・ツールコール・RAG・デプロイメント](llm-api-rag-deployment-fundamentals.md) | 26/04/13 | 26/04/13 | 1 | 20 | 10 | 機械学習理論よりも「実際に動くものを作る6つのスキル」に集中することが、AIエンジニアとしての最短成長経路である。LLM |
 | [Managed Agentsのコスト最適化とGTM戦略：運用負荷削減と段階的スケーリングの設計](managed-agents-cost-optimization-gtm-strategy.md) | 26/04/13 | 26/04/13 | 1 | 12 | 6 | Claude Managed Agentsは複雑な自作ハーネスを一本のAPI統一でき、セキュリティとオブザーバビリティが |
-| [意思決定疲労とSOP標準化：ルーチン化による心理的負荷削減と品質保証](decision-fatigue-sop-standardization-cognitive-load-reduction.md) | 26/04/12 | 26/04/12 | 1 | 12 | 35 | 意思決定疲労（Decision Fatigue）は、1日を通じた複数の判断により心理的エネルギーが消耗し、判断力が低下す |
+| [意思決定疲労とSOP標準化：ルーチン化による心理的負荷削減と品質保証](decision-fatigue-sop-standardization-cognitive-load-reduction.md) | 26/04/12 | 26/04/12 | 1 | 12 | 36 | 意思決定疲労（Decision Fatigue）は、1日を通じた複数の判断により心理的エネルギーが消耗し、判断力が低下す |
 | [PGLiteローカル環境による機密データ管理：製造業における外部依存排除と組織内セキュリティ](local-pglite-sensitive-data-management.md) | 26/04/12 | 26/04/12 | 1 | 16 | 13 | PGLiteはPostgreSQLのローカル環境実装であり、外部クラウドサーバーへのデータ送信を回避しながら、機密性の高 |
 | [Claude Managed Agents の製造業応用：長時間実行・トレーサビリティ・権限一元管理](claude-managed-agents-manufacturing-compliance.md) | 26/04/14 | 26/04/09 | 2 | 15 | 21 | Anthropic の Claude Managed Agents は、エージェントループと実行環境をクラウド側で一元管 |
 | [Claude Managed Agents セッション再接続と永続エージェント設計：Session ID再接続・イベント二重取得による長期運用](claude-managed-agents-session-resilience.md) | 26/04/16 | 26/04/09 | 2 | 11 | 10 | Claude Managed Agents は、クライアント終了後もサーバー側でエージェントが自律動作を続け、Sessi |
@@ -304,7 +305,7 @@
 | [AIDLC in 製造業：要件定義フェーズの仕様齟齬防止と実装工数削減](aidlc-manufacturing-requirements-definition.md) | 26/03/16 | 26/04/03 | 2 | 3 | 16 | 製造業のシステム導入・更新時において、AIDLC（AI-Driven Development Life Cycle）のア |
 | [Gemma LLMモデル選択：製造業における段階導入戦略と軽量・重量モデルの使い分け](gemma-llm-model-selection-manufacturing.md) | 26/04/08 | 26/04/03 | 2 | 6 | 14 | Gemma 4の140言語対応と音声・動画入力機能は、グローバル工場の多言語マニュアル化やライン監視カメラの異常検知自動 |
 | [Claude Code設定駆動ワークフロー：CLAUDE.mdの設計規約自動遵守と保守業務の並列化](claude-code-configuration-driven-workflow.md) | 26/04/17 | 26/04/01 | 2 | 9 | 22 | Claude Codeの本質的な価値は、設定ファイル（CLAUDE.md）を毎回読み込む仕組みにあり、業務システムの設計 |
-| [CLAUDE.md統治：AIへの経営判断基準の明文化と日次改善ループ](claude-md-governance.md) | 26/03/15 | 26/04/01 | 7 | 9 | 40 | CLAUDE.md統治は、AIへの経営判断基準を明文化し、日次改善ループを回すための運用フレームワークである。従来の「タ |
+| [CLAUDE.md統治：AIへの経営判断基準の明文化と日次改善ループ](claude-md-governance.md) | 26/03/15 | 26/04/01 | 7 | 9 | 41 | CLAUDE.md統治は、AIへの経営判断基準を明文化し、日次改善ループを回すための運用フレームワークである。従来の「タ |
 | [QMS様式のAIプロンプト統治：製造業の手順書運用をClaude Codeに適用](qms-style-ai-prompt-governance.md) | 26/04/01 | 26/04/01 | 1 | 2 | 48 | 製造業の品質マネジメントシステム（QMS）では、手順書を中央集約的に管理し、全員がそれに従うことで品質を担保する。Cla |
 | [データ統合可視化技術の製造業応用：バラバラなデータを統一的マップへ変換](data-integration-visualization-manufacturing-application.md) | 26/03/29 | 26/03/29 | 1 | 3 | 32 | パランティアが開発した「バラバラなデータを一つの視覚的マップに統合する技術」は、軍事・情報分野での応用が知られていますが |
 | [政府エネルギー政策モニタリング：経産省プレスリリースと資源エネルギー庁情報の自動追跡](government-energy-policy-monitoring.md) | 26/03/24 | 26/03/24 | 1 | 3 | 8 | 経済産業省（METI）のプレスリリースと資源エネルギー庁の統計情報を自動追跡し、エネルギー政策の動向を継続的にモニタリン |

@@ -1042,7 +1042,7 @@
       "id": "ai-powered-web-production-flow",
       "label": "AI時代のWeb制作フロー：コーディング先行による設計→実装→デザイン体制",
       "group": "技術実装・エンジニアリング",
-      "value": 11,
+      "value": 12,
       "tags": [
         "Web制作",
         "AI駆動開発",
@@ -1244,6 +1244,19 @@
         "説明責任",
         "リスク管理",
         "信頼性確保"
+      ]
+    },
+    {
+      "id": "ai-ui-design-system-prompting",
+      "label": "AIを用いたUI生成におけるデザインシステム活用と指示設計",
+      "group": "技術実装・エンジニアリング",
+      "value": 1,
+      "tags": [
+        "プロンプト設計",
+        "AI駆動開発",
+        "プロトタイピング",
+        "品質保証",
+        "業務自動化"
       ]
     },
     {
@@ -1788,7 +1801,7 @@
       "id": "claude-md-governance",
       "label": "CLAUDE.md統治：AIへの経営判断基準の明文化と日次改善ループ",
       "group": "Claude/AI開発ツール",
-      "value": 40,
+      "value": 41,
       "tags": [
         "CLAUDE.md",
         "運用フレームワーク",
@@ -1866,7 +1879,7 @@
       "id": "commodity-prompt-engineering-vs-architecture-differentiation",
       "label": "プロンプトエンジニアリングのコモディティ化と差別化要因としてのシステムアーキテクチャ設計",
       "group": "キャリア・働き方",
-      "value": 11,
+      "value": 12,
       "tags": [
         "システムアーキテクチャ",
         "エッジAI",
@@ -1918,7 +1931,7 @@
       "id": "controlled-language-llm-output-optimization",
       "label": "制限言語（ASD-STE100）によるLLM出力最適化と可視化プロンプト手法",
       "group": "プロンプト・AI活用",
-      "value": 3,
+      "value": 4,
       "tags": [
         "プロンプト設計",
         "コスト最適化",
@@ -2047,7 +2060,7 @@
       "id": "decision-fatigue-sop-standardization-cognitive-load-reduction",
       "label": "意思決定疲労とSOP標準化：ルーチン化による心理的負荷削減と品質保証",
       "group": "ビジネス・組織",
-      "value": 35,
+      "value": 36,
       "tags": [
         "意思決定疲労",
         "SOP標準化",
@@ -2605,7 +2618,7 @@
       "id": "instruction-design-three-elements",
       "label": "指示設計の3要素フレームワーク：背景・目的・期待アウトプット形式",
       "group": "プロンプト・AI活用",
-      "value": 32,
+      "value": 33,
       "tags": [
         "指示設計",
         "プロンプト設計",
@@ -3899,7 +3912,7 @@
       "id": "skill-md-specification",
       "label": "SKILL.md仕様：ファイル命名ルールとフォルダ構造",
       "group": "Claude/AI開発ツール",
-      "value": 19,
+      "value": 20,
       "tags": [
         "スキル定義",
         "ファイル構造",
@@ -10138,6 +10151,34 @@
     {
       "from": "ai-transparent-reasoning-governance",
       "to": "qms-style-ai-prompt-governance"
+    },
+    {
+      "from": "ai-ui-design-system-prompting",
+      "to": "ai-powered-web-production-flow"
+    },
+    {
+      "from": "ai-ui-design-system-prompting",
+      "to": "claude-md-governance"
+    },
+    {
+      "from": "ai-ui-design-system-prompting",
+      "to": "commodity-prompt-engineering-vs-architecture-differentiation"
+    },
+    {
+      "from": "ai-ui-design-system-prompting",
+      "to": "controlled-language-llm-output-optimization"
+    },
+    {
+      "from": "ai-ui-design-system-prompting",
+      "to": "decision-fatigue-sop-standardization-cognitive-load-reduction"
+    },
+    {
+      "from": "ai-ui-design-system-prompting",
+      "to": "instruction-design-three-elements"
+    },
+    {
+      "from": "ai-ui-design-system-prompting",
+      "to": "skill-md-specification"
     },
     {
       "from": "ai-understanding-resolution-human-value",
