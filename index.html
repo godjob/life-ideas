@@ -679,7 +679,7 @@
     }
     .clips-btn:hover:not(:disabled), .clips-btn.active { border-color: var(--accent); color: var(--accent-text); }
     .clips-btn:disabled { color: var(--text-off); cursor: default; }
-    .clips-month-select, .clips-q { padding: 5px 8px; border: 1px solid var(--line-strong); border-radius: var(--r-m); font-size: var(--fs-base); background: var(--surface); }
+    .clips-q { padding: 5px 8px; border: 1px solid var(--line-strong); border-radius: var(--r-m); font-size: var(--fs-base); background: var(--surface); }
     .clips-q { flex: 1; min-width: 150px; }
     .clips-full { font-size: var(--fs-sm); color: var(--text-muted); display: flex; gap: 4px; align-items: center; white-space: nowrap; }
     .clips-tagbox { margin-bottom: 14px; }
@@ -691,13 +691,9 @@
     .clips-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
     .clips-tag-n { font-size: var(--fs-2xs); opacity: 0.7; }
     .clips-badge { font-size: var(--fs-2xs); background: var(--bg-mid); color: var(--text-muted); border-radius: var(--r-full); padding: 0 6px; margin-left: 6px; }
-    #file-list details.clips-year > summary {
-      cursor: pointer; padding: 7px 12px; font-weight: 600; font-size: var(--fs-base); list-style: none; color: var(--ink);
-    }
-    #file-list details.clips-year > summary::-webkit-details-marker { display: none; }
-    #file-list details.clips-year > summary::before { content: '▸ '; color: var(--text-muted); }
-    #file-list details.clips-year[open] > summary::before { content: '▾ '; }
-    #file-list details.clips-year .file-item { padding-left: 28px; }
+    .clips-side-h { padding: 12px 16px 4px; font-size: var(--fs-xs); color: var(--text-muted); }
+    /* PC は左メニューにタグがあるので、上部のタグは左メニューの無いスマホだけに出す */
+    @media (min-width: 769px) { .clips-tagbox { display: none; } }
     .clips-summary { font-size: var(--fs-base); color: var(--text-sub); margin: 4px 0 12px; }
     .clips-summary .clips-btn { margin-left: 6px; padding: 2px 8px; }
     .clips-hint { font-size: var(--fs-xs); color: var(--text-muted); margin: 6px 0 0; }
@@ -836,6 +832,7 @@
       .scroll-top { bottom: 16px; right: 16px; width: 40px; height: 40px; font-size: var(--fs-body); }
       .clip-card { padding: 10px 12px; }
       /* タグ・日付チップは横スクロールの1段にして、本文が早く見えるようにする */
+      .clips-q { min-width: 220px; }  /* ボタンの次の行に「本文も」と並べる */
       .clips-tags { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
       .clips-tags > * { flex-shrink: 0; }
       /* 年表は横スクロールさせず画面幅に収める（マス内のタグは省く） */
@@ -969,7 +966,7 @@
 <script>
   const REPO = 'godjob/life-ideas';
   const BRANCH = 'main';
-  const VERSION = 'v1.89';
+  const VERSION = 'v1.90';
   let currentTab = 'clips';
   let allFiles = [];
   let currentFileIndex = -1;
@@ -2564,7 +2561,6 @@
       contentEl.innerHTML = '<div class="placeholder"><p>データがありません</p></div>';
       return;
     }
-    const months = clipsMonths();
     clipsState = { view: 'list', tag: null, q: '', full: false };
     clipsOpenId = null;
     clipsListScroll = 0;
@@ -2578,10 +2574,6 @@
         <button type="button" class="clips-btn" data-act="list" hidden>← 一覧</button>
         <button type="button" class="clips-btn" data-act="overview">📊 年表</button>
         <button type="button" class="clips-btn" data-act="memos">📝 メモ</button>
-        <select class="clips-month-select" aria-label="月へ移動">
-          <option value="">月へ移動</option>
-          ${months.map(m => `<option value="${m.ym}">${clipsYm(m.ym)}（${m.count}）</option>`).join('')}
-        </select>
         <input type="search" class="clips-q" placeholder="タイトル・ひとこと・章で検索" aria-label="Clips を検索">
         <label class="clips-full"><input type="checkbox" class="clips-full-cb"> 本文も</label>
       </div>
@@ -2601,29 +2593,28 @@
 
   function renderClipsSidebar() {
     const listEl = document.getElementById('file-list');
-    const months = clipsMonths();
-    const years = [...new Set(months.map(m => m.ym.slice(0, 4)))];
     const memoN = clipsIndex.filter(it => it.kind === 'memo').length;
-    let h = '<div class="file-item clips-nav" data-clips="list">📋 一覧</div>'
+    listEl.innerHTML = '<div class="file-item clips-nav" data-clips="list">📋 一覧</div>'
       + '<div class="file-item clips-nav" data-clips="overview">📊 年表</div>'
-      + `<div class="file-item clips-nav" data-clips="memos">📝 メモ<span class="clips-badge">${memoN}</span></div>`;
-    years.forEach((y, yi) => {
-      const ms = months.filter(m => m.ym.startsWith(y));
-      const total = ms.reduce((a, m) => a + m.count, 0);
-      h += `<details class="clips-year"${yi === 0 ? ' open' : ''}><summary>${y}年<span class="clips-badge">${total}</span></summary>`;
-      ms.forEach(m => {
-        h += `<div class="file-item clips-nav" data-clips="${m.ym}">${parseInt(m.ym.slice(5), 10)}月<span class="clips-badge">${m.count}</span></div>`;
-      });
-      h += '</details>';
+      + `<div class="file-item clips-nav" data-clips="memos">📝 メモ<span class="clips-badge">${memoN}</span></div>`
+      + '<div class="clips-side-h">🏷 タグ</div><div class="clips-side-tags"></div>';
+    // タグの行は選ぶたびに描き直すので、クリックは親で受ける
+    listEl.querySelector('.clips-side-tags').addEventListener('click', ev => {
+      const el = ev.target.closest('[data-side-tag]');
+      if (el) clipsPickTag(el.dataset.sideTag);
     });
-    listEl.innerHTML = h;
     listEl.querySelectorAll('.clips-nav').forEach(el => {
-      el.onclick = () => {
-        const v = el.dataset.clips;
-        clipsLeaveDetail();
-        clipsShow(/^\d/.test(v) ? { view: 'list', ym: v } : { view: v });
-      };
+      el.onclick = () => { clipsLeaveDetail(); clipsShow({ view: el.dataset.clips }); };
     });
+  }
+
+  // タグで絞り込む。同じタグをもう一度押すと解除（詳細の中のタグは解除せず、そのタグの一覧を開く）
+  function clipsPickTag(tag) {
+    const inDetail = !!clipsOpenId;
+    clipsLeaveDetail();
+    clipsState.tag = !inDetail && clipsState.tag === tag ? null : tag;
+    clipsRenderTags(document.querySelector('.clips-root'));
+    clipsApplyFilter();
   }
 
   function clipsMarkActive() {
@@ -2633,7 +2624,6 @@
     if (!root) return;
     const sub = v === 'overview' || v === 'memos';
     root.querySelector('[data-act="list"]').hidden = !sub;
-    root.querySelector('.clips-month-select').hidden = sub;
     root.querySelector('[data-act="overview"]').classList.toggle('active', v === 'overview');
     root.querySelector('[data-act="memos"]').classList.toggle('active', v === 'memos');
   }
@@ -2644,6 +2634,10 @@
     const tags = [...counts.entries()].sort((a, b) => b[1] - a[1]);
     root.querySelector('.clips-tags').innerHTML = tags.map(([t, n]) =>
       `<button type="button" class="tag-chip${t === clipsState.tag ? ' active' : ''}" data-tag="${escapeHtml(t)}">${escapeHtml(t)} <span class="clips-tag-n">${n}</span></button>`
+    ).join('');
+    const side = document.querySelector('#file-list .clips-side-tags');
+    if (side) side.innerHTML = tags.map(([t, n]) =>
+      `<div class="file-item${t === clipsState.tag ? ' active' : ''}" data-side-tag="${escapeHtml(t)}">${escapeHtml(t)}<span class="clips-badge">${n}</span></div>`
     ).join('');
     root.querySelector('.clips-tag-cur').textContent = clipsState.tag ? `：${clipsState.tag}` : '';
   }
@@ -2658,11 +2652,6 @@
     root.querySelector('.clips-full-cb').addEventListener('change', ev => {
       clipsState.full = ev.target.checked;
       if (clipsState.q) clipsApplyFilter();
-    });
-    root.querySelector('.clips-month-select').addEventListener('change', ev => {
-      const ym = ev.target.value;
-      ev.target.value = '';
-      if (ym) clipsShow({ view: 'list', ym });
     });
     // 気づきの開閉は覚えておき、次に描くカードにも当てる
     root.addEventListener('toggle', ev => {
@@ -2680,12 +2669,7 @@
       if (el.dataset.act === 'clear') { clipsClearFilter(); return; }
       if (el.dataset.tag !== undefined) {
         ev.preventDefault();
-        const inDetail = !!clipsOpenId;
-        clipsLeaveDetail();
-        // 詳細のタグは「そのタグの一覧を見る」。絞り込み中のタグでも解除しない
-        clipsState.tag = !inDetail && clipsState.tag === el.dataset.tag ? null : el.dataset.tag;
-        clipsRenderTags(root);
-        clipsApplyFilter();
+        clipsPickTag(el.dataset.tag);
         return;
       }
       if (el.dataset.ym) { clipsShow({ view: 'list', ym: el.dataset.ym }); return; }
@@ -2731,7 +2715,7 @@
     if (!root) return;
     const view = root.querySelector('.clips-view');
     clipsState.view = opts.view;
-    if (opts.view === 'list' && (clipsState.q || clipsState.tag)) {  // 一覧へ移ったら絞り込みは外す
+    if (opts.view !== 'search' && (clipsState.q || clipsState.tag)) {  // 一覧・年表・メモへ移ったら絞り込みは外す
       clipsState.q = ''; clipsState.tag = null;
       root.querySelector('.clips-q').value = '';
       clipsRenderTags(root);
@@ -2753,7 +2737,7 @@
     }
     const month = opts.ym && document.getElementById('clips-m-' + opts.ym);
     if (month) month.scrollIntoView({ block: 'start' });
-    else if (opts.view !== 'search') clipsScrollTo(0);
+    else clipsScrollTo(0);
   }
   let clipsSearchSeq = 0;
 
