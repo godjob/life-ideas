@@ -27,6 +27,8 @@
       /* 強調の赤（塗り・線だけ。文字は --accent-text） */
       --accent: #e94560;
       --accent-hover: #c73652;
+      --accent-fill: #cf2b4a;
+      --accent-fill-hover: #b3243f;
       --accent-line: #f3c1cb;
       --accent-bg: #fff4f6;
       /* 青 */
@@ -56,7 +58,6 @@
       --on-dark: #ffffff;
       --on-dark-sub: #bbbbbb;
       --on-dark-muted: #888888;
-      --on-dark-faint: #666666;
       --gold: #ffd166;
       --sky: #a9c7ff;
       --purple: #7c3aed;
@@ -145,10 +146,10 @@
     .search-field.has-text .search-clear { display: block; }
     .search-reset-btn.hidden { display: none; }
     .search-btn {
-      background: var(--accent); color: var(--on-dark); border: none; border-radius: var(--r-s);
+      background: var(--accent-fill); color: var(--on-dark); border: none; border-radius: var(--r-s);
       padding: 5px 14px; font-size: var(--fs-base); cursor: pointer;
     }
-    .search-btn:hover { background: var(--accent-hover); }
+    .search-btn:hover { background: var(--accent-fill-hover); }
     .search-reset-btn {
       background: none; color: var(--text-muted); border: 1px solid var(--line-strong); border-radius: var(--r-s);
       padding: 5px 10px; font-size: var(--fs-base); cursor: pointer;
@@ -785,12 +786,12 @@
     .dashboard { padding: 20px; display: flex; flex-direction: column; gap: 16px; max-width: 640px; margin: 0 auto; }
     .dash-card { background: var(--dark-card); border: 1px solid var(--dark-line); border-radius: var(--r-m); padding: 18px 20px; }
     .dash-card h2 { margin: 0 0 14px; font-size: var(--fs-lg); color: var(--on-dark-sub); font-weight: 600; }
-    .dash-meta { font-size: var(--fs-sm); color: var(--on-dark-faint); font-weight: normal; margin-left: 8px; }
+    .dash-meta { font-size: var(--fs-sm); color: var(--on-dark-muted); font-weight: normal; margin-left: 8px; }
     .usage-bar-wrap { background: var(--dark-raised); border-radius: var(--r-m); height: 14px; overflow: hidden; margin-bottom: 8px; }
     .usage-bar { height: 100%; border-radius: var(--r-m); transition: width 0.5s ease; }
     .usage-pct { font-size: var(--fs-num); font-weight: bold; color: var(--on-dark); line-height: 1; }
     .usage-reset { font-size: var(--fs-base); color: var(--on-dark-sub); margin-top: 6px; }
-    .usage-updated { font-size: var(--fs-xs); color: var(--on-dark-faint); margin-top: 3px; }
+    .usage-updated { font-size: var(--fs-xs); color: var(--on-dark-muted); margin-top: 3px; }
     .model-badge { background: var(--dark-raised); border: 1px solid var(--dark-line); border-radius: var(--r-m); padding: 2px 8px; font-size: var(--fs-xs); color: var(--on-dark-sub); font-weight: normal; margin-left: 8px; vertical-align: middle; }
     .usage-label { font-size: var(--fs-sm); color: var(--on-dark-muted); margin-top: 6px; }
     .usage-section-5h { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--dark-line); }
@@ -798,14 +799,14 @@
     .day-bar-wrap { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; }
     .day-bar { width: 100%; background: var(--purple); border-radius: var(--r-s) var(--r-s) 0 0; min-height: 3px; }
     .day-bar.today { background: var(--accent); }
-    .day-label { font-size: var(--fs-2xs); color: var(--on-dark-faint); }
+    .day-label { font-size: var(--fs-2xs); color: var(--on-dark-muted); }
     .dir-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
     .dir-badge { background: var(--dark-raised); border: 1px solid var(--dark-line); border-radius: var(--r-full); padding: 3px 10px; font-size: var(--fs-sm); color: var(--on-dark-sub); }
     .commit-list { display: flex; flex-direction: column; gap: 8px; }
     .commit-item { font-size: var(--fs-base); color: var(--on-dark-sub); display: flex; gap: 8px; align-items: baseline; }
-    .commit-date { color: var(--on-dark-faint); font-size: var(--fs-xs); min-width: 56px; flex-shrink: 0; }
-    .dash-empty { color: var(--on-dark-faint); font-size: var(--fs-base); margin: 4px 0; }
-    .dash-footer { font-size: var(--fs-xs); color: var(--on-dark-faint); margin-top: 14px; text-align: right; }
+    .commit-date { color: var(--on-dark-muted); font-size: var(--fs-xs); min-width: 56px; flex-shrink: 0; }
+    .dash-empty { color: var(--on-dark-muted); font-size: var(--fs-base); margin: 4px 0; }
+    .dash-footer { font-size: var(--fs-xs); color: var(--on-dark-muted); margin-top: 14px; text-align: right; }
     @media (max-width: 768px) { .dashboard { padding: 12px; } }
     /* ========================================= */
 
@@ -974,7 +975,7 @@
 <script>
   const REPO = 'godjob/life-ideas';
   const BRANCH = 'main';
-  const VERSION = 'v1.86';
+  const VERSION = 'v1.87';
   let currentTab = 'clips';
   let allFiles = [];
   let currentFileIndex = -1;
