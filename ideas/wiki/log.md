@@ -1,5 +1,9 @@
 # Wiki 更新ログ
 
+## [2026-12-28] ingest | 【年収1000万の目指し方】年収1000万を叶えるキャリア戦略／転職活動は「常に10％」でせよ／スキ
+- 更新ページ: [物語思考とキャラ設定（ポジショニング）によるキャリア戦略](narrative-positioning-career-strategy.md), [計画的偶発性理論とAI時代のキャリア戦略](planned-happenstance-theory-career-strategy.md)
+- 出典: [【年収1000万の目指し方】年収1000万を叶えるキャリア戦略／転職活動は「常に](https://www.youtube.com/watch?v=nu4on_xoo_Y)
+
 ## [2026-12-28] ingest | XユーザーのStudioYebisuさん: 「MacでClaude CodeやCodexを並列で回し
 - 更新ページ: [MacにおけるAIエージェント並列実行のハードウェア・OS干渉リスク](mac-ai-agent-parallel-execution-hardware-impact.md)
 - 出典: [XユーザーのStudioYebisuさん: 「MacでClaude CodeやC](https://x.com/studio_yebisu/status/2137205964571095294?s=12)
