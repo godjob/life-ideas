@@ -315,7 +315,7 @@
       "id": "ai-assisted-system-building-non-programmers",
       "label": "プログラミング経験なしのAIによるシステム構築",
       "group": "プロンプト・AI活用",
-      "value": 18,
+      "value": 19,
       "tags": [
         "非エンジニア",
         "システム開発",
@@ -2190,7 +2190,7 @@
       "id": "domain-expertise-digital-product-monetization",
       "label": "ドメイン専門知識のデジタル商品化：本業スキルの受動収入転換と自動販売機型ビジネス",
       "group": "キャリア・働き方",
-      "value": 9,
+      "value": 10,
       "tags": [
         "ドメイン知識",
         "デジタル商品",
@@ -4068,7 +4068,7 @@
       "id": "speed-first-prototyping",
       "label": "速さが命題：検討より先にプロトタイプを出す姿勢",
       "group": "ビジネス・組織",
-      "value": 29,
+      "value": 30,
       "tags": [
         "組織変革",
         "プロトタイピング",
@@ -9646,6 +9646,10 @@
     },
     {
       "from": "ai-solo-entrepreneurship-impact",
+      "to": "ai-assisted-system-building-non-programmers"
+    },
+    {
+      "from": "ai-solo-entrepreneurship-impact",
       "to": "ai-automation-system-admin-differentiation-strategy"
     },
     {
@@ -9690,6 +9694,10 @@
     },
     {
       "from": "ai-solo-entrepreneurship-impact",
+      "to": "domain-expertise-digital-product-monetization"
+    },
+    {
+      "from": "ai-solo-entrepreneurship-impact",
       "to": "labor-money-decoupling"
     },
     {
@@ -9723,6 +9731,10 @@
     {
       "from": "ai-solo-entrepreneurship-impact",
       "to": "singularity-loop-ai-self-acceleration"
+    },
+    {
+      "from": "ai-solo-entrepreneurship-impact",
+      "to": "speed-first-prototyping"
     },
     {
       "from": "ai-solo-entrepreneurship-impact",
