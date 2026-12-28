@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T19:02:53+09:00",
+  "generatedAt": "2026-12-28T19:07:32+09:00",
   "weekly": {
-    "commitCount": 70,
+    "commitCount": 71,
     "byDay": [
       {
         "date": "2026-12-22",
@@ -29,12 +29,12 @@
       },
       {
         "date": "2026-12-28",
-        "count": 3
+        "count": 4
       }
     ]
   },
   "byDirectory": {
-    "scrap": 14,
+    "scrap": 15,
     "ideas": 0,
     "health": 6,
     "books": 4,
@@ -42,6 +42,10 @@
     "other": 58
   },
   "recentCommits": [
+    {
+      "date": "2026-12-28",
+      "message": "scrap: 2026-12-28 XユーザーのStudioYebisuさん: 「Ma"
+    },
     {
       "date": "2026-12-28",
       "message": "git scrap 照合: 箱根2動画の人名、フェイフェイ・リの数字、Wikiの出典に無い記述などを訂正"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-27",
       "message": "news: 2026-12-27 記事まとめを自動生成"
-    },
-    {
-      "date": "2026-12-27",
-      "message": "同期: 公開リポジトリへの push が2つの同期で衝突したとき、取り込み直して再試行する"
     }
   ]
 }
