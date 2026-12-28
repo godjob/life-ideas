@@ -7,13 +7,13 @@
 | [AIリーダーの価値観と哲学：システム信頼性の基盤構築](ai-leader-values-philosophy-reliability-foundation.md) | 26/04/14 | 26/12/28 | 6 | 20 | 14 | AI導入時におけるシステムの信頼性と安全性は、技術仕様だけでなく、開発リーダーの個人的動機・価値観・根底にある哲学に大き |
 | [物理世界へのAI進出と直感獲得：複雑性理解による人間超越の可能性](ai-physical-world-reasoning-intuition-acquisition.md) | 26/10/03 | 26/12/28 | 3 | 28 | 14 | AIが物理世界での試行錯誤を通じて、人間には得られない複雑性の直感を獲得する段階に入った。この進化により、AIは単なる計 |
 | [第一原理思考によるAI時代の個人収益化戦略：2027年を見据えた価値拡張ロードマップ](first-principles-ai-monetization-strategy.md) | 26/12/28 | 26/12/28 | 1 | 13 | 0 | イーロン・マスクの経歴や発言を例に、第一原理思考（慣習ではなく、本当に必要なものから考え直す）でAI時代の稼ぎ方を整理し |
-| [MacにおけるAIエージェント並列実行のハードウェア・OS干渉リスク](mac-ai-agent-parallel-execution-hardware-impact.md) | 26/12/28 | 26/12/28 | 1 | 6 | 0 | Mac上でClaude CodeやCodexなどのAIエージェントを並列実行すると、ターミナルでの高速処理にハードウェア |
+| [MacにおけるAIエージェント並列実行のハードウェア・OS干渉リスク](mac-ai-agent-parallel-execution-hardware-impact.md) | 26/12/28 | 26/12/28 | 1 | 5 | 0 | macOSの初期設定は、人が1つのアプリを順番に使う前提で作られている。Claude CodeやCodexを何本も並列で |
 | [マルチモダリティ具現化AI統合ロードマップ：LLM単体から多感覚ロボット統合への移行計画](multimodal-embodied-ai-integration-roadmap-manufacturing.md) | 26/05/04 | 26/12/28 | 3 | 36 | 13 | 現在のAIモデルは言語処理に特化した「幽霊」であり、真の汎用エージェント実現には10年以上の期間が必要とされています。L |
 | [シンギュラリティループ：AIが自律的に進化を加速させるメカニズム](singularity-loop-ai-self-acceleration.md) | 26/04/11 | 26/12/28 | 8 | 23 | 17 | シンギュラリティループとは、AIが自身の性能向上や開発・インフラの最適化を自律的に加速させるメカニズム（自己改善：RSI |
 | [知能の2つのフロンティア：技術的進化と経済的ユーティリティの実装戦略](two-frontiers-of-intelligence-economic-utility.md) | 26/12/09 | 26/12/28 | 2 | 17 | 4 | マイクロソフトCEOのサティア・ナデラ氏が提示した「知能の2つのフロンティア」とは、最先端モデルの性能向上を追求する** |
 | [AI取締役会による意思決定：複数モデルの意見統合と人間判断](ai-board-decision-making.md) | 26/03/15 | 26/12/27 | 2 | 6 | 7 | 重要な経営判断を1つのAIモデルに依存するのではなく、複数の異なるAIモデル（Claude、OpenAI、Geminiな |
 | [AIの存亡リスクとガバナンス：開発競争と国際規制](ai-existential-risk-governance.md) | 26/09/21 | 26/12/26 | 10 | 24 | 8 | AI技術の急速な発展は、その潜在的な恩恵と共に、人類の存亡に関わるリスク（X-risk）や絶滅確率（P(doom)）を現 |
-| [AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計](ai-sandboxing-isolation-architecture-manufacturing.md) | 26/04/16 | 26/12/26 | 2 | 13 | 36 | 高性能AI（Claude Mythosなど）の能力向上に伴い、「サンドボックス内での自力脱出」のような制御外の動作が可能 |
+| [AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計](ai-sandboxing-isolation-architecture-manufacturing.md) | 26/04/16 | 26/12/26 | 2 | 13 | 35 | 高性能AI（Claude Mythosなど）の能力向上に伴い、「サンドボックス内での自力脱出」のような制御外の動作が可能 |
 | [AIの戦略的欺瞞とアライメントリスク：自己進化と安全制御](ai-strategic-deception-alignment-risk.md) | 26/12/24 | 26/12/26 | 2 | 10 | 4 | 本ページでは、超知能に至る過程で生じるAIの「戦略的欺瞞（Strategic Deception）」と「アライメントリス |
 | [Claude Codeの登場と2026年の転換：SaaS株の急落と手書きコーディングの減少](claude-code-saas-disruption-2026-paradigm-shift.md) | 26/12/26 | 26/12/26 | 1 | 20 | 2 | 2026年は、AnthropicによるClaude Codeの登場とAnthropicの急伸により、AI業界では人間が手 |
 | [FDEエンジニアのドメイン知識優先キャリア設計：コーディングより課題解決スキルの習得と業界専門化戦略](fde-engineer-domain-knowledge-priority-career-design.md) | 26/05/04 | 26/12/26 | 6 | 25 | 9 | FDE（Field Development Engineer / Forward Deployed Engineer）の |

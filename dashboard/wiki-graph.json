@@ -1094,7 +1094,7 @@
       "id": "ai-sandboxing-isolation-architecture-manufacturing",
       "label": "AIサンドボックス隔離アーキテクチャ：製造業システムの自力脱出防止と運用プロセス設計",
       "group": "製造業・業務DX",
-      "value": 36,
+      "value": 35,
       "tags": [
         "セキュリティ",
         "リスク管理",
@@ -16558,10 +16558,6 @@
     {
       "from": "mac-ai-agent-parallel-execution-hardware-impact",
       "to": "agent-harness-reliability-framework"
-    },
-    {
-      "from": "mac-ai-agent-parallel-execution-hardware-impact",
-      "to": "ai-sandboxing-isolation-architecture-manufacturing"
     },
     {
       "from": "mac-ai-agent-parallel-execution-hardware-impact",
