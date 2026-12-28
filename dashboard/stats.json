@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T19:08:17+09:00",
+  "generatedAt": "2026-12-28T19:23:10+09:00",
   "weekly": {
-    "commitCount": 72,
+    "commitCount": 73,
     "byDay": [
       {
         "date": "2026-12-22",
@@ -29,12 +29,12 @@
       },
       {
         "date": "2026-12-28",
-        "count": 5
+        "count": 6
       }
     ]
   },
   "byDirectory": {
-    "scrap": 15,
+    "scrap": 16,
     "ideas": 0,
     "health": 6,
     "books": 4,
@@ -42,6 +42,10 @@
     "other": 59
   },
   "recentCommits": [
+    {
+      "date": "2026-12-28",
+      "message": "scrap: 2026-12-28 【年収1000万の目指し方】年収1000万を叶える"
+    },
     {
       "date": "2026-12-28",
       "message": "箱根2027: 瀬古さん・小堀さん・小宅アナの予想を「予想くらべ」に追加、MacのAI並列実行のWikiを投稿の内容に沿って書き直し"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-28",
       "message": "scrap: 2026-12-28 Self-evolving Company - 企・XユーザーのOneBiz（スモビジ研究）by Le・XユーザーのSatya Nadellaさん: 「Aほか3件"
-    },
-    {
-      "date": "2026-12-28",
-      "message": "朝刊: 2026-12-28 Morning Edition生成"
     }
   ]
 }
