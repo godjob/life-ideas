@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T19:23:42+09:00",
+  "generatedAt": "2026-12-28T20:07:40+09:00",
   "weekly": {
-    "commitCount": 74,
+    "commitCount": 75,
     "byDay": [
       {
         "date": "2026-12-22",
@@ -29,12 +29,12 @@
       },
       {
         "date": "2026-12-28",
-        "count": 7
+        "count": 8
       }
     ]
   },
   "byDirectory": {
-    "scrap": 16,
+    "scrap": 17,
     "ideas": 0,
     "health": 6,
     "books": 4,
@@ -42,6 +42,10 @@
     "other": 60
   },
   "recentCommits": [
+    {
+      "date": "2026-12-28",
+      "message": "scrap: 2026-12-28 XユーザーのMaxさん: 「AIに『高級感のある見"
+    },
     {
       "date": "2026-12-28",
       "message": "git scrap 照合: ゆる転職の投稿日と年収の倍率、Wikiのたとえ・断定・見出し番号を訂正"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-28",
       "message": "scrap: 2026-12-28 XユーザーのStudioYebisuさん: 「Ma"
-    },
-    {
-      "date": "2026-12-28",
-      "message": "git scrap 照合: 箱根2動画の人名、フェイフェイ・リの数字、Wikiの出典に無い記述などを訂正"
     }
   ]
 }
