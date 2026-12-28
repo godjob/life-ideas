@@ -120,7 +120,7 @@
       "id": "ai-adoption-productivity-gap-competitive-disadvantage",
       "label": "AI導入遅延による生産性格差：早期採用と非採用の取り返しがつかない競争劣位化メカニズム",
       "group": "AI戦略・社会",
-      "value": 27,
+      "value": 28,
       "tags": [
         "AI導入遅延",
         "生産性格差",
@@ -328,7 +328,7 @@
       "id": "ai-automation-system-admin-differentiation-strategy",
       "label": "システム管理業務のAI自動化と差別化戦略：物量作戦・クローズドネットワーク・宇宙サイバー脅威対応",
       "group": "AI戦略・社会",
-      "value": 19,
+      "value": 20,
       "tags": [
         "システム管理",
         "自動化",
@@ -626,7 +626,7 @@
       "id": "ai-driven-workflow-reengineering",
       "label": "AI前提の業務フロー再設計：効率化からビジネスモデル変革へのシフト",
       "group": "ビジネス・組織",
-      "value": 42,
+      "value": 43,
       "tags": [
         "業務フロー再設計",
         "組織変革",
@@ -652,7 +652,7 @@
       "id": "ai-email-native-interface-system-integration",
       "label": "AIメールネイティブインターフェース：既存システム連携による業務自動化の統一入口",
       "group": "製造業・業務DX",
-      "value": 5,
+      "value": 6,
       "tags": [
         "メールネイティブ",
         "レガシーシステム連携",
@@ -678,7 +678,7 @@
       "id": "ai-era-work-inversion",
       "label": "AI時代の働き方の逆転：長時間労働からの解放と自動化による価値創造",
       "group": "キャリア・働き方",
-      "value": 48,
+      "value": 49,
       "tags": [
         "AI時代の働き方",
         "自動化",
@@ -977,7 +977,7 @@
       "id": "ai-native-business-process-redesign",
       "label": "AIネイティブな業務プロセス再設計：システム1とシステム2の使い分けとゼロベース思考",
       "group": "ビジネス・組織",
-      "value": 3,
+      "value": 4,
       "tags": [
         "業務フロー再設計",
         "システム設計",
@@ -1081,7 +1081,7 @@
       "id": "ai-robot-hand-precision-control-manufacturing",
       "label": "AIロボットハンドと精密制御：製造業における新たな機会創出",
       "group": "製造業・業務DX",
-      "value": 6,
+      "value": 7,
       "tags": [
         "AIロボットハンド",
         "精密制御",
@@ -1133,7 +1133,7 @@
       "id": "ai-solo-entrepreneurship-impact",
       "label": "AIソロプレナーシップ：個人の能力拡張と起業への影響",
       "group": "キャリア・働き方",
-      "value": 11,
+      "value": 12,
       "tags": [
         "AIソロプレナー",
         "起業",
@@ -1250,7 +1250,7 @@
       "id": "ai-understanding-resolution-human-value",
       "label": "AI時代の理解力・解像度と人間が磨くべき価値",
       "group": "キャリア・働き方",
-      "value": 24,
+      "value": 25,
       "tags": [
         "理解力",
         "解像度",
@@ -1379,7 +1379,7 @@
       "id": "assumption-reevaluation-cycle-continuous-improvement",
       "label": "仮定の再評価サイクル：ルール削減と継続的改善の運用設計",
       "group": "ビジネス・組織",
-      "value": 24,
+      "value": 25,
       "tags": [
         "継続的改善",
         "組織変革",
@@ -1982,7 +1982,7 @@
       "id": "custom-tool-development-ai-empowerment",
       "label": "カスタムツール自前開発とAI化：ニッチ市場向けサービス創出の新パターン",
       "group": "ビジネス・組織",
-      "value": 13,
+      "value": 14,
       "tags": [
         "ニッチ市場",
         "カスタムツール",
@@ -2125,7 +2125,7 @@
       "id": "digital-socialism-ai-economy-transformation",
       "label": "デジタル社会主義とAI経済の崩壊：知能コスト暴落がもたらす構造変化",
       "group": "AI戦略・社会",
-      "value": 5,
+      "value": 6,
       "tags": [
         "労働市場",
         "ASIエコノミー",
@@ -2177,7 +2177,7 @@
       "id": "domain-expertise-digital-product-monetization",
       "label": "ドメイン専門知識のデジタル商品化：本業スキルの受動収入転換と自動販売機型ビジネス",
       "group": "キャリア・働き方",
-      "value": 8,
+      "value": 9,
       "tags": [
         "ドメイン知識",
         "デジタル商品",
@@ -2313,6 +2313,19 @@
         "専門化戦略",
         "課題解決",
         "キャリア形成"
+      ]
+    },
+    {
+      "id": "first-principles-ai-monetization-strategy",
+      "label": "第一原理思考によるAI時代の個人収益化戦略：2027年を見据えた価値拡張ロードマップ",
+      "group": "キャリア・働き方",
+      "value": 1,
+      "tags": [
+        "AIソロプレナー",
+        "ビジネス戦略",
+        "価値創造",
+        "第一原理思考",
+        "自動化"
       ]
     },
     {
@@ -2488,7 +2501,7 @@
       "id": "humanoid-robot-labor-market-disruption",
       "label": "人型ロボット普及と労働市場の大変革：ブルーカラー自動化とキャリア転換戦略",
       "group": "AI戦略・社会",
-      "value": 13,
+      "value": 14,
       "tags": [
         "労働市場",
         "自動化",
@@ -2774,7 +2787,7 @@
       "id": "labor-money-decoupling",
       "label": "労働とお金の切り離し：AI自動化による収益化プロセスの構造化",
       "group": "AI戦略・社会",
-      "value": 20,
+      "value": 21,
       "tags": [
         "労働市場",
         "自動化",
@@ -3007,7 +3020,7 @@
       "id": "manufacturing-ai-quick-wins",
       "label": "製造業のAI即日適用パターン：資料処理と修正要望の自動化",
       "group": "製造業・業務DX",
-      "value": 63,
+      "value": 64,
       "tags": [
         "AI導入",
         "自動化",
@@ -3267,7 +3280,7 @@
       "id": "multimodal-embodied-ai-integration-roadmap-manufacturing",
       "label": "マルチモダリティ具現化AI統合ロードマップ：LLM単体から多感覚ロボット統合への移行計画",
       "group": "AI戦略・社会",
-      "value": 12,
+      "value": 13,
       "tags": [
         "マルチモダリティ",
         "具現化AI",
@@ -3435,7 +3448,7 @@
       "id": "palantir-fde-user-centric-deployment",
       "label": "パランティアのFDE戦略：現場密着型開発とユーザー共創による導入成功",
       "group": "ビジネス・組織",
-      "value": 14,
+      "value": 15,
       "tags": [
         "FDE戦略",
         "ユーザー共創",
@@ -3551,7 +3564,7 @@
       "id": "process-ax-ai-reconstruction-strategy",
       "label": "プロセスAX：AIによる経営再構築戦略",
       "group": "ビジネス・組織",
-      "value": 14,
+      "value": 15,
       "tags": [
         "組織変革",
         "AI導入",
@@ -3796,7 +3809,7 @@
       "id": "self-directed-learning-ai-era-survival-strategy",
       "label": "AI時代の個人生存戦略：自己学習とIT新スキル習得による競争力確保",
       "group": "キャリア・働き方",
-      "value": 50,
+      "value": 51,
       "tags": [
         "自己学習",
         "継続学習",
@@ -4210,7 +4223,7 @@
       "id": "vdi-to-fat-pc-fat-client-migration-strategy",
       "label": "VDIからファットPCへの回帰戦略：SaaS・Web会議時代におけるゼロトラスト統合と現場生産性向上",
       "group": "ビジネス・組織",
-      "value": 2,
+      "value": 3,
       "tags": [
         "セキュリティ",
         "生産性向上",
@@ -8487,11 +8500,19 @@
     },
     {
       "from": "ai-leader-values-philosophy-reliability-foundation",
+      "to": "ai-adoption-productivity-gap-competitive-disadvantage"
+    },
+    {
+      "from": "ai-leader-values-philosophy-reliability-foundation",
       "to": "ai-as-scientific-instrument-verification-loop"
     },
     {
       "from": "ai-leader-values-philosophy-reliability-foundation",
       "to": "ai-autonomous-weapons-surveillance-state-governance"
+    },
+    {
+      "from": "ai-leader-values-philosophy-reliability-foundation",
+      "to": "ai-driven-workflow-reengineering"
     },
     {
       "from": "ai-leader-values-philosophy-reliability-foundation",
@@ -8532,6 +8553,10 @@
     {
       "from": "ai-leader-values-philosophy-reliability-foundation",
       "to": "personal-os-operating-system"
+    },
+    {
+      "from": "ai-leader-values-philosophy-reliability-foundation",
+      "to": "process-ax-ai-reconstruction-strategy"
     },
     {
       "from": "ai-leader-values-philosophy-reliability-foundation",
@@ -9183,6 +9208,10 @@
     },
     {
       "from": "ai-physical-world-reasoning-intuition-acquisition",
+      "to": "ai-robot-hand-precision-control-manufacturing"
+    },
+    {
+      "from": "ai-physical-world-reasoning-intuition-acquisition",
       "to": "assumption-reevaluation-cycle-continuous-improvement"
     },
     {
@@ -9200,6 +9229,10 @@
     {
       "from": "ai-physical-world-reasoning-intuition-acquisition",
       "to": "git-hooks-security-defense"
+    },
+    {
+      "from": "ai-physical-world-reasoning-intuition-acquisition",
+      "to": "humanoid-robot-labor-market-disruption"
     },
     {
       "from": "ai-physical-world-reasoning-intuition-acquisition",
@@ -9224,6 +9257,10 @@
     {
       "from": "ai-physical-world-reasoning-intuition-acquisition",
       "to": "manufacturing-system-vulnerability-preemptive-audit"
+    },
+    {
+      "from": "ai-physical-world-reasoning-intuition-acquisition",
+      "to": "multimodal-embodied-ai-integration-roadmap-manufacturing"
     },
     {
       "from": "ai-physical-world-reasoning-intuition-acquisition",
@@ -14032,6 +14069,58 @@
     {
       "from": "fde-engineer-domain-knowledge-priority-career-design",
       "to": "system-development-velocity-acceleration-ai-tools"
+    },
+    {
+      "from": "first-principles-ai-monetization-strategy",
+      "to": "ai-automation-system-admin-differentiation-strategy"
+    },
+    {
+      "from": "first-principles-ai-monetization-strategy",
+      "to": "ai-era-work-inversion"
+    },
+    {
+      "from": "first-principles-ai-monetization-strategy",
+      "to": "ai-native-business-process-redesign"
+    },
+    {
+      "from": "first-principles-ai-monetization-strategy",
+      "to": "ai-solo-entrepreneurship-impact"
+    },
+    {
+      "from": "first-principles-ai-monetization-strategy",
+      "to": "ai-understanding-resolution-human-value"
+    },
+    {
+      "from": "first-principles-ai-monetization-strategy",
+      "to": "assumption-reevaluation-cycle-continuous-improvement"
+    },
+    {
+      "from": "first-principles-ai-monetization-strategy",
+      "to": "custom-tool-development-ai-empowerment"
+    },
+    {
+      "from": "first-principles-ai-monetization-strategy",
+      "to": "digital-socialism-ai-economy-transformation"
+    },
+    {
+      "from": "first-principles-ai-monetization-strategy",
+      "to": "domain-expertise-digital-product-monetization"
+    },
+    {
+      "from": "first-principles-ai-monetization-strategy",
+      "to": "labor-money-decoupling"
+    },
+    {
+      "from": "first-principles-ai-monetization-strategy",
+      "to": "manufacturing-ai-quick-wins"
+    },
+    {
+      "from": "first-principles-ai-monetization-strategy",
+      "to": "palantir-fde-user-centric-deployment"
+    },
+    {
+      "from": "first-principles-ai-monetization-strategy",
+      "to": "self-directed-learning-ai-era-survival-strategy"
     },
     {
       "from": "gemini-model-performance-strategic-release",
@@ -21739,6 +21828,10 @@
     },
     {
       "from": "two-frontiers-of-intelligence-economic-utility",
+      "to": "ai-email-native-interface-system-integration"
+    },
+    {
+      "from": "two-frontiers-of-intelligence-economic-utility",
       "to": "as-little-ai-as-possible-principle"
     },
     {
@@ -21784,6 +21877,10 @@
     {
       "from": "two-frontiers-of-intelligence-economic-utility",
       "to": "process-ax-ai-reconstruction-strategy"
+    },
+    {
+      "from": "two-frontiers-of-intelligence-economic-utility",
+      "to": "vdi-to-fat-pc-fat-client-migration-strategy"
     },
     {
       "from": "ultra-marathon-strategy-ai-pacing-nutrition-mental",
