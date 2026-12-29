@@ -2527,7 +2527,7 @@
       "id": "humanoid-robot-labor-market-disruption",
       "label": "人型ロボット普及と労働市場の大変革：ブルーカラー自動化とキャリア転換戦略",
       "group": "AI戦略・社会",
-      "value": 15,
+      "value": 14,
       "tags": [
         "労働市場",
         "自動化",
@@ -2722,7 +2722,7 @@
       "id": "jaxa-space-strategy-fund",
       "label": "JAXA宇宙戦略基金：1兆円政府支援による宇宙ビジネス民間参入加速",
       "group": "AI戦略・社会",
-      "value": 5,
+      "value": 4,
       "tags": [
         "宇宙ビジネス",
         "国際競争力",
@@ -3046,7 +3046,7 @@
       "id": "manufacturing-ai-opportunities",
       "label": "製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革",
       "group": "製造業・業務DX",
-      "value": 111,
+      "value": 110,
       "tags": [
         "デジタル変革",
         "自動化",
@@ -3319,7 +3319,7 @@
       "id": "multimodal-embodied-ai-integration-roadmap-manufacturing",
       "label": "マルチモダリティ具現化AI統合ロードマップ：LLM単体から多感覚ロボット統合への移行計画",
       "group": "AI戦略・社会",
-      "value": 14,
+      "value": 13,
       "tags": [
         "マルチモダリティ",
         "具現化AI",
@@ -3732,7 +3732,7 @@
       "id": "quantified-self-ai-feedback-loop",
       "label": "量的自己記録とAI分析の相乗効果：データ資産化と継続的改善",
       "group": "個人OS・知識管理",
-      "value": 28,
+      "value": 27,
       "tags": [
         "量的自己記録",
         "AI分析",
@@ -3835,7 +3835,7 @@
       "id": "satellite-constellation-internet-infrastructure",
       "label": "衛星コンステレーションとインターネットインフラ：Starlinkによる通信革命",
       "group": "AI戦略・社会",
-      "value": 5,
+      "value": 4,
       "tags": [
         "宇宙ビジネス",
         "衛星通信",
@@ -4250,7 +4250,7 @@
       "id": "ultra-marathon-strategy-ai-pacing-nutrition-mental",
       "label": "ウルトラマラソン攻略戦略：フルマラソン逆算ペース・補給計画・アクシデント対処とAI最適化",
       "group": "健康・習慣",
-      "value": 20,
+      "value": 19,
       "tags": [
         "ウェルネス",
         "意思決定",
@@ -21432,35 +21432,7 @@
     },
     {
       "from": "spatial-intelligence-and-universe-as-data",
-      "to": "humanoid-robot-labor-market-disruption"
-    },
-    {
-      "from": "spatial-intelligence-and-universe-as-data",
-      "to": "jaxa-space-strategy-fund"
-    },
-    {
-      "from": "spatial-intelligence-and-universe-as-data",
-      "to": "manufacturing-ai-opportunities"
-    },
-    {
-      "from": "spatial-intelligence-and-universe-as-data",
-      "to": "multimodal-embodied-ai-integration-roadmap-manufacturing"
-    },
-    {
-      "from": "spatial-intelligence-and-universe-as-data",
-      "to": "quantified-self-ai-feedback-loop"
-    },
-    {
-      "from": "spatial-intelligence-and-universe-as-data",
-      "to": "satellite-constellation-internet-infrastructure"
-    },
-    {
-      "from": "spatial-intelligence-and-universe-as-data",
       "to": "space-economy-business-model"
-    },
-    {
-      "from": "spatial-intelligence-and-universe-as-data",
-      "to": "ultra-marathon-strategy-ai-pacing-nutrition-mental"
     },
     {
       "from": "speed-first-prototyping",
