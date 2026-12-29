@@ -10,7 +10,7 @@ tags: [AGI, AIガバナンス, リスク管理, 地政学リスク, AIエコシ�
 
 ## 主要な知見
 - **アモデイとアルトマンの分裂**：OpenAI内部における「商業化の加速」と「アライメント・安全性の軽視」に対する危機感から、ダリオ・アモデイらは独立してAnthropicを設立しました。この対立は単なる人的対立ではなく、AIの安全性と開発速度のバランスに関する根本的な思想的隔たりに起因します。
-- **モデル特性への哲学の反映**：開発者の思想は生成物の出力傾向に直結しています。安全重視のアモデイ率いるAnthropicのClaudeは慎重で高い倫理観を持ち、市場拡大を最優先するアルトマンのOpenAI（ChatGPT）は積極的な機能拡張とビジネス展開を優先する傾向があります。
+- **AGIの定義は人によって違う**：ハサビスは「1911年までの知識だけで一般相対性理論を発見できるか」（アインシュタイン・テスト）を基準とし、最もハードルが高いとされます。アルトマンの定義は低めだと『AGI Chronicles』は描いています。
 - **ハサビスの科学至上主義とGoogle傘下入り**：Google DeepMindのデミス・ハサビスは、莫大な計算リソース（半導体インフラ）と資金を確保しつつ、純粋な科学的発見（蛋白質構造予測など）を推進するためにGoogle傘下に入る選択をしました。金銭や政治的権力ではなく「知能の解明」を最優先事項としています。
 - **ベンダ選定と安全姿勢の理解**：AIを企業システムや業務管理に導入する際は、機能面やAPIコストだけでなく、提供ベンダの開発思想やリスク管理姿勢を評価に含めることが重要です。
 - **一次情報・海外書籍からの情報収集**：最先端のAI開発史や地政学的裏事情は日本国内に届くまでにタイムラグが生じるため、海外の一次情報源や原著書籍への自発的なアクセスが差別化の鍵となります。
@@ -35,34 +35,28 @@ tags: [AGI, AIガバナンス, リスク管理, 地政学リスク, AIエコシ�
 ```
 
 ### 1. ダリオ・アモデイ（Anthropic）：安全AIオタクの葛藤と責任ある開発
-Anthropicの創業者であるダリオ・アモデイは、[AIの存亡リスクとガバナンス](ai-existential-risk-governance.md)や[AIの戦略的欺瞞とアライメントリスク](ai-strategic-deception-alignment-risk.md)に対して極めて強い危機感を持っています。OpenAIが営利企業へのシフトを強め、モデルの急速な公開を優先したことに対抗し、「Constitutional AI（憲法AI）」などの概念を打ち出してAnthropicを設立しました。
+Anthropicの創業者であるダリオ・アモデイは、[AIの存亡リスクとガバナンス](ai-existential-risk-governance.md)や[AIの戦略的欺瞞とアライメントリスク](ai-strategic-deception-alignment-risk.md)に対して極めて強い危機感を持っています。アルトマンの商業主義と安全性への姿勢に不満を募らせ、2021年に妹のダニエラら計7人でOpenAIを離れてAnthropicを設立しました。
 
-アモデイの思想は、[AI能力閾値の公開判断](ai-capability-threshold-disclosure-strategy.md)や[AIガバナンスと人間監視フレームワーク](ai-governance-human-oversight-framework.md)に深く影響を与えており、安全性が確認されない限りリリースを急がないという「責任あるアライメント」を徹底しています。
+Anthropicは専属の哲学者を雇ってClaudeに倫理を教え、社内のレッドチームがサイバー攻撃や生物兵器などのリスクを洗い出しています（関連: [AI能力閾値の公開判断](ai-capability-threshold-disclosure-strategy.md)、[AIガバナンスと人間監視フレームワーク](ai-governance-human-oversight-framework.md)）。ただし、2022年のChatGPT公開の後は、安全第一を掲げる同社も競争に加わらざるを得なくなったと紹介されています。
 
 ### 2. サム・アルトマン（OpenAI）：カメレオン型経営者とスケールの力学
-OpenAIのサム・アルトマンは、資本主義の力学と巨大なコンピューティングリソースの投入によってAGIに到達できると信じるプラグマティストです。[OpenAI vs Anthropic：競争力学とB2B戦略シフト](openai-anthropic-competitive-dynamics-market-shift.md)に見られるように、プロダクトの早期市場投入とエコシステム形成を通じて世界の主導権を握る戦略をとっています。
+OpenAIのサム・アルトマンは、28歳でYコンビネーターの社長になった実業家・投資家です。相手が何を求めているかをすぐに察する力と、資金調達力・人脈を持ちます。AGIは技術が進めば当然来るものと考え、自分の手で世の中に普及させたいという野望を持つ人物として描かれています（関連: [OpenAI vs Anthropic：競争力学とB2B戦略シフト](openai-anthropic-competitive-dynamics-market-shift.md)）。
 
-アルトマンは[先進国の再定義：計算能力とエネルギー生産力](advanced-nation-redefinition-energy-calculation.md)や[AIデータセンターとエネルギー需要](ai-data-center-energy-demand-strategy.md)で言及されるように、圧倒的な半導体と電力の確保に奔走しており、政治家や投資家を巻き込む「カメレオン的」な柔軟さと交渉力で市場を牽引しています。
+競争の焦点は半導体からデータセンター・電力・水へ広がっています（関連: [先進国の再定義：計算能力とエネルギー生産力](advanced-nation-redefinition-energy-calculation.md)、[AIデータセンターとエネルギー需要](ai-data-center-energy-demand-strategy.md)）。
 
 ### 3. デミス・ハサビス（Google DeepMind）：科学革命のための知能創出
-DeepMindを率いるデミス・ハサビスは、チェスの神童であり神経科学者でもある背景を持ち、「世界の問題を解決するために、まず知能を解決する」という理念を持っています。ビジネスでの収益化や政治的権力には関心が薄く、AIを[AIが加速する科学・産業革命](ai-accelerated-scientific-industrial-revolution.md)の触媒として位置づけています。
+DeepMindを率いるデミス・ハサビスは、チェスの神童で神経科学も学んだ科学者です。「作れないものは理解できない」というファインマンの言葉を座右の銘とし、知性を理解するためにAGIを作ると考えています。タンパク質の立体構造を予測するAlphaFoldで、2024年にノーベル化学賞を受けました（関連: [AIが加速する科学・産業革命](ai-accelerated-scientific-industrial-revolution.md)、[AI支援による数学的証明と最難問への挑戦](ai-assisted-mathematical-proof-riemann-hypothesis.md)）。
 
-ハサビスがGoogle傘下に入る決断をした最大の理由は、巨大なデータセンターと半導体インフラへのアクセス権を得るためでした。彼の科学的姿勢は、[AI支援による数学的証明と最難問への挑戦](ai-assisted-mathematical-proof-riemann-hypothesis.md)のような学術的・本質的なイノベーション創出の基盤となっています。
+Google傘下に入ったのは、AGI開発に必要な計算資源を得るためでした。「お金や権力に興味はない」としつつ、AGIを管理する国際的な制度が無い間は、安全に開発するために「少しの権力が必要だ」とも語っています。
 
 ---
 
 ## 開発思想が企業選定とモデル活用に与える影響
 
-企業が生成AIや[AIエージェントの運用展開](ai-agent-operations.md)を進める際、選択するモデルのバックボーンにある思想を理解しておくことはリスクマネジメント上不可欠です。
+動画では企業のAI選定は扱っていません。以下は、このWikiでの整理です。
 
-1. **ガバナンスと信頼性の重視**：
-   厳密なコンプライアンスや機密データの扱い、偏りのない堅牢な出力を求めるケースでは、アモデイ率いるAnthropicの哲学に基づいたシステム設計（[CLAUDE.md統治：AIへの経営判断基準の明文化](claude-md-governance.md)など）が適しています。
-2. **市場スピードとエコシステム統合**：
-   最新機能の早期検証や幅広いサードパーティツールとの連携を求める場合は、アルトマン率いるOpenAIのスピード感と統合力がアドバンテージとなります。
-3. **ドメイン特化型探求・高度推論**：
-   複雑な科学計算や物理世界のシミュレーション、長期的推論においては、ハサビス率いるDeepMindの基礎研究力が威力を発揮します（[物理世界へのAI進出と直感獲得](ai-physical-world-reasoning-intuition-acquisition.md)を参照）。
-
-開発者のリーダーシップと哲学を理解することは、[AIリーダーの価値観と哲学：システム信頼性の基盤構築](ai-leader-values-philosophy-reliability-foundation.md)にある通り、組織のAIインフラにおける「最も根深い信頼性」を評価することと同義です。
+- 提供会社の安全方針は、機能や価格と並べて確認する項目の一つになります（関連: [AIエージェントの運用展開](ai-agent-operations.md)、[AIリーダーの価値観と哲学：システム信頼性の基盤構築](ai-leader-values-philosophy-reliability-foundation.md)）。
+- 開発者の思想だけで製品の得意・不得意は決められません。実際の業務で試し、自社の判断基準を文書にしてから選びます（関連: [CLAUDE.md統治：AIへの経営判断基準の明文化](claude-md-governance.md)、[物理世界へのAI進出と直感獲得](ai-physical-world-reasoning-intuition-acquisition.md)）。
 
 ---
 
