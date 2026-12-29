@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T21:09:53+09:00",
+  "generatedAt": "2026-12-29T21:21:15+09:00",
   "weekly": {
-    "commitCount": 78,
+    "commitCount": 79,
     "byDay": [
       {
         "date": "2026-12-23",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-29",
-        "count": 10
+        "count": 11
       }
     ]
   },
@@ -39,9 +39,13 @@
     "health": 4,
     "books": 5,
     "portfolio": 0,
-    "other": 74
+    "other": 75
   },
   "recentCommits": [
+    {
+      "date": "2026-12-29",
+      "message": "news: 2026-12-29 記事まとめを自動生成"
+    },
     {
       "date": "2026-12-29",
       "message": "読書記録: 1件追加・更新"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-29",
       "message": "scrap: 2026-12-29 「宇宙とはデータである」異端の起業家・佐藤航陽の“"
-    },
-    {
-      "date": "2026-12-29",
-      "message": "git scrap 照合: AGI開発物語の動画の要約を字幕に合わせ、Wikiの動画に無い断定を訂正"
     }
   ]
 }
