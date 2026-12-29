@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T15:47:11+09:00",
+  "generatedAt": "2026-12-29T15:48:28+09:00",
   "weekly": {
-    "commitCount": 73,
+    "commitCount": 74,
     "byDay": [
       {
         "date": "2026-12-23",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-29",
-        "count": 5
+        "count": 6
       }
     ]
   },
@@ -39,9 +39,13 @@
     "health": 4,
     "books": 4,
     "portfolio": 0,
-    "other": 72
+    "other": 73
   },
   "recentCommits": [
+    {
+      "date": "2026-12-29",
+      "message": "git scrap 照合: AGI開発物語の動画の要約を字幕に合わせ、Wikiの動画に無い断定を訂正"
+    },
     {
       "date": "2026-12-29",
       "message": "scrap: 2026-12-29 【世界のベストブック：AGI開発物語】安全AIオタ"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-29",
       "message": "scrap: 2026-12-29 【箱根駅伝】原晋監督退任は聞いてた!?／総合優勝は"
-    },
-    {
-      "date": "2026-12-29",
-      "message": "朝刊: 2026-12-29 Morning Edition生成"
     }
   ]
 }
