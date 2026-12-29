@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T15:38:34+09:00",
+  "generatedAt": "2026-12-29T15:47:11+09:00",
   "weekly": {
-    "commitCount": 72,
+    "commitCount": 73,
     "byDay": [
       {
         "date": "2026-12-23",
@@ -29,12 +29,12 @@
       },
       {
         "date": "2026-12-29",
-        "count": 4
+        "count": 5
       }
     ]
   },
   "byDirectory": {
-    "scrap": 18,
+    "scrap": 19,
     "ideas": 0,
     "health": 4,
     "books": 4,
@@ -42,6 +42,10 @@
     "other": 72
   },
   "recentCommits": [
+    {
+      "date": "2026-12-29",
+      "message": "scrap: 2026-12-29 【世界のベストブック：AGI開発物語】安全AIオタ"
+    },
     {
       "date": "2026-12-29",
       "message": "git scrap: YouTubeの要約に説明欄を渡し、出演者名・製品名の取り違えを防ぐ"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-29",
       "message": "朝刊: 2026-12-29 Morning Edition生成"
-    },
-    {
-      "date": "2026-12-28",
-      "message": "Clips: 件数の少ない8種類のタグを整理し、一覧に無いタグを取り込み時に落とす"
     }
   ]
 }
