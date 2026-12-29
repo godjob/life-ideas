@@ -1,5 +1,9 @@
 # Wiki 更新ログ
 
+## [2026-12-29] ingest | 【世界のベストブック：AGI開発物語】安全AIオタクのアモデイ／カメレオン型アルトマン／二人はなぜ対
+- 更新ページ: [OpenAI vs Anthropic：競争力学とB2B戦略シフト、次世代モデル競争の経営戦略](openai-anthropic-competitive-dynamics-market-shift.md), [AIの存亡リスクとガバナンス：開発競争と国際規制](ai-existential-risk-governance.md), [AGI開発者の思想対立と歴史：アモデイ・アルトマン・ハサビス](agi-developer-philosophies-and-conflict-history.md)
+- 出典: [【世界のベストブック：AGI開発物語】安全AIオタクのアモデイ／カメレオン型アル](https://www.youtube.com/watch?v=zCOVB5kbnkA)
+
 ## [2026-12-28] ingest | 個人開発で結果が出る人は何が違うのか。アプリを作り続けて分かったこと【2026年の振り返り】
 - 更新ページ: [AIソロプレナーシップ：個人の能力拡張と起業への影響](ai-solo-entrepreneurship-impact.md)
 - 出典: [個人開発で結果が出る人は何が違うのか。アプリを作り続けて分かったこと【2026年](https://www.youtube.com/watch?v=hnveqj_4kzI)
