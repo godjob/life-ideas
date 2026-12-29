@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T16:03:53+09:00",
+  "generatedAt": "2026-12-29T16:05:05+09:00",
   "weekly": {
-    "commitCount": 75,
+    "commitCount": 76,
     "byDay": [
       {
         "date": "2026-12-23",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-29",
-        "count": 7
+        "count": 8
       }
     ]
   },
@@ -39,9 +39,13 @@
     "health": 4,
     "books": 4,
     "portfolio": 0,
-    "other": 73
+    "other": 74
   },
   "recentCommits": [
+    {
+      "date": "2026-12-29",
+      "message": "git scrap 照合: 佐藤航陽さんの動画の誤変換と発言者を直し、Wikiの動画に無い断定を書き直し"
+    },
     {
       "date": "2026-12-29",
       "message": "scrap: 2026-12-29 「宇宙とはデータである」異端の起業家・佐藤航陽の“"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-29",
       "message": "git scrap: YouTubeの要約に説明欄を渡し、出演者名・製品名の取り違えを防ぐ"
-    },
-    {
-      "date": "2026-12-29",
-      "message": "git scrap 照合: 箱根駅伝の動画の出演者の取り違え（柏原竜二→神野大地）と選手名・発言者を訂正"
     }
   ]
 }
