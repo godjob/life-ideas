@@ -966,7 +966,7 @@
 <script>
   const REPO = 'godjob/life-ideas';
   const BRANCH = 'main';
-  const VERSION = 'v1.90';
+  const VERSION = 'v1.91';
   let currentTab = 'clips';
   let allFiles = [];
   let currentFileIndex = -1;
@@ -3902,7 +3902,7 @@
         ${runners.length ? `<details><summary>${x.no}区を走る選手</summary><ul>${runners.map(t => `<li>${runEsc(t.short)}　${runEsc(t.lineup[x.no])}</li>`).join('')}</ul></details>`
           : `<div class="hk-watch"><small>候補（予想）</small> ${x.watch.map(w => `<span>${runEsc(w)}</span>`).join('')}</div>`}</div>`;
       }).join('')}
-      <p class="run-muted">到着の目安は、前回の先頭のタイムから計算した。候補は記事と解説者の予想で、発表された配置ではない。</p>
+      <p class="run-muted">到着の目安は、前回の先頭のタイムから計算した。${d.teams.some(t => t.lineup) ? '選手は発表された区間エントリーで、当日の朝に補欠と入れ替わることがある。' : '候補は記事と解説者の予想で、発表された配置ではない。'}</p>
       <h2 id="hk-guess">予想くらべ</h2>
       ${d.predictions.map(p => `<div class="hk-guess"><div><b>${runEsc(p.who)}</b> <small>${runEsc(p.date)}</small></div>
         ${p.top.length ? `<div class="hk-top">${p.top.map((id, i) => `<span class="${i ? '' : 'hk-first'}">${i + 1} ${runEsc(team[id].short)}</span>`).join('')}</div>` : ''}
