@@ -1042,7 +1042,7 @@
       "id": "ai-physical-world-reasoning-intuition-acquisition",
       "label": "物理世界へのAI進出と直感獲得：複雑性理解による人間超越の可能性",
       "group": "AIエージェント設計",
-      "value": 15,
+      "value": 16,
       "tags": [
         "複雑性直感",
         "物理世界AI",
@@ -1094,7 +1094,7 @@
       "id": "ai-robot-hand-precision-control-manufacturing",
       "label": "AIロボットハンドと精密制御：製造業における新たな機会創出",
       "group": "製造業・業務DX",
-      "value": 7,
+      "value": 8,
       "tags": [
         "AIロボットハンド",
         "精密制御",
@@ -2060,7 +2060,7 @@
       "id": "data-integration-visualization-manufacturing-application",
       "label": "データ統合可視化技術の製造業応用：バラバラなデータを統一的マップへ変換",
       "group": "製造業・業務DX",
-      "value": 32,
+      "value": 33,
       "tags": [
         "データ統合",
         "サプライチェーン",
@@ -2216,7 +2216,7 @@
       "id": "e2e-ai-model-manufacturing-application",
       "label": "E2E AIモデルの製造業応用：データ学習による物理現象理解と自動化",
       "group": "製造業・業務DX",
-      "value": 5,
+      "value": 6,
       "tags": [
         "E2E AI",
         "自動運転",
@@ -2345,7 +2345,7 @@
       "id": "first-principles-ai-monetization-strategy",
       "label": "第一原理思考によるAI時代の個人収益化戦略：2027年を見据えた価値拡張ロードマップ",
       "group": "キャリア・働き方",
-      "value": 1,
+      "value": 2,
       "tags": [
         "AIソロプレナー",
         "ビジネス戦略",
@@ -2527,7 +2527,7 @@
       "id": "humanoid-robot-labor-market-disruption",
       "label": "人型ロボット普及と労働市場の大変革：ブルーカラー自動化とキャリア転換戦略",
       "group": "AI戦略・社会",
-      "value": 14,
+      "value": 15,
       "tags": [
         "労働市場",
         "自動化",
@@ -2722,7 +2722,7 @@
       "id": "jaxa-space-strategy-fund",
       "label": "JAXA宇宙戦略基金：1兆円政府支援による宇宙ビジネス民間参入加速",
       "group": "AI戦略・社会",
-      "value": 4,
+      "value": 5,
       "tags": [
         "宇宙ビジネス",
         "国際競争力",
@@ -3046,7 +3046,7 @@
       "id": "manufacturing-ai-opportunities",
       "label": "製造業のAI活用機会：電話・FAX・スプレッドシート業界の変革",
       "group": "製造業・業務DX",
-      "value": 110,
+      "value": 111,
       "tags": [
         "デジタル変革",
         "自動化",
@@ -3319,7 +3319,7 @@
       "id": "multimodal-embodied-ai-integration-roadmap-manufacturing",
       "label": "マルチモダリティ具現化AI統合ロードマップ：LLM単体から多感覚ロボット統合への移行計画",
       "group": "AI戦略・社会",
-      "value": 13,
+      "value": 14,
       "tags": [
         "マルチモダリティ",
         "具現化AI",
@@ -3732,7 +3732,7 @@
       "id": "quantified-self-ai-feedback-loop",
       "label": "量的自己記録とAI分析の相乗効果：データ資産化と継続的改善",
       "group": "個人OS・知識管理",
-      "value": 27,
+      "value": 28,
       "tags": [
         "量的自己記録",
         "AI分析",
@@ -3835,7 +3835,7 @@
       "id": "satellite-constellation-internet-infrastructure",
       "label": "衛星コンステレーションとインターネットインフラ：Starlinkによる通信革命",
       "group": "AI戦略・社会",
-      "value": 4,
+      "value": 5,
       "tags": [
         "宇宙ビジネス",
         "衛星通信",
@@ -4042,7 +4042,7 @@
       "id": "space-economy-business-model",
       "label": "宇宙経済とビジネスモデル：衛星コンステレーション・通信・地球観測",
       "group": "AI戦略・社会",
-      "value": 6,
+      "value": 7,
       "tags": [
         "宇宙ビジネス",
         "衛星コンステレーション",
@@ -4075,6 +4075,19 @@
         "防衛インフラ",
         "垂直統合",
         "イノベーション"
+      ]
+    },
+    {
+      "id": "spatial-intelligence-and-universe-as-data",
+      "label": "空間知能と宇宙のデータ還元：佐藤航陽の事業・思想アプローチ",
+      "group": "AI戦略・社会",
+      "value": 1,
+      "tags": [
+        "宇宙ビジネス",
+        "フィジカルAI",
+        "自動化",
+        "イノベーション",
+        "第一原理思考"
       ]
     },
     {
@@ -4237,7 +4250,7 @@
       "id": "ultra-marathon-strategy-ai-pacing-nutrition-mental",
       "label": "ウルトラマラソン攻略戦略：フルマラソン逆算ペース・補給計画・アクシデント対処とAI最適化",
       "group": "健康・習慣",
-      "value": 19,
+      "value": 20,
       "tags": [
         "ウェルネス",
         "意思決定",
@@ -21396,6 +21409,58 @@
     {
       "from": "spacex-defense-infrastructure-strategy",
       "to": "trial-and-error-adaptive-capacity-building-long-term-asset"
+    },
+    {
+      "from": "spatial-intelligence-and-universe-as-data",
+      "to": "ai-physical-world-reasoning-intuition-acquisition"
+    },
+    {
+      "from": "spatial-intelligence-and-universe-as-data",
+      "to": "ai-robot-hand-precision-control-manufacturing"
+    },
+    {
+      "from": "spatial-intelligence-and-universe-as-data",
+      "to": "data-integration-visualization-manufacturing-application"
+    },
+    {
+      "from": "spatial-intelligence-and-universe-as-data",
+      "to": "e2e-ai-model-manufacturing-application"
+    },
+    {
+      "from": "spatial-intelligence-and-universe-as-data",
+      "to": "first-principles-ai-monetization-strategy"
+    },
+    {
+      "from": "spatial-intelligence-and-universe-as-data",
+      "to": "humanoid-robot-labor-market-disruption"
+    },
+    {
+      "from": "spatial-intelligence-and-universe-as-data",
+      "to": "jaxa-space-strategy-fund"
+    },
+    {
+      "from": "spatial-intelligence-and-universe-as-data",
+      "to": "manufacturing-ai-opportunities"
+    },
+    {
+      "from": "spatial-intelligence-and-universe-as-data",
+      "to": "multimodal-embodied-ai-integration-roadmap-manufacturing"
+    },
+    {
+      "from": "spatial-intelligence-and-universe-as-data",
+      "to": "quantified-self-ai-feedback-loop"
+    },
+    {
+      "from": "spatial-intelligence-and-universe-as-data",
+      "to": "satellite-constellation-internet-infrastructure"
+    },
+    {
+      "from": "spatial-intelligence-and-universe-as-data",
+      "to": "space-economy-business-model"
+    },
+    {
+      "from": "spatial-intelligence-and-universe-as-data",
+      "to": "ultra-marathon-strategy-ai-pacing-nutrition-mental"
     },
     {
       "from": "speed-first-prototyping",

@@ -1,5 +1,9 @@
 # Wiki 更新ログ
 
+## [2026-12-29] ingest | 「宇宙とはデータである」異端の起業家・佐藤航陽の“頭の中身“を教えてもらった
+- 更新ページ: [空間知能と宇宙のデータ還元：佐藤航陽の事業・思想アプローチ](spatial-intelligence-and-universe-as-data.md)
+- 出典: [「宇宙とはデータである」異端の起業家・佐藤航陽の“頭の中身“を教えてもらった](https://www.youtube.com/watch?v=87pEDo-58bs)
+
 ## [2026-12-29] ingest | 【世界のベストブック：AGI開発物語】安全AIオタクのアモデイ／カメレオン型アルトマン／二人はなぜ対
 - 更新ページ: [OpenAI vs Anthropic：競争力学とB2B戦略シフト、次世代モデル競争の経営戦略](openai-anthropic-competitive-dynamics-market-shift.md), [AIの存亡リスクとガバナンス：開発競争と国際規制](ai-existential-risk-governance.md), [AGI開発者の思想対立と歴史：アモデイ・アルトマン・ハサビス](agi-developer-philosophies-and-conflict-history.md)
 - 出典: [【世界のベストブック：AGI開発物語】安全AIオタクのアモデイ／カメレオン型アル](https://www.youtube.com/watch?v=zCOVB5kbnkA)
