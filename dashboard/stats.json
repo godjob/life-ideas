@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T09:59:57+09:00",
+  "generatedAt": "2026-12-30T10:06:03+09:00",
   "weekly": {
-    "commitCount": 90,
+    "commitCount": 91,
     "byDay": [
       {
         "date": "2026-12-24",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-30",
-        "count": 13
+        "count": 14
       }
     ]
   },
@@ -39,9 +39,13 @@
     "health": 4,
     "books": 6,
     "portfolio": 0,
-    "other": 84
+    "other": 85
   },
   "recentCommits": [
+    {
+      "date": "2026-12-30",
+      "message": "物語: スマホで読む本棚ページの生成スクリプトを追加"
+    },
     {
       "date": "2026-12-30",
       "message": "物語: 『ユダネ』の場面6の終わり方を決定（久我は黙り、三好は気づいて引っ込める）"
@@ -57,10 +61,6 @@
     {
       "date": "2026-12-30",
       "message": "物語: 世界を3件追加（楽屋の空気は澄みきっていく・柴犬プロトコルと終わりのスープ・隣人の皮膚を焼く王の紙）"
-    },
-    {
-      "date": "2026-12-30",
-      "message": "scrap: 2026-12-30 XユーザーのCodardさん: 「How Peop・XユーザーのMustafa Suleymanさん:・XユーザーのRay Dalioさん: 「Spiriほか3件"
     }
   ]
 }
