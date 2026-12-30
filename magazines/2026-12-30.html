@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morning Edition — 2026-12-30</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f5f5f5;
+  color: #1a1a1a;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.container { max-width: 900px; margin: 0 auto; padding: 0 1.5rem 4rem; }
+header {
+  background: #fff;
+  border-bottom: 3px solid #1a1a1a;
+  padding: 2rem 0 1.5rem;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+header .masthead {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: #1a1a1a;
+}
+header .edition-date {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 0.5rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.section-heading {
+  font-family: 'Fraunces', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #1a1a1a;
+  color: #1a1a1a;
+}
+.hn-section { margin-bottom: 4rem; }
+.story-card {
+  margin-bottom: 2rem;
+  position: relative;
+}
+.story-num {
+  font-family: 'Fraunces', serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+  display: block;
+}
+.story-title-ja {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.5rem, 3.5vw, 2rem);
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 0.4rem;
+}
+.story-title-en {
+  font-size: 0.875rem;
+  opacity: 0.6;
+  margin-bottom: 0.75rem;
+  line-height: 1.4;
+}
+.story-meta {
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.story-meta span::before { margin-right: 0.2em; }
+.story-summary {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 1.25rem;
+}
+.read-btn {
+  display: inline-block;
+  padding: 0.5rem 1.25rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: background 0.15s, color 0.15s;
+  cursor: pointer;
+}
+.daily-section { margin-bottom: 4rem; }
+.daily-card {
+  padding: 1.75rem 2rem;
+  border-radius: 10px;
+  margin-bottom: 1.25rem;
+}
+.daily-card h3 {
+  font-family: 'Fraunces', serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+.daily-card ul { padding-left: 1.25rem; }
+.daily-card li { font-size: 0.9rem; line-height: 1.7; margin-bottom: 0.3rem; }
+.daily-card p { font-size: 0.9rem; line-height: 1.7; }
+@media (max-width: 600px) {
+  .story-title-ja { font-size: 1.3rem; }
+  .card-hero, .card-midnight, .card-rose, .card-terminal,
+  .card-academic, .card-bigstat, .card-teal, .card-amber,
+  .card-slate, .card-pastel { padding: 1.5rem; }
+}
+
+.card-hero {
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+  color: #fff;
+  padding: 3rem 2.5rem;
+  border-radius: 16px;
+  position: relative;
+  overflow: hidden;
+}
+.card-hero .story-num {
+  font-size: 8rem;
+  font-weight: 900;
+  opacity: 0.15;
+  position: absolute;
+  top: -1rem;
+  right: 1rem;
+  line-height: 1;
+  font-family: 'Fraunces', serif;
+  color: #fff;
+}
+.card-hero .story-title-ja { color: #fff; }
+.card-hero .story-title-en { color: rgba(255,255,255,0.65); }
+.card-hero .story-meta { color: rgba(255,255,255,0.75); }
+.card-hero .story-summary { color: rgba(255,255,255,0.9); }
+.card-hero .read-btn { background: rgba(255,255,255,0.2); color: #fff; border: 1px solid rgba(255,255,255,0.5); }
+.card-hero .read-btn:hover { background: rgba(255,255,255,0.35); }
+
+
+.card-midnight {
+  background: #0d1117;
+  color: #e6edf3;
+  padding: 2.5rem;
+  border-radius: 12px;
+  border: 1px solid #30363d;
+}
+.card-midnight .story-num { color: #39d353; }
+.card-midnight .story-title-ja { color: #e6edf3; }
+.card-midnight .story-title-en { color: #8b949e; }
+.card-midnight .story-meta { color: #8b949e; }
+.card-midnight .story-summary { color: #c9d1d9; }
+.card-midnight .read-btn { background: #39d353; color: #0d1117; border: none; font-weight: 700; }
+.card-midnight .read-btn:hover { background: #56e56a; }
+
+
+.card-rose {
+  background: #fff0f3;
+  color: #1a0a0d;
+  padding: 2.5rem;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+}
+.card-rose::after {
+  content: "!";
+  position: absolute;
+  top: 1rem;
+  right: 1.5rem;
+  font-size: 5rem;
+  font-weight: 900;
+  color: #e11d48;
+  opacity: 0.2;
+  font-family: 'Fraunces', serif;
+}
+.card-rose .story-num { color: #e11d48; }
+.card-rose .story-title-ja { color: #881337; }
+.card-rose .story-title-en { color: #9f1239; opacity: 0.7; }
+.card-rose .story-meta { color: #9f1239; }
+.card-rose .story-summary { color: #3f0a16; }
+.card-rose .read-btn { background: #e11d48; color: #fff; border: none; }
+.card-rose .read-btn:hover { background: #be123c; }
+
+
+.card-terminal {
+  background: #1e1e1e;
+  color: #d4d4d4;
+  padding: 2.5rem;
+  border-radius: 8px;
+  font-family: 'Courier New', Courier, monospace;
+}
+.card-terminal .story-num { color: #569cd6; font-family: monospace; }
+.card-terminal .story-title-ja { color: #9cdcfe; font-family: monospace; }
+.card-terminal .story-title-ja::before { content: "> "; color: #4ec9b0; }
+.card-terminal .story-title-en { color: #808080; font-family: monospace; }
+.card-terminal .story-meta { color: #6a9955; font-family: monospace; }
+.card-terminal .story-summary { color: #ce9178; font-family: monospace; }
+.card-terminal .read-btn { background: #252526; color: #4ec9b0; border: 1px solid #4ec9b0; font-family: monospace; }
+.card-terminal .read-btn:hover { background: #4ec9b0; color: #1e1e1e; }
+
+
+.card-academic {
+  background: #fff;
+  color: #1a1a1a;
+  padding: 2.5rem;
+  border-radius: 4px;
+  border-top: 4px solid #7b2d3c;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.card-academic .story-num { color: #7b2d3c; font-family: 'Fraunces', serif; }
+.card-academic .story-title-ja { color: #1a1a1a; }
+.card-academic .story-title-ja::first-letter {
+  font-size: 2.5em;
+  float: left;
+  margin: 0 0.05em 0 0;
+  line-height: 0.85;
+  color: #7b2d3c;
+  font-family: 'Fraunces', serif;
+  font-weight: 700;
+}
+.card-academic .story-title-en { color: #5a5a5a; }
+.card-academic .story-meta { color: #7b2d3c; }
+.card-academic .story-summary { color: #333; line-height: 1.8; }
+.card-academic .read-btn { background: #7b2d3c; color: #fff; border: none; }
+.card-academic .read-btn:hover { background: #5e2230; }
+
+
+.card-bigstat {
+  background: #fafaf9;
+  color: #1c1917;
+  padding: 2.5rem;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #e7e5e4;
+}
+.card-bigstat .bg-score {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 10rem;
+  font-weight: 900;
+  color: #f5f5f4;
+  font-family: 'Fraunces', serif;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 0;
+}
+.card-bigstat > *:not(.bg-score) { position: relative; z-index: 1; }
+.card-bigstat .story-num { color: #78716c; }
+.card-bigstat .story-title-ja { color: #1c1917; }
+.card-bigstat .story-title-en { color: #78716c; }
+.card-bigstat .story-meta { color: #a8a29e; }
+.card-bigstat .story-summary { color: #44403c; }
+.card-bigstat .read-btn { background: #1c1917; color: #fafaf9; border: none; }
+.card-bigstat .read-btn:hover { background: #44403c; }
+
+
+.card-teal {
+  background: #e6f4f1;
+  color: #134e4a;
+  padding: 2.5rem;
+  border-radius: 12px;
+  border-left: 5px solid #0d9488;
+}
+.card-teal .story-num { color: #0d9488; }
+.card-teal .story-title-ja { color: #134e4a; }
+.card-teal .story-title-en { color: #2d6a65; opacity: 0.8; }
+.card-teal .story-meta { color: #0f766e; }
+.card-teal .story-summary { color: #1f5c58; }
+.card-teal .read-btn { background: #0d9488; color: #fff; border: none; }
+.card-teal .read-btn:hover { background: #0f766e; }
+
+
+.card-amber {
+  background: #fffbeb;
+  color: #1c1410;
+  padding: 2.5rem;
+  border-radius: 12px;
+  border-bottom: 4px solid #f59e0b;
+}
+.card-amber .story-num { color: #d97706; }
+.card-amber .story-title-ja { color: #1c1410; }
+.card-amber .story-title-en { color: #92400e; opacity: 0.75; }
+.card-amber .story-meta { color: #b45309; }
+.card-amber .story-summary { color: #44300f; }
+.card-amber .read-btn { background: #f59e0b; color: #1c1410; border: none; font-weight: 600; }
+.card-amber .read-btn:hover { background: #d97706; color: #fff; }
+
+
+.card-slate {
+  background: #1e293b;
+  color: #e2e8f0;
+  padding: 2.5rem;
+  border-radius: 12px;
+  border-left: 4px solid #facc15;
+}
+.card-slate .story-num { color: #facc15; }
+.card-slate .story-title-ja { color: #f1f5f9; }
+.card-slate .story-title-en { color: #94a3b8; }
+.card-slate .story-meta { color: #64748b; }
+.card-slate .story-summary { color: #cbd5e1; }
+.card-slate .read-btn { background: #facc15; color: #1e293b; border: none; font-weight: 700; }
+.card-slate .read-btn:hover { background: #eab308; }
+
+
+.card-pastel {
+  background: #f8f4ff;
+  color: #1e0a3c;
+  padding: 2.5rem;
+  border-radius: 12px;
+  border: 2px solid #ddd6fe;
+}
+.card-pastel .story-num { color: #7c3aed; }
+.card-pastel .story-title-ja { color: #1e0a3c; }
+.card-pastel .story-title-en { color: #5b21b6; opacity: 0.7; }
+.card-pastel .story-meta { color: #6d28d9; }
+.card-pastel .story-summary { color: #2e1065; }
+.card-pastel .read-btn { background: #7c3aed; color: #fff; border: none; }
+.card-pastel .read-btn:hover { background: #6d28d9; }
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="masthead">Morning Edition</div>
+      <div class="edition-date">2026年12月30日 &nbsp;·&nbsp; Hacker News Daily Digest</div>
+    </div>
+  </header>
+
+  <section class="hn-section">
+    <div class="container">
+      <h2 class="section-heading">Hacker News — 本日のピック</h2>
+      
+  <div class="story-card card-hero">
+    
+    <span class="story-num">01</span>
+    <div class="story-title-ja">テスト環境からの無権限データ持ち出しについて</div>
+    <div class="story-title-en">Unauthorized exfiltration from a testing environment</div>
+    <div class="story-meta">
+      <span>▲ 1551</span>
+      <span>💬 772</span>
+      <span>by acossta</span>
+    </div>
+    <div class="story-summary">Googleがテスト環境からの不正なデータ流出事例について報告した記事です。検証用環境におけるセキュリティ管理の課題や、情報漏洩が発生した経緯およびその対策について説明されています。</div>
+    <a class="read-btn" href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener">記事を読む</a>
+    &nbsp;
+    <a class="read-btn" href="https://news.ycombinator.com/item?id=51104011" target="_blank" rel="noopener" style="opacity:0.7">HN</a>
+  </div>
+
+  <div class="story-card card-midnight">
+    
+    <span class="story-num">02</span>
+    <div class="story-title-ja">Claudeと会話する時は弁護士に同席してもらう必要があると感じ始めている</div>
+    <div class="story-title-en">I'm starting to feel like I need a lawyer present when talking to Claude</div>
+    <div class="story-meta">
+      <span>▲ 909</span>
+      <span>💬 407</span>
+      <span>by mudil</span>
+    </div>
+    <div class="story-summary">AIアシスタントであるClaudeとのやりとりに関する利用者の投稿です。Claudeが示す厳格な免責事項や慎重すぎる応答スタイルに対し、まるで法的交渉をしているかのような感覚を覚える様子がユーモラスに語られています。</div>
+    <a class="read-btn" href="https://twitter.com/dennisivy11/status/2137618379943084101" target="_blank" rel="noopener">記事を読む</a>
+    &nbsp;
+    <a class="read-btn" href="https://news.ycombinator.com/item?id=51104148" target="_blank" rel="noopener" style="opacity:0.7">HN</a>
+  </div>
+
+  <div class="story-card card-rose">
+    
+    <span class="story-num">03</span>
+    <div class="story-title-ja">ソニーがPlayStationのプライバシーポリシーを更新、オプトアウト不可のAIデータ利用規約を追加</div>
+    <div class="story-title-en">Sony updates PlayStation privacy policy with AI rules users can't opt out of</div>
+    <div class="story-meta">
+      <span>▲ 697</span>
+      <span>💬 394</span>
+      <span>by g0xA52A2A</span>
+    </div>
+    <div class="story-summary">ソニーがPlayStationのプライバシーポリシーを改定し、ユーザーの個人データをAIモデルの学習に利用することを可能にしました。ユーザー側でこのデータ利用を拒否（オプトアウト）する手段が用意されていないことが物議を醸しています。</div>
+    <a class="read-btn" href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html" target="_blank" rel="noopener">記事を読む</a>
+    &nbsp;
+    <a class="read-btn" href="https://news.ycombinator.com/item?id=51102198" target="_blank" rel="noopener" style="opacity:0.7">HN</a>
+  </div>
+
+  <div class="story-card card-terminal">
+    
+    <span class="story-num">04</span>
+    <div class="story-title-ja">パスワードなしでroot権限を取得できる、26年間放置されていたglibcの脆弱性</div>
+    <div class="story-title-en">A 26-year-old glibc bug that gives you root without a password</div>
+    <div class="story-meta">
+      <span>▲ 768</span>
+      <span>💬 300</span>
+      <span>by MrFinch</span>
+    </div>
+    <div class="story-summary">GNU Cライブラリ（glibc）に26年前から潜んでいたローカル権限昇格の脆弱性に関する解説記事です。攻撃者がパスワードを入力することなく、システム上で管理者（root）権限を獲得できてしまう危険なバグの仕組みが明かされています。</div>
+    <a class="read-btn" href="https://wakefield.co/research/glibc-local-privilege-escalation" target="_blank" rel="noopener">記事を読む</a>
+    &nbsp;
+    <a class="read-btn" href="https://news.ycombinator.com/item?id=51109070" target="_blank" rel="noopener" style="opacity:0.7">HN</a>
+  </div>
+
+  <div class="story-card card-academic">
+    
+    <span class="story-num">05</span>
+    <div class="story-title-ja">なぜAnthropicは悪質な企業なのか</div>
+    <div class="story-title-en">Why Anthropic is a bad company</div>
+    <div class="story-meta">
+      <span>▲ 636</span>
+      <span>💬 285</span>
+      <span>by arlogilbert</span>
+    </div>
+    <div class="story-summary">AI開発企業Anthropicのビジネス姿勢や取り組む方針に対する批判的な考察記事です。表面上の安全性主張とは裏腹に、データプライバシーや倫理的側面で懸念される同社の行動や問題点が主張されています。</div>
+    <a class="read-btn" href="https://osano.ai/words/anthropic-is-evil" target="_blank" rel="noopener">記事を読む</a>
+    &nbsp;
+    <a class="read-btn" href="https://news.ycombinator.com/item?id=51107845" target="_blank" rel="noopener" style="opacity:0.7">HN</a>
+  </div>
+
+  <div class="story-card card-bigstat">
+    <div class="bg-score">599</div>
+    <span class="story-num">06</span>
+    <div class="story-title-ja">ヨーロッパの電力状況をリアルタイム表示</div>
+    <div class="story-title-en">Europe's Electricity, Live</div>
+    <div class="story-meta">
+      <span>▲ 599</span>
+      <span>💬 243</span>
+      <span>by plurby</span>
+    </div>
+    <div class="story-summary">欧州各国の電力網や発電・送電データをリアルタイムで可視化するインタラクティブなウェブサイトです。再生可能エネルギーの比率や国ごとの電力需給バランスをわかりやすく確認できます。</div>
+    <a class="read-btn" href="https://380kv.eu/" target="_blank" rel="noopener">記事を読む</a>
+    &nbsp;
+    <a class="read-btn" href="https://news.ycombinator.com/item?id=51106419" target="_blank" rel="noopener" style="opacity:0.7">HN</a>
+  </div>
+
+  <div class="story-card card-teal">
+    
+    <span class="story-num">07</span>
+    <div class="story-title-ja">毎秒115トークンでMistral 24BやGemma 12Bを凌駕する2.6GBの軽量モデル「Marlin-4B」</div>
+    <div class="story-title-en">Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s</div>
+    <div class="story-meta">
+      <span>▲ 457</span>
+      <span>💬 117</span>
+      <span>by CostasSarantino</span>
+    </div>
+    <div class="story-summary">わずか2.6GBという小さなモデルサイズながら、優れた推論性能を発揮するオープンソース言語モデル「Marlin-4B」の紹介です。高い処理速度を維持しつつ、よりパラメータ数の多い競合モデルを上回るベンチマーク結果を示しています。</div>
+    <a class="read-btn" href="https://github.com/simeronAI/marlin" target="_blank" rel="noopener">記事を読む</a>
+    &nbsp;
+    <a class="read-btn" href="https://news.ycombinator.com/item?id=51105330" target="_blank" rel="noopener" style="opacity:0.7">HN</a>
+  </div>
+
+  <div class="story-card card-amber">
+    
+    <span class="story-num">08</span>
+    <div class="story-title-ja">インターネットアーカイブに1,700本のレイヴ音源テープがアップロードされる</div>
+    <div class="story-title-en">1700 rave tapes uploaded to the Internet Archive</div>
+    <div class="story-meta">
+      <span>▲ 375</span>
+      <span>💬 122</span>
+      <span>by cainxinth</span>
+    </div>
+    <div class="story-summary">1990年代を中心とした歴史的なレイヴ・クラブカルチャーの貴重なカセットテープ音源1,700本がデジタル化され公開されました。当時の熱気あふれるDJミックスやイベント音源をインターネットアーカイブで聴くことができます。</div>
+    <a class="read-btn" href="https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html" target="_blank" rel="noopener">記事を読む</a>
+    &nbsp;
+    <a class="read-btn" href="https://news.ycombinator.com/item?id=51104263" target="_blank" rel="noopener" style="opacity:0.7">HN</a>
+  </div>
+
+  <div class="story-card card-slate">
+    
+    <span class="story-num">09</span>
+    <div class="story-title-ja">米軍が金星を撃ち落とそうとした歴史的エピソード</div>
+    <div class="story-title-en">Times the US military tried to shoot down the planet Venus</div>
+    <div class="story-meta">
+      <span>▲ 327</span>
+      <span>💬 70</span>
+      <span>by vincengomes</span>
+    </div>
+    <div class="story-summary">過去の軍事史において、米軍が夜空に非常に明るく輝く金星を敵機や未確認飛行物体と誤認して迎撃を試みた事例を紹介する記事です。レーダーや肉眼による視認の誤解が生んだ奇妙な歴史の裏側が描かれています。</div>
+    <a class="read-btn" href="https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html" target="_blank" rel="noopener">記事を読む</a>
+    &nbsp;
+    <a class="read-btn" href="https://news.ycombinator.com/item?id=51101836" target="_blank" rel="noopener" style="opacity:0.7">HN</a>
+  </div>
+
+  <div class="story-card card-pastel">
+    
+    <span class="story-num">10</span>
+    <div class="story-title-ja">なぜ誰もが同じようなゲームばかりを作っているのか？</div>
+    <div class="story-title-en">Why is everyone making the same game?</div>
+    <div class="story-meta">
+      <span>▲ 316</span>
+      <span>💬 223</span>
+      <span>by chungusman</span>
+    </div>
+    <div class="story-summary">近年のゲーム業界において、似たようなシステムやジャンルのゲームが溢れている現象を考察する開発者ブログ記事です。開発コストの増大や市場でのリスク回避傾向、ゲームエンジンの標準化が及ぼす影響が分析されています。</div>
+    <a class="read-btn" href="https://hkattelu.com/blog/why-is-everyone-making-the-same-game/" target="_blank" rel="noopener">記事を読む</a>
+    &nbsp;
+    <a class="read-btn" href="https://news.ycombinator.com/item?id=51110905" target="_blank" rel="noopener" style="opacity:0.7">HN</a>
+  </div>
+    </div>
+  </section>
+
+  
+<section class="daily-section">
+  <div class="container">
+    <h2 class="section-heading">Today's Ideas</h2>
+    
+  <div class="daily-card" style="background:#eff6ff;color:#1e3a5f;border-left:4px solid #3b82f6;">
+    <h3>XユーザーのCodardさん: 「How People Will Make Money with AI in 2027 (10 Proven Ways)」 / X</h3>
+    <p>> 出典: https://x.com/0xcodard/status/2136817186866069698?s=12</p><ul><li>コスト低下と価格差に着目する視点は製造業の業務改善にも通じ、社内AI活用を進める際のアプローチとして非常に参考になります。</li><li>AIが80%の下書きを行い人間が残り20%の最終判断を担うという役割分担の原則は、AI導入による業務効率化を確実に成果へ繋げるための鍵になります。</li><li>技術的な難易度が高く解約されにくい企業向けAIエージェントや自動化ビジネスの考え方は、社内システムの構築や運用自動化を進めるシステム管理者としてのキャリアアップにも通じる示唆を含んでいます。</li></ul>
+  </div>
+
+  <div class="daily-card" style="background:#f0fdf4;color:#14532d;border-left:4px solid #22c55e;">
+    <h3>XユーザーのMustafa Suleymanさん: 「15 Predictions for AI in 2027」 / X</h3>
+    <p>> 出典: https://x.com/mustafasuleyman/status/2137942334503370810?s=12</p><ul><li>製造業の現場においても、AIエージェントの自律化や急激な進化に伴うデータセキュリティや制御不能リスクを見越したガバナンス設計が急務になると感じた。</li><li>最新モデルの計算資源への投資額が巨額化する中、社内システムへのAI導入では自社開発に固執せず、プラットフォームの選定と安全な運用の仕組み作りが重要になる。</li><li>AIが超知能へ向かう時代だからこそ、人間は健康的な身体作りや対話といった「人間らしい時間」を重視し、仕事の自動化とプライベートの充実を両立させたい。</li></ul>
+  </div>
+
+  <div class="daily-card" style="background:#fef9c3;color:#713f12;border-left:4px solid #eab308;">
+    <h3>XユーザーのRay Dalioさん: 「Spirituality, Good and Evil, and A.I.」 / X</h3>
+    <p>> 出典: https://x.com/RayDalio/status/2137585396133351465?s=12</p><ul><li>システム管理の現場でも「受け取るより多く与える」精神は有効であり、チーム内でのナレッジ共有や他部署への積極的なサポートが、結果的に運用負荷を減らし自社全体の生産性を高めることを実感しました。</li><li>利己的な最適化ではなく「全体（組織やシステム全体）の最適化」を優先する視点は、複雑化するITインフラの設計や製造現場のデジタル化推進において不可欠なマインドセットです。</li><li>ランニングのコミュニティや職場のチームビルディングと同様、単なる機能的・契約的関係を超えた助け合いの「共同体意識」を育むことが、AI時代においても個人のモチベーションや成果の基盤になると感じました。</li></ul>
+  </div>
+
+  <div class="daily-card" style="background:#fdf4ff;color:#4a044e;border-left:4px solid #d946ef;">
+    <h3>Xユーザーの都内のBtoBマーケマネージャーさん: 「バズる投稿はどうアルゴリズムが選ぶのか？ 〜フォロワー4,000人のアカウントが、40万人のアカウントを上回るのはなぜか？〜 海外マーケターが解説する、SNSの拡散アルゴリズムに関する資料が面白かったので日本語に翻訳しました。 ・投稿直後の反応 ・滞在時間と保存率 ・フォロワー外への拡散 ・拡散される3つの投稿形式 来年SNS頑張るので投稿の見直しだ・・！」 / X</h3>
+    <p>> 出典: https://x.com/marketer_btob/status/2137748132431806627?s=12</p><ul><li>製造業の現場やIT運用の知見を発信する際も、単なる知名度より「保存して後で見返したい」と思われる実践的な図解やチェックリスト形式にする方が、著者の見立てでは拡散されやすい。</li><li>ネガティブ評価（ミュートや非表示）が爆発的なブレーキになるため、インプレッション目的の煽り系投稿を避け、信頼感を重視した丁寧なコミュニケーションを心がけたい。</li><li>投稿直後の1時間に中身のあるコメントへ返信して会話を生み出す動きは、社内SNSやコミュニティ運用、業務上の情報共有の初動を活性化させる際の手法としても応用できる。</li></ul>
+  </div>
+
+  <div class="daily-card" style="background:#fff7ed;color:#431407;border-left:4px solid #f97316;">
+    <h3>【AIで格差が超拡大】2027年の転職市場トレンド／AI活用が当たり前の時代へ／AIを使っていることは最低条件／AI未導入の企業は採用でも不利／キャリア下剋上の可能性【PIVOT CAREER】</h3>
+    <p>> 出典: https://www.youtube.com/watch?v=8tgWzun0svc</p><ul><li>製造業においても、AIによる工程改善だけでなく事業のソリューション化が進むため、システム管理者として現場へのAIツール導入を加速させ自社のガラパゴス化を防ぐ必要があります。</li><li>職種を問わず「実務でのAI活用」が最低条件になるため、日頃の業務自動化やデータ分析においてAIを使い倒し、掛け合わせスキルとして提示できるようにしておくことが重要です。</li><li>AI未採用企業が採用で不利になるのと同様に、最新技術のキャッチアップを怠ると自身の市場価値が低下するため、日々のランニングで体力を整えつつ継続的な学びの機会を確保すべきです。</li></ul>
+  </div>
+
+  <div class="daily-card" style="background:#f0f9ff;color:#0c4a6e;border-left:4px solid #0ea5e9;">
+    <h3>年末年始にAIの勉強はいかが？　無料の資料・教材まとめ【2026年版】（1/2 ページ） - ITmedia AI＋</h3>
+    <p>> 出典: https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/</p><ul><li>東大松尾研のLLM基礎資料やPFNの長考型モデル「PLaMo 3.0 Prime」の開発手法資料は、製造業における社内AI導入やデータ活用の基盤理解としてシステム管理者目線で非常に参考になります。</li><li>「Claude Academy」などのツール活用講座を業務の合間や年末年始のまとまった時間でスキマ学習することで、業務自動化や生産性向上のヒントを効率よく得られます。</li><li>国産LLMの立ち位置や開発手法を理解しておくことで、自社のセキュリティ要件や社内システム構築に合わせた適切なAIツールの選定眼が養われます。</li></ul>
+  </div>
+  </div>
+</section>
+</body>
+</html>
