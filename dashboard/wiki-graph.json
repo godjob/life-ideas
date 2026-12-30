@@ -276,7 +276,7 @@
       "id": "ai-agent-token-metrics-career-leverage",
       "label": "AIエージェント運用のトークン定量化：キャリア交渉と昇進における説得力構築",
       "group": "キャリア・働き方",
-      "value": 16,
+      "value": 15,
       "tags": [
         "AIエージェント運用",
         "定量評価",
@@ -393,7 +393,7 @@
       "id": "ai-boom-geopolitical-implications-energy-constraint",
       "label": "AIブームの地政学的影響とエネルギー制約",
       "group": "AI戦略・社会",
-      "value": 6,
+      "value": 5,
       "tags": [
         "地政学リスク",
         "エネルギー問題",
@@ -1276,7 +1276,7 @@
       "id": "ai-understanding-resolution-human-value",
       "label": "AI時代の理解力・解像度と人間が磨くべき価値",
       "group": "キャリア・働き方",
-      "value": 27,
+      "value": 26,
       "tags": [
         "理解力",
         "解像度",
@@ -2969,7 +2969,7 @@
       "id": "long-running-ai-agent-design-patterns",
       "label": "長期連続稼働AIエージェント設計：1ヶ月以上の自律運用と推論最適化パターン",
       "group": "AIエージェント設計",
-      "value": 33,
+      "value": 32,
       "tags": [
         "長期連続稼働",
         "推論最適化",
@@ -4237,7 +4237,7 @@
       "id": "time-capital-health-investment-narrative",
       "label": "時間資本から人的資本への変換：健康管理を自己投資として正当化するナラティブ",
       "group": "キャリア・働き方",
-      "value": 23,
+      "value": 22,
       "tags": [
         "自己投資",
         "ウェルネス",
@@ -14267,10 +14267,6 @@
     },
     {
       "from": "first-principles-ai-monetization-strategy",
-      "to": "ai-agent-token-metrics-career-leverage"
-    },
-    {
-      "from": "first-principles-ai-monetization-strategy",
       "to": "ai-automation-system-admin-differentiation-strategy"
     },
     {
@@ -18495,19 +18491,11 @@
     },
     {
       "from": "mustafa-suleyman-ai-predictions-2027",
-      "to": "ai-boom-geopolitical-implications-energy-constraint"
-    },
-    {
-      "from": "mustafa-suleyman-ai-predictions-2027",
       "to": "ai-governance-human-oversight-framework"
     },
     {
       "from": "mustafa-suleyman-ai-predictions-2027",
       "to": "ai-strategic-deception-alignment-risk"
-    },
-    {
-      "from": "mustafa-suleyman-ai-predictions-2027",
-      "to": "ai-understanding-resolution-human-value"
     },
     {
       "from": "mustafa-suleyman-ai-predictions-2027",
@@ -18520,14 +18508,6 @@
     {
       "from": "mustafa-suleyman-ai-predictions-2027",
       "to": "local-llm-api-cost-elimination-strategy"
-    },
-    {
-      "from": "mustafa-suleyman-ai-predictions-2027",
-      "to": "long-running-ai-agent-design-patterns"
-    },
-    {
-      "from": "mustafa-suleyman-ai-predictions-2027",
-      "to": "time-capital-health-investment-narrative"
     },
     {
       "from": "mustafa-suleyman-ai-predictions-2027",
