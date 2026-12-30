@@ -1,5 +1,25 @@
 # Wiki 更新ログ
 
+## [2026-12-30] ingest | 【AIで格差が超拡大】2027年の転職市場トレンド／AI活用が当たり前の時代へ／AIを使っていること
+- 更新ページ: [AI時代の労働市場シフトと資本戦略：職位から人的・社会・金融資本への転換](ai-labor-market-shift-capital-strategy.md)
+- 出典: [【AIで格差が超拡大】2027年の転職市場トレンド／AI活用が当たり前の時代へ／](https://www.youtube.com/watch?v=8tgWzun0svc)
+
+## [2026-12-30] ingest | Xユーザーの都内のBtoBマーケマネージャーさん: 「バズる投稿はどうアルゴリズムが選ぶのか？ 〜フ
+- 更新ページ: [SNSにおける拡散（バズ）アルゴリズムの評価メカニズム](sns-viral-algorithm-mechanics.md)
+- 出典: [Xユーザーの都内のBtoBマーケマネージャーさん: 「バズる投稿はどうアルゴリズ](https://x.com/marketer_btob/status/2137748132431806627?s=12)
+
+## [2026-12-30] ingest | XユーザーのRay Dalioさん: 「Spirituality, Good and Evil, a
+- 更新ページ: [AI時代におけるスピリチュアル・利他精神と長期的合理性](spirituality-altruism-ai-era-rationality.md)
+- 出典: [XユーザーのRay Dalioさん: 「Spirituality, Good a](https://x.com/RayDalio/status/2137585396133351465?s=12)
+
+## [2026-12-30] ingest | XユーザーのMustafa Suleymanさん: 「15 Predictions for AI i
+- 更新ページ: [Mustafa Suleymanの2027年AI予測：進化ロードマップとリスク](mustafa-suleyman-ai-predictions-2027.md)
+- 出典: [XユーザーのMustafa Suleymanさん: 「15 Prediction](https://x.com/mustafasuleyman/status/2137942334503370810?s=12)
+
+## [2026-12-30] ingest | XユーザーのCodardさん: 「How People Will Make Money with A
+- 更新ページ: [第一原理思考によるAI時代の個人収益化戦略：2027年を見据えた価値拡張ロードマップ](first-principles-ai-monetization-strategy.md)
+- 出典: [XユーザーのCodardさん: 「How People Will Make Mo](https://x.com/0xcodard/status/2136817186866069698?s=12)
+
 ## [2026-12-29] ingest | 「宇宙とはデータである」異端の起業家・佐藤航陽の“頭の中身“を教えてもらった
 - 更新ページ: [空間知能と宇宙のデータ還元：佐藤航陽の事業・思想アプローチ](spatial-intelligence-and-universe-as-data.md)
 - 出典: [「宇宙とはデータである」異端の起業家・佐藤航陽の“頭の中身“を教えてもらった](https://www.youtube.com/watch?v=87pEDo-58bs)
