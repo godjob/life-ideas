@@ -1,5 +1,9 @@
 # Wiki 更新ログ
 
+## [2027-01-01] ingest | 世界で活躍するエンジニアになる、たった1つの選択｜元Microsoft 中島聡 (2022年ガクセイ
+- 更新ページ: [AGIの社会的影響と責任ある開発](ai-career.md), [AI時代の就職活動戦略：飽きるまでやり抜く「核」の育成](job-hunting-strategy-ai-era.md)
+- 出典: [世界で活躍するエンジニアになる、たった1つの選択｜元Microsoft 中島聡 ](https://www.youtube.com/watch?v=phSmVpYFiPA)
+
 ## [2027-01-01] ingest | XユーザーのDAN KOEさん: 「How to build a personal brand as
 - 更新ページ: [AI時代のパーソナルブランディング：インフルエンサー戦略と自己表現](ai-personal-branding-influencer-strategy.md)
 - 出典: [XユーザーのDAN KOEさん: 「How to build a persona](https://x.com/thedankoe/status/2138661934849540135?s=12)

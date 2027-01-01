@@ -328,7 +328,7 @@
       "id": "ai-assisted-system-building-non-programmers",
       "label": "プログラミング経験なしのAIによるシステム構築",
       "group": "プロンプト・AI活用",
-      "value": 19,
+      "value": 20,
       "tags": [
         "非エンジニア",
         "システム開発",
@@ -678,7 +678,7 @@
       "id": "ai-engineer-practical-skills-roadmap",
       "label": "AIエンジニア実践スキルロードマップ：理論より動くものづくり6スキル",
       "group": "キャリア・働き方",
-      "value": 31,
+      "value": 33,
       "tags": [
         "AIスキル",
         "学習ロードマップ",
@@ -6936,6 +6936,10 @@
     {
       "from": "ai-career",
       "to": "ai-coaching-personalization-wearable-integration"
+    },
+    {
+      "from": "ai-career",
+      "to": "ai-engineer-practical-skills-roadmap"
     },
     {
       "from": "ai-career",
@@ -15599,11 +15603,19 @@
     },
     {
       "from": "job-hunting-strategy-ai-era",
+      "to": "ai-assisted-system-building-non-programmers"
+    },
+    {
+      "from": "job-hunting-strategy-ai-era",
       "to": "ai-capability-expectation-calibration-realistic-timeline"
     },
     {
       "from": "job-hunting-strategy-ai-era",
       "to": "ai-disruption-hardware-advantage"
+    },
+    {
+      "from": "job-hunting-strategy-ai-era",
+      "to": "ai-engineer-practical-skills-roadmap"
     },
     {
       "from": "job-hunting-strategy-ai-era",
