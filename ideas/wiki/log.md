@@ -1,5 +1,9 @@
 # Wiki 更新ログ
 
+## [2027-01-01] ingest | XユーザーのDAN KOEさん: 「How to build a personal brand as
+- 更新ページ: [AI時代のパーソナルブランディング：インフルエンサー戦略と自己表現](ai-personal-branding-influencer-strategy.md)
+- 出典: [XユーザーのDAN KOEさん: 「How to build a persona](https://x.com/thedankoe/status/2138661934849540135?s=12)
+
 ## [2026-12-30] ingest | 【AIで格差が超拡大】2027年の転職市場トレンド／AI活用が当たり前の時代へ／AIを使っていること
 - 更新ページ: [AI時代の労働市場シフトと資本戦略：職位から人的・社会・金融資本への転換](ai-labor-market-shift-capital-strategy.md)
 - 出典: [【AIで格差が超拡大】2027年の転職市場トレンド／AI活用が当たり前の時代へ／](https://www.youtube.com/watch?v=8tgWzun0svc)

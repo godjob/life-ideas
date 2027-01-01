@@ -2203,7 +2203,7 @@
       "id": "domain-expertise-digital-product-monetization",
       "label": "ドメイン専門知識のデジタル商品化：本業スキルの受動収入転換と自動販売機型ビジネス",
       "group": "キャリア・働き方",
-      "value": 10,
+      "value": 11,
       "tags": [
         "ドメイン知識",
         "デジタル商品",
@@ -2813,7 +2813,7 @@
       "id": "labor-money-decoupling",
       "label": "労働とお金の切り離し：AI自動化による収益化プロセスの構造化",
       "group": "AI戦略・社会",
-      "value": 21,
+      "value": 22,
       "tags": [
         "労働市場",
         "自動化",
@@ -3370,7 +3370,7 @@
       "id": "narrative-positioning-career-strategy",
       "label": "物語思考とキャラ設定（ポジショニング）によるキャリア戦略",
       "group": "キャリア・働き方",
-      "value": 9,
+      "value": 10,
       "tags": [
         "キャリア戦略",
         "自己投資",
@@ -9299,7 +9299,19 @@
     },
     {
       "from": "ai-personal-branding-influencer-strategy",
+      "to": "domain-expertise-digital-product-monetization"
+    },
+    {
+      "from": "ai-personal-branding-influencer-strategy",
       "to": "identity-transformation-habit-formation-ai-era"
+    },
+    {
+      "from": "ai-personal-branding-influencer-strategy",
+      "to": "labor-money-decoupling"
+    },
+    {
+      "from": "ai-personal-branding-influencer-strategy",
+      "to": "narrative-positioning-career-strategy"
     },
     {
       "from": "ai-personal-branding-influencer-strategy",
