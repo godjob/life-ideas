@@ -159,7 +159,7 @@
       "id": "ai-age-human-adaptability-strategy",
       "label": "AI時代の人間適応戦略：落合陽一の提言",
       "group": "キャリア・働き方",
-      "value": 15,
+      "value": 16,
       "tags": [
         "AI適応",
         "探求行動",
@@ -198,7 +198,7 @@
       "id": "ai-agent-governance-human-criteria",
       "label": "AIエージェント組織のガバナンスと人間による選別基準設計",
       "group": "AIエージェント設計",
-      "value": 12,
+      "value": 13,
       "tags": [
         "ガバナンス",
         "組織設計",
@@ -535,7 +535,7 @@
       "id": "ai-content-pipeline-differentiation",
       "label": "AIコンテンツ生成パイプラインの差別化戦略",
       "group": "AIエージェント設計",
-      "value": 4,
+      "value": 5,
       "tags": [
         "コンテンツ生成",
         "差別化戦略",
@@ -548,7 +548,7 @@
       "id": "ai-content-quality-vs-quantity-value",
       "label": "AI生成コンテンツにおける品質と量の価値：水増し長文の無意味化",
       "group": "AI戦略・社会",
-      "value": 7,
+      "value": 8,
       "tags": [
         "AIコンテンツ",
         "品質価値",
@@ -3120,7 +3120,7 @@
       "id": "manufacturing-in-ai-solo-era",
       "label": "AIソロプレナー時代における製造業の変革と内製化",
       "group": "製造業・業務DX",
-      "value": 9,
+      "value": 10,
       "tags": [
         "AIソロプレナー",
         "内製化",
@@ -7152,7 +7152,15 @@
     },
     {
       "from": "ai-content-pipeline-differentiation",
+      "to": "ai-age-human-adaptability-strategy"
+    },
+    {
+      "from": "ai-content-pipeline-differentiation",
       "to": "ai-agent-governance-human-criteria"
+    },
+    {
+      "from": "ai-content-pipeline-differentiation",
+      "to": "ai-content-quality-vs-quantity-value"
     },
     {
       "from": "ai-content-pipeline-differentiation",
@@ -7197,6 +7205,10 @@
     {
       "from": "ai-content-quality-vs-quantity-value",
       "to": "ai-agent-quality-deep-insight-human-role"
+    },
+    {
+      "from": "ai-content-quality-vs-quantity-value",
+      "to": "ai-content-pipeline-differentiation"
     },
     {
       "from": "ai-content-quality-vs-quantity-value",
@@ -11944,6 +11956,10 @@
     },
     {
       "from": "claude-code-virtual-company",
+      "to": "ai-agent-governance-human-criteria"
+    },
+    {
+      "from": "claude-code-virtual-company",
       "to": "ai-ceo-delegation-protocol"
     },
     {
@@ -11981,6 +11997,10 @@
     {
       "from": "claude-code-virtual-company",
       "to": "labor-money-decoupling"
+    },
+    {
+      "from": "claude-code-virtual-company",
+      "to": "manufacturing-in-ai-solo-era"
     },
     {
       "from": "claude-code-virtual-company",

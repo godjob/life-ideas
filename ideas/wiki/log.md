@@ -1,5 +1,13 @@
 # Wiki 更新ログ
 
+## [2027-01-02] ingest | たった一週間でAIだらけ50体の会社ができるまで｜shi3z
+- 更新ページ: [Claude Codeを仮想会社として運営する：組織シミュレーションと自動化](claude-code-virtual-company.md)
+- 出典: [たった一週間でAIだらけ50体の会社ができるまで｜shi3z](https://note.com/shi3zblog/n/n62d2d5989d0c?sub_rt=share_pb)
+
+## [2027-01-02] ingest | AIの書く記事は，なぜこんなに面白くないのか．40本並べたら，30本に同じ光が差していた｜落合陽一
+- 更新ページ: [AI生成コンテンツにおける品質と量の価値：水増し長文の無意味化](ai-content-quality-vs-quantity-value.md), [AIコンテンツ生成パイプラインの差別化戦略](ai-content-pipeline-differentiation.md)
+- 出典: [AIの書く記事は，なぜこんなに面白くないのか．40本並べたら，30本に同じ光が差](https://note.com/ochyai/n/n8542ae48115e?sub_rt=share_pw)
+
 ## [2027-01-02] ingest | 【衝撃】AI時代のキーマンの「未来予測」がヤバい（アンソロピック/OpenAI/Claude/Cha
 - 更新ページ: [AGI開発者の思想対立と歴史：アモデイ・アルトマン・ハサビス](agi-developer-philosophies-and-conflict-history.md), [Mustafa Suleymanの2027年AI予測：進化ロードマップとリスク](mustafa-suleyman-ai-predictions-2027.md)
 - 出典: [【衝撃】AI時代のキーマンの「未来予測」がヤバい（アンソロピック/OpenAI/](https://www.youtube.com/watch?v=jmoUPLb6oLQ)
