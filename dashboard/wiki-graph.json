@@ -120,7 +120,7 @@
       "id": "ai-accelerated-scientific-industrial-revolution",
       "label": "AIが加速する科学・産業革命：インフラと次世代技術",
       "group": "AI戦略・社会",
-      "value": 8,
+      "value": 7,
       "tags": [
         "GPUインフラ",
         "半導体市場",
@@ -341,7 +341,7 @@
       "id": "ai-automation-system-admin-differentiation-strategy",
       "label": "システム管理業務のAI自動化と差別化戦略：物量作戦・クローズドネットワーク・宇宙サイバー脅威対応",
       "group": "AI戦略・社会",
-      "value": 21,
+      "value": 20,
       "tags": [
         "システム管理",
         "自動化",
@@ -457,7 +457,7 @@
       "id": "ai-capability-expectation-calibration-realistic-timeline",
       "label": "AI能力期待値の現実的校正：10年単位の長期時間軸と段階的導入ロードマップ",
       "group": "AI戦略・社会",
-      "value": 8,
+      "value": 7,
       "tags": [
         "AI導入",
         "AGI",
@@ -509,7 +509,7 @@
       "id": "ai-coaching-personalization-wearable-integration",
       "label": "AIコーチングの個別化とウェアラブル連携",
       "group": "健康・習慣",
-      "value": 15,
+      "value": 14,
       "tags": [
         "AIコーチング",
         "ウェアラブル",
@@ -990,7 +990,7 @@
       "id": "ai-native-business-process-redesign",
       "label": "AIネイティブな業務プロセス再設計：システム1とシステム2の使い分けとゼロベース思考",
       "group": "ビジネス・組織",
-      "value": 5,
+      "value": 4,
       "tags": [
         "業務フロー再設計",
         "システム設計",
@@ -1534,7 +1534,7 @@
       "id": "causal-inference-manufacturing-process-improvement",
       "label": "製造業における因果推論：設備故障・品質問題の真因特定とAI活用",
       "group": "製造業・業務DX",
-      "value": 14,
+      "value": 13,
       "tags": [
         "因果推論",
         "設備故障",
@@ -2475,7 +2475,7 @@
       "id": "harness-engineering-autonomous-development",
       "label": "ハーネスエンジニアリング：Planner-Generator-Evaluator自律開発パターン",
       "group": "AIエージェント設計",
-      "value": 21,
+      "value": 20,
       "tags": [
         "ハーネスエンジニアリング",
         "自動改善ループ",
@@ -2672,10 +2672,7 @@
       "group": "健康・習慣",
       "value": 1,
       "tags": [
-        "ウェルネス",
-        "因果推論",
-        "AI活用",
-        "自動化"
+        "ウェルネス"
       ]
     },
     {
@@ -3214,7 +3211,7 @@
       "id": "meta-skills-ai-era",
       "label": "AI時代のメタスキル：学び方・情報収集・AI活用能力",
       "group": "キャリア・働き方",
-      "value": 32,
+      "value": 31,
       "tags": [
         "メタスキル",
         "学び方",
@@ -3873,7 +3870,7 @@
       "id": "self-directed-learning-ai-era-survival-strategy",
       "label": "AI時代の個人生存戦略：自己学習とIT新スキル習得による競争力確保",
       "group": "キャリア・働き方",
-      "value": 53,
+      "value": 51,
       "tags": [
         "自己学習",
         "継続学習",
@@ -4158,7 +4155,7 @@
       "id": "sre-agent-incident-automation-manufacturing",
       "label": "SREエージェントによるインシデント自動化：製造業への応用",
       "group": "製造業・業務DX",
-      "value": 15,
+      "value": 14,
       "tags": [
         "SRE",
         "インシデント自動化",
@@ -4943,10 +4940,6 @@
     },
     {
       "from": "agi-developer-philosophies-and-conflict-history",
-      "to": "ai-native-business-process-redesign"
-    },
-    {
-      "from": "agi-developer-philosophies-and-conflict-history",
       "to": "ai-physical-world-reasoning-intuition-acquisition"
     },
     {
@@ -4955,35 +4948,11 @@
     },
     {
       "from": "agi-developer-philosophies-and-conflict-history",
-      "to": "causal-inference-manufacturing-process-improvement"
-    },
-    {
-      "from": "agi-developer-philosophies-and-conflict-history",
       "to": "claude-md-governance"
     },
     {
       "from": "agi-developer-philosophies-and-conflict-history",
-      "to": "harness-engineering-autonomous-development"
-    },
-    {
-      "from": "agi-developer-philosophies-and-conflict-history",
-      "to": "meta-skills-ai-era"
-    },
-    {
-      "from": "agi-developer-philosophies-and-conflict-history",
-      "to": "mustafa-suleyman-ai-predictions-2027"
-    },
-    {
-      "from": "agi-developer-philosophies-and-conflict-history",
       "to": "openai-anthropic-competitive-dynamics-market-shift"
-    },
-    {
-      "from": "agi-developer-philosophies-and-conflict-history",
-      "to": "self-directed-learning-ai-era-survival-strategy"
-    },
-    {
-      "from": "agi-developer-philosophies-and-conflict-history",
-      "to": "singularity-loop-ai-self-acceleration"
     },
     {
       "from": "agi-societal-impact-responsible-development",
@@ -15347,19 +15316,7 @@
     },
     {
       "from": "ips-cell-cellular-rejuvenation-longevity",
-      "to": "ai-capability-expectation-calibration-realistic-timeline"
-    },
-    {
-      "from": "ips-cell-cellular-rejuvenation-longevity",
-      "to": "ai-coaching-personalization-wearable-integration"
-    },
-    {
-      "from": "ips-cell-cellular-rejuvenation-longevity",
       "to": "causal-inference-ai-personalized-medicine"
-    },
-    {
-      "from": "ips-cell-cellular-rejuvenation-longevity",
-      "to": "sre-agent-incident-automation-manufacturing"
     },
     {
       "from": "ips-cell-cellular-rejuvenation-longevity",
@@ -18575,14 +18532,6 @@
     },
     {
       "from": "mustafa-suleyman-ai-predictions-2027",
-      "to": "ai-accelerated-scientific-industrial-revolution"
-    },
-    {
-      "from": "mustafa-suleyman-ai-predictions-2027",
-      "to": "ai-automation-system-admin-differentiation-strategy"
-    },
-    {
-      "from": "mustafa-suleyman-ai-predictions-2027",
       "to": "ai-governance-human-oversight-framework"
     },
     {
@@ -18603,7 +18552,7 @@
     },
     {
       "from": "mustafa-suleyman-ai-predictions-2027",
-      "to": "self-directed-learning-ai-era-survival-strategy"
+      "to": "singularity-loop-ai-self-acceleration"
     },
     {
       "from": "mustafa-suleyman-ai-predictions-2027",
