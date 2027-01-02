@@ -159,7 +159,7 @@
       "id": "ai-age-human-adaptability-strategy",
       "label": "AI時代の人間適応戦略：落合陽一の提言",
       "group": "キャリア・働き方",
-      "value": 16,
+      "value": 15,
       "tags": [
         "AI適応",
         "探求行動",
@@ -198,7 +198,7 @@
       "id": "ai-agent-governance-human-criteria",
       "label": "AIエージェント組織のガバナンスと人間による選別基準設計",
       "group": "AIエージェント設計",
-      "value": 13,
+      "value": 12,
       "tags": [
         "ガバナンス",
         "組織設計",
@@ -1740,7 +1740,7 @@
       "id": "claude-long-term-memory-design",
       "label": "Claude Codeの長期記憶システム設計：CLAUDE.md + auto memoryの実装パターン",
       "group": "Claude/AI開発ツール",
-      "value": 14,
+      "value": 15,
       "tags": [
         "長期記憶",
         "CLAUDE.md",
@@ -3120,7 +3120,7 @@
       "id": "manufacturing-in-ai-solo-era",
       "label": "AIソロプレナー時代における製造業の変革と内製化",
       "group": "製造業・業務DX",
-      "value": 10,
+      "value": 9,
       "tags": [
         "AIソロプレナー",
         "内製化",
@@ -7149,10 +7149,6 @@
     {
       "from": "ai-cognitive-warfare-information-security",
       "to": "wellness-eq-capital-ai-era-competitive-advantage"
-    },
-    {
-      "from": "ai-content-pipeline-differentiation",
-      "to": "ai-age-human-adaptability-strategy"
     },
     {
       "from": "ai-content-pipeline-differentiation",
@@ -11956,10 +11952,6 @@
     },
     {
       "from": "claude-code-virtual-company",
-      "to": "ai-agent-governance-human-criteria"
-    },
-    {
-      "from": "claude-code-virtual-company",
       "to": "ai-ceo-delegation-protocol"
     },
     {
@@ -11984,6 +11976,10 @@
     },
     {
       "from": "claude-code-virtual-company",
+      "to": "claude-long-term-memory-design"
+    },
+    {
+      "from": "claude-code-virtual-company",
       "to": "claude-md-governance"
     },
     {
@@ -11997,10 +11993,6 @@
     {
       "from": "claude-code-virtual-company",
       "to": "labor-money-decoupling"
-    },
-    {
-      "from": "claude-code-virtual-company",
-      "to": "manufacturing-in-ai-solo-era"
     },
     {
       "from": "claude-code-virtual-company",
