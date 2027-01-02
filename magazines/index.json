@@ -1,6 +1,11 @@
 {
   "issues": [
     {
+      "date": "2027-01-02",
+      "title": "Morning Edition 2027-01-02",
+      "file": "2027-01-02.html"
+    },
+    {
       "date": "2027-01-01",
       "title": "Morning Edition 2027-01-01",
       "file": "2027-01-01.html"
