@@ -1,5 +1,13 @@
 # Wiki 更新ログ
 
+## [2027-01-02] ingest | 【衝撃】AI時代のキーマンの「未来予測」がヤバい（アンソロピック/OpenAI/Claude/Cha
+- 更新ページ: [AGI開発者の思想対立と歴史：アモデイ・アルトマン・ハサビス](agi-developer-philosophies-and-conflict-history.md), [Mustafa Suleymanの2027年AI予測：進化ロードマップとリスク](mustafa-suleyman-ai-predictions-2027.md)
+- 出典: [【衝撃】AI時代のキーマンの「未来予測」がヤバい（アンソロピック/OpenAI/](https://www.youtube.com/watch?v=jmoUPLb6oLQ)
+
+## [2027-01-02] ingest | 「10歳若返らせる」iPS細胞で挑む“不老長寿”研究の最前線　カギは“人間換算で800歳”の奇妙なネ
+- 更新ページ: [iPS細胞と細胞老化の克服：若返り・長寿研究の最前線](ips-cell-cellular-rejuvenation-longevity.md)
+- 出典: [「10歳若返らせる」iPS細胞で挑む“不老長寿”研究の最前線　カギは“人間換算で](https://www.youtube.com/watch?v=rDTpSnD7qn4)
+
 ## [2027-01-01] ingest | 世界で活躍するエンジニアになる、たった1つの選択｜元Microsoft 中島聡 (2022年ガクセイ
 - 更新ページ: [AGIの社会的影響と責任ある開発](ai-career.md), [AI時代の就職活動戦略：飽きるまでやり抜く「核」の育成](job-hunting-strategy-ai-era.md)
 - 出典: [世界で活躍するエンジニアになる、たった1つの選択｜元Microsoft 中島聡 ](https://www.youtube.com/watch?v=phSmVpYFiPA)
