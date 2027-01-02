@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-02T15:23:07+09:00",
+  "generatedAt": "2027-01-02T15:24:18+09:00",
   "weekly": {
-    "commitCount": 169,
+    "commitCount": 170,
     "byDay": [
       {
         "date": "2026-12-27",
@@ -29,19 +29,23 @@
       },
       {
         "date": "2027-01-02",
-        "count": 27
+        "count": 28
       }
     ]
   },
   "byDirectory": {
     "scrap": 21,
     "ideas": 0,
-    "health": 5,
+    "health": 6,
     "books": 6,
     "portfolio": 0,
     "other": 174
   },
   "recentCommits": [
+    {
+      "date": "2027-01-02",
+      "message": "ランニング分析: 2027年の初走り18km（5:07/km）を追加"
+    },
     {
       "date": "2027-01-02",
       "message": "ランニング記録更新: import_running.py実行"
@@ -57,10 +61,6 @@
     {
       "date": "2027-01-02",
       "message": "30日の投稿作戦: 記録欄のURLから投稿を開くボタンを追加"
-    },
-    {
-      "date": "2027-01-02",
-      "message": "投稿の記録: 箱根の往路の投稿と、本人の直し方・時間帯の集計を追加"
     }
   ]
 }
